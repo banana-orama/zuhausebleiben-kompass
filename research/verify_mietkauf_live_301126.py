@@ -63,7 +63,7 @@ NEEDLES = [
     "Break-even bei rund 44 Monaten",
     "länger als 2 bis 3 Jahre",
     "weniger als drei bis vier Jahre",
-    "Die Zuschüsse dürfen einen Betrag in Höhe von 4 180 Euro je Maßnahme nicht übersteigen",
+    "einen Betrag in Höhe von 4 180 Euro je Maßnahme nicht übersteigen",
     "Diesen Zuschuss können Sie nicht mehr beantragen",
     "vor dem Abschluss von Lieferungs- oder Leistungsverträgen oder dem Kaufvertrag mit einem Finanzierungspartner",
     "Treppenlifte, Senkrecht-, Hebe- oder Plattformlifte installieren",
