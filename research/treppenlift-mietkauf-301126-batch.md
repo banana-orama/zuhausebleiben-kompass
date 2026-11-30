@@ -48,7 +48,10 @@ pflege.net (Leadgen-Portal, „Der große Vergleich 2026"), siemer-treppenlifte 
 
 ## Deploy/Live-Readback/IndexNow
 
-Siehe launch-state 30.11. (Batch 34). Skripte: `research/wait_ci_mietkauf_301126.py` (SHA-Literal), `research/verify_mietkauf_live_301126.py` (Poll bis neuer Content live, 20 Kern-Needles, 5 Absenzen, Struktur, Register), `research/indexnow_mietkauf_301126.py` (2 URLs).
+- Commit `5b0e961` (volle SHA 5b0e961716a56c2c386921709084cb6514e6bfce), Push add2d44..5b0e961 fast-forward (autostash-rebase wegen lokalem dist-Baum).
+- **CI-Run 46459830578 success auf voller SHA** (`research/wait_ci_mietkauf_301126.py`, SHA-Literal nachgetragen).
+- **Live-Readback 46/46 ALL PASS** (`research/verify_mietkauf_live_301126.py`, öffentliche URL https://zuhausebleiben-kompass.de/treppenlift-mieten-oder-kaufen.html → HTTP 200): Deploy-Poll, robots index,follow, kein noindex, Canonical, 20 Kern-Needles live (23,6 Monate, 4-180-Fragment, KfW-Stopp-Wortlaut, 159-vor-Vertrag, TK-Anker, Faustregeln, Mindestlaufzeit, Checkliste), 5 Absenzen 0×, 67 Sups, Anker 1–12, Related (mieten/gebraucht/finanzierung), 3 Inline-Links, SVG 200, Sitemap (Artikel + 7 Regionen), RSS 43, Homepage-Verlinkung, llms.txt mit Summary, robots.txt. **Needle-Lektion:** Live-Needles müssen die gerenderte Zitatstruktur treffen (Fragment mit „…"), nicht den Gesetzestext-Vollsatz — 1. Lauf 45/46, Needle korrigiert, 2. Lauf 46/46.
+- **IndexNow 200 ×2** (/treppenlift-mieten-oder-kaufen.html + Homepage, `research/indexnow_mietkauf_301126.py`).
 
 ## Refresh-Trigger
 
