@@ -1,0 +1,54 @@
+IBB Förderungs-Übersicht (https://www.ibb.de/de/foerderungen/foerderungen.html) — SPA, im Agent-Browser gerendert am 27.11.2026.
+Erfasst: Programm-Karten aus dem gerenderten DOM (innerText der Karten-Links/Details; erster Render-Lauf, vollständige Kartenliste).
+Hinweis: Ohne Cookie-Consent zeigt die SPA nur "Inhalt wird geladen" (siehe ibb-foerderungen-23829.txt = curl-Shell).
+Auszug der Barrierere-relevanten Karten (vollständig übernommen):
+
+IBB Altersgerecht Wohnen
+Förderung für altersgerechtes Wohnen - Barrierereduzierung, Einbruchschutz und Erhöhung des Wohnkomforts
+Förderdarlehen für Vermieter:innen und Investor:innen
+Modernisierungsmaßnahmen zur Reduzierung von Barrieren, z.B. Fahrstuhleinbau, Erhöhung des Wohnkomforts oder Einbruchschutzmaßnahmen
+bis zu 50.000 EUR je Wohneinheit
+Zinssubvention von bis zu 0,6 % p.a. auf KfW-Zinssatz
+Immobilienförderung
+Mehr erfahren :: https://www.ibb.de/de/foerderprogramme/ibb-altersgerecht-wohnen.html
+
+KfW-Altersgerecht Umbauen (KfW-Nr. 159)
+Förderung von Baumaßnahmen zur Barrierereduzierung, Erhöhung des Wohnkomforts und Einbruchschutz
+Förderdarlehen für selbstnutzende Eigentümer:innen
+Modernisierungsmaßnahmen zur Reduzierung von Barrieren, Erhöhung des Wohnkomforts oder Einbruchschutzmaßnahmen
+bis zu 50.000 EUR je Wohneinheit
+Immobilienförderung
+Mehr erfahren :: https://www.ibb.de/de/foerderprogramme/kfw-altersgerecht-umbauen.html
+
+IBB Wohnraum Modernisieren
+Umbau und Modernisierung von Wohnimmobilien
+Förderdarlehen für Vermieter:innen und Investor:innen sowie selbstnutzende Eigentümer:innen
+Maßnahmen zur Verbesserung der Energieeffizienz, Barrierereduzierung sowie allgemeine Instandhaltung und Modernisierung
+bis zu 100.000 EUR je Wohneinheit
+Immobilienförderung
+Mehr erfahren :: https://www.ibb.de/de/foerderprogramme/ibb-wohnraum-modernisieren.html
+
+IBB WEG-Finanzierung
+Finanzierung von Maßnahmen am Gemeinschaftseigentum
+Förderdarlehen für Einzeleigentümer:innen von Wohnungseigentümergemeinschaften (WEG)
+Maßnahmen zur Verbesserung der Energieeffizienz, Barrierereduzierung sowie allgemeine Instandhaltung und Modernisierung
+Darlehensverträge mit einzelnen Eigentümer:innen der WEG
+keine gesamtschuldnerische Haftung der WEG
+Immobilienförderung
+Mehr erfahren :: https://www.ibb.de/de/foerderprogramme/ibb-weg-finanzierung.html
+
+Mietzuschuss in Sozialwohnungen
+Mietzuschuss für Haushalte im Sozialen Wohnungsbau in Berlin
+Zuschuss für Berliner Mieterhaushalte, die in Sozialwohnungen leben
+Mietzuschuss nach § 2 WoG Bln
+bis zu 50% der förderfähigen Bruttowarmmiete
+Immobilienförderung
+Mehr erfahren :: https://www.ibb.de/de/foerderprogramme/mietzuschuss-in-sozialwohnungen.html
+
+Effiziente GebäudePLUS
+Förderung für energetische Sanierungen von Wohn- und Nichtwohngebäuden in Berlin
+Zuschüsse für Vermieter:innen und Investor:innen sowie selbstnutzende Eigentümer:innen
+Förderung von energetischen Sanierungen von Wohn- und Nichtwohngebäuden
+Zuschuss in Höhe von bis zu 500.000 EUR je Vorhaben
+Immobilienförderung
+Mehr erfahren :: https://www.ibb.de/de/foerderprogramme/effiziente-gebaeudeplus.html

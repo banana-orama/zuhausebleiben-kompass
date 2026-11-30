@@ -1,0 +1,919 @@
+<!DOCTYPE html><html lang="de-DE"><head><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="32x32" href="/themes/custom/vwp/img/favicons/favicon-32x32.png">
+<link rel="icon" href="/themes/custom/vwp/img/favicons/favicon.ico" type="image/vnd.microsoft.icon">
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_wDgZ52KPqqIbePOw2USm7GYn9ArApAOmgJNyMeFxrIY.css?delta=0&amp;language=de&amp;theme=vwp&amp;include=eJxFikEKgDAMBD9U7ckHJRpKITGlWy319YoevAzMMOze0CqVJTJBAv9uAlAShNWrxN2rkeZLAgaa2LefWTriy9l8O_RJvcSkzqQT2tC8pxumOCbf">
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_pJuVrA1iwuBDccCJiP_3DVYcC8FshA3OGYPrC1e8DHo.css?delta=1&amp;language=de&amp;theme=vwp&amp;include=eJxFikEKgDAMBD9U7ckHJRpKITGlWy319YoevAzMMOze0CqVJTJBAv9uAlAShNWrxN2rkeZLAgaa2LefWTriy9l8O_RJvcSkzqQT2tC8pxumOCbf">
+<link rel="stylesheet" media="print" href="/sites/default/files/css/css_HG6ufyUL-RcqDBFnMoO2MfwDZW8-Veg0JI2SH5fuSWg.css?delta=2&amp;language=de&amp;theme=vwp&amp;include=eJxFikEKgDAMBD9U7ckHJRpKITGlWy319YoevAzMMOze0CqVJTJBAv9uAlAShNWrxN2rkeZLAgaa2LefWTriy9l8O_RJvcSkzqQT2tC8pxumOCbf">
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_xbvnVxvrt1OiNyQd-b1p6NIzgxKf5xWh8DbMPPsHKl0.css?delta=3&amp;language=de&amp;theme=vwp&amp;include=eJxFikEKgDAMBD9U7ckHJRpKITGlWy319YoevAzMMOze0CqVJTJBAv9uAlAShNWrxN2rkeZLAgaa2LefWTriy9l8O_RJvcSkzqQT2tC8pxumOCbf"><style>/* Temporäre Overrides; Nach Drupal verschieben */
+
+/*
+Damit die letzte Linie unterhalb der Blöcke auf der Bereichs-/Lagenseite nur bei mehrspaltiger Ansicht sichtbar ist.
+Vielleicht gibt es mit Bootstrap 6 eine native Möglichkeit, dass zu erreichen.
+*/
+@media (min-width: 62rem) {
+  .vwp-border-bottom-lg {
+    border-bottom-width: var(--bs-border-width);
+    border-bottom-style: var(--bs-border-style);
+  }
+}
+
+.vwp-breadcrumb {
+  position: relative;
+}
+
+/* common */
+
+.hzd-list-really-unstyled {
+  padding-left: 0;
+  list-style: none;
+  font-size: inherit;
+  line-height: inherit;
+  margin-bottom: 0;
+}
+
+/* Breadcrumb */
+
+.hzd-breadcrumb {
+  font-size: 0.875rem;
+  line-height: 0.95rem;
+  font-family: var(--bs-font-sans-serif);
+  font-weight: normal;
+  color: var(--bs-dark);
+}
+
+.hzd-breadcrumb-separator {
+  color: var(--bs-primary);
+  font-size: 0.65rem;
+}
+.hzd-breadcrumb-prefix {
+  color: white; /* var(--bs-white) existiert(e) nicht */
+  background-color: var(--bs-primary);
+  display: inline-block;
+  font-size: 0.65rem;
+  width: 0.95rem;
+  text-align: center;
+}
+
+.hzd-breadcrumb-link,
+.hzd-breadcrumb-link:visited {
+  text-decoration: none;
+  /* TODO: entfernen, wenn keine globale CSS-Regel für das a-Tag überschrieben werden muss */
+  color: inherit;
+}
+.hzd-breadcrumb-link:active,
+.hzd-breadcrumb-link:hover,
+.hzd-breadcrumb-link:focus {
+  color: var(--bs-primary);
+  text-decoration: underline;
+}
+
+.hzd-breadcrumb__first-item {
+}
+
+/* Accordion auf Sublagenseite */
+
+.hzd-accordion-button-primary {
+  color: #fff;
+  background-color: var(--bs-primary);
+}
+
+.hzd-accordion-button-info {
+  color: #fff;
+  background-color: var(--bs-info);
+}
+.hzd-accordion-button-info:not(.collapsed) {
+  background-color: var(--bs-info);
+}
+
+.hzd-accordion-button-primary:not(.collapsed)::after,
+.hzd-accordion-button-primary::after,
+.hzd-accordion-button-info:not(.collapsed)::after,
+.hzd-accordion-button-info::after {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+.hzd-flex-row-wrap {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* alte Stylings --> durchsehen, was noch benötigt wird und in Namensraum hzd- überführen */
+
+.og-common-lage-icon {
+  display: inline-block;
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.og-flex-grow-shrink {
+  flex-grow: 1;
+  flex-shrink: 1;
+}
+
+.og-flex-row {
+  display: flex;
+  flex-direction: row;
+}
+
+.og-focusable:focus-visible {
+  outline: 0.15rem solid #00c767;
+}
+
+.og-label-leistung {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.og-label-leistung-icon {
+  width: 1.3rem;
+  height: 1.3rem;
+  margin-right: 0.5rem;
+}
+
+.og-layout-label-field {
+  display: flex;
+  flex-direction: column;
+}
+.og-layout-label-field__label {
+  display: flex;
+  flex-direction: column;
+}
+.og-layout-label-field__field {
+  margin-top: 0.25rem;
+}
+
+.og-margin-bottom-1 {
+  margin-bottom: 1rem;
+}
+
+.og-raw-image__resizable {
+  display: flex;
+  align-items: stretch;
+}
+
+.og-raw-image__resizable svg {
+  flex-grow: 1;
+  flex-shrink: 1;
+}
+
+.og-icon-with-text {
+  width: 1.4rem;
+  margin-right: 0.6rem;
+}
+
+.og-square-button-box-primary {
+  height: 2.125rem;
+  width: 2.125rem;
+  border: 1px solid var(--bs-primary);
+  padding: 0.25rem;
+  background-color: var(--bs-primary);
+  color: white;
+  /* für Safari (BAVWP-1960/BAVWP-1961) */
+  align-items: stretch;
+}
+
+.og-w-rem-3 {
+  width: 3rem;
+}
+
+.og-w-rem-1-5 {
+  width: 1.5rem;
+}
+
+.og-line-height-rem-1-125 {
+  line-height: 1.125rem;
+}
+
+.og-chevron-back:hover {
+  color: rgba(var(--bs-light-rgb), var(--bs-text-opacity));
+}
+
+/* title-Tag in Svgs wird von Browsern für Hover-Tooltip verwendet */
+svg {
+  pointer-events: none;
+}
+
+/* 
+ * ab hier: Änderungen an/Erweiterungen von Bootstrap-Klassen
+ * TODO: mit Volkmar besprechen, ob diese Klassen benötigt werden oder alternativ in Drupal abgelegt werden können
+ */
+.og-link-primary-hover:hover,
+.og-link-primary-hover:hover *,
+.og-link-primary-hover:active,
+.og-link-primary-hover:active *,
+.og-link-primary-hover:focus-visible,
+.og-link-primary-hover:focus-visible * {
+  --bs-text-opacity: 1;
+  --bs-bg-opacity: 1;
+  color: rgba(var(--bs-light-rgb), var(--bs-text-opacity));
+  background-color: rgba(var(--bs-primary-rgb), var(--bs-bg-opacity));
+}
+
+.og-link-secondary-hover:hover,
+.og-link-secondary-hover:hover *,
+.og-link-secondary-hover:active,
+.og-link-secondary-hover:active * {
+  --bs-text-opacity: 1;
+  --bs-bg-opacity: 1;
+  color: rgba(var(--bs-light-rgb), var(--bs-text-opacity));
+  background-color: rgba(var(--bs-secondary-rgb), var(--bs-bg-opacity));
+}
+
+.og-link-primary-light-hover:hover {
+  --bs-text-opacity: 1;
+  color: rgba(var(--bs-primary-light-rgb), var(--bs-text-opacity));
+}
+
+.og-active-secondary {
+  z-index: 2;
+  --bs-text-opacity: 1;
+  --bs-bg-opacity: 1;
+  color: rgba(var(--bs-light-rgb), var(--bs-text-opacity));
+  background-color: rgba(var(--bs-secondary-rgb), var(--bs-bg-opacity));
+  border-color: rgba(var(--bs-secondary-rgb), var(--bs-bg-opacity));
+}
+
+.og-col-2-w-20 {
+  column-count: 2;
+  column-width: 20rem;
+}
+
+.og-break-inside-avoid {
+  break-inside: avoid;
+}
+
+.og-indent-h1 {
+  margin-left: 3rem;
+}
+.og-indent-h2 {
+  margin-left: 2.25rem;
+}
+.og-indent-h3 {
+  margin-left: 2rem;
+}
+.og-indent-h4 {
+  margin-left: 1.625rem;
+}
+.og-indent-h5 {
+  margin-left: 1.75rem;
+}
+.og-indent-h6 {
+  margin-left: 1.5rem;
+}
+</style><style>.hzd-initial-toggle-closed {
+  display: none;
+}
+
+.hzd-position-relative,
+.hzd-initial-input-wrap {
+  position: relative;
+}
+.hzd-initial-flex-row {
+  display: flex;
+  flex-direction: row;
+}
+
+/* input-loading */
+.hzd-initial-input-loading {
+  position: absolute;
+  top: 0;
+  right: 0.4rem;
+}
+
+/* LOADING */
+
+/* based on https://github.com/mui-org/material-ui/blob/cc0ac062798857706d30ac9cf80bb2d7ab76eddb/packages/material-ui/src/CircularProgress/CircularProgress.js (MIT licensed) */
+
+.hzd-initial-loading-div {
+  animation: hzd-initial-mui-progress-circular-rotate 1.4s linear infinite;
+  color: green;
+  display: inline-block;
+  line-height: 1;
+  /* damit bei großen Größen (z.B. im Button) der Loading-Indicator komplett innerhalb des umgebenden Element liegt */
+  vertical-align: top;
+}
+
+.hzd-initial-loading-div__44 {
+  height: 44px;
+  width: 44px;
+}
+
+.hzd-initial-loading-div__22 {
+  height: 18px;
+  width: 18px;
+}
+
+@keyframes hzd-initial-mui-progress-circular-rotate {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.hzd-initial-loading-svg {
+  /* Damit bei kleinen Größen das SVG wirklich genau im umgebenden span sitzt */
+  vertical-align: top;
+}
+
+.hzd-initial-loading-svg-circle-44 {
+  animation: hzd-initial-mui-progress-circular-dash-44 1.4s ease-in-out infinite;
+  stroke: currentColor;
+  /* Some default value that looks fine waiting for the animation to kicks in. */
+  stroke-dasharray: 80px, 200px;
+  stroke-dashoffset: 0;
+}
+
+.hzd-initial-loading-svg-circle-22 {
+  animation: hzd-initial-mui-progress-circular-dash-22 1.4s ease-in-out infinite;
+  stroke: currentColor;
+  /* Some default value that looks fine waiting for the animation to kicks in. */
+  stroke-dasharray: 40px, 200px;
+  stroke-dashoffset: 0;
+}
+
+@keyframes hzd-initial-mui-progress-circular-dash-44 {
+  0% {
+    stroke-dasharray: 1px, 200px;
+    stroke-dashoffset: 0;
+  }
+  50% {
+    stroke-dasharray: 100px, 200px;
+    stroke-dashoffset: -15px;
+  }
+  100% {
+    stroke-dasharray: 100px, 200px;
+    stroke-dashoffset: -125px;
+  }
+}
+
+@keyframes hzd-initial-mui-progress-circular-dash-22 {
+  0% {
+    stroke-dasharray: 1px, 200px;
+    stroke-dashoffset: 0;
+  }
+  50% {
+    stroke-dasharray: 100px, 200px;
+    stroke-dashoffset: -15px;
+  }
+  100% {
+    stroke-dasharray: 100px, 200px;
+    stroke-dashoffset: -50px;
+  }
+}
+
+.hzd-initial-loading-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(255, 255, 255, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* nötig, da Element am Anfang des body steht, da mobil ggf. bei der Interaktion noch nicht die gesamte Seite geladen ist */
+  z-index: 10;
+}
+
+.hzd-main-loading-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(255, 255, 255, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* nötig, da in Drupal für das aktive Element z-index 3 gesetzt wird */
+  z-index: 3;
+}
+
+/* Ausgeschaltete Elemente */
+.hzd-initial-off {
+  display: none;
+}
+
+.vwp-chatbot-button {
+  padding: 0;
+}
+@media screen and (max-width: 716px), screen and (max-height: 802px) {
+  .vwp-chatbot-button-wrapper {
+    bottom: 5px !important;
+    right: 5px !important;
+  }
+  .vwp-chatbot-button {
+    width: 90px !important;
+    height: 90px !important;
+  }
+}
+/* Chatbot-Button */
+.vwp-chatbot-button-wrapper {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  z-index: 1000;
+}
+.vwp-chatbot-button {
+  height: 120px;
+  width: 120px;
+  padding: 0;
+  background: none;
+  border: none;
+  filter: drop-shadow(0px 0px 10px rgba(0, 0, 0, 0.5));
+  transition-duration: 0.3s;
+}
+.vwp-chatbot-button:active,
+.vwp-chatbot-button:hover,
+.vwp-chatbot-button:focus {
+  filter: drop-shadow(0px 0px 20px rgba(0, 0, 0, 0.5));
+}
+
+@media screen and (max-width: 716px), screen and (max-height: 802px) {
+  .vwp-chatbot-button-wrapper {
+    bottom: 5px;
+    right: 5px;
+  }
+  .vwp-chatbot-button {
+    width: 90px;
+    height: 90px;
+  }
+}
+</style><script>window.hzd_og_settings = {"chatbotSelectors":[],"chatbotScriptSrc":null,"nfkScriptSrc":{"id":"bmi115WidgetScript","src":"https://feedback.gov.de/he-verwaltungsportal/bmi-widget.js"},"nfkSettings":{"test":"false","instrumentId":"info-service-he-verwaltungsportal","portalId":"he-verwaltungsportal"},"chatbotBodySafeHtml":null}
+window.hzd_og_srv_canonical_prefix = "https://verwaltungsportal.hessen.de"
+window.hzd_og_srv_root = "/"
+window.hzd_og_flags = undefined
+window.hzd_og_data = {"drupalTitle":"Verwaltungsportal Hessen","langAndTexts":{"lang":"de_DE","texts":{"internal":{"SUCHERGEBNIS__FUER_SUCHBEGRIFF":{"placeholders":["suchbegriff"],"text":["für „",0,"“"]},"langTitle__EN":{"placeholders":[],"text":["English"]},"SUCHERGEBNIS__ALLE_BEHOERDEN_ANZEIGEN":{"placeholders":["count"],"text":["Alle ",0," Behörden anzeigen"]},"SUCHERGEBNIS__TEXT__NICHT_GEFUNDEN":{"placeholders":["forSearch","inRegion"],"text":["Es wurden ",0," ",1," keine Ergebnisse gefunden."]},"SUCHERGEBNIS__ANZAHL_LEISTUNGEN_MULTI":{"placeholders":["count"],"text":[0," Leistungen"]},"LISTE__TRENNER":{"placeholders":[],"text":[", "]},"SUCHERGEBNIS__ALLE_INFORMATIONEN_ANZEIGEN":{"placeholders":["count"],"text":["Alle ",0," Infoseiten anzeigen"]},"SUCHE__TYPFILTER__BUTTON_TEXT__INFO":{"placeholders":[],"text":["Infoseiten"]},"SUCHERGEBNIS__ANZAHL_BEHOERDEN_MULTI":{"placeholders":["count"],"text":[0," Behörden"]},"SUCHERGEBNIS__ANZAHL_LEISTUNGEN_SINGLE":{"placeholders":[],"text":["1 Leistung"]},"ORGSUCHE__FILTER__BUTTON_ZUSTAENDIG_FUER_ORT":{"placeholders":["ort"],"text":["Behörden zuständig für ",0]},"ODMAP__X_ONLINEDIENSTE_VERFUEGBAR__MULTIPLE":{"placeholders":["count","verfuegbar"],"text":[0," Online-Dienste",1]},"langTitle__DE_DE":{"placeholders":[],"text":["Deutsch"]},"SUCHERGEBNIS__IN_REGION":{"placeholders":["region"],"text":["in ",0]},"LISTE__UND":{"placeholders":[],"text":[" und "]},"SUCHERGEBNIS__ANZAHL_BEHOERDEN_SINGLE":{"placeholders":[],"text":["1 Behörde"]},"SUCHE__TYPFILTER__BUTTON_TEXT__LEISTUNG":{"placeholders":[],"text":["Leistungen"]},"ODMAP__X_ONLINEDIENSTE_VERFUEGBAR__SINGLE":{"placeholders":["verfuegbar"],"text":["1 Online-Dienst",0]},"SUCHERGEBNIS__ALLE_LEISTUNGEN_ANZEIGEN":{"placeholders":["count"],"text":["Alle ",0," Leistungen anzeigen"]},"SUCHE__TYPFILTER__BUTTON_TEXT__ORGEINHEIT":{"placeholders":[],"text":["Behörden"]},"SUCHERGEBNIS__TEXT__EIN_TYP_EIN_ERGEBNIS":{"placeholders":["forSearch","inRegion","resultCount"],"text":["Es wurde ",0," ",1," ",2," gefunden."]},"SUCHERGEBNIS__TYPFILTER_ENTFERNT":{"placeholders":["types"],"text":["Für den Filter „",0,"“ wurden keine Suchergebnisse gefunden, daher wurde ohne Filter gesucht."]},"ORGSUCHE__FILTER__BUTTON_IN_ORT":{"placeholders":["ort"],"text":["Behörden in ",0]},"ODMAP__X_ONLINEDIENSTE_VERFUEGBAR__VERFUEGBAR":{"placeholders":[],"text":[" verfügbar"]},"SUCHERGEBNIS__ANZAHL_INFORMATIONEN_SINGLE":{"placeholders":[],"text":["1 Infoseite"]},"SUCHERGEBNIS__ANZAHL_INFORMATIONEN_MULTI":{"placeholders":["count"],"text":[0," Infoseiten"]},"SUCHERGEBNIS__TEXT__MEHRERE_ERGEBNISSE":{"placeholders":["forSearch","inRegion","resultCount"],"text":["Es wurden ",0," ",1," ",2," gefunden."]}},"share":[{"action":"share","alt":"Teilen","iconId":"share","newTab":false,"statisticTitle":"share"},{"action":"link","alt":"Auf Facebook teilen","iconId":"facebook","linkUrl":"https://www.facebook.com/sharer/sharer.php?u=${{url}}&title=${{title}}","newTab":true,"statisticTitle":"facebook"},{"action":"link","alt":"Auf X teilen","iconId":"twitter","linkUrl":"https://twitter.com/intent/tweet?text=${{title}}+${{url}}","newTab":true,"statisticTitle":"twitter"},{"action":"link","alt":"Auf LinkedIn teilen","iconId":"linkedin","linkUrl":"https://www.linkedin.com/shareArticle?mini=true&url=${{url}}&title=${{title}}","newTab":true,"statisticTitle":"linkedin"},{"action":"link","alt":"Auf Xing teilen","iconId":"xing","linkUrl":"https://www.xing-share.com/app/user?op=share;sc_p=xing-share;url=${{url}}","newTab":true,"statisticTitle":"xing"},{"action":"link","alt":"Per E-Mail versenden","iconId":"envelope","linkUrl":"mailto:?subject=${{title}}&body=${{url}}","newTab":true,"statisticTitle":"email"},{"action":"print","alt":"Drucken","iconId":"printer","newTab":false,"statisticTitle":"print"}],"simple":{"COMMON__BUND":"Bund","ORGSUCHE__INPUT__TITEL":"Behörde | Stichwort","SUCHERGEBNIS__TITEL_BEHOERDEN":"Behörden","SUCHE__BEREICH__ARIA":"Suche","ODMAP__OD_WERDEN_BEREITGESTELLT_VON":"Diese Online-Dienste werden bereitgestellt von:","ORT__FEEDBACK__NICHT_GEFUNDEN":"Der eingegebene Ort ergab keine Treffer","ODMAP__ORT_INPUT__TITEL":"Gemeinde | Stadt | Landkreis","SUCHE__FILTERBEREICH__TITEL":"Suchfilter","TEILEN__PLATZHALTER__TITEL":"${{title}}","SUCHERGEBNIS__ONLINE_DIENST_VERFUEGBAR":"Online-Dienst verfügbar","SEITENTITEL__FALLBACK":"Verwaltungsportal Hessen","ODMAP__BUTTON__ZOOM_IN__TITEL":"Hereinzoomen","TEILEN__GENERIC__ACTION__TEXT":"Teilen","SUCHE__BUTTON__TITLE":"Suche starten","SUCHE__INPUT__PLATZHALTER_UNTERNEHMEN":"Suche im Bereich Unternehmen","BUTTON__ZURUECK":"Zurück","SUCHE__INPUT__PLATZHALTER_BUERGER":"Suche im Bereich Bürgerinnen | Bürger","PRIVACY__REJECTED_MODAL__TEXT_HTML":"<p>Sie sind mit den Datenschutzhinweisen nicht einverstanden.</p><p>Leider kann die Funktion dann nicht verwendet werden.</p>","ORGSUCHE__FILTER__BUTTON_ORT":"Ort","ODMAP__BUTTON__ZOOM_OUT__TITEL":"Herauszoomen","NFK_DATENSCHUTZ_TITLE":"Datenschutz Feedback-Funktion","TEILEN__PLATZHALTER__URL":"${{url}}","ORT__FEEDBACK__EINGABE_UNGUELTIG":"Bitte geben Sie einen gültigen Suchbegriff ein","NFK_DATENSCHUTZ_TEXT_HTML":"<p>Die Feedback-Funktion (Nationale Feedback-Komponente, NFK) wird vom Bundesministerium für Digitales und Staatsmodernisierung (BMDS) bereitgestellt. Wenn Sie diese Funktion nutzen, werden daher Daten an das BMDS zur Durchführung dieser Funktion übermittelt.</p><p>Die genauen Informationen finden Sie in den <a href='/datenschutz-nfk' target='_blank'>Hinweisen zum Datenschutz bei der Feedback-Funktion (NFK)</a>.</p><p>Sind Sie damit einverstanden?</p>","ORT__FEEDBACK__LINK_NICHT_GEFUNDEN":"Der gesuchte Ort konnte nicht gefunden werden.","ORGSUCHE__FILTER__TITEL":"Filter","ODMAP__HINWEIS__ONLINEDIENSTE_WERDEN_BERECHNET":"Die Anzahl der Online-Dienste wird momentan berechnet. Sobald die Berechnung abgeschlossen ist, sehen Sie hier die Anzahl der verfügbaren Online-Dienste.","COMMON__FEHLER":"Fehler","PRIVACY__MODAL__REJECT":"Nein, ich stimme nicht zu","SUCHE__TYPFILTER__TITEL":"Filter","CHATBOT_DATENSCHUTZ_BUTTON_SRC":"","SUCHE__INPUT__LABEL":"Verwaltungsleistung | Behörde | Stichwort","COMMON__LAND_HESSEN":"Land Hessen","SUCHERGEBNIS__AUSWERTUNGSFEHLER":"Fehler beim Auswerten der Suchergebnisse","GEBIETSANGABE__GEMEINDEVERBAND_PRAEFIX":"Gemeindeverband","ORT__FEEDBACK__EINGABE_FEHLT":"Bitte geben Sie einen Ortsnamen ein.","ORGSUCHE__FILTER__BUTTON_KREIS":"Kreis","ORGSUCHE__TEXT_HTML":"<p>Die Behördensuche hilft Ihnen Behörden zu finden, die für eine Gemeinde und für Themen zuständig sind. Zuständigkeiten können auf den verschiedenen Verwaltungsebenen liegen. Mit dem Filter können Sie Ihre Suche auf die verschiedenen Verwaltungsebenen erweitern oder einschränken.</p>","ORGSUCHE__ERGEBNIS__ERKLAERUNG":"Behörden – zum Nachfiltern oder Erweitern der Suchergebnisse können die Filter weiter oben verwendet werden","SUCHE__FEEDBACK__MEINTEN_SIE":"Möchten Sie nach folgendem suchen?","SUCHERGEBNIS__ORTSANGABE_NOETIG":"Ortsangabe notwendig","ORGSUCHE__TITEL":"Behördensuche","STARTSEITE__UEBERSCHRIFT":"Verwaltung digital - finden Sie Ihr Thema","SUCHERGEBNIS__TITEL_INFORMATIONEN":"Infoseiten","SUCHERGEBNIS__TITEL_LEISTUNGEN":"Leistungen","SUCHERGEBNIS__TITEL":"Suchergebnisse","STARTSEITE__BEREICHWAHL__BUERGER":"Bürgerinnen | Bürger","SUCHE__BUTTON__ARIA":"Suchen","SUCHERGEBNIS__LEICHTE_SPRACHE_VERFUEGBAR":"Leichte Sprache verfügbar","GEBIETSANGABE__KREIS_PRAEFIX":"Landkreis","FEEDBACK__BUTTON_TEXT":"Feedback senden","ODMAP__BUTTON__ZOOM_RESET__TITEL":"Ganz Hessen","ORT__INPUT__TITEL":"Stadt | Ort | PLZ","CHATBOT__MODAL__NICHT_VERFUEGBAR__HEADER":"Chatbot-Funktion aktuell nicht verfügbar","DATENSCHUTZ__MODAL__FEHLER__TEXT_HTML":"Leider ist ein Fehler aufgetreten","ORGSUCHE__FILTER__BUTTON_DEUTSCHLAND":"Deutschland","SUCHE__FEEDBACK__EINGABE_FEHLT":"Bitte geben Sie Suchbegriffe ein.","SUCHE__FEEDBACK__FEHLER":"Es ist leider ein Fehler aufgetreten. Bitte überprüfen Sie Ihre Eingaben oder versuchen Sie es später erneut.","ORT__FEEDBACK__WIRD_GELADEN":"Der eingegebene Ort wird gesucht...","CHATBOT_DATENSCHUTZ_TITLE":"Datenschutz Chatbot","SEITENTITEL__BEHOERDENSUCHE":"Behördensuche","COMMON__HESSEN":"Hessen","PRIVACY__REJECTED_MODAL__HEADER":"Funktion nicht möglich","SUCHERGEBNIS__ANSPRECHPARTNER_VORHANDEN":"Ansprechpartner verfügbar","SUCHERGEBNIS__SUCHFEHLER":"Es ist leider ein Fehler aufgetreten. Bitte überprüfen Sie Ihre Eingaben oder versuchen Sie es später erneut.","BUTTON__EINGABE_LEEREN__ARIA":"Eingabe leeren","ORGSUCHE__FILTER__BUTTON_REGIERUNGSBEZIRK":"Regierungsbezirk","NFK__MODAL__NICHT_VERFUEGBAR__TEXT":"Leider steht die Feedback-Funktion aktuell nicht zur Verfügung, bitte versuchen Sie es später erneut","SUCHERGEBNIS__LAGE_SONSTIGE":"Sonstige","CHATBOT_DATENSCHUTZ_BUTTON_ALT":"","SUCHE__FEEDBACK__WO_SUCHEN":"Wo möchten Sie suchen? Bitte wählen Sie:","PRIVACY__MODAL__ACCEPT":"Ja, ich stimme zu","ODMAP__TITEL":"Online-Dienste in Hessen","CHATBOT__MODAL__NICHT_VERFUEGBAR__TEXT":"Leider steht die Chatbot-Funktion aktuell nicht zur Verfügung, bitte versuchen Sie es später erneut","STARTSEITE__BEREICHWAHL__UNTERNEHMEN":"Unternehmen","ORT__INPUT__BESCHREIBUNG":"Geben Sie einen Ort oder eine Postleitzahl ein","BUTTON__SUCHFELD_LEEREN__TITLE":"Suchbegriff löschen","ODMAP__HINWEIS":"Wählen Sie eine Gemeinde, eine Stadt oder einen Landkreis aus der Karte aus oder verwenden Sie die Suche. Über die Breadcrumb gelangen Sie zur vorherigen Ebene zurück.","STARTSEITE__BEREICHWAHL__TITEL":"Suche im Thema:","SUCHERGEBNIS__NICHT_GEFUNDEN":"Keine Ergebnisse","ORT__FEEDBACK__BITTE_AUSWAEHLEN":"Bitte wählen Sie einen der vorgeschlagenen Orte aus:","BUTTON__SCHLIESSEN":"Schließen","NFK__MODAL__NICHT_VERFUEGBAR__HEADER":"Feedback-Funktion aktuell nicht verfügbar","SUCHE__NICHT_GEFUNDEN":"Keine Ergebnisse gefunden. Bitte überprüfen Sie Ihre Eingaben.","ORGSUCHE__INPUT__BESCHREIBUNG":"Geben Sie eine Behörde oder ein Stichwort ein ","CHATBOT_DATENSCHUTZ_TEXT_HTML":"<p>Willkommen! Sie benötigen Informationen oder haben Fragen zu Verwaltungsleistungen? Dann sind Sie hier richtig und bekommen Unterstützung! Der Chatbot verfügt über aktuelle Informationen aus verifizierten und offiziellen Quellen.</p><p>Bevor Sie anfangen können mit dem Chatbot zu chatten, bestätigen Sie bitte die Datenschutzhinweise. Hier finden Sie die <a href='/datenschutz-chatbot' target='_blank'>Datenschutzhinweise für den Chatbot zur Verarbeitung von personenbezogenen Daten</a>.</p><p>Sind Sie damit einverstanden?</p>","ODMAP__ORT_INPUT__BESCHREIBUNG":"Geben Sie einen Ort ein","BUTTON__ABBRECHEN":"Abbrechen"}}},"odMapDomIds":[],"screenData":{"leistung":{"firstLeika":"99106013080001","id":"B100019_581678","inpageNav":[{"iconClass":"bi-justify-left","id":"Beschreibung","title":{"lang":"de_DE","text":"Beschreibung"}},{"iconClass":"bi-display","id":"Online-Dienste","title":{"lang":"de_DE","text":"Online-Dienst"}},{"iconClass":"bi-buildings","id":"Ansprechpartner","title":{"lang":"de_DE","text":"Ansprechpartner"}},{"iconClass":"bi-check-square","id":"Voraussetzungen","title":{"lang":"de_DE","text":"Voraussetzungen"}},{"iconClass":"bi-shield-check","id":"Handlungsgrundlagen","title":{"lang":"de_DE","text":"Handlungsgrundlage(n)"}},{"iconClass":"bi-briefcase","id":"Rechtsbehelf","title":{"lang":"de_DE","text":"Rechtsbehelf"}},{"iconClass":"bi-layers","id":"Verfahrensablauf","title":{"lang":"de_DE","text":"Verfahrensablauf"}},{"iconClass":"bi-calendar","id":"Fristen","title":{"lang":"de_DE","text":"Fristen"}},{"iconClass":"bi-arrow-clockwise","id":"Bearbeitungsdauer","title":{"lang":"de_DE","text":"Bearbeitungsdauer"}},{"iconClass":"bi-currency-euro","id":"Kosten","title":{"lang":"de_DE","text":"Kosten"}},{"iconClass":"bi-exclamation-circle","id":"Hinweise_Besonderheiten","title":{"lang":"de_DE","text":"Hinweise (Besonderheiten)"}},{"iconClass":"bi-arrow-repeat","id":"Dokumente","title":{"lang":"de_DE","text":"Dokumente"}},{"iconClass":"bi-plus","id":"Weitere_Informationen","title":{"lang":"de_DE","text":"Weitere Informationen"}},{"iconClass":"bi-map","id":"Gültigkeitsgebiet","title":{"lang":"de_DE","text":"Gültigkeitsgebiet"}},{"iconClass":"bi-person-check","id":"Fachliche_Freigabe","title":{"lang":"de_DE","text":"Fachliche Freigabe"}},{"iconClass":"bi-tags","id":"Stichwörter","title":{"lang":"de_DE","text":"Stichwörter"}}],"regschl":"060000000000"},"screen":"leistung"},"shareTemplates":[{"action":"share","alt":"Teilen","iconId":"share","newTab":false,"statisticTitle":"share"},{"action":"link","alt":"Auf Facebook teilen","iconId":"facebook","linkUrl":"https://www.facebook.com/sharer/sharer.php?u=${{url}}&title=${{title}}","newTab":true,"statisticTitle":"facebook"},{"action":"link","alt":"Auf X teilen","iconId":"twitter","linkUrl":"https://twitter.com/intent/tweet?text=${{title}}+${{url}}","newTab":true,"statisticTitle":"twitter"},{"action":"link","alt":"Auf LinkedIn teilen","iconId":"linkedin","linkUrl":"https://www.linkedin.com/shareArticle?mini=true&url=${{url}}&title=${{title}}","newTab":true,"statisticTitle":"linkedin"},{"action":"link","alt":"Auf Xing teilen","iconId":"xing","linkUrl":"https://www.xing-share.com/app/user?op=share;sc_p=xing-share;url=${{url}}","newTab":true,"statisticTitle":"xing"},{"action":"link","alt":"Per E-Mail versenden","iconId":"envelope","linkUrl":"mailto:?subject=${{title}}&body=${{url}}","newTab":true,"statisticTitle":"email"},{"action":"print","alt":"Drucken","iconId":"printer","newTab":false,"statisticTitle":"print"}],"showChatbot":false}
+</script><link rel="stylesheet" href="/assets/index-BOd2wJ13.css"><script src="/assets/index-BVm9KKZy.js" defer="" type="module"></script><link rel="canonical" href="https://verwaltungsportal.hessen.de/leistung?leistung_id=B100019_581678"><meta name="geo.placename" content="Hessen"><meta name="geo.position"><meta name="geo.region" content="DE-HE"><meta name="ICBM"><meta name="description" content="Wenn Sie pflegebedürftig sind, kann es erforderlich sein, das Wohnumfeld an Ihre individuellen Belange anzupassen. Sie können bei Ihrer Pflegekasse finanzielle Unterstützung für nötige Anpassungen un…"><meta name="keywords" content="Verwaltungsportal Hessen"><title>Zuschuss für wohnumfeldverbessernde Maßnahmen in der Pflegeversicherung beantragen - Verwaltungsportal Hessen</title><link rel="manifest" href="/web-manifest.json"><link rel="alternate" href="https://verwaltungsportal.hessen.de/en/leistung?leistung_id=B100019_581678" hreflang="en"><script type="application/json" data-drupal-selector="drupal-settings-json" defer>{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/752","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"de"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"user":{"uid":0,"permissionsHash":"0149417e5e08e3cfdb515d425630fda5183166b8188a3c0e8fc82e3660d97f53"}}</script><script src="/sites/default/files/js/js_ATTW5XO-E55C_3h7zisduaeE9ijB7lXMEwL3ZnYBkO0.js?scope=header&amp;delta=0&amp;language=de&amp;theme=vwp&amp;include=eJxLys8vKS4pSiww1U-CM3WzinVzEktSi0t0ysoL9NNz8pMSc3SLSypzMvPSAfEpE3o" defer></script><script src="/sites/default/files/js/js_U3N9ZUP2yhFY1OdN59TljPl-WRgTUs1wCh2p8ouE1Cw.js?scope=footer&amp;delta=0&amp;language=de&amp;theme=vwp&amp;include=eJxLys8vKS4pSiww1U-CM3WzinVzEktSi0t0ysoL9NNz8pMSc3SLSypzMvPSAfEpE3o" defer></script></head><body data-bs-no-jquery=""><style>
+  .hzd-initial-off {
+    display: none;
+  }
+</style>
+<template id="hzd-initial-input-loading">
+  <div class="hzd-initial-input-loading">
+    <span
+      class="hzd-initial-loading-div hzd-initial-loading-div__22"
+      role="progressbar"
+      aria-label="Daten werden geladen"
+    >
+      <svg class="hzd-initial-loading-svg" viewBox="9 9 18 18">
+        <circle
+          class="hzd-initial-loading-svg-circle-22"
+          cx="18"
+          cy="18"
+          r="8.1"
+          fill="none"
+          stroke-width="1.8"
+        />
+      </svg>
+    </span>
+  </div>
+</template>
+
+<div
+  id="hzd-initial-page-overlay"
+  class="hzd-initial-off hzd-initial-loading-overlay"
+>
+  <span
+    class="hzd-initial-loading-div hzd-initial-loading-div__44"
+    role="progressbar"
+    aria-label="Seite wird geladen"
+  >
+    <svg class="hzd-initial-loading-svg" viewBox="22 22 44 44">
+      <circle
+        class="hzd-initial-loading-svg-circle-44"
+        cx="44"
+        cy="44"
+        r="20.2"
+        fill="none"
+        stroke-width="3.6"
+      />
+    </svg>
+  </span>
+</div>
+<script>const HZD_TYPE_DATA_ATTR = 'hzdType'
+const HZD_REF_DATA_ATTR = 'hzdRef'
+const HZD_INPUT_DATA_ATTR = 'hzdInput'
+const HZD_ACTION_DATA_ATTR = 'hzdAction'
+const HZD_DESTINATION_DATA_ATTR = 'hzdDestination'
+const HZD_STATISTIC_URL_DATA_ATTR = 'hzdStatisticUrl'
+
+const HZD_TYPE_CLEAR_INPUT = 'clear-input'
+const HZD_TYPE_INPUT_DROP_DOWN = 'input-drop-down'
+const HZD_TYPE_TOGGLE_PARENT_NEXT = 'toggle-parent-next'
+const HZD_TYPE_BUTTON = 'button'
+
+const HZD_DESTINATION_INTERNAL = 'internal'
+
+// Actions
+var pendingActions = []
+
+function actionClearInput(evt, elem) {
+  const inputId = elem.dataset[HZD_REF_DATA_ATTR]
+  if (inputId) {
+    const input = document.getElementById(inputId)
+    if (input && input.tagName.toLowerCase() === 'input') {
+      input.value = ''
+    }
+  }
+}
+
+const CLASS_INPUT_LOADING = 'hzd-initial-input-loading'
+const CLASS_INPUT_WRAP = 'hzd-initial-input-wrap'
+
+function actionInputDropdown(evt, elem) {
+  const next = elem.parentElement.lastElementChild
+  const type = elem.dataset[HZD_INPUT_DATA_ATTR]
+  if (!next || !next.classList.contains(CLASS_INPUT_LOADING)) {
+    const dropdown = document
+      .getElementById(CLASS_INPUT_LOADING)
+      .content.firstElementChild.cloneNode(true)
+    elem.parentElement.appendChild(dropdown)
+    elem.parentElement.classList.add(CLASS_INPUT_WRAP)
+  }
+}
+
+const CLASS_TOGGLE_CLOSED = 'hzd-initial-toggle-closed'
+
+function actionToggleParentNext(evt, elem) {
+  const next = elem.parentElement.nextElementSibling
+  next.classList.toggle(CLASS_TOGGLE_CLOSED)
+}
+
+// input
+
+function handleInput(evt) {
+  const elem = evt.target
+
+  const hzdType = elem.dataset[HZD_TYPE_DATA_ATTR] || ''
+
+  let action
+  switch (hzdType) {
+    case HZD_TYPE_INPUT_DROP_DOWN:
+      action = actionInputDropdown
+      break
+    default:
+      break
+  }
+  if (action) {
+    action(evt, elem)
+  }
+}
+
+// click
+
+const ID_PAGE_OVERLAY = 'hzd-initial-page-overlay'
+const CLASS_OFF = 'hzd-initial-off'
+
+function handleButtonClicked(evt, elem) {
+  const actionKey = elem.dataset[HZD_ACTION_DATA_ATTR]
+  document.getElementById(ID_PAGE_OVERLAY).classList.remove(CLASS_OFF)
+  pendingActions.push({ key: actionKey, dom: elem })
+}
+
+function handleLinkClicked(evt, elem) {
+  const destination = elem.dataset[HZD_DESTINATION_DATA_ATTR]
+  const internalLink = destination === HZD_DESTINATION_INTERNAL
+  if (internalLink) {
+    document.getElementById(ID_PAGE_OVERLAY).classList.remove(CLASS_OFF)
+    evt.preventDefault()
+    pendingActions.push({ key: 'navigate', param: elem.href })
+  }
+}
+
+function handleClick(evt) {
+  const elem = evt.target.closest('a,button')
+
+  if (!elem) {
+    return
+  }
+
+  const hzdType = elem.dataset[HZD_TYPE_DATA_ATTR] || ''
+
+  let action
+  switch (hzdType) {
+    case HZD_TYPE_CLEAR_INPUT:
+      action = actionClearInput
+      break
+    case HZD_TYPE_TOGGLE_PARENT_NEXT:
+      action = actionToggleParentNext
+      break
+    case HZD_TYPE_BUTTON:
+      action = handleButtonClicked
+      break
+    default:
+      if (elem.tagName.toLowerCase() === 'a') {
+        // TODO: prüfen, ob hier eine Browser-Navigation evtl. angenehmer für den User ist
+        action = handleLinkClicked
+      }
+  }
+  if (action) {
+    action(evt, elem)
+  }
+}
+
+function handleClickStatistic(evt) {
+  const elem = evt.target.closest('a')
+  if (!elem) {
+    return
+  }
+  const statisticUrl = elem.dataset[HZD_STATISTIC_URL_DATA_ATTR] || ''
+  if (!statisticUrl) {
+    return
+  }
+
+  const referrerUrl = new URL(window.location.href)
+  referrerUrl.hash = ''
+  var referrer = referrerUrl.toString()
+  var urlWithParams =
+    statisticUrl +
+    '?address=' +
+    encodeURIComponent(elem.href) +
+    '&referrer=' +
+    encodeURIComponent(referrer)
+
+  var req = new XMLHttpRequest()
+  req.open('GET', urlWithParams, true)
+  req.send()
+}
+
+function handleSubmit(evt) {
+  document.getElementById(ID_PAGE_OVERLAY).classList.remove(CLASS_OFF)
+  evt.preventDefault()
+}
+
+const ERROR_MAX_COUNT = 3
+// 1 Stunde = 60 Min. * 60 Sek. * 1000 Millis.
+const ERROR_PAUSE = 60 * 60 * 1000
+var errorCount = 0
+var errorTs = 0
+var errorCountSuppressed = 0
+
+function logWindowError(scope, ev) {
+  try {
+    const now = Date.now()
+    if (errorCount >= ERROR_MAX_COUNT) {
+      if (now - errorTs < ERROR_PAUSE) {
+        errorCountSuppressed++
+        return
+      }
+    }
+    errorCount++
+    errorTs = now
+
+    var error = ev.error || ev.reason || {}
+    var promise = ev.promise
+    if (typeof console === 'object' && typeof console.error === 'function') {
+      console.error('Unhandled error, Event:', ev, 'Error:', error)
+    }
+    const url = '/og_srv/log_error'
+    const params =
+      '?scope=' +
+      encodeURIComponent(scope) +
+      '&c=' +
+      encodeURIComponent(errorCount) +
+      (errorCountSuppressed
+        ? '&cs=' + encodeURIComponent(errorCountSuppressed)
+        : '') +
+      '&errName=' +
+      encodeURIComponent(error.name) +
+      '&errMessage=' +
+      encodeURIComponent(error.message) +
+      '&errFileName=' +
+      encodeURIComponent(error.fileName) +
+      '&errLineNumber=' +
+      encodeURIComponent(error.lineNumber) +
+      '&errColumnNumber=' +
+      encodeURIComponent(error.columnNumber) +
+      '&line=' +
+      encodeURIComponent(ev.lineno) +
+      '&column=' +
+      encodeURIComponent(ev.colno) +
+      '&evtType=' +
+      encodeURIComponent(ev.type) +
+      '&promise=' +
+      encodeURIComponent(String(promise)) +
+      '&errStack=' +
+      encodeURIComponent(String(error.stack))
+    const urlWithParams = url + params
+    const urlWithParamsCutted = urlWithParams.substring(
+      0,
+      Math.min(1950, urlWithParams.length),
+    )
+    var req = new XMLHttpRequest()
+    req.open('GET', urlWithParamsCutted, true)
+    req.send()
+    errorCountSuppressed = 0
+  } catch (e) {
+    try {
+      console.error('Error logging error', e)
+    } catch (e2) {
+      // do nothing
+    }
+  }
+}
+
+function getLogger(scope) {
+  return function (ev) {
+    logWindowError(scope, ev)
+  }
+}
+
+function addErrorHandlers() {
+  window.addEventListener('error', getLogger('err'))
+  window.addEventListener('unhandledrejection', getLogger('unhrej'))
+}
+
+function addHandlers() {
+  const body = document.body
+  body.addEventListener('click', handleClick)
+  body.addEventListener('input', handleInput)
+  body.addEventListener('submit', handleSubmit)
+  body.addEventListener('click', handleClickStatistic)
+}
+
+function removeHandlers() {
+  const body = document.body
+  body.removeEventListener('click', handleClick)
+  body.removeEventListener('input', handleInput)
+  body.removeEventListener('submit', handleSubmit)
+  // don't remove handleClickStatistic
+}
+
+function jsHandover() {
+  removeHandlers()
+  const inputs = document.querySelectorAll('input[data-hzd-input]')
+  return { inputs, pendingActions }
+}
+
+function removeOverlay() {
+  document.getElementById(ID_PAGE_OVERLAY).classList.add(CLASS_OFF)
+}
+
+window.hzd_og_getLogger = getLogger
+window.hzd_og_sw_url = '/sw.js'
+
+addErrorHandlers()
+addHandlers()
+</script><header id="header" class="vwp-site-width"><div class="position-relative"><a href="#main-content" class="visually-hidden-focusable skip-link"> Direkt zum Inhalt </a>
+<div class="navbar navbar-expand-lg">
+ <div class="container-fluid px-0 px-lg-5">
+  <div class="row mx-0">
+   <div class="page-branding col-10 col-sm-10 col-lg-3 ps-25 ps-lg-0">
+    <div class="region region-nav-branding">
+     <div id="block-vwp-branding" class="navbar-brand block block-system block-system-branding-block"><a class="d-block" href="/" title="Zur Startseite" rel="home"> <img src="/themes/custom/vwp/img/logo-vwp-hessen-de.svg" alt="Hessen: Landeswappen, Verwaltungsportal"> </a>
+     </div>
+    </div>
+   </div>
+   <div class="col-2 col-sm-2 col-lg-9 d-lg-none d-flex align-items-center justify-content-end pe-25 d-print-none"><button class="navbar-toggler collapsed p-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Menü öffnen"> <span class="navbar-toggler-icon"></span> </button>
+   </div>
+   <div class="col-lg-9 d-print-none mb-3 px-lg-0">
+    <div class="frontpage-hidden collapse navbar-collapse" id="navbarSupportedContent">
+     <div class="region region-nav-main">
+      <nav role="navigation" aria-labelledby="block-vwp-main-navigation-menu" id="block-vwp-main-navigation">
+       <h2 class="visually-hidden" id="block-vwp-main-navigation-menu">Hauptnavigation</h2>
+       <nav class="menu-main" aria-label="Hauptnavigation">
+        <ul data-block="nav_main" class="navbar-nav mr-auto">
+         <li class="nav-item"><a href="/buerger?pv_lage=1000000" class="nav-link" data-drupal-link-query="{&quot;pv_lage&quot;:&quot;1000000&quot;}">Bürgerinnen | Bürger</a></li>
+         <li class="nav-item"><a href="/unternehmen?pv_lage=2000000" class="nav-link" data-drupal-link-query="{&quot;pv_lage&quot;:&quot;2000000&quot;}">Unternehmen</a></li>
+         <li class="nav-item"><a href="/behoerdensuche" class="nav-link">Behördensuche</a></li>
+         <li class="nav-item"><a href="/ueber-das-portal" class="nav-link" data-drupal-link-system-path="node/582">Über das Portal</a></li>
+         <li class="nav-item"><a href="/nutzerkonto-bund" title="Nutzerkonto Bund" class="nav-link" data-drupal-link-system-path="node/702">Konto</a></li>
+        </ul>
+       </nav>
+      </nav>
+      <div class="d-lg-none d-block">
+       <nav class="language-switcher language-switcher-js" aria-label="Sprachauswahl">
+        <ul class="nav">
+         <li data-drupal-language="de" data-drupal-link-system-path="node/752" class="nav-item is-active" aria-current="page"><a href="" class="nav-link d-flex align-items-center is-active" rel="alternate" title="Webseite in deutscher Sprache" hreflang="de" data-drupal-link-system-path="node/752" aria-current="page"><span class="d-lg-none ms-2">Deutsch</span></a></li>
+         <li data-drupal-language="en" data-drupal-link-system-path="node/752" class="nav-item"><a href="" class="nav-link d-flex align-items-center" rel="alternate" title="Website in English" hreflang="en" data-drupal-link-system-path="node/752"><span class="d-lg-none ms-2">English</span></a></li>
+        </ul>
+       </nav>
+      </div>
+      <div class="d-lg-none d-block">
+       <nav class="meta-menu" aria-label="Hilfsnavigation">
+        <ul class="nav">
+         <li class="nav-item "><a class="vwp-icon--touch d-flex align-items-center" href="/leichte-sprache" title="Leichte Sprache">
+           <div class="field field--name-field-icon field--type-entity-reference field--label-hidden field__item">
+            <div class="image-box">
+             <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="32" height="32" viewbox="0 0 32 32" fill="currentColor">
+              <path d="M15.58 29c-0.14-0-0.27-0.045-0.375-0.121l0.002 0.001-9.955-7.1c-0.153-0.106-0.252-0.281-0.252-0.479 0-0.003 0-0.006 0-0.010v0-13.028c0.004-0.235 0.142-0.436 0.341-0.531l0.004-0.002c0.081-0.040 0.177-0.064 0.278-0.064 0.141 0 0.271 0.046 0.376 0.123l9.581 6.842 9.583-6.843c0.104-0.074 0.234-0.118 0.373-0.118 0.101 0 0.197 0.023 0.283 0.064l-0.004-0.002c0.203 0.095 0.341 0.296 0.345 0.53v13.027c-0.019 0.332-0.294 0.595-0.629 0.595s-0.61-0.262-0.629-0.593l-0-0.002v-11.84l-8.949 6.395c-0.104 0.075-0.233 0.12-0.373 0.12s-0.27-0.045-0.375-0.121l0.002 0.001-8.949-6.395v11.539l9.322 6.657 6.6-4.691c0.095-0.058 0.21-0.093 0.333-0.093 0.202 0 0.382 0.093 0.5 0.238l0.001 0.001c0.076 0.097 0.122 0.22 0.122 0.355 0 0.179-0.082 0.339-0.21 0.445l-0.001 0.001-6.968 4.975c-0.104 0.077-0.235 0.123-0.377 0.123-0 0-0.001 0-0.001 0h0z"></path> <path d="M20.558 8.852c-0.005 0-0.012 0-0.018 0-0.329 0-0.596-0.261-0.607-0.587l-0-0.001c-0.212-2.236-2.081-3.972-4.355-3.972s-4.143 1.736-4.354 3.955l-0.001 0.018c0.001 0.014 0.002 0.030 0.002 0.047 0 0.216-0.118 0.404-0.293 0.503l-0.003 0.002c-0.094 0.055-0.207 0.087-0.328 0.087s-0.233-0.032-0.331-0.089l0.003 0.002c-0.178-0.101-0.296-0.289-0.296-0.504 0-0.016 0.001-0.033 0.002-0.049l-0 0.002c0.153-2.97 2.599-5.32 5.593-5.32s5.44 2.35 5.592 5.306l0.001 0.014c-0.007 0.326-0.273 0.588-0.6 0.588-0.003 0-0.005 0-0.008-0h0z"></path> <path d="M13.092 23.066c-0 0-0.001 0-0.001 0-0.139 0-0.269-0.044-0.374-0.119l0.002 0.001-4.974-3.51c-0.15-0.102-0.248-0.273-0.248-0.466 0-0.134 0.047-0.257 0.125-0.353l-0.001 0.001c0.12-0.143 0.298-0.233 0.497-0.233 0.139 0 0.268 0.044 0.374 0.119l-0.002-0.001 4.978 3.509c0.151 0.103 0.249 0.274 0.249 0.468 0 0.134-0.046 0.256-0.124 0.353l0.001-0.001c-0.116 0.143-0.292 0.233-0.489 0.233-0.005 0-0.009-0-0.014-0h0.001z"></path> <path d="M13.092 19.516c-0 0-0.001 0-0.001 0-0.139 0-0.269-0.044-0.374-0.119l0.002 0.001-4.974-3.51c-0.15-0.102-0.248-0.273-0.248-0.466 0-0.134 0.047-0.257 0.125-0.353l-0.001 0.001c0.12-0.143 0.298-0.233 0.497-0.233 0.139 0 0.268 0.044 0.374 0.119l-0.002-0.001 4.978 3.509c0.151 0.103 0.249 0.274 0.249 0.468 0 0.134-0.046 0.256-0.124 0.353l0.001-0.001c-0.116 0.143-0.292 0.233-0.489 0.233-0.005 0-0.009-0-0.014-0h0.001z"></path> <path d="M18.069 19.516c-0.004 0-0.008 0-0.012 0-0.196 0-0.372-0.090-0.487-0.231l-0.001-0.001c-0.077-0.096-0.123-0.218-0.123-0.352 0-0.194 0.098-0.365 0.247-0.467l0.002-0.001 4.978-3.509c0.104-0.073 0.232-0.117 0.372-0.117 0.2 0 0.378 0.090 0.497 0.232l0.001 0.001c0.077 0.095 0.124 0.218 0.124 0.352 0 0.193-0.097 0.364-0.246 0.465l-0.002 0.001-4.976 3.509c-0.104 0.074-0.233 0.118-0.372 0.118-0 0-0.001 0-0.001 0h0z"></path>
+             </svg>
+            </div>
+           </div> <span class="nav-title d-lg-none">Leichte Sprache</span> </a></li>
+         <li class="nav-item "><a class="vwp-icon--touch d-flex align-items-center" href="/gebaerdensprache" title="Gebärdensprache">
+           <div class="field field--name-field-icon field--type-entity-reference field--label-hidden field__item">
+            <div class="image-box">
+             <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="32" height="32" viewbox="0 0 32 32" fill="currentColor">
+              <path d="M18.36 28.968c-0.001 0-0.002 0-0.002 0-0.12 0-0.236-0.014-0.348-0.040l0.010 0.002-5.611-1.342c-0.22-0.056-0.38-0.252-0.38-0.486 0-0.277 0.224-0.501 0.501-0.501 0.043 0 0.085 0.005 0.124 0.016l-0.003-0.001 5.585 1.354c0.033 0.008 0.071 0.012 0.11 0.012 0.277 0 0.502-0.225 0.502-0.502 0-0.238-0.166-0.438-0.389-0.489l-0.003-0.001-3.272-0.885c-0.216-0.059-0.372-0.253-0.372-0.483 0-0.041 0.005-0.082 0.015-0.12l-0.001 0.003c0.058-0.222 0.257-0.383 0.493-0.383 0.032 0 0.064 0.003 0.095 0.009l-0.003-0 4.736 0.9c0.019 0.002 0.041 0.003 0.063 0.003 0.318 0 0.576-0.258 0.576-0.576 0-0.283-0.204-0.519-0.474-0.567l-0.003-0.001-4.589-0.987c-0.255-0.025-0.452-0.239-0.452-0.498 0-0.276 0.224-0.5 0.5-0.5 0.036 0 0.072 0.004 0.106 0.011l-0.003-0.001 5.442 0.488c0.038 0.008 0.082 0.013 0.127 0.013 0.195 0 0.368-0.088 0.484-0.227l0.001-0.001c0.088-0.106 0.142-0.244 0.142-0.395 0-0.088-0.018-0.172-0.052-0.248l0.002 0.004c-0.092-0.21-0.29-0.358-0.525-0.377l-0.002-0-5.54-0.4c-0.276 0-0.5-0.224-0.5-0.5s0.224-0.5 0.5-0.5v0l5.015-0.229c0.005 0 0.010 0 0.015 0 0.137 0 0.262-0.054 0.354-0.142l-0 0c0.095-0.091 0.153-0.219 0.153-0.36 0-0.271-0.215-0.491-0.483-0.5l-0.001-0-8.279-0.128c-0.192-0.002-0.358-0.112-0.441-0.272l-0.001-0.003c-0.033-0.065-0.053-0.142-0.053-0.224 0-0.11 0.036-0.212 0.096-0.295l-0.001 0.001 2.3-3.2c0.1-0.128 0.377-0.5 0.109-0.784-0.093-0.102-0.227-0.166-0.376-0.166-0.13 0-0.248 0.049-0.338 0.129l0.001-0-5.354 4.787c-0.758 0.729-1.229 1.752-1.229 2.884 0 1.656 1.006 3.077 2.441 3.685l0.026 0.010c0.203 0.067 0.347 0.255 0.347 0.476 0 0.276-0.224 0.5-0.5 0.5-0.082 0-0.159-0.020-0.227-0.054l0.003 0.001c-1.819-0.775-3.071-2.548-3.071-4.613 0-1.418 0.59-2.697 1.538-3.607l0.002-0.002 5.355-4.794c0.269-0.259 0.636-0.418 1.040-0.418 0.829 0 1.502 0.672 1.502 1.502 0 0.426-0.177 0.81-0.462 1.084l-0.001 0-1.725 2.4 7.306 0.11c0.826 0.003 1.494 0.674 1.494 1.5 0 0.489-0.234 0.923-0.596 1.197l-0.004 0.003c0.667 0.21 1.142 0.823 1.142 1.547 0 0.894-0.725 1.619-1.619 1.619-0.006 0-0.012-0-0.018-0h0.001c0.246 0.276 0.396 0.641 0.396 1.041 0 0.278-0.073 0.54-0.2 0.767l0.004-0.008c-0.276 0.492-0.795 0.82-1.39 0.82-0.088 0-0.175-0.007-0.259-0.021l0.009 0.001-0.2-0.038c0.055 0.149 0.087 0.321 0.087 0.5 0 0.82-0.664 1.484-1.484 1.484-0.004 0-0.008 0-0.011-0h0.001z"></path> <path d="M19.128 16.191c-0.002 0-0.004 0-0.006 0-0.276 0-0.5-0.224-0.5-0.5 0-0.175 0.090-0.328 0.225-0.418l0.002-0.001 3.429-2.251c0.126-0.091 0.206-0.236 0.206-0.401 0-0.108-0.035-0.209-0.094-0.29l0.001 0.001c-0.093-0.129-0.244-0.213-0.413-0.213-0.107 0-0.206 0.033-0.288 0.090l0.002-0.001-2.855 1.827c-0.081 0.055-0.181 0.088-0.289 0.088-0.176 0-0.331-0.088-0.424-0.222l-0.001-0.002c-0.056-0.080-0.089-0.18-0.089-0.287 0-0.175 0.088-0.329 0.223-0.421l0.002-0.001 3.851-2.892c0.078-0.097 0.126-0.222 0.126-0.357 0-0.142-0.052-0.272-0.137-0.371l0.001 0.001c-0.107-0.125-0.265-0.203-0.441-0.203-0.103 0-0.199 0.027-0.283 0.074l0.003-0.002-3.814 2.735c-0.082 0.058-0.183 0.092-0.293 0.092-0.165 0-0.312-0.078-0.406-0.2l-0.001-0.001c-0.071-0.086-0.113-0.196-0.113-0.317 0-0.146 0.062-0.277 0.162-0.369l0-0 4.006-3.687c0.14-0.115 0.228-0.287 0.228-0.481 0-0.154-0.056-0.295-0.149-0.403l0.001 0.001c-0.116-0.133-0.286-0.216-0.475-0.216-0.155 0-0.297 0.056-0.406 0.149l0.001-0.001-4 3.819c-0.094 0.102-0.228 0.166-0.378 0.166-0.131 0-0.251-0.049-0.342-0.131l0 0c-0.104-0.092-0.169-0.226-0.169-0.375 0-0.131 0.051-0.251 0.134-0.34l-0 0 3.183-3.852c0.089-0.093 0.143-0.218 0.143-0.357 0-0.006-0-0.013-0-0.019l0 0.001c-0.004-0.139-0.066-0.262-0.162-0.349l-0-0c-0.090-0.079-0.208-0.127-0.338-0.127-0.149 0-0.283 0.063-0.376 0.165l-0 0-5.622 6.024c-0.092 0.101-0.224 0.165-0.371 0.165-0.241 0-0.442-0.171-0.489-0.398l-0.001-0.003-0.846-3.837c-0.030-0.15-0.147-0.608-0.514-0.608v0c-0.002-0-0.004-0-0.006-0-0.276 0-0.5 0.224-0.5 0.5 0 0 0 0 0 0v0l-0.019 7.15c-0.017 0.271-0.234 0.486-0.505 0.5l-0.001 0c-0.001 0-0.001 0-0.002 0-0.138 0-0.264-0.056-0.354-0.147v0c-0.090-0.090-0.146-0.215-0.146-0.353 0-0.001 0-0.001 0-0.002v0l0.020-7.125c0.003-0.829 0.676-1.5 1.505-1.5 0.002 0 0.004 0 0.005 0h-0c0.789 0.019 1.431 0.623 1.51 1.393l0.001 0.007 0.634 2.892 4.977-5.342c0.278-0.301 0.675-0.489 1.116-0.489 0.391 0 0.747 0.148 1.016 0.39l-0.001-0.001c0.289 0.258 0.477 0.625 0.5 1.035l0 0.004c0.003 0.032 0.004 0.069 0.004 0.107s-0.002 0.075-0.005 0.112l0-0.005c0.235-0.137 0.518-0.218 0.82-0.218 0.042 0 0.084 0.002 0.126 0.005l-0.006-0c0.844 0.075 1.502 0.779 1.502 1.636 0 0.413-0.152 0.79-0.403 1.078l0.002-0.002c0.682 0.005 1.261 0.44 1.481 1.047l0.003 0.011c0.056 0.155 0.089 0.334 0.089 0.52 0 0.494-0.229 0.935-0.586 1.223l-0.003 0.002-0.162 0.124c0.267 0.116 0.488 0.295 0.65 0.52l0.003 0.005c0.17 0.239 0.272 0.538 0.272 0.86 0 0.51-0.255 0.96-0.645 1.23l-3.45 2.257c-0.077 0.051-0.172 0.082-0.274 0.082-0.003 0-0.006-0-0.009-0h0z"></path>
+             </svg>
+            </div>
+           </div> <span class="nav-title d-lg-none">Gebärdensprache</span> </a></li>
+         <li class="nav-item "><a class="vwp-icon--touch d-flex align-items-center" href="/erklaerung-zur-barrierefreiheit" title="Erklärung zur Barrierefreiheit">
+           <div class="field field--name-field-icon field--type-entity-reference field--label-hidden field__item">
+            <div class="image-box">
+             <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="32" height="32" id="Ebene_1" x="0px" y="0px" viewbox="0 0 33 32" style="enable-background:new 0 0 33 32;" xml:space="preserve" fill="currentColor">
+              <path d="M30.3,10.9c-0.1-0.9-0.9-1.7-1.9-1.7c-0.1,0-0.2,0-0.2,0l0,0L24,9.8L23.2,10l-0.6,0.1c-0.4,0.1-1,0.1-1.5,0.2h0  c-0.3,0-0.6,0-0.9,0c-0.9,0-1.8-0.1-2.6-0.2l0.1,0c-1.5-0.2-3.1-0.4-4.6-0.7l-0.9-0.1c-0.1,0-0.2,0-0.3,0c-0.9,0-1.7,0.7-1.9,1.6  l0,0c0,0.1,0,0.2,0,0.3c0,1,0.7,1.7,1.6,1.9l0,0l1.7,0.3l1.5,0.2l2.3,0.3v0.1c0,0.1,0,0.3,0,0.4s0,0.3,0,0.5l0,0  c-0.1,1.1-0.2,2.1-0.3,3.1v0.4c0,0.5-0.1,1-0.2,1.4l0,0c-0.4,1.3-0.9,2.7-1.3,4L15.2,24c0,0.1-0.8,2.5-0.9,2.7  c-0.1,0.2-0.1,0.4-0.1,0.6c0,0.3,0.1,0.7,0.2,0.9l0,0c0.2,0.4,0.6,0.6,1,0.7l0,0l0.2,0c0.1,0,0.3,0.1,0.5,0.1l0,0h0.1  c0.8,0,1.5-0.5,1.8-1.2l0,0c0.2-0.5,0.4-1.1,0.5-1.6l0.7-2.2l0.2-0.6c0.2-0.7,0.5-1.4,0.7-2.1l1.3,4c0.2,0.7,0.5,1.5,0.8,2.4  c0.2,0.5,0.5,0.9,0.9,1.1l0,0c0.2,0.1,0.5,0.2,0.8,0.2c0.2,0,0.4,0,0.6-0.1l0,0c0.8-0.2,1.3-1,1.3-1.8c0-0.2,0-0.4-0.1-0.6l0,0  c-0.1-0.2-0.2-0.5-0.2-0.7l-1.5-4.5c-0.3-0.8-0.5-1.7-0.6-2.6l0,0c-0.1-0.8-0.1-1.4-0.2-1.8c0-0.3-0.1-0.6-0.1-0.8  c0-0.2,0-0.4-0.1-0.7c0-0.6,0-1.1,0-1.6l5.5-0.8c1-0.1,1.7-0.9,1.7-1.9C30.3,11,30.3,11,30.3,10.9L30.3,10.9L30.3,10.9z M22.9,12.8  c-0.4,0-0.8,0.4-0.8,0.8c0,0,0,0.1,0,0.1v0c0,0.2,0,0.5,0,0.8s0,0.6,0,1l0.1,1.5l0.1,0.5c0.1,0.4,0.1,0.8,0.1,1.3v0  c0.1,1.1,0.4,2.1,0.7,3l0-0.1l1.5,4.4c0,0.1,0.1,0.2,0.1,0.4s0.1,0.2,0.1,0.4v0c0,0.1,0,0.2,0,0.2c0,0.2,0,0.3-0.1,0.4l0,0  c-0.2,0.3-0.5,0.5-0.9,0.5c-0.1,0-0.2,0-0.3-0.1l0,0c-0.2-0.1-0.4-0.3-0.4-0.5l0,0c-0.2-0.5-0.3-1-0.5-1.5c-0.1-0.3-0.2-0.7-0.3-1  l-1.5-4.6c-0.2-0.6-0.6-0.6-0.9-0.6c-0.3,0.1-0.5,0.3-0.6,0.6l0,0c-0.2,0.6-0.4,1.1-0.5,1.7s-0.4,1.1-0.5,1.7l-0.6,1.9  c-0.1,0.3-0.2,0.6-0.3,0.9s-0.2,0.7-0.3,1c-0.1,0.6-0.8,0.7-1.2,0.6c-0.2,0-0.4-0.2-0.6-0.4l0,0c0-0.1,0-0.2,0-0.3  c0-0.2,0.1-0.4,0.2-0.6l0,0l0.2-0.6l0.6-1.8l0.2-0.5c0.4-1.2,0.8-2.5,1.2-3.8c0.1-0.5,0.2-1,0.3-1.5l0,0V18c0.1-1.1,0.2-2.2,0.3-3.2  v-1.2c0,0,0,0,0,0c0-0.4-0.3-0.7-0.7-0.7h0L15,12.5l-1.6-0.2L11.7,12c-0.5-0.1-0.8-0.5-0.8-0.9c0,0,0-0.1,0-0.1v0  c0.1-0.4,0.5-0.8,0.9-0.8l0,0c0,0,0,0,0.1,0s0.1,0,0.1,0h0l1.4,0.2c1.4,0.2,2.8,0.4,4.1,0.7c0.8,0.1,1.7,0.2,2.6,0.2  c0.4,0,0.7,0,1.1,0l0,0c0.7,0,1.4-0.2,2.1-0.3l0.9-0.1l1.7-0.3l2.4-0.3c0,0,0,0,0.1,0c0.4,0,0.7,0.2,0.8,0.5l0,0  c0.1,0.1,0.1,0.2,0.1,0.4c0,0.3-0.1,0.5-0.3,0.7l0,0c-0.1,0.1-0.3,0.2-0.5,0.2l0,0L22.9,12.8z"></path> <path d="M12.6,14.5H6.1c-1.1,0-2,0.9-2,2V23c0,1.1,0.9,2,2,2h6.5c1.1,0,2-0.9,2-2v-6.5C14.6,15.4,13.7,14.5,12.6,14.5z   M8.7,16.6c0-0.1,0-0.2,0.1-0.3c0.1-0.1,0.2-0.1,0.3-0.1c0,0,0,0,0,0l0,0h0.4c0,0,0,0,0,0c0.1,0,0.2,0,0.3,0.1  c0.1,0.1,0.1,0.2,0.1,0.3c0,0,0,0,0,0v0.4c0,0,0,0,0,0c0,0.2-0.2,0.4-0.4,0.4c0,0,0,0,0,0H9.2h0c-0.1,0-0.2,0-0.3-0.1  c-0.1-0.1-0.1-0.2-0.1-0.3V16.6z M11.3,22.9C11.3,22.9,11.3,22.9,11.3,22.9c0,0.1,0,0.2-0.1,0.3c-0.1,0-0.1,0.1-0.2,0.1  c0,0,0,0-0.1,0l0,0H8.3c0,0,0,0,0,0c-0.1,0-0.2,0-0.3-0.1c-0.1-0.1-0.1-0.2-0.1-0.3s0-0.2,0.1-0.3c0.1,0,0.2-0.1,0.2-0.1  c0,0,0,0,0.1,0h0.9v-3.2H8.3c-0.1,0-0.2,0-0.3-0.1C8,19,7.9,18.9,7.9,18.8c0-0.1,0-0.2,0.1-0.3c0.1-0.1,0.2-0.1,0.3-0.1h1.3  c0.1,0,0.2,0.1,0.3,0.1c0.1,0.1,0.1,0.2,0.1,0.3c0,0,0,0,0,0v3.7h0.9C11.1,22.5,11.3,22.6,11.3,22.9L11.3,22.9z"></path> <path d="M20.1,8.8L20.1,8.8c-1.7,0-3-1.3-3-3v0c0,0,0,0,0,0c0-0.8,0.3-1.6,0.9-2.2l0,0c0.1-0.1,0.2-0.1,0.4-0.1  s0.3,0.1,0.4,0.1l0,0c0.1,0.1,0.1,0.2,0.1,0.4s-0.1,0.3-0.1,0.4l0,0c-0.4,0.4-0.6,0.9-0.6,1.4c0,1.1,0.9,2,2,2s2-0.9,2-2  c0-0.6-0.2-1.1-0.6-1.4l0,0c-0.4-0.3-0.8-0.6-1.4-0.6c0,0,0,0,0,0h0c0,0,0,0,0,0c-0.3,0-0.5-0.2-0.5-0.5s0.2-0.5,0.5-0.5  c0,0,0,0,0,0h0c1.7,0,3,1.3,3,3S21.8,8.8,20.1,8.8L20.1,8.8L20.1,8.8z"></path>
+             </svg>
+            </div>
+           </div> <span class="nav-title d-lg-none">Erklärung zur Barrierefreiheit</span> </a></li>
+        </ul>
+       </nav>
+      </div>
+     </div>
+    </div>
+    <div class="d-none d-lg-flex row mt-3">
+     <div class="vwp-breadcrumb col-8"><div class="d-none d-lg-block hzd-marker-breadcrumb-header"><nav aria-label="Breadcrumb" class="d-print-none"><ul class="font-font-roc-grotesk-w05-regular list-unstyled"><li><ul typeof="BreadcrumbList" class="breadcrumb" vocab="https://schema.org/"><li typeof="ListItem" class="breadcrumb-item" property="itemListElement"><a typeof="WebPage" class="px-1" property="item" href="/buerger?pv_lage=1000000"><span property="name">Bürgerinnen | Bürger</span></a><meta property="position" content="1"></li><li typeof="ListItem" class="breadcrumb-item" property="itemListElement"><a typeof="WebPage" class="px-1" property="item" href="/buerger?pv_lage=1050000"><span property="name">Bauen und Wohnen</span></a><meta property="position" content="2"></li><li typeof="ListItem" class="breadcrumb-item" property="itemListElement"><a typeof="WebPage" class="px-1" property="item" href="/buerger?pv_lage=1050200"><span property="name">Wohnen und Umzug</span></a><meta property="position" content="3"></li></ul></li><li><ul typeof="BreadcrumbList" class="breadcrumb" vocab="https://schema.org/"><li typeof="ListItem" class="breadcrumb-item" property="itemListElement"><a typeof="WebPage" class="px-1" property="item" href="/buerger?pv_lage=1000000"><span property="name">Bürgerinnen | Bürger</span></a><meta property="position" content="1"></li><li typeof="ListItem" class="breadcrumb-item" property="itemListElement"><a typeof="WebPage" class="px-1" property="item" href="/buerger?pv_lage=1130000"><span property="name">Gesundheit und Vorsorge</span></a><meta property="position" content="2"></li><li typeof="ListItem" class="breadcrumb-item" property="itemListElement"><a typeof="WebPage" class="px-1" property="item" href="/buerger?pv_lage=1130400"><span property="name">Pflege</span></a><meta property="position" content="3"></li></ul></li></ul></nav><div class="hzd-main-loading-overlay hzd-initial-off hzd-page-loading-overlay"></div></div></div>
+     <div class="float-end col-4">
+      <div class="region region-nav-additional">
+       <nav class="meta-menu" aria-label="Hilfsnavigation">
+        <ul class="nav">
+         <li class="nav-item "><a class="vwp-icon--touch d-flex align-items-center" href="/leichte-sprache" title="Leichte Sprache">
+           <div class="field field--name-field-icon field--type-entity-reference field--label-hidden field__item">
+            <div class="image-box">
+             <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="32" height="32" viewbox="0 0 32 32" fill="currentColor">
+              <path d="M15.58 29c-0.14-0-0.27-0.045-0.375-0.121l0.002 0.001-9.955-7.1c-0.153-0.106-0.252-0.281-0.252-0.479 0-0.003 0-0.006 0-0.010v0-13.028c0.004-0.235 0.142-0.436 0.341-0.531l0.004-0.002c0.081-0.040 0.177-0.064 0.278-0.064 0.141 0 0.271 0.046 0.376 0.123l9.581 6.842 9.583-6.843c0.104-0.074 0.234-0.118 0.373-0.118 0.101 0 0.197 0.023 0.283 0.064l-0.004-0.002c0.203 0.095 0.341 0.296 0.345 0.53v13.027c-0.019 0.332-0.294 0.595-0.629 0.595s-0.61-0.262-0.629-0.593l-0-0.002v-11.84l-8.949 6.395c-0.104 0.075-0.233 0.12-0.373 0.12s-0.27-0.045-0.375-0.121l0.002 0.001-8.949-6.395v11.539l9.322 6.657 6.6-4.691c0.095-0.058 0.21-0.093 0.333-0.093 0.202 0 0.382 0.093 0.5 0.238l0.001 0.001c0.076 0.097 0.122 0.22 0.122 0.355 0 0.179-0.082 0.339-0.21 0.445l-0.001 0.001-6.968 4.975c-0.104 0.077-0.235 0.123-0.377 0.123-0 0-0.001 0-0.001 0h0z"></path> <path d="M20.558 8.852c-0.005 0-0.012 0-0.018 0-0.329 0-0.596-0.261-0.607-0.587l-0-0.001c-0.212-2.236-2.081-3.972-4.355-3.972s-4.143 1.736-4.354 3.955l-0.001 0.018c0.001 0.014 0.002 0.030 0.002 0.047 0 0.216-0.118 0.404-0.293 0.503l-0.003 0.002c-0.094 0.055-0.207 0.087-0.328 0.087s-0.233-0.032-0.331-0.089l0.003 0.002c-0.178-0.101-0.296-0.289-0.296-0.504 0-0.016 0.001-0.033 0.002-0.049l-0 0.002c0.153-2.97 2.599-5.32 5.593-5.32s5.44 2.35 5.592 5.306l0.001 0.014c-0.007 0.326-0.273 0.588-0.6 0.588-0.003 0-0.005 0-0.008-0h0z"></path> <path d="M13.092 23.066c-0 0-0.001 0-0.001 0-0.139 0-0.269-0.044-0.374-0.119l0.002 0.001-4.974-3.51c-0.15-0.102-0.248-0.273-0.248-0.466 0-0.134 0.047-0.257 0.125-0.353l-0.001 0.001c0.12-0.143 0.298-0.233 0.497-0.233 0.139 0 0.268 0.044 0.374 0.119l-0.002-0.001 4.978 3.509c0.151 0.103 0.249 0.274 0.249 0.468 0 0.134-0.046 0.256-0.124 0.353l0.001-0.001c-0.116 0.143-0.292 0.233-0.489 0.233-0.005 0-0.009-0-0.014-0h0.001z"></path> <path d="M13.092 19.516c-0 0-0.001 0-0.001 0-0.139 0-0.269-0.044-0.374-0.119l0.002 0.001-4.974-3.51c-0.15-0.102-0.248-0.273-0.248-0.466 0-0.134 0.047-0.257 0.125-0.353l-0.001 0.001c0.12-0.143 0.298-0.233 0.497-0.233 0.139 0 0.268 0.044 0.374 0.119l-0.002-0.001 4.978 3.509c0.151 0.103 0.249 0.274 0.249 0.468 0 0.134-0.046 0.256-0.124 0.353l0.001-0.001c-0.116 0.143-0.292 0.233-0.489 0.233-0.005 0-0.009-0-0.014-0h0.001z"></path> <path d="M18.069 19.516c-0.004 0-0.008 0-0.012 0-0.196 0-0.372-0.090-0.487-0.231l-0.001-0.001c-0.077-0.096-0.123-0.218-0.123-0.352 0-0.194 0.098-0.365 0.247-0.467l0.002-0.001 4.978-3.509c0.104-0.073 0.232-0.117 0.372-0.117 0.2 0 0.378 0.090 0.497 0.232l0.001 0.001c0.077 0.095 0.124 0.218 0.124 0.352 0 0.193-0.097 0.364-0.246 0.465l-0.002 0.001-4.976 3.509c-0.104 0.074-0.233 0.118-0.372 0.118-0 0-0.001 0-0.001 0h0z"></path>
+             </svg>
+            </div>
+           </div> <span class="nav-title d-lg-none">Leichte Sprache</span> </a></li>
+         <li class="nav-item "><a class="vwp-icon--touch d-flex align-items-center" href="/gebaerdensprache" title="Gebärdensprache">
+           <div class="field field--name-field-icon field--type-entity-reference field--label-hidden field__item">
+            <div class="image-box">
+             <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="32" height="32" viewbox="0 0 32 32" fill="currentColor">
+              <path d="M18.36 28.968c-0.001 0-0.002 0-0.002 0-0.12 0-0.236-0.014-0.348-0.040l0.010 0.002-5.611-1.342c-0.22-0.056-0.38-0.252-0.38-0.486 0-0.277 0.224-0.501 0.501-0.501 0.043 0 0.085 0.005 0.124 0.016l-0.003-0.001 5.585 1.354c0.033 0.008 0.071 0.012 0.11 0.012 0.277 0 0.502-0.225 0.502-0.502 0-0.238-0.166-0.438-0.389-0.489l-0.003-0.001-3.272-0.885c-0.216-0.059-0.372-0.253-0.372-0.483 0-0.041 0.005-0.082 0.015-0.12l-0.001 0.003c0.058-0.222 0.257-0.383 0.493-0.383 0.032 0 0.064 0.003 0.095 0.009l-0.003-0 4.736 0.9c0.019 0.002 0.041 0.003 0.063 0.003 0.318 0 0.576-0.258 0.576-0.576 0-0.283-0.204-0.519-0.474-0.567l-0.003-0.001-4.589-0.987c-0.255-0.025-0.452-0.239-0.452-0.498 0-0.276 0.224-0.5 0.5-0.5 0.036 0 0.072 0.004 0.106 0.011l-0.003-0.001 5.442 0.488c0.038 0.008 0.082 0.013 0.127 0.013 0.195 0 0.368-0.088 0.484-0.227l0.001-0.001c0.088-0.106 0.142-0.244 0.142-0.395 0-0.088-0.018-0.172-0.052-0.248l0.002 0.004c-0.092-0.21-0.29-0.358-0.525-0.377l-0.002-0-5.54-0.4c-0.276 0-0.5-0.224-0.5-0.5s0.224-0.5 0.5-0.5v0l5.015-0.229c0.005 0 0.010 0 0.015 0 0.137 0 0.262-0.054 0.354-0.142l-0 0c0.095-0.091 0.153-0.219 0.153-0.36 0-0.271-0.215-0.491-0.483-0.5l-0.001-0-8.279-0.128c-0.192-0.002-0.358-0.112-0.441-0.272l-0.001-0.003c-0.033-0.065-0.053-0.142-0.053-0.224 0-0.11 0.036-0.212 0.096-0.295l-0.001 0.001 2.3-3.2c0.1-0.128 0.377-0.5 0.109-0.784-0.093-0.102-0.227-0.166-0.376-0.166-0.13 0-0.248 0.049-0.338 0.129l0.001-0-5.354 4.787c-0.758 0.729-1.229 1.752-1.229 2.884 0 1.656 1.006 3.077 2.441 3.685l0.026 0.010c0.203 0.067 0.347 0.255 0.347 0.476 0 0.276-0.224 0.5-0.5 0.5-0.082 0-0.159-0.020-0.227-0.054l0.003 0.001c-1.819-0.775-3.071-2.548-3.071-4.613 0-1.418 0.59-2.697 1.538-3.607l0.002-0.002 5.355-4.794c0.269-0.259 0.636-0.418 1.040-0.418 0.829 0 1.502 0.672 1.502 1.502 0 0.426-0.177 0.81-0.462 1.084l-0.001 0-1.725 2.4 7.306 0.11c0.826 0.003 1.494 0.674 1.494 1.5 0 0.489-0.234 0.923-0.596 1.197l-0.004 0.003c0.667 0.21 1.142 0.823 1.142 1.547 0 0.894-0.725 1.619-1.619 1.619-0.006 0-0.012-0-0.018-0h0.001c0.246 0.276 0.396 0.641 0.396 1.041 0 0.278-0.073 0.54-0.2 0.767l0.004-0.008c-0.276 0.492-0.795 0.82-1.39 0.82-0.088 0-0.175-0.007-0.259-0.021l0.009 0.001-0.2-0.038c0.055 0.149 0.087 0.321 0.087 0.5 0 0.82-0.664 1.484-1.484 1.484-0.004 0-0.008 0-0.011-0h0.001z"></path> <path d="M19.128 16.191c-0.002 0-0.004 0-0.006 0-0.276 0-0.5-0.224-0.5-0.5 0-0.175 0.090-0.328 0.225-0.418l0.002-0.001 3.429-2.251c0.126-0.091 0.206-0.236 0.206-0.401 0-0.108-0.035-0.209-0.094-0.29l0.001 0.001c-0.093-0.129-0.244-0.213-0.413-0.213-0.107 0-0.206 0.033-0.288 0.090l0.002-0.001-2.855 1.827c-0.081 0.055-0.181 0.088-0.289 0.088-0.176 0-0.331-0.088-0.424-0.222l-0.001-0.002c-0.056-0.080-0.089-0.18-0.089-0.287 0-0.175 0.088-0.329 0.223-0.421l0.002-0.001 3.851-2.892c0.078-0.097 0.126-0.222 0.126-0.357 0-0.142-0.052-0.272-0.137-0.371l0.001 0.001c-0.107-0.125-0.265-0.203-0.441-0.203-0.103 0-0.199 0.027-0.283 0.074l0.003-0.002-3.814 2.735c-0.082 0.058-0.183 0.092-0.293 0.092-0.165 0-0.312-0.078-0.406-0.2l-0.001-0.001c-0.071-0.086-0.113-0.196-0.113-0.317 0-0.146 0.062-0.277 0.162-0.369l0-0 4.006-3.687c0.14-0.115 0.228-0.287 0.228-0.481 0-0.154-0.056-0.295-0.149-0.403l0.001 0.001c-0.116-0.133-0.286-0.216-0.475-0.216-0.155 0-0.297 0.056-0.406 0.149l0.001-0.001-4 3.819c-0.094 0.102-0.228 0.166-0.378 0.166-0.131 0-0.251-0.049-0.342-0.131l0 0c-0.104-0.092-0.169-0.226-0.169-0.375 0-0.131 0.051-0.251 0.134-0.34l-0 0 3.183-3.852c0.089-0.093 0.143-0.218 0.143-0.357 0-0.006-0-0.013-0-0.019l0 0.001c-0.004-0.139-0.066-0.262-0.162-0.349l-0-0c-0.090-0.079-0.208-0.127-0.338-0.127-0.149 0-0.283 0.063-0.376 0.165l-0 0-5.622 6.024c-0.092 0.101-0.224 0.165-0.371 0.165-0.241 0-0.442-0.171-0.489-0.398l-0.001-0.003-0.846-3.837c-0.030-0.15-0.147-0.608-0.514-0.608v0c-0.002-0-0.004-0-0.006-0-0.276 0-0.5 0.224-0.5 0.5 0 0 0 0 0 0v0l-0.019 7.15c-0.017 0.271-0.234 0.486-0.505 0.5l-0.001 0c-0.001 0-0.001 0-0.002 0-0.138 0-0.264-0.056-0.354-0.147v0c-0.090-0.090-0.146-0.215-0.146-0.353 0-0.001 0-0.001 0-0.002v0l0.020-7.125c0.003-0.829 0.676-1.5 1.505-1.5 0.002 0 0.004 0 0.005 0h-0c0.789 0.019 1.431 0.623 1.51 1.393l0.001 0.007 0.634 2.892 4.977-5.342c0.278-0.301 0.675-0.489 1.116-0.489 0.391 0 0.747 0.148 1.016 0.39l-0.001-0.001c0.289 0.258 0.477 0.625 0.5 1.035l0 0.004c0.003 0.032 0.004 0.069 0.004 0.107s-0.002 0.075-0.005 0.112l0-0.005c0.235-0.137 0.518-0.218 0.82-0.218 0.042 0 0.084 0.002 0.126 0.005l-0.006-0c0.844 0.075 1.502 0.779 1.502 1.636 0 0.413-0.152 0.79-0.403 1.078l0.002-0.002c0.682 0.005 1.261 0.44 1.481 1.047l0.003 0.011c0.056 0.155 0.089 0.334 0.089 0.52 0 0.494-0.229 0.935-0.586 1.223l-0.003 0.002-0.162 0.124c0.267 0.116 0.488 0.295 0.65 0.52l0.003 0.005c0.17 0.239 0.272 0.538 0.272 0.86 0 0.51-0.255 0.96-0.645 1.23l-3.45 2.257c-0.077 0.051-0.172 0.082-0.274 0.082-0.003 0-0.006-0-0.009-0h0z"></path>
+             </svg>
+            </div>
+           </div> <span class="nav-title d-lg-none">Gebärdensprache</span> </a></li>
+         <li class="nav-item "><a class="vwp-icon--touch d-flex align-items-center" href="/erklaerung-zur-barrierefreiheit" title="Erklärung zur Barrierefreiheit">
+           <div class="field field--name-field-icon field--type-entity-reference field--label-hidden field__item">
+            <div class="image-box">
+             <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="32" height="32" id="Ebene_1" x="0px" y="0px" viewbox="0 0 33 32" style="enable-background:new 0 0 33 32;" xml:space="preserve" fill="currentColor">
+              <path d="M30.3,10.9c-0.1-0.9-0.9-1.7-1.9-1.7c-0.1,0-0.2,0-0.2,0l0,0L24,9.8L23.2,10l-0.6,0.1c-0.4,0.1-1,0.1-1.5,0.2h0  c-0.3,0-0.6,0-0.9,0c-0.9,0-1.8-0.1-2.6-0.2l0.1,0c-1.5-0.2-3.1-0.4-4.6-0.7l-0.9-0.1c-0.1,0-0.2,0-0.3,0c-0.9,0-1.7,0.7-1.9,1.6  l0,0c0,0.1,0,0.2,0,0.3c0,1,0.7,1.7,1.6,1.9l0,0l1.7,0.3l1.5,0.2l2.3,0.3v0.1c0,0.1,0,0.3,0,0.4s0,0.3,0,0.5l0,0  c-0.1,1.1-0.2,2.1-0.3,3.1v0.4c0,0.5-0.1,1-0.2,1.4l0,0c-0.4,1.3-0.9,2.7-1.3,4L15.2,24c0,0.1-0.8,2.5-0.9,2.7  c-0.1,0.2-0.1,0.4-0.1,0.6c0,0.3,0.1,0.7,0.2,0.9l0,0c0.2,0.4,0.6,0.6,1,0.7l0,0l0.2,0c0.1,0,0.3,0.1,0.5,0.1l0,0h0.1  c0.8,0,1.5-0.5,1.8-1.2l0,0c0.2-0.5,0.4-1.1,0.5-1.6l0.7-2.2l0.2-0.6c0.2-0.7,0.5-1.4,0.7-2.1l1.3,4c0.2,0.7,0.5,1.5,0.8,2.4  c0.2,0.5,0.5,0.9,0.9,1.1l0,0c0.2,0.1,0.5,0.2,0.8,0.2c0.2,0,0.4,0,0.6-0.1l0,0c0.8-0.2,1.3-1,1.3-1.8c0-0.2,0-0.4-0.1-0.6l0,0  c-0.1-0.2-0.2-0.5-0.2-0.7l-1.5-4.5c-0.3-0.8-0.5-1.7-0.6-2.6l0,0c-0.1-0.8-0.1-1.4-0.2-1.8c0-0.3-0.1-0.6-0.1-0.8  c0-0.2,0-0.4-0.1-0.7c0-0.6,0-1.1,0-1.6l5.5-0.8c1-0.1,1.7-0.9,1.7-1.9C30.3,11,30.3,11,30.3,10.9L30.3,10.9L30.3,10.9z M22.9,12.8  c-0.4,0-0.8,0.4-0.8,0.8c0,0,0,0.1,0,0.1v0c0,0.2,0,0.5,0,0.8s0,0.6,0,1l0.1,1.5l0.1,0.5c0.1,0.4,0.1,0.8,0.1,1.3v0  c0.1,1.1,0.4,2.1,0.7,3l0-0.1l1.5,4.4c0,0.1,0.1,0.2,0.1,0.4s0.1,0.2,0.1,0.4v0c0,0.1,0,0.2,0,0.2c0,0.2,0,0.3-0.1,0.4l0,0  c-0.2,0.3-0.5,0.5-0.9,0.5c-0.1,0-0.2,0-0.3-0.1l0,0c-0.2-0.1-0.4-0.3-0.4-0.5l0,0c-0.2-0.5-0.3-1-0.5-1.5c-0.1-0.3-0.2-0.7-0.3-1  l-1.5-4.6c-0.2-0.6-0.6-0.6-0.9-0.6c-0.3,0.1-0.5,0.3-0.6,0.6l0,0c-0.2,0.6-0.4,1.1-0.5,1.7s-0.4,1.1-0.5,1.7l-0.6,1.9  c-0.1,0.3-0.2,0.6-0.3,0.9s-0.2,0.7-0.3,1c-0.1,0.6-0.8,0.7-1.2,0.6c-0.2,0-0.4-0.2-0.6-0.4l0,0c0-0.1,0-0.2,0-0.3  c0-0.2,0.1-0.4,0.2-0.6l0,0l0.2-0.6l0.6-1.8l0.2-0.5c0.4-1.2,0.8-2.5,1.2-3.8c0.1-0.5,0.2-1,0.3-1.5l0,0V18c0.1-1.1,0.2-2.2,0.3-3.2  v-1.2c0,0,0,0,0,0c0-0.4-0.3-0.7-0.7-0.7h0L15,12.5l-1.6-0.2L11.7,12c-0.5-0.1-0.8-0.5-0.8-0.9c0,0,0-0.1,0-0.1v0  c0.1-0.4,0.5-0.8,0.9-0.8l0,0c0,0,0,0,0.1,0s0.1,0,0.1,0h0l1.4,0.2c1.4,0.2,2.8,0.4,4.1,0.7c0.8,0.1,1.7,0.2,2.6,0.2  c0.4,0,0.7,0,1.1,0l0,0c0.7,0,1.4-0.2,2.1-0.3l0.9-0.1l1.7-0.3l2.4-0.3c0,0,0,0,0.1,0c0.4,0,0.7,0.2,0.8,0.5l0,0  c0.1,0.1,0.1,0.2,0.1,0.4c0,0.3-0.1,0.5-0.3,0.7l0,0c-0.1,0.1-0.3,0.2-0.5,0.2l0,0L22.9,12.8z"></path> <path d="M12.6,14.5H6.1c-1.1,0-2,0.9-2,2V23c0,1.1,0.9,2,2,2h6.5c1.1,0,2-0.9,2-2v-6.5C14.6,15.4,13.7,14.5,12.6,14.5z   M8.7,16.6c0-0.1,0-0.2,0.1-0.3c0.1-0.1,0.2-0.1,0.3-0.1c0,0,0,0,0,0l0,0h0.4c0,0,0,0,0,0c0.1,0,0.2,0,0.3,0.1  c0.1,0.1,0.1,0.2,0.1,0.3c0,0,0,0,0,0v0.4c0,0,0,0,0,0c0,0.2-0.2,0.4-0.4,0.4c0,0,0,0,0,0H9.2h0c-0.1,0-0.2,0-0.3-0.1  c-0.1-0.1-0.1-0.2-0.1-0.3V16.6z M11.3,22.9C11.3,22.9,11.3,22.9,11.3,22.9c0,0.1,0,0.2-0.1,0.3c-0.1,0-0.1,0.1-0.2,0.1  c0,0,0,0-0.1,0l0,0H8.3c0,0,0,0,0,0c-0.1,0-0.2,0-0.3-0.1c-0.1-0.1-0.1-0.2-0.1-0.3s0-0.2,0.1-0.3c0.1,0,0.2-0.1,0.2-0.1  c0,0,0,0,0.1,0h0.9v-3.2H8.3c-0.1,0-0.2,0-0.3-0.1C8,19,7.9,18.9,7.9,18.8c0-0.1,0-0.2,0.1-0.3c0.1-0.1,0.2-0.1,0.3-0.1h1.3  c0.1,0,0.2,0.1,0.3,0.1c0.1,0.1,0.1,0.2,0.1,0.3c0,0,0,0,0,0v3.7h0.9C11.1,22.5,11.3,22.6,11.3,22.9L11.3,22.9z"></path> <path d="M20.1,8.8L20.1,8.8c-1.7,0-3-1.3-3-3v0c0,0,0,0,0,0c0-0.8,0.3-1.6,0.9-2.2l0,0c0.1-0.1,0.2-0.1,0.4-0.1  s0.3,0.1,0.4,0.1l0,0c0.1,0.1,0.1,0.2,0.1,0.4s-0.1,0.3-0.1,0.4l0,0c-0.4,0.4-0.6,0.9-0.6,1.4c0,1.1,0.9,2,2,2s2-0.9,2-2  c0-0.6-0.2-1.1-0.6-1.4l0,0c-0.4-0.3-0.8-0.6-1.4-0.6c0,0,0,0,0,0h0c0,0,0,0,0,0c-0.3,0-0.5-0.2-0.5-0.5s0.2-0.5,0.5-0.5  c0,0,0,0,0,0h0c1.7,0,3,1.3,3,3S21.8,8.8,20.1,8.8L20.1,8.8L20.1,8.8z"></path>
+             </svg>
+            </div>
+           </div> <span class="nav-title d-lg-none">Erklärung zur Barrierefreiheit</span> </a></li>
+        </ul>
+       </nav>
+       <nav class="language-switcher language-switcher-js" aria-label="Sprachauswahl">
+        <ul class="nav">
+         <li data-drupal-language="de" data-drupal-link-system-path="node/752" class="nav-item is-active" aria-current="page"><a href="" class="nav-link d-flex align-items-center is-active" rel="alternate" title="Webseite in deutscher Sprache" hreflang="de" data-drupal-link-system-path="node/752" aria-current="page"><span class="d-lg-none ms-2">Deutsch</span></a></li>
+         <li data-drupal-language="en" data-drupal-link-system-path="node/752" class="nav-item"><a href="" class="nav-link d-flex align-items-center" rel="alternate" title="Website in English" hreflang="en" data-drupal-link-system-path="node/752"><span class="d-lg-none ms-2">English</span></a></li>
+        </ul>
+       </nav>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+</div></div></header><div class="vwp-site-width"><div class="container-fluid"><div class="row"><div class="d-print-none pe-only-lg-0 col-lg-3 col-12"><nav id="navigation" class="vwp-sticky-side"><div class="content-left" key="drupal"></div><div class="content-left" key="dynamic"><ul class="navbar-nav d-none d-lg-flex"><li class="nav-item"><a class="nav-link d-flex align-items-center" href="#Beschreibung" lang><i class="bi me-2 bi-justify-left"></i>Beschreibung</a></li><li class="nav-item"><a class="nav-link d-flex align-items-center" href="#Online-Dienste" lang><i class="bi me-2 bi-display"></i>Online-Dienst</a></li><li class="nav-item"><a class="nav-link d-flex align-items-center" href="#Ansprechpartner" lang><i class="bi me-2 bi-buildings"></i>Ansprechpartner</a></li><li class="nav-item"><a class="nav-link d-flex align-items-center" href="#Voraussetzungen" lang><i class="bi me-2 bi-check-square"></i>Voraussetzungen</a></li><li class="nav-item"><a class="nav-link d-flex align-items-center" href="#Handlungsgrundlagen" lang><i class="bi me-2 bi-shield-check"></i>Handlungsgrundlage(n)</a></li><li class="nav-item"><a class="nav-link d-flex align-items-center" href="#Rechtsbehelf" lang><i class="bi me-2 bi-briefcase"></i>Rechtsbehelf</a></li><li class="nav-item"><a class="nav-link d-flex align-items-center" href="#Verfahrensablauf" lang><i class="bi me-2 bi-layers"></i>Verfahrensablauf</a></li><li class="nav-item"><a class="nav-link d-flex align-items-center" href="#Fristen" lang><i class="bi me-2 bi-calendar"></i>Fristen</a></li><li class="nav-item"><a class="nav-link d-flex align-items-center" href="#Bearbeitungsdauer" lang><i class="bi me-2 bi-arrow-clockwise"></i>Bearbeitungsdauer</a></li><li class="nav-item"><a class="nav-link d-flex align-items-center" href="#Kosten" lang><i class="bi me-2 bi-currency-euro"></i>Kosten</a></li><li class="nav-item"><a class="nav-link d-flex align-items-center" href="#Hinweise_Besonderheiten" lang><i class="bi me-2 bi-exclamation-circle"></i>Hinweise (Besonderheiten)</a></li><li class="nav-item"><a class="nav-link d-flex align-items-center" href="#Dokumente" lang><i class="bi me-2 bi-arrow-repeat"></i>Dokumente</a></li><li class="nav-item"><a class="nav-link d-flex align-items-center" href="#Weitere_Informationen" lang><i class="bi me-2 bi-plus"></i>Weitere Informationen</a></li><li class="nav-item"><a class="nav-link d-flex align-items-center" href="#Gültigkeitsgebiet" lang><i class="bi me-2 bi-map"></i>Gültigkeitsgebiet</a></li><li class="nav-item"><a class="nav-link d-flex align-items-center" href="#Fachliche_Freigabe" lang><i class="bi me-2 bi-person-check"></i>Fachliche Freigabe</a></li><li class="nav-item"><a class="nav-link d-flex align-items-center" href="#Stichwörter" lang><i class="bi me-2 bi-tags"></i>Stichwörter</a></li></ul></div></nav></div><main id="main-content" class="col-12 col-lg-6 hzd-position-relative w-print-100"><div id="main"><div class="mb-3 d-flex w-100 justify-content-end font-size-3 position-relative d-print-none" id="og-section-share"><div class="d-flex justify-content-end position-relative flex-wrap"><div class="vwp-icon--touch"></div><div class="loading-overlay "><span class="loading-div loading-div__44 " role="progressbar"><svg class="loading-svg" viewBox="22 22 44 44"><circle class="loading-svg-circle" style cx="44" cy="44" r="20.2" fill="none" stroke-width="3.6"></circle></svg></span></div></div></div><div class="content-center" key="drupal"></div><div key="dynamic"><div><section id="city-section0" class="d-print-none city-section"><div class="og-city-field-box mt-2 og-layout-label-field og-margin-bottom-1"><label for="city-field-leistung0" class="og-layout-label-field__label">Stadt / Ort / PLZ</label><div class="og-layout-label-field__field og-flex-row"><div class="og-flex-grow-shrink"><input aria-description="Geben Sie einen Ort oder eine Postleitzahl ein" id="city-field-leistung0" role="combobox" data-hzd-input="city" class="og-input" value="" autocomplete="off" aria-expanded="false" aria-autocomplete="list" type="search" placeholder="Geben Sie einen Ort oder eine Postleitzahl ein" aria-controls="city-field-leistung0_dropdown" data-hzd-type="input-drop-down"><div id="city-field-leistung0_dropdown" class="og-dropdown" tabindex="-1"><ul role="listbox" class="og-dropdown-list"></ul></div></div><button aria-label="Eingabe leeren" data-hzd-action="search" class="og-input-button-box og-input-button og-focusable" title="Suchbegriff löschen" data-hzd-ref="city-field-leistung0" data-hzd-type="button"><i class="bi-trash3 bi"></i></button></div></div></section><div><div class="d-print-none d-flex my-3 justify-content-between gap-3 flex-wrap"><div></div><a class="flex-shrink-0 btn-primary btn" href="#Online-Dienste"><i class="bi me-1 bi-display"></i><span>Online erledigen</span></a></div><div><span>Wohnumfeldverbessernde Maßnahmen Gewährung von Zuschüssen</span><div data-nosnippet="" style="display: none;">99106013080001</div></div><h1><i class="bi-list-ul bi me-2"></i><span>Zuschuss für wohnumfeldverbessernde Maßnahmen in der Pflegeversicherung beantragen</span></h1><div class="border-primary border border-1 mb-4"></div><h2 id="" class="h3"></h2><div class="og-indent-h3"><div class="font-size-4 html-text"><p>Wenn Sie pflegebedürftig sind, kann es erforderlich sein, das Wohnumfeld an Ihre individuellen Belange anzupassen. Sie können bei Ihrer Pflegekasse finanzielle Unterstützung für nötige Anpassungen und Umbauten beantragen.</p></div></div><div class="border-primary border border-1 mb-4"></div><h2 id="Beschreibung" class="h3"><i class="bi bi-justify-left me-2"></i>Beschreibung</h2><div class="og-indent-h3"><div class="font-size-4 html-text"><p>Wenn Sie pflegebedürftig sind, zahlt Ihre Pflegekasse unter bestimmten Voraussetzungen einen Zuschuss für Umbaumaßnahmen, die Ihr Zuhause pflegegerecht machen. Dazu gehören zum Beispiel das Einbauen eines Treppenlifts, verbreiterte Türen und Schwellen statt Stufen. Die Maßnahmen sollen die häusliche Pflege ermöglichen, den Pflegealltag erleichtern oder eine möglichst selbstständige Lebensführung wiederherstellen.</p>
+
+<p>Auf Antrag zahlt Ihre Pflegekasse für solche Anpassungen und Umbauten einen Zuschuss von bis zu 4.180 EUR. Der Zuschuss ist auf die tatsächlichen Kosten der Umbaumaßnahme begrenzt. Kostet der Umbau mehr als 4.180 EUR, zahlen Sie den darüber liegenden Betrag selbst.</p>
+
+<p>Wenn Sie mit weiteren Pflegebedürftigen zusammenwohnen, können Sie mit dem Zuschuss in Höhe von 4.180 EUR je Maßnahme das gemeinsame Wohnumfeld verbessern. Der Zuschuss ist auf 16.720 EUR begrenzt.</p>
+
+<p>Zu den Umbaumaßnahmen, die Pflegekassen bezuschussen, zählen zum Beispiel:</p>
+
+<ul><li>Anpassung der Wohnumgebung an Ihre Bedürfnisse: Fenstergriffe auf rollstuhlgerechter Höhe, Treppenlift, Aufzug</li><li>Anpassungen der Bausubstanz: verbreiterte Türen, bodengleiche Dusche, feste Rampen</li><li>technische Hilfen: höhenangepasste Küchengeräte, absenkbare Hängeschränke</li><li>Wohnumfeldverbesserung: Umzug in eine behindertengerechte Wohnung, Umzug vom Ober- ins Erdgeschoss</li></ul>
+
+<p>Sie können den Zuschuss grundsätzlich einmalig für eine Baumaßnahme erhalten. Ein erneuter Zuschuss ist möglich, wenn Ihre Pflegesituation sich so verändert, dass weitere Maßnahmen nötig werden. </p>
+
+<p>In Alten- und Pflegeheimen sowie Wohneinrichtungen, die von der Vermieterin oder vom Vermieter gewerbsmäßig nur an Pflegebedürftige vermietet werden, liegen die Voraussetzungen hingegen nicht vor. Hier erhalten Sie keinen Zuschuss.</p>
+
+</div></div><div class="border-primary border border-1 mb-4"></div><h2 id="Online-Dienste" class="h3"><i class="bi bi-display me-2"></i>Online-Dienst</h2><div class="og-indent-h3"><div aria-label="Online erledigen" role="region" class="bg-light p-4 mb-2"><h3>Kostenübernahme für wohnumfeldverbessernde Maßnahmen online beantragen</h3><div data-nosnippet="" style="display: none;">ID: B100019_131734435</div><div class="border-primary border border-1 mb-4"></div><h4><i class="bi-text-left bi me-2"></i>Beschreibung</h4><div class="og-indent-h4"><div class="font-size-4 html-text">Über den Kassen-Navigator des GKV-Spitzenverbandes können Sie Leistungen auf Portalen der gesetzlichen Krankenkassen beantragen.</div></div><div class="border-primary border border-1 mb-4"></div><h4><i class="bi bi-window-plus me-2"></i>Online erledigen</h4><div class="og-indent-h4"><ul class="list-unstyled"><li class="mb-2"><a target="_blank" rel="noopener external" class="d-flex link-standalone-a align-items-start link-primary link-secondary-hover link-underline-opacity-0 gap-1 w-fit" data-hzd-statistic-url="/redirect_online_dienst" href="https://bundesportal.gkv-spitzenverband.de/?ID=33"><i class="lh-1 flex-shrink-0 d-flex bi align-items-center flex-grow-0 link-standalone-icon bi-box-arrow-up-right"></i><span class="link-underline-opacity-100-hover link-offset-2 text-decoration-thickness-2 text-decoration-line-inherit">Kostenübernahme für wohnumfeldverbessernde Maßnahmen online beantragen</span></a></li></ul></div><div class="border-primary border border-1 mb-4"></div><h4><i class="bi bi-lock me-2"></i>Vertrauensniveau</h4><div class="og-indent-h4"><div class="font-size-4 html-text"><p>Das Vertrauensniveau dieses Online-Dienstes ist nicht bestimmt (Vertrauensniveau unbestimmt).</p><p><a class="d-flex link-standalone-a align-items-start link-primary link-secondary-hover link-underline-opacity-0 gap-1 w-fit" href="/vertrauensniveau"><i class="lh-1 flex-shrink-0 d-flex bi align-items-center flex-grow-0 link-standalone-icon bi-arrow-right"></i><span class="link-underline-opacity-100-hover link-offset-2 text-decoration-thickness-2 text-decoration-line-inherit">weitere Informationen zum Vertrauensniveau von Online-Diensten</span></a></div></div><div class="border-primary border border-1 mb-4"></div><h4><i class="bi bi-person-badge me-2"></i>Identifizierung</h4><div class="og-indent-h4"><ul><li>keine Identifizierung</li></ul></div><div data-nosnippet="" data-technical-title="Version" style="display: none"><div class="border-primary border border-1 mb-4"></div><h4><i class="bi bi-unlock me-2"></i>Version</h4><div class="og-indent-h4"><p>Technisch erstellt am 16.09.2026<br>Technisch geändert am 16.09.2026</p></div></div><div data-nosnippet="" data-technical-title="Sprache" style="display: none"><div class="border-primary border border-1 mb-4"></div><h4>Sprache</h4><div class="og-indent-h4"><div><h5>Deutsch</h5><div><p>Sprache: de<br>Technisch erstellt am 07.06.2017<br>Technisch geändert am 14.05.2025</p></div></div><div><h5>Englisch</h5><div><p>Sprache: en<br>Sprachbezeichnung nativ: English<br>Technisch erstellt am 22.10.2025<br>Technisch geändert am 30.05.2024</p></div></div></div></div></div></div><div class="border-primary border border-1 mb-4"></div><h2 id="Ansprechpartner" class="h3"><i class="bi bi-buildings me-2"></i>Ansprechpartner</h2><div class="og-indent-h3"><div class="bg-light p-4 mb-2"><h3><a class="d-flex link-standalone-a align-items-start link-primary link-secondary-hover link-underline-opacity-0 gap-1 w-fit" href="/behoerde?org_id=B100019_102858436"><i class="lh-1 flex-shrink-0 d-flex bi align-items-center flex-grow-0 link-standalone-icon bi-arrow-right"></i><span class="link-underline-opacity-100-hover link-offset-2 text-decoration-thickness-2 text-decoration-line-inherit">Liste der Krankenkassen auf der Seite des GKV-Spitzenverbands (Spitzenverband Bund der Krankenkassen)</span></a></h3><div class="border-primary border border-1 mb-4"></div><h4><i class="bi bi-globe me-2"></i>Internet</h4><div class="og-indent-h4"><ul class="list-unstyled"><li class="mb-2"><a target="_blank" rel="noopener external" class="d-flex link-standalone-a align-items-start link-primary link-secondary-hover link-underline-opacity-0 gap-1 w-fit" href="https://www.gkv-spitzenverband.de/service/krankenkassenliste/krankenkassen.jsp"><i class="lh-1 flex-shrink-0 d-flex bi align-items-center flex-grow-0 link-standalone-icon bi-box-arrow-up-right"></i><span class="link-underline-opacity-100-hover link-offset-2 text-decoration-thickness-2 text-decoration-line-inherit">Krankenkassenliste auf der Seite des Spitzenverbands Bund der Krankenkassen (GKV-Spitzenverband)</span></a></li></ul></div><div class="border-primary border border-1 mb-4"></div><h4><i class="bi me-2 bi-tags"></i>Stichwörter</h4><div class="og-indent-h4"><p>gesetzliche Krankenkasse, zuständige Krankenkasse</p></div><div data-nosnippet="" data-technical-title="Version" style="display: none"><div class="border-primary border border-1 mb-4"></div><h4><i class="bi bi-unlock me-2"></i>Version</h4><div class="og-indent-h4"><p>Technisch erstellt am 10.12.2020<br>Technisch geändert am 21.05.2026</p></div></div><div data-nosnippet="" data-technical-title="Sprachversion" style="display: none"><div class="border-primary border border-1 mb-4"></div><h4>Sprachversion</h4><div class="og-indent-h4"><div><h5>Deutsch</h5><div><p>Sprache: de<br>Technisch erstellt am 07.06.2017<br>Technisch geändert am 14.05.2025</p></div></div><div><h5>Englisch</h5><div><p>Sprache: en<br>Sprachbezeichnung nativ: English<br>Technisch erstellt am 22.10.2025<br>Technisch geändert am 30.05.2024</p></div></div></div></div></div></div><div class="border-primary border border-1 mb-4"></div><h2 id="Voraussetzungen" class="h3"><i class="bi bi-check-square me-2"></i>Voraussetzungen</h2><div class="og-indent-h3"><div class="font-size-4 html-text"><ul><li>Sie haben einen Pflegegrad</li><li>die Umbaumaßnahme
+	<ul><li>ermöglicht die häusliche Pflege,</li><li>erleichtert Ihnen und Ihrer Pflegeperson die häusliche Pflege oder</li><li>versetzt Sie in die Lage, wieder ein möglichst selbstständiges Leben zu führen</li></ul>
+	</li><li>die Umbaumaßnahme überschreitet nicht das Maß des Notwendigen</li></ul></div></div><div class="border-primary border border-1 mb-4"></div><h2 id="Handlungsgrundlagen" class="h3"><i class="bi bi-shield-check me-2"></i>Handlungsgrundlage(n)</h2><div class="og-indent-h3"><ul class="list-unstyled"><li class="mb-2"><a target="_blank" rel="noopener external" class="d-flex link-standalone-a align-items-start link-primary link-secondary-hover link-underline-opacity-0 gap-1 w-fit" href="https://www.gesetze-im-internet.de/sgb_11/__40.html"><i class="lh-1 flex-shrink-0 d-flex bi align-items-center flex-grow-0 link-standalone-icon bi-box-arrow-up-right"></i><span class="link-underline-opacity-100-hover link-offset-2 text-decoration-thickness-2 text-decoration-line-inherit">§ 40 Absatz 4 Elftes Buch Sozialgesetzbuch (SGB XI)</span></a></li><li class="mb-2"><a target="_blank" rel="noopener external" class="d-flex link-standalone-a align-items-start link-primary link-secondary-hover link-underline-opacity-0 gap-1 w-fit" href="https://www.gesetze-im-internet.de/sgb_11/__29.html"><i class="lh-1 flex-shrink-0 d-flex bi align-items-center flex-grow-0 link-standalone-icon bi-box-arrow-up-right"></i><span class="link-underline-opacity-100-hover link-offset-2 text-decoration-thickness-2 text-decoration-line-inherit">§ 29 Elftes Buch Sozialgesetzbuch (SGB XI)</span></a></li></ul></div><div class="border-primary border border-1 mb-4"></div><h2 id="Rechtsbehelf" class="h3"><i class="bi-briefcase bi me-2"></i>Rechtsbehelf</h2><div class="og-indent-h3"><div class="font-size-4 html-text"><ul><li>Widerspruch</li><li>Klage vor dem Sozialgericht<br>
+	 </li></ul></div></div><div class="border-primary border border-1 mb-4"></div><h2 id="Verfahrensablauf" class="h3"><i class="bi bi-layers me-2"></i>Verfahrensablauf</h2><div class="og-indent-h3"><div class="font-size-4 html-text"><p>Um einen Zuschuss für wohnumfeldverbessernde Maßnahmen zu erhalten, müssen Sie einen Antrag bei Ihrer zuständigen Pflegekasse stellen. Diese ist Ihrer gesetzlichen Krankenkasse angegliedert, Sie können die gleichen Kontaktdaten nutzen.</p>
+
+<ul><li>Es ist hilfreich, wenn Sie vor der Beantragung eine Pflegeberatung in Anspruch nehmen. Diese unterstützt Sie auch bei der Antragstellung.</li><li>Erkundigen Sie sich bei Ihrer Pflegekasse zum genauen Verfahren und ob es ein Antragsformular gibt.</li><li>Den Antrag auf Zuschuss für wohnumfeldverbessernde Maßnahmen können Sie zum Beispiel per Post stellen sowie – bei vielen Pflegekassen – persönlich in der Geschäftsstelle abgeben oder online einreichen.</li><li>Die Pflegekasse prüft den Antrag. Sie darf nur Kosten übernehmen, die notwendig und wirtschaftlich sind.</li><li>Warten Sie den Bescheid der Pflegekasse ab, bevor Sie mit der Anpassungs- oder Umbaumaßnahme beginnen. Etwaige mietrechtliche Fragen müssen Sie eigenverantwortlich klären und gegebenenfalls die Zustimmung der Vermieterin oder des Vermieters einholen.</li><li>Wenn die Maßnahme abgeschlossen ist und die entstandenen Kosten belegt werden können, zum Beispiel durch eine Handwerkerrechnung, überweist die Pflegekasse Ihnen den Zuschuss.</li></ul></div></div><div class="border-primary border border-1 mb-4"></div><h2 id="Fristen" class="h3"><i class="bi-calendar bi me-2"></i>Fristen</h2><div class="og-indent-h3"><div class="font-size-4 html-text"><p>Bitte reichen Sie den Antrag auf Zuschuss für wohnumfeldverbessernde Maßnahmen vor Beginn der Umbaumaßnahme bei Ihrer Pflegekasse ein.<br>
+Kann die Pflegekasse bis zum Ablauf von 3 Wochen, beziehungsweise bei Einschaltung des Medizinischen Dienstes bis zum Ablauf von 5 Wochen, nach Antragseingang nicht über den Antrag entscheiden, hat sie dies Ihnen unter Darlegung der Gründe rechtzeitig schriftlich mitzuteilen. Erfolgt keine Mitteilung eines hinreichenden Grundes, gilt die Leistung nach Ablauf der Frist als genehmigt.</p></div></div><div class="border-primary border border-1 mb-4"></div><h2 id="Bearbeitungsdauer" class="h3"><i class="bi bi-arrow-clockwise me-2"></i>Bearbeitungsdauer</h2><div class="og-indent-h3"><div class="font-size-4 html-text"><p>Die Bearbeitung dauert normalerweise etwa 2 bis 8 Werktage.<br>
+Für eine schnelle Bearbeitung und Entscheidung müssen Ihrer Pflegekasse die notwendigen Informationen sowie gegebenenfalls erforderliche Unterlagen vollständig und aussagekräftig vorliegen. <br>
+Die Pflegekasse entscheidet über Anträge zeitnah.<br>
+Bitte beachten Sie, dass es sich bei der angegebenen Bearbeitungsdauer um einen Durchschnittswert aller Pflegekassen handelt. Sie kann im Einzelfall abweichen.<br>
+Die exakte Bearbeitungsdauer hängt darüber hinaus von der Komplexität des Einzelfalls ab und kann sich entsprechend verlängern. Gleiches gilt, wenn Dokumente oder Unterlagen per Post an Sie oder Ihre Pflegekasse versandt werden.<br>
+Gegebenenfalls muss der Medizinische Dienst eingebunden werden. Dieser benötigt für die Bearbeitung Ihres Anliegens zusätzlich bis zu 5 Wochen. </p></div></div><div class="border-primary border border-1 mb-4"></div><h2 id="Kosten" class="h3"><i class="bi-currency-euro bi me-2"></i>Kosten</h2><div class="og-indent-h3"><div class="font-size-4 html-text"><p>Für den Antrag müssen Sie nichts bezahlen.</p>
+
+<p>Gegebenenfalls entstehen Gebühren durch Gutachterinnen oder Gutachter oder Sachverständige für das Erstellen eines Gutachtens über mögliche bauliche Maßnahmen, zum Beispiel in Bezug auf die Statik oder für Kostenvoranschläge.</p>
+
+<p>Übersteigen die Umbaukosten 4.180 EUR, müssen Sie den darüber liegenden Betrag zahlen.</p></div></div><div class="border-primary border border-1 mb-4"></div><h2 id="Hinweise_Besonderheiten" class="h3"><i class="bi bi-exclamation-circle me-2"></i>Hinweise (Besonderheiten)</h2><div class="og-indent-h3"><div class="font-size-4 html-text"><p>Die Bewertung obliegt den Leistungsträgern.</p></div></div><div class="border-primary border border-1 mb-4"></div><h2 id="Dokumente" class="h3"><i class="bi-arrow-repeat bi me-2"></i>Dokumente</h2><div class="og-indent-h3"><div class="font-size-4 html-text"><ul><li>Kostenvoranschlag des Handwerksbetriebs, der den Umbau durchführen soll</li></ul>
+
+<p>Je nach Einzelfall können weitere Unterlagen erforderlich sein. Bitte informieren Sie sich dazu bei Ihrer Pflegekasse.<br>
+ </p></div></div><div class="border-primary border border-1 mb-4"></div><h2 id="Weitere_Informationen" class="h3"><i class="bi-plus bi me-2"></i>Weitere Informationen</h2><div class="og-indent-h3"><ul class="list-unstyled"><li class="mb-2"><a target="_blank" rel="noopener external" class="d-flex link-standalone-a align-items-start link-primary link-secondary-hover link-underline-opacity-0 gap-1 w-fit" href="https://www.bundesgesundheitsministerium.de/leistungen-der-pflege/wohnumfeldverbessernde-massnahmen.html"><i class="lh-1 flex-shrink-0 d-flex bi align-items-center flex-grow-0 link-standalone-icon bi-box-arrow-up-right"></i><span class="link-underline-opacity-100-hover link-offset-2 text-decoration-thickness-2 text-decoration-line-inherit">Informationen zu wohnumfeldverbessernden Maßnahmen im Online-Ratgeber Pflege des Bundesgesundheitsministeriums</span></a></li></ul></div><div class="border-primary border border-1 mb-4"></div><h2 id="Gültigkeitsgebiet" class="h3"><i class="bi bi-map me-2"></i>Gültigkeitsgebiet</h2><div class="og-indent-h3"><p>Bundesweit</p></div><div class="border-primary border border-1 mb-4"></div><h2 id="Fachliche_Freigabe" class="h3"><i class="bi bi-person-check me-2"></i>Fachliche Freigabe</h2><div class="og-indent-h3"><p>Fachlich freigegeben durch Bundesministerium für Gesundheit (BMG) am 04.09.2026</p></div><div data-nosnippet="" data-technical-title="Version" style="display: none"><div class="border-primary border border-1 mb-4"></div><h2 id="Version" class="h3"><i class="bi bi-unlock me-2"></i>Version</h2><div class="og-indent-h3"><p>Technisch erstellt am 19.05.2010<br>Technisch geändert am 16.09.2026</p></div></div><div class="border-primary border border-1 mb-4"></div><h2 id="Stichwörter" class="h3"><i class="bi me-2 bi-tags"></i>Stichwörter</h2><div class="og-indent-h3"><p>Pflegeversicherung, Umbaumaßnahmen, Pflegekasse, wohnumfeldverbessernde Maßnahmen, Pflege-WG, Häusliche Pflege, Wohnumfeldverbesserung, Pflegebedürftige, Pflegeperson, Pflegegrad, Pflegealltag, Treppenlift, Verbreiterung Türen, Einbau Rampe, bodengleiche Dusche, häusliche Pflege, Pflegekraft</p></div><div data-nosnippet="" data-technical-title="Sprachversion" style="display: none"><div class="border-primary border border-1 mb-4"></div><h2 id="Sprachversion" class="h3">Sprachversion</h2><div class="og-indent-h3"><div><h3 class="h4">Deutsch</h3><div><p>Sprache: de<br>Technisch erstellt am 07.06.2017<br>Technisch geändert am 14.05.2025</p></div></div><div><h3 class="h4">Englisch</h3><div><p>Sprache: en<br>Sprachbezeichnung nativ: English<br>Technisch erstellt am 22.10.2025<br>Technisch geändert am 30.05.2024</p></div></div></div></div><div><div class="border-primary border border-1 mb-4"></div><h2 class="h3" data-nosnippet="" style="display: none;">Metainformationen</h2><ul class="list-unstyled"><li class="mb-2"><a target="_blank" rel="noopener external" class="d-flex link-standalone-a align-items-start link-primary link-secondary-hover link-underline-opacity-0 gap-1 w-fit" href="https://fimportal.de/detail/L/99106013080001"><i class="lh-1 flex-shrink-0 d-flex bi align-items-center flex-grow-0 link-standalone-icon bi-box-arrow-up-right"></i><span class="link-underline-opacity-100-hover link-offset-2 text-decoration-thickness-2 text-decoration-line-inherit">Ursprungsportal: Wohnumfeldverbessernde Maßnahmen Gewährung von Zuschüssen</span></a></li></ul></div></div></div></div></div></main><div class="hzd-main-loading-overlay hzd-initial-off hzd-page-loading-overlay"><span aria-label="Inhalt wird geladen" role="progressbar" class="hzd-initial-loading-div hzd-initial-loading-div__44"><svg viewBox="22 22 44 44" class="hzd-initial-loading-svg"><circle fill="none" cy="44" class="hzd-initial-loading-svg-circle-44" cx="44" stroke-width="3.6" r="20.2"></circle></svg></span></div><aside id="aside" class="col-lg-3 col-12 pe-0 ps-down-xl-0 w-print-100"><div class="content-right" key="drupal"></div><div class="content-right" key="dynamic"></div></aside><div id="feedbackcomponent" class="d-print-none d-flex justify-content-end position-sticky vwp-bottom-3 pe-0"><div class="me-3 mb-md-3 position-relative" role="region" aria-label="Feedback senden"><button id="vwp_nfk_feedback_button" class="btn btn-primary shadow" disabled data-context="{&quot;issueType&quot;:&quot;Leika-Leistung&quot;,&quot;issue&quot;:&quot;99106013080001&quot;,&quot;language&quot;:&quot;de&quot;,&quot;region&quot;:&quot;060000000000&quot;,&quot;test&quot;:&quot;false&quot;,&quot;instrumentId&quot;:&quot;info-service-he-verwaltungsportal&quot;,&quot;portalId&quot;:&quot;he-verwaltungsportal&quot;}" onclick><span class="bi bi-send pe-2"> </span>Feedback senden</button><div class="loading-overlay p-2"><span class="loading-div loading-div__22 " role="progressbar"><svg class="loading-svg" viewBox="22 22 44 44"><circle class="loading-svg-circle" style cx="44" cy="44" r="20.2" fill="none" stroke-width="3.6"></circle></svg></span></div></div></div></div></div></div></body><div class="d-lg-none hzd-marker-breadcrumb-footer"><div class="container-fluid mb-6"><div class="border-primary border-top mb-4"></div><nav aria-label="Breadcrumb" class="d-print-none"><ul class="font-font-roc-grotesk-w05-regular list-unstyled"><li><ul typeof="BreadcrumbList" class="breadcrumb" vocab="https://schema.org/"><li typeof="ListItem" class="breadcrumb-item" property="itemListElement"><a typeof="WebPage" class="px-1" property="item" href="/buerger?pv_lage=1000000"><span property="name">Bürgerinnen | Bürger</span></a><meta property="position" content="1"></li><li typeof="ListItem" class="breadcrumb-item" property="itemListElement"><a typeof="WebPage" class="px-1" property="item" href="/buerger?pv_lage=1050000"><span property="name">Bauen und Wohnen</span></a><meta property="position" content="2"></li><li typeof="ListItem" class="breadcrumb-item" property="itemListElement"><a typeof="WebPage" class="px-1" property="item" href="/buerger?pv_lage=1050200"><span property="name">Wohnen und Umzug</span></a><meta property="position" content="3"></li></ul></li><li><ul typeof="BreadcrumbList" class="breadcrumb" vocab="https://schema.org/"><li typeof="ListItem" class="breadcrumb-item" property="itemListElement"><a typeof="WebPage" class="px-1" property="item" href="/buerger?pv_lage=1000000"><span property="name">Bürgerinnen | Bürger</span></a><meta property="position" content="1"></li><li typeof="ListItem" class="breadcrumb-item" property="itemListElement"><a typeof="WebPage" class="px-1" property="item" href="/buerger?pv_lage=1130000"><span property="name">Gesundheit und Vorsorge</span></a><meta property="position" content="2"></li><li typeof="ListItem" class="breadcrumb-item" property="itemListElement"><a typeof="WebPage" class="px-1" property="item" href="/buerger?pv_lage=1130400"><span property="name">Pflege</span></a><meta property="position" content="3"></li></ul></li></ul></nav></div></div><footer id="footer" class="d-print-none position-relative"><div class="position-relative"><div class="vwp-site-width p-25 p-lg-5 container-fluid">
+ <div class="d-md-flex justify-content-between align-items-center">
+  <div class="hessen-logo me-sm-6"><img src="/themes/custom/vwp/img/logo-vwp-hessen-gemischt-inverse-de.svg" alt="Hessen: Landeswappen, Verwaltungsportal">
+  </div>
+  <div class="mt-6 mt-md-0">
+   <nav role="navigation" aria-labelledby="block-vwp-footer-menue-menu" id="block-vwp-footer-menue">
+    <h2 class="visually-hidden" id="block-vwp-footer-menue-menu">Fußzeilenmenü</h2>
+    <nav class="menu-footer fw-bold" aria-label="Servicenavigation">
+     <ul class="nav">
+      <li class="nav-item"><a href="/formular/kontakt" class="nav-link link-white link-offset-3" data-drupal-link-system-path="node/1415">Kontakt</a></li>
+      <li class="nav-item"><a href="/impressum" class="nav-link link-white link-offset-3" data-drupal-link-system-path="node/333">Impressum</a></li>
+      <li class="nav-item"><a href="/datenschutz" class="nav-link link-white link-offset-3" data-drupal-link-system-path="node/330">Datenschutz</a></li>
+      <li class="nav-item"><a href="/formular/barriere-melden" class="nav-link link-white link-offset-3" data-drupal-link-system-path="node/705">Barriere melden</a></li>
+     </ul>
+    </nav>
+   </nav>
+  </div>
+ </div>
+</div></div></footer></html>

@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="de">
+<head>
+	
+<style>
+	html{scroll-behavior:smooth}.rt{--brand:#CF4510;--ink:#17212B;--muted:#6b7280;--footer:#17212B;--bg:#ffffff;--bg2:#f7fafc;--card:#ffffff;--line:#e5e7eb;--radius:4px;--shadow-btn:0 6px 16px rgba(42,58,72,.18),0 2px 6px rgba(0,0,0,.06);--shadow-lite:0 2px 10px rgba(0,0,0,.05);--container:1200px;--sp2:.5rem;--sp3:.75rem;--sp4:1rem;--sp5:1.25rem;--sp6:1.5rem;--sp8:2rem;--sp12:3rem;--sp16:4rem}.rt,.rt *,.rt ::after,.rt ::before{box-sizing:border-box}.rt{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}.rt img,.rt svg,.rt video{max-width:100%;height:auto;display:block}.rt a{color:var(--brand);text-decoration:none}.rt a:hover{text-decoration:underline}.rt .input:focus-visible,.rt a:focus-visible,.rt button:focus-visible{outline:3px solid var(--brand);outline-offset:2px}.rt .container{max-width:var(--container);margin:0 auto;padding:0 var(--sp4)}.rt section{padding:var(--sp12) 0}.rt section{scroll-margin-top:94px}.rt main>section:nth-of-type(even){background:#F4F6F8}.rt main>section:nth-of-type(odd){background:#fff}.rt .header{position:sticky;top:0;z-index:60;background:#fff;border-bottom:1px solid var(--line)}.rt .topstrip{background:var(--footer);color:#fff}.rt .strip-grid{display:grid;grid-template-columns:1fr auto;gap:.75rem;padding:.5rem 0;align-items:center}.rt .bar{display:grid;grid-template-columns:auto 1fr auto auto;gap:1rem;align-items:center;padding:.75rem 0}.rt .logo{display:flex;align-items:center;gap:.6rem}.rt .logo-mark{width:36px;height:36px;border-radius:4px;background:var(--brand);color:#fff;display:inline-grid;place-items:center;font-weight:800}.rt .logo .name{font-weight:900}.rt .nav{display:none}@media (min-width:960px){.rt .nav{display:block}.rt .menu{list-style:none;display:flex;gap:1rem;margin:0;padding:0;align-items:stretch}.rt .menu>li{position:relative}.rt .menu>li>a{display:flex;align-items:center;gap:.35rem;padding:.6rem 0;font-weight:800;color:var(--ink);text-decoration:none}.rt .menu>li>a .caret{font-size:.8rem;color:var(--muted)}.rt .dropdown{position:absolute;top:100%;left:0;min-width:220px;background:#fff;border:1px solid var(--line);border-radius:4px;box-shadow:var(--shadow-lite);padding:.4rem;display:none}.rt .dropdown a{display:block;padding:.5rem .6rem;border-radius:4px;color:var(--ink);text-decoration:none}.rt .dropdown a:hover{background:var(--bg2);text-decoration:none}.rt .menu>li:hover .dropdown{display:block}.rt .dropdown li{position:relative;list-style:none}.rt .dropdown .has-sub>a .caret{float:right}.rt .dropdown .sub{position:absolute;top:0;left:100%;min-width:220px;background:#fff;border:1px solid var(--line);border-radius:4px;box-shadow:var(--shadow-lite);padding:.4rem;display:none}.rt .dropdown .has-sub:hover .sub{display:block}}.rt .cta-group{display:none}@media (min-width:960px){.rt .cta-group{display:flex;gap:.5rem;align-items:center}}.rt .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem .95rem;border-radius:4px;font-weight:700;border:1px solid transparent;cursor:pointer}.rt .btn-cta{background:var(--brand);color:#fff;box-shadow:var(--shadow-btn)}.rt .btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand)}.rt .nav-toggle{display:inline-flex;justify-self:end;appearance:none;border:1px solid var(--line);background:#fff;border-radius:4px;padding:.5rem .65rem;align-items:center;gap:.5rem;cursor:pointer}@media (min-width:960px){.rt .nav-toggle{display:none}}.rt #mobileNav{border-top:1px solid var(--line);background:#fff}.rt .m-item{border-bottom:1px solid var(--line)}.rt .m-link{display:flex;align-items:center;justify-content:space-between;padding:.75rem .25rem;font-weight:700}.rt .m-sub{display:none;padding:.25rem 0 .75rem .75rem}.rt .m-item[aria-expanded=true] .m-sub{display:block}.rt .burger,.rt .burger::after,.rt .burger::before{width:18px;height:2px;background:var(--brand);position:relative;display:block;content:""}.rt .burger::before{position:absolute;top:-6px;content:""}.rt .burger::after{position:absolute;top:6px;content:""}.rt .hero{padding:var(--sp16) 0 var(--sp12);background:linear-gradient(180deg,#fff,var(--bg2));border-bottom:1px solid var(--line)}.rt .hero-grid{display:grid;gap:var(--sp8);grid-template-columns:1.1fr .9fr;align-items:center}.rt .lead{font-size:1.125rem;color:var(--muted)}.rt .illu{aspect-ratio:4/3;border:1px solid var(--line);border-radius:4px;background:conic-gradient(from 180deg at 50% 50%,#E6EAEE,#F4F6F8,#fff)}.rt .grid-4{display:grid;gap:var(--sp6);grid-template-columns:repeat(4,minmax(0,1fr))}.rt .grid-3{display:grid;gap:var(--sp6);grid-template-columns:repeat(3,minmax(0,1fr))}.rt .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:var(--sp5)}.rt .card h3{margin:0 0 .4rem;font-size:1.1rem}.rt .ribbon{position:absolute;top:0;left:0;background:var(--brand);color:#fff;font-weight:800;padding:.25rem .5rem;transform:translate(-6px,-12px) rotate(-3deg);box-shadow:0 2px 6px rgba(0,0,0,.12)}.rt .ribbon--corner{position:absolute;top:0;right:0;background:var(--brand);color:#fff;padding:.35rem .5rem;clip-path:polygon(0 0,100% 0,100% 70%,70% 100%,0 100%)}.rt .infobox{padding:1rem 1.1rem;border-radius:4px;border:1px solid var(--line);background:#fff}.rt .infobox--line{border-left:4px solid var(--brand)}.rt .infobox--soft{background:#F4F6F8;border-color:#D3DAE0}.rt .infobox--shadow{box-shadow:var(--shadow-lite)}.rt .infogrid{display:grid;gap:var(--sp6);grid-template-columns:repeat(3,minmax(0,1fr))}.rt .list-default{padding-left:1.2rem}.rt .list-check{list-style:none;margin:0;padding:0}.rt .list-check li{position:relative;padding-left:1.4rem}.rt .list-check li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:900}.rt .list-ol{counter-reset:num;list-style:none;margin:0;padding:0}.rt .list-ol li{counter-increment:num;padding-left:1.6rem;position:relative}.rt .list-ol li::before{content:counter(num) ".";position:absolute;left:0;color:var(--brand);font-weight:900}.rt .list-tags{list-style:none;margin:0;padding:0;display:flex;gap:.5rem;flex-wrap:wrap}.rt .list-tags li{border:1px solid var(--line);border-radius:999px;padding:.2rem .6rem}.rt .table{width:100%;border-collapse:collapse;font-size:.95rem}.rt .table td,.rt .table th{border-bottom:1px solid var(--line);padding:.6rem .75rem;text-align:left}.rt .table--ci thead tr{background:var(--brand);color:#fff}.rt .table--zebra tbody tr:nth-child(even){background:#F4F6F8}.rt .table--compact{border:1px solid var(--line)}.rt .table--compact td,.rt .table--compact th{padding:.5rem .6rem}.rt .gallery{display:grid;gap:var(--sp6);grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.rt .gallery figure{margin:0;position:relative}.rt .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--line);border-radius:4px;cursor:pointer}.rt .lightbox{position:fixed;inset:0;background:rgba(0,0,0,.85);display:grid;place-items:center;z-index:90}.rt .lightbox[hidden]{display:none}.rt .lightbox img{max-width:92vw;max-height:88vh;border-radius:4px;box-shadow:0 10px 30px rgba(0,0,0,.5)}.rt .lightbox .close{position:absolute;top:16px;right:16px;background:#fff;border:0;border-radius:4px;padding:.4rem .6rem;cursor:pointer;font-weight:800}.rt .lightbox .cap{position:absolute;left:16px;bottom:12px;color:#fff;opacity:.9}.rt .form-grid{display:grid;gap:var(--sp6);grid-template-columns:repeat(2,minmax(0,1fr))}.rt .form{display:grid;gap:var(--sp4)}.rt .input,.rt select,.rt textarea{width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink)}.rt .row{display:grid;gap:var(--sp4);grid-template-columns:repeat(2,minmax(0,1fr))}.rt .inline{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}.rt .switch{position:relative;width:44px;height:24px;background:#e5e7eb;border-radius:999px;cursor:pointer}.rt .switch input{display:none}.rt .switch .dot{position:absolute;top:3px;left:3px;width:18px;height:18px;background:#fff;border:1px solid var(--line);border-radius:50%;transition:left .15s ease}.rt .switch input:checked+.dot{left:23px;border-color:var(--brand)}.rt .switch input:checked~.track{background:var(--brand)}.rt .track{position:absolute;inset:0;border-radius:999px;background:#e5e7eb}.rt .reviews{position:relative;overflow:hidden}.rt .rev-track{display:flex;gap:var(--sp6);transition:transform .3s ease}.rt .review{flex:0 0 33.3333%;border:1px solid var(--line);border-radius:4px;background:#fff;padding:var(--sp5)}.rt .review .stars{color:#F85D26;margin-bottom:.35rem}.rt .rev-nav{position:absolute;inset:0;display:flex;justify-content:space-between;align-items:center;pointer-events:none}.rt .rev-btn{pointer-events:auto;background:#fff;border:1px solid var(--line);border-radius:4px;padding:.4rem .55rem;cursor:pointer;font-weight:800}.rt .faq{--faq-border:var(--line);--faq-open-bg:#F4F6F8;--faq-open-border:#CF4510;--faq-ink:var(--ink);--faq-muted:var(--muted)}.rt .faq-index{display:grid;gap:.5rem;margin:0 0 1rem}@media (min-width:960px){.rt .faq-index{grid-template-columns:repeat(3,minmax(0,1fr))}}.rt .faq-index a{display:block;padding:.6rem .8rem;border:1px solid var(--line);border-radius:4px;text-decoration:none;color:var(--ink)}.rt .faq-index a:hover{border-color:#CF4510;color:#CF4510}.rt .faq-grid{display:grid;gap:12px}@media (min-width:960px){.rt .faq-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}.rt details.faq-item{border:1px solid var(--faq-border);border-radius:4px;background:#fff;overflow:hidden}.rt details.faq-item>summary{list-style:none;cursor:pointer;padding:.9rem 2.6rem .9rem 1rem;position:relative;font-weight:800;color:var(--faq-ink)}.rt details.faq-item>summary::-webkit-details-marker{display:none}.rt details.faq-item>summary::after{content:"▸";font-weight:900;color:#CF4510;position:absolute;right:.9rem;top:.9rem;transform:translateY(1px)}.rt details.faq-item[open]{border-color:var(--faq-open-border);background:var(--faq-open-bg)}.rt details.faq-item[open]>summary::after{content:"▾"}.rt details.faq-item .faq-content{padding:.75rem 1rem 1rem;color:var(--faq-muted);border-top:1px solid var(--line)}.rt details.faq-item:focus-within{outline:3px solid rgba(42,58,72,.25);outline-offset:2px}.rt details.faq-item>summary:hover{color:#CF4510}.rt .faq-grid details.faq-item+details.faq-item{margin-top:0}.rt details.faq-item.faq-accent{border-left:4px solid #CF4510}.rt .sitemap{display:grid;gap:var(--sp6);grid-template-columns:repeat(3,minmax(0,1fr))}.rt .sm-col ul{list-style:none;margin:0;padding:0;display:grid;gap:.3rem}.rt .sm-tree ul{list-style:none;margin:0;padding-left:1rem}.rt .sm-tree li{position:relative;padding-left:.6rem}.rt .sm-tree li::before{content:"—";position:absolute;left:-.6rem;color:var(--muted)}.rt .sm-compact{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.4rem .8rem}.rt .sm-compact a{display:inline-block;border:1px solid var(--line);padding:.25rem .5rem;border-radius:4px}.rt .doc{border:1px solid var(--line);border-radius:4px;padding:var(--sp5);background:#fff}.rt .doc h3{margin-top:0}.rt .doc pre{white-space:pre-wrap;word-wrap:break-word;background:#f8fafc;border:1px dashed var(--line);padding:var(--sp4);border-radius:4px;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace}.rt .doc .tools{display:flex;gap:.5rem;margin:.5rem 0 0}.rt .tabs{border:1px solid var(--line);border-radius:4px}.rt .tab-list{display:flex;gap:0;border-bottom:1px solid var(--line);background:#fff}.rt .tab{flex:1 1 auto;padding:.6rem .8rem;background:#fff;border:0;border-right:1px solid var(--line);cursor:pointer;font-weight:700;text-align:left}.rt .tab:last-child{border-right:0}.rt .tab[aria-selected=true]{color:#000;position:relative}.rt .tab[aria-selected=true]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--brand)}.rt .tab-panels{padding:var(--sp4);background:#fff}.rt .tab-panel[hidden]{display:none}.rt .tabs-box .tab-list{background:var(--bg2)}.rt .tabs-box .tab[aria-selected=true]{background:#fff;box-shadow:var(--shadow-lite)}.rt .tabs-pill .tab-list{gap:.4rem;border-bottom:0}.rt .tabs-pill .tab{border:1px solid var(--line);border-radius:4px}.rt .tabs-pill .tab[aria-selected=true]{background:var(--brand);color:#fff;border-color:var(--brand)}.rt .tabs-pill .tab[aria-selected=true]::after{display:none}.rt .table{width:100%;border-collapse:collapse;font-size:.95rem}.rt .table td,.rt .table th{border-bottom:1px solid var(--line);padding:.6rem .75rem;text-align:left}.rt .table-head tr{background:var(--brand);color:#fff}.rt .table-striped tbody tr:nth-child(odd){background:#F4F6F8}.rt .table-min td,.rt .table-min th{border-bottom:1px dashed var(--line)}.rt .table-min thead tr{background:#F4F6F8}.rt .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-gutter:stable both-edges;border-radius:4px}.rt .table-wrap>.table{min-width:640px}.rt .pricing{display:grid;gap:var(--sp6);grid-template-columns:repeat(3,minmax(0,1fr))}.rt .price{border:1px solid var(--line);border-radius:4px;padding:var(--sp5);background:#fff;position:relative}.rt .price .h{font-weight:900;margin:0 0 .4rem}.rt .price .p{font-size:2rem;font-weight:900}.rt .price .desc{color:var(--muted);font-size:.95rem;margin:.2rem 0 .6rem}.rt .price .btn{width:100%;justify-content:center}.rt .infobox{border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:4px;background:#fff;padding:.75rem 1rem}.rt .infobox.info{border-left-color:#3b82f6}.rt .infobox.success{border-left-color:#16a34a}.rt .infobox.warn{border-left-color:#f59e0b}.rt .infobox.danger{border-left-color:#dc2626}.rt [data-tip]{position:relative}.rt [data-tip]:focus-visible::after,.rt [data-tip]:hover::after{content:attr(data-tip);position:absolute;z-index:40;left:50%;transform:translateX(-50%);bottom:calc(100% + 8px);background:#111;color:#fff;padding:.35rem .5rem;border-radius:4px;font-size:.85rem;max-width:220px;white-space:pre-wrap;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.18)}.rt [data-tip]:focus-visible::before,.rt [data-tip]:hover::before{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:calc(100% + 3px);border:5px solid transparent;border-top-color:#111}.rt .gallery2{display:grid;gap:var(--sp6);grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}.rt .gallery2 figure{margin:0;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#fff;display:flex;flex-direction:column}.rt .gallery2 img{width:100%;aspect-ratio:3/2;object-fit:cover}.rt .gallery2 .meta{padding:.75rem 1rem}.rt .gallery2 .meta h4{margin:.15rem 0 .25rem;font-size:1.05rem}.rt .gallery2 .meta p{margin:0;color:var(--muted)}.rt .acc{border:1px solid var(--line);border-radius:4px;overflow:hidden}.rt .acc-item+.acc-item{border-top:1px solid var(--line)}.rt .acc-sum{margin:0;padding:.8rem 1rem;font-weight:800;position:relative;cursor:pointer}.rt .acc-sum .arr{position:absolute;right:1rem;top:.95rem;transition:transform .15s ease}.rt details[open] .acc-sum .arr{transform:rotate(90deg)}.rt .acc-content{padding:0 1rem 1rem;color:var(--muted)}.rt .acc-min details{border-bottom:1px solid var(--line);padding:.5rem 0}.rt .acc-min summary{font-weight:800;cursor:pointer}.rt .acc-min details[open] summary{color:var(--brand)}.rt .acc-pill details{border:1px solid var(--line);border-radius:999px;padding:.4rem .8rem;margin-bottom:.5rem}.rt .acc-pill summary{list-style:none;cursor:pointer}.rt .acc-pill details[open]{border-color:var(--brand);box-shadow:inset 0 -3px 0 var(--brand)}.rt .acc-pill summary::-webkit-details-marker{display:none}.rt .modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:grid;place-items:center;z-index:90}.rt .modal[hidden]{display:none}.rt .modal .box{background:#fff;border-radius:4px;border:1px solid var(--line);width:min(680px,92vw);padding:1rem 1.25rem;box-shadow:0 12px 32px rgba(0,0,0,.25)}.rt .modal .head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.5rem}.rt .modal .close{background:#fff;border:1px solid var(--line);border-radius:4px;padding:.35rem .55rem;cursor:pointer;font-weight:800}.rt .ribbon-diag{position:absolute;top:12px;left:-40px;transform:rotate(-45deg);background:var(--brand);color:#fff;padding:.25rem 2rem;font-weight:900;box-shadow:0 2px 6px rgba(0,0,0,.12)}.rt .badge{display:inline-block;background:#F4F6F8;border:1px solid #D3DAE0;color:#2A3A48;border-radius:999px;padding:.15rem .55rem;font-weight:800}.rt .widgets{display:grid;gap:var(--sp6);grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.rt .widget{border:1px solid var(--line);border-radius:4px;padding:var(--sp5);background:#fff}.rt .kpi{font-size:1.6rem;font-weight:900}.rt .spark{height:44px;border:1px solid var(--line);border-radius:4px;display:flex;gap:2px;padding:4px;align-items:flex-end}.rt .spark div{width:10px;background:var(--brand)}.rt .slider{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:4px}.rt .slides{display:flex;transition:transform .35s ease}.rt .slide{min-width:100%}.rt .slide img{width:100%;height:360px;object-fit:cover;display:block}.rt .s-arrows{position:absolute;inset:0;display:flex;justify-content:space-between;align-items:center;pointer-events:none}.rt .s-btn{pointer-events:auto;background:#fff;border:1px solid var(--line);border-radius:4px;padding:.45rem .6rem;margin:.5rem;font-weight:900;cursor:pointer}.rt .dots{position:absolute;left:0;right:0;bottom:8px;display:flex;gap:6px;justify-content:center}.rt .dot{width:10px;height:10px;border-radius:50%;background:#ddd;border:1px solid var(--line);cursor:pointer}.rt .dot.is-active{background:var(--brand)}.rt .cta-band{background:var(--brand);color:#fff;border-radius:4px;padding:var(--sp6);display:flex;align-items:center;justify-content:space-between;gap:var(--sp4)}.rt .cta-outline{border:2px solid var(--brand);border-radius:4px;padding:var(--sp5);display:flex;justify-content:space-between;gap:var(--sp4);align-items:center}.rt .cta-soft{background:#F4F6F8;border:1px solid #D3DAE0;border-radius:4px;padding:var(--sp5);display:flex;justify-content:space-between;gap:var(--sp4);align-items:center}.rt .tabs,.rt .tabs-b,.rt .tabs-c{border:1px solid var(--line);border-radius:4px}.rt .tab-list{display:flex;gap:0;border-bottom:1px solid var(--line);background:#fff}.rt .tab{flex:1 1 auto;padding:.6rem .8rem;background:#fff;border:0;border-right:1px solid var(--line);cursor:pointer;font-weight:700;text-align:left}.rt .tab:last-child{border-right:0}.rt .tab[aria-selected=true]{position:relative}.rt .tab[aria-selected=true]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--brand)}.rt .tab-panels{padding:var(--sp4);background:#fff}.rt .tab-panel[hidden]{display:none}.rt .tabs-b .tab-list{border-bottom:0;gap:.25rem;padding:.25rem}.rt .tabs-b .tab{border:1px solid var(--line);border-radius:4px}.rt .tabs-b .tab[aria-selected=true]{border-color:var(--brand);box-shadow:inset 0 -3px 0 var(--brand)}.rt .tabs-c .tab-list{border-bottom:0;gap:.25rem;padding:.25rem}.rt .tabs-c .tab{border:1px solid var(--line);border-radius:999px}.rt .tabs-c .tab[aria-selected=true]{background:var(--brand);color:#fff}.rt .table{width:100%;border-collapse:collapse;font-size:.95rem}.rt .table td,.rt .table th{border-bottom:1px solid var(--line);padding:.6rem .75rem;text-align:left}.rt .table--ci thead tr{background:var(--brand);color:#fff}.rt .table--ci tr:first-child th{background:var(--brand);color:#fff}.rt .table--zebra tbody tr:nth-child(odd){background:#fff}.rt .table--zebra tbody tr:nth-child(even){background:#F4F6F8}.rt .table--compact{border:1px solid var(--line)}.rt .table--compact td,.rt .table--compact th{padding:.5rem .6rem}.rt .reviews{position:relative;overflow:hidden}.rt .rev-track{display:flex;gap:var(--sp6);transition:transform .3s ease}.rt .review{flex:0 0 33.3333%;border:1px solid var(--line);border-radius:4px;background:#fff;padding:var(--sp5)}.rt .review .stars{color:#F85D26;margin-bottom:.35rem}.rt .rev-nav{position:absolute;inset:0;display:flex;justify-content:space-between;align-items:center;pointer-events:none}.rt .rev-btn{pointer-events:auto;background:#fff;border:1px solid var(--line);border-radius:4px;padding:.4rem .55rem;cursor:pointer;font-weight:800}.rt .bc{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.95rem}.rt .bc a{color:var(--ink)}.rt .bc--simple a+a::before{content:"›";margin:0 .35rem;color:var(--muted)}.rt .bc--chev a{display:inline-flex;align-items:center;gap:.35rem}.rt .bc--chev a+a::before{content:"/";color:var(--muted)}.rt .bc--pill a{padding:.25rem .5rem;border:1px solid var(--line);border-radius:999px}.rt .bc--pill a+a{position:relative}.rt .bc--pill a+a::before{content:"→";margin:0 .35rem;color:var(--brand)}.rt .sitemap{display:grid;gap:var(--sp6)}.rt .sitemap.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.rt .sm-block{border:1px solid var(--line);border-radius:4px;padding:var(--sp5)}.rt .sm-list{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}.rt .sm-columns{columns:2;column-gap:var(--sp6)}.rt .sm-columns li{break-inside:avoid;margin-bottom:.35rem}.rt .prices{display:grid;gap:var(--sp6);grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}.rt .price{border:1px solid var(--line);border-radius:4px;background:#fff;padding:var(--sp6);position:relative}.rt .price .p-head{font-weight:900;font-size:1.25rem;margin-bottom:.25rem}.rt .price .p-sub{color:var(--muted);margin-bottom:var(--sp4)}.rt .price .p-num{font-size:2rem;font-weight:900}.rt .price .p-cta{margin-top:var(--sp4)}.rt .price.featured{border-width:2px;border-color:var(--brand)}.rt .infocards{display:grid;gap:var(--sp6);grid-template-columns:repeat(3,minmax(0,1fr))}.rt .infocard{border:1px solid var(--line);border-radius:4px;padding:var(--sp5);background:#fff}.rt .form{display:grid;gap:var(--sp4)}.rt .input{width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:4px}.rt textarea.input{min-height:120px}.rt .footer{background:var(--footer);color:#eaeef6;padding:var(--sp12) 0 var(--sp8);margin-top:var(--sp12)}.rt .footer a{color:#eaeef6}.rt .foot-grid{display:grid;gap:var(--sp6);grid-template-columns:repeat(4,minmax(0,1fr))}.rt .foot-grid.ft-8{grid-template-columns:repeat(8,minmax(0,1fr))}.rt .foot-title{margin:0 0 .5rem;font-size:1rem;font-weight:800;color:#fff}.rt .foot-links{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}.rt .foot-sep{border:0;border-top:1px solid rgba(255,255,255,.85);margin:var(--sp8) 0 var(--sp4)}.rt .copyright{border-top:1px solid rgba(255,255,255,.1);margin-top:var(--sp8);padding-top:var(--sp4);font-size:.9rem;color:#c9d3e3}.rt #form-status.error{color:#b00020;font-weight:600;margin-bottom:1rem}.rt #form-status.success{color:#1d6b2f;font-weight:600;margin-bottom:1rem}.rt fieldset{border:2px solid #CF4510;border-radius:8px;padding:14px}.rt fieldset legend{color:#CF4510;font-weight:700;padding:0 6px}@media (max-width:540px){.rt .prices{grid-template-columns:1fr}.rt .widgets{grid-template-columns:1fr}.rt .gallery{grid-template-columns:1fr}.rt .gallery2{grid-template-columns:1fr}}@media (max-width:1200px){.rt .gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (max-width:1024px){.rt .hero-grid{grid-template-columns:1fr}.rt .grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}.rt .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}.rt .foot-grid.ft-8{grid-template-columns:repeat(4,minmax(0,1fr))}.rt .form-grid{grid-template-columns:1fr}}@media (max-width:680px){.rt section{padding:var(--sp8) 0}.rt .foot-grid,.rt .grid-3,.rt .grid-4{grid-template-columns:1fr}.rt .foot-grid.ft-8{grid-template-columns:1fr}.rt .strip-grid{grid-template-columns:1fr}}
+  </style>
+	
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bremer Aufbau-Bank: Förderung für den Treppenlift 2026</title>
+  <meta name="description" content="Treppenlift-Förderung in Bremen: Angebot von Bremer Aufbau-Bank, Bedingungen und die Reihenfolge mit der Pflegekasse. Stand 11/2026.">
+
+  <link rel="canonical" href="https://www.regional-treppenlift.de/bab-wohnraumfoerderung-bremen/">
+  
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Bremer Aufbau-Bank: Förderung für den Treppenlift 2026">
+  <meta property="og:description" content="Treppenlift-Förderung in Bremen: Angebot von Bremer Aufbau-Bank, Bedingungen und die Reihenfolge mit der Pflegekasse. Stand 11/2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Regional Treppenlift">
+  <meta property="og:url" content="https://www.regional-treppenlift.de/bab-wohnraumfoerderung-bremen/">
+    <meta name="twitter:card" content="summary_large_image">
+
+
+ <!-- Favicon / PWA / Apple -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png">
+<link rel="manifest" href="/assets/favicon/site.webmanifest">
+<link rel="mask-icon" href="/assets/favicon/safari-pinned-tab.svg" color="#17212B">
+<link rel="shortcut icon" href="/assets/favicon/favicon.ico">
+
+<meta name="msapplication-TileColor" content="#17212B">
+<meta name="theme-color" content="#17212B">
+
+
+
+  <script defer src="/assets/app.js"></script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://www.regional-treppenlift.de/bab-wohnraumfoerderung-bremen/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Regional Treppenlift","item":"https://www.regional-treppenlift.de/"},{"@type":"ListItem","position":2,"name":"Bab Wohnraumfoerderung Bremen","item":"https://www.regional-treppenlift.de/bab-wohnraumfoerderung-bremen/"}]},{"@type":"Organization","@id":"https://www.regional-treppenlift.de/#organization","name":"Regional Treppenlift","url":"https://www.regional-treppenlift.de/","logo":"https://www.regional-treppenlift.de/uploads/regional-logo.webp","contactPoint":[{"@type":"ContactPoint","contactType":"Leserservice","email":"info@regional-treppenlift.de","areaServed":"DE","availableLanguage":["de-DE","de"]}]},{"@type":"HomeAndConstructionBusiness","@id":"https://www.regional-treppenlift.de/#haendler","name":"Regional Treppenlift","url":"https://www.regional-treppenlift.de/","image":"https://www.regional-treppenlift.de/uploads/regional-logo.webp","telephone":"0800 3562673","email":"info@regional-treppenlift.de","address":{"@type":"PostalAddress","streetAddress":"Richmodstraße 6","postalCode":"50667","addressLocality":"Köln","addressCountry":"DE"},"areaServed":"DE","parentOrganization":{"@id":"https://www.regional-treppenlift.de/#organization"},"sameAs":null,"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday"],"opens":"08:00","closes":"18:00"}],"priceRange":"€€€"},{"@type":"WebSite","@id":"https://www.regional-treppenlift.de/#website","url":"https://www.regional-treppenlift.de/","name":"Regional Treppenlift","inLanguage":"de-DE","publisher":{"@id":"https://www.regional-treppenlift.de/#organization"},"potentialAction":{"@type":"SearchAction","target":"https://www.regional-treppenlift.de/suche/?q={search_term_string}","query-input":"required name=search_term_string"}}]}</script>
+<link rel="preload" href="/assets/theme/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/theme/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="google-site-verification" content="XqyemYRLs9PJq1yXbySCEL34s5iMxMtPC-RnVMeNqiM">
+<link rel="alternate" hreflang="de" href="https://www.regional-treppenlift.de/bab-wohnraumfoerderung-bremen/">
+<link rel="alternate" hreflang="x-default" href="https://www.regional-treppenlift.de/bab-wohnraumfoerderung-bremen/">
+<link rel="alternate" hreflang="en" href="https://www.regional-treppenlift.de/en/bab-wohnraumfoerderung-bremen/">
+<link rel="stylesheet" href="/assets/theme/theme.css?v=12">
+  <meta property="og:image" content="https://www.regional-treppenlift.de/uploads/regional-logo.webp">
+</head>
+<body class="rt">
+  <!-- Header mit Submenüs -->
+  <header class="header">
+    <div class="topstrip">
+      <div class="container strip-grid">
+        <span>✅ Kostenlose Erstberatung ✅ Vor-Ort-Termin </span>
+        <span class="rt-strip-rechts"><a href="tel:+498003562673" style="color:#fff;font-weight:800">☎ 0800 3562673</a><a class="rt-lang" href="/en/bab-wohnraumfoerderung-bremen/" hreflang="en" lang="en">English</a></span>
+      </div>
+    </div>
+    <div class="container bar">
+      <a href="/" class="logo" aria-label="Regional-Treppenlift, zur Startseite"><img src="/uploads/regional-logo.webp" alt="Regional-Treppenlift" width="858" height="324" decoding="async" srcset="/uploads/_v/240/regional-logo.webp 240w, /uploads/_v/480/regional-logo.webp 480w, /uploads/regional-logo.webp 858w" sizes="240px"></a>
+
+      <nav class="nav" aria-label="Hauptnavigation">
+<ul class="menu"><li><a href="/">Home</a></li><li><a href="#">Treppenlift Info <span class="caret">▾</span></a><ul class="dropdown"><li><a href="/sitzlift/">Sitzlift</a></li><li><a href="/plattformlift/">Plattformlift</a></li><li><a href="/hublift/">Hublift</a></li><li><a href="/homelift/">Homelift</a></li><li><a href="/gebraucht/">Gebrauchte Treppenlifte</a></li><li><a href="/miete/">Treppenlift Miete</a></li><li><a href="/treppenlift-masse/">Maße und Platzbedarf</a></li><li><a href="/treppenlift-sicherheit/">Sicherheit und Notfall</a></li><li><a href="/smart-home-digitalisierung-treppenlift/">Smart Home Treppenlift</a></li></ul></li><li><a href="#">Förderung <span class="caret">▾</span></a><ul class="dropdown"><li><a href="/foerderung/">Übersicht</a></li><li><a href="/kfw/">KfW</a></li><li><a href="/pflegeversicherung/">Pflegekasse</a></li><li><a href="/zuschuss-check/">Zuschuss-Check</a></li><li><a href="/treppenlift-antrag-pflegekasse/">Antrag bei der Pflegekasse</a></li><li><a href="/treppenlift-kostentraeger/">Weitere Kostenträger</a></li><li><a href="/treppenlift-steuer/">Steuer</a></li></ul></li><li><a href="#">Informationen <span class="caret">▾</span></a><ul class="dropdown"><li><a href="/ratgeber/">Treppenlift Ratgeber</a></li><li><a href="/news/">News Center</a></li><li><a href="/barrierefreies-wohnen/">Barrierefreies Wohnen</a></li><li><a href="/faq/">Treppenlift FAQ</a></li><li><a href="/glossar/">Treppenlift Glossar</a></li><li><a href="/treppenlift-ablauf/">Ablauf</a></li><li><a href="/treppenlift-angebot-vergleichen/">Angebote vergleichen</a></li><li><a href="/treppenlift-wartung/">Wartung</a></li><li><a href="/treppenlift-reparatur/">Reparatur</a></li><li><a href="/treppenlift-stoerung/">Störung</a></li><li><a href="/treppenlift-ankauf/">Treppenlift Ankauf</a></li><li><a href="/themen/">Alle Themen</a></li></ul></li><li><a href="#">Tools <span class="caret">▾</span></a><ul class="dropdown"><li><a href="/sitzlift-rechner/">Sitzlift Rechner</a></li><li><a href="/plattformlift-rechner/">Plattformlift Rechner</a></li><li><a href="/hublift-rechner/">Hublift Rechner</a></li></ul></li><li><a href="/preise/">Preise</a></li></ul></nav>
+
+      <div class="cta-group">
+        <a class="btn btn-cta" href="/angebot/">Treppenlift Angebot</a>
+        <a class="btn btn-ghost" href="/elli/">Frag Elli</a>
+		<a class="btn btn-ghost" href="/suche/">Suchen</a>
+		
+      </div>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Menü öffnen">
+        <span class="burger" aria-hidden="true"></span> Menü
+      </button>
+    </div>
+
+   <!-- Mobile Nav mit Submenüs -->
+    <div id="mobileNav" hidden>
+      <div class="container">
+        <div class="m-item"><a class="m-link" href="/">Home</a></div><div class="m-item" aria-expanded="false"><div class="m-link" role="button">Treppenlift Info <span>▾</span></div><div class="m-sub"><a href="/sitzlift/">Sitzlift</a><a href="/plattformlift/">Plattformlift</a><a href="/hublift/">Hublift</a><a href="/homelift/">Homelift</a><a href="/gebraucht/">Gebrauchte Treppenlifte</a><a href="/miete/">Treppenlift Miete</a><a href="/treppenlift-masse/">Maße und Platzbedarf</a><a href="/treppenlift-sicherheit/">Sicherheit und Notfall</a><a href="/smart-home-digitalisierung-treppenlift/">Smart Home Treppenlift</a></div></div><div class="m-item" aria-expanded="false"><div class="m-link" role="button">Förderung <span>▾</span></div><div class="m-sub"><a href="/foerderung/">Übersicht</a><a href="/kfw/">KfW</a><a href="/pflegeversicherung/">Pflegekasse</a><a href="/zuschuss-check/">Zuschuss-Check</a><a href="/treppenlift-antrag-pflegekasse/">Antrag bei der Pflegekasse</a><a href="/treppenlift-kostentraeger/">Weitere Kostenträger</a><a href="/treppenlift-steuer/">Steuer</a></div></div><div class="m-item" aria-expanded="false"><div class="m-link" role="button">Informationen <span>▾</span></div><div class="m-sub"><a href="/ratgeber/">Treppenlift Ratgeber</a><a href="/news/">News Center</a><a href="/barrierefreies-wohnen/">Barrierefreies Wohnen</a><a href="/faq/">Treppenlift FAQ</a><a href="/glossar/">Treppenlift Glossar</a><a href="/treppenlift-ablauf/">Ablauf</a><a href="/treppenlift-angebot-vergleichen/">Angebote vergleichen</a><a href="/treppenlift-wartung/">Wartung</a><a href="/treppenlift-reparatur/">Reparatur</a><a href="/treppenlift-stoerung/">Störung</a><a href="/treppenlift-ankauf/">Treppenlift Ankauf</a><a href="/themen/">Alle Themen</a></div></div><div class="m-item" aria-expanded="false"><div class="m-link" role="button">Tools <span>▾</span></div><div class="m-sub"><a href="/sitzlift-rechner/">Sitzlift Rechner</a><a href="/plattformlift-rechner/">Plattformlift Rechner</a><a href="/hublift-rechner/">Hublift Rechner</a></div></div><div class="m-item"><a class="m-link" href="/preise/">Preise</a></div><div style="display:flex;gap:.5rem;padding:.75rem 0 1rem">
+         <a class="btn btn-cta" href="/angebot/">Angebot</a>
+        <a class="btn btn-ghost" href="/elli/">Frag Elli</a>
+		<a class="btn btn-ghost" href="/suche/">Suchen</a>
+        </div>
+      </div>
+    </div>
+  </header>
+<main class="rt" id="tl-city">
+  <section id="start" class="st-hero">
+    <div class="st-hero-bild se-hero">
+      <img class="se-landbild" src="/uploads/bremen/hero-treppenlift-bremen.webp" alt="" fetchpriority="high" decoding="async" srcset="/uploads/_v/480/bremen/hero-treppenlift-bremen.webp 480w, /uploads/_v/960/bremen/hero-treppenlift-bremen.webp 960w, /uploads/_v/1440/bremen/hero-treppenlift-bremen.webp 1440w, /uploads/bremen/hero-treppenlift-bremen.webp 1536w" sizes="(max-width: 700px) 100vw, 900px">      <div class="st-hero-text">
+        <nav class="st-pfad" aria-label="Brotkrumen"><a href="/">Start</a><span>/</span><a href="/bremen/">Bremen</a><span>/</span><span aria-current="page">Bremer Aufbau-Bank</span></nav>
+        <h1>Bremer Aufbau-Bank: Förderung für den Treppenlift in Bremen</h1>
+        <p class="st-hero-lead">Welche Landesmittel es gibt, wer sie bekommt und in welcher Reihenfolge Sie Anträge stellen. Wir sind keine Behörde und stellen keine Bewilligung aus.</p>
+        <ul class="st-hero-haken"><li><svg class="st-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.500l2.8 2.800L16 9.5"/></svg>Stand November 2026</li><li><svg class="st-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.500l2.8 2.800L16 9.5"/></svg>Quelle genannt</li><li><svg class="st-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.500l2.8 2.800L16 9.5"/></svg>Keine Behörde</li></ul>        <a class="st-tel" href="tel:08003562673"><svg class="st-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h3l1.5 4.5-2 1.5a12 12 0 0 0 6.5 6.500l1.5-2 4.5 1.500v3c0 1.1-.9 2-2 2C10.7 20.5 3.5 13.3 4 5.500c0-1.1.9-2 2-2z"/></svg><span><strong>0800 3562673</strong><small>Kostenfrei. Mo–Fr 8–19 Uhr, Sa 8–18 Uhr</small></span></a>
+      </div>
+    </div>
+    <div class="st-hero-form" id="konfi"><div class="anfrage" id="anfrage">
+    <div class="konfi-kopf" aria-hidden="true"><span class="konfi-live"><i></i>Kostenloser Preis-Check</span><span class="konfi-dauer">3 kurze Fragen</span></div>
+    <form id="formular" novalidate method="post" action="/kontakt/">
+      <input type="hidden" name="csrf" value="c171e6533ea6abbaea2de7c079a137410eb212957fcb90bbff388d6adfa17fa5">
+      <input type="hidden" name="rt3_ts" value="1795786350">
+            <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Firma <input type="text" name="rt3_firma" tabindex="-1" autocomplete="off"></label></div>
+      <fieldset class="schritt" data-schritt="1">
+        <div class="anfrage-kopf">
+          <legend tabindex="-1">Wie sieht Ihre Treppe aus?</legend>
+          <div class="fortschritt"><span>Schritt 1 von 3</span><ol aria-hidden="true"><li class="an"></li><li></li><li></li></ol></div>
+        </div>
+        <div class="anfrage-reihe">
+          <div class="wahl">
+            <label><input type="radio" name="rt3_treppe" value="gerade"><img src="/uploads/theme/klein-gerade.webp" alt="" decoding="async"><span><b>Gerade Treppe</b><small>Sitzlift</small></span></label>
+            <label><input type="radio" name="rt3_treppe" value="kurvig"><img src="/uploads/theme/klein-kurve.webp" alt="" loading="lazy" decoding="async"><span><b>Treppe mit Kurve</b><small>Sitzlift nach Maß</small></span></label>
+            <label><input type="radio" name="rt3_treppe" value="plattform"><img src="/uploads/theme/klein-plattform.webp" alt="" loading="lazy" decoding="async"><span><b>Mit Rollstuhl</b><small>Plattformlift</small></span></label>
+            <label><input type="radio" name="rt3_treppe" value="hub"><img src="/uploads/theme/klein-hublift.webp" alt="" loading="lazy" decoding="async"><span><b>Am Hauseingang</b><small>Hublift</small></span></label>
+          </div>
+          <div class="ergebnis">
+            <div class="ergebnis-text" id="ergebnis" aria-live="polite">Wählen Sie Ihre Treppe, dann sehen Sie hier den Richtpreis.</div>
+            <button type="button" class="knopf knopf-haupt weiter">Weiter</button>
+          </div>
+        </div>
+        <p class="fehler" id="fehler-1" hidden>Bitte wählen Sie eine Treppenart aus.</p>
+      </fieldset>
+
+      <fieldset class="schritt" data-schritt="2" hidden>
+        <div class="anfrage-kopf">
+          <legend tabindex="-1">Gibt es einen Pflegegrad?</legend>
+          <div class="fortschritt"><span>Schritt 2 von 3</span><ol aria-hidden="true"><li class="an"></li><li class="an"></li><li></li></ol></div>
+        </div>
+        <div class="anfrage-reihe">
+          <div class="wahl text-wahl">
+            <label><input type="radio" name="rt3_pflege" value="ja"><span><b>Ja</b><small>Pflegegrad 1 bis 5</small></span></label>
+            <label><input type="radio" name="rt3_pflege" value="beantragt"><span><b>Beantragt</b><small>Entscheidung offen</small></span></label>
+            <label><input type="radio" name="rt3_pflege" value="nein"><span><b>Nein</b></span></label>
+            <label><input type="radio" name="rt3_pflege" value="unklar"><span><b>Weiß ich nicht</b></span></label>
+          </div>
+          <div class="ergebnis">
+            <div class="ergebnis-text" id="ergebnis-2" aria-live="polite">Davon hängt ab, ob die Pflegekasse einen Zuschuss zahlen kann.</div>
+            <button type="button" class="knopf knopf-haupt weiter">Weiter</button>
+            <button type="button" class="zurueck">Zurück</button>
+          </div>
+        </div>
+        <p class="fehler" id="fehler-2" hidden>Bitte wählen Sie eine Antwort aus.</p>
+      </fieldset>
+
+      <fieldset class="schritt" data-schritt="3" hidden>
+        <div class="anfrage-kopf">
+          <legend tabindex="-1">Wo dürfen wir Sie zurückrufen?</legend>
+          <div class="fortschritt"><span>Schritt 3 von 3</span><ol aria-hidden="true"><li class="an"></li><li class="an"></li><li class="an"></li></ol></div>
+        </div>
+        <div class="rt-sg"><p class="rt-sg-t">So geht es weiter</p><ol><li><strong>Wir rufen Sie zurück</strong><span>Wir klären kurz Ihre Treppe und Ihre Fragen. Das Gespräch ist kostenlos.</span></li><li><strong>Termin bei Ihnen vor Ort</strong><span>Die Treppe wird vermessen. Erst danach steht ein genauer Preis fest.</span></li><li><strong>Sie entscheiden in Ruhe</strong><span>Sie bekommen ein schriftliches Angebot. Unverbindlich und ohne Kaufzwang.</span></li></ol><p class="rt-sg-v">Während unserer Telefonzeiten melden wir uns in der Regel innerhalb von 2 Stunden.</p></div><div class="anfrage-reihe">
+          <div>
+            <div class="felder">
+              <div class="feld"><label for="rt3-name">Ihr Name</label><input id="rt3-name" name="rt3_name" autocomplete="name"><span class="fehler" id="rt3-f-name" hidden>Bitte Namen eintragen.</span></div>
+              <div class="feld"><label for="rt3-plz">Postleitzahl</label><input id="rt3-plz" name="rt3_plz" inputmode="numeric" maxlength="5" autocomplete="postal-code"><span class="fehler" id="rt3-f-plz" hidden>Bitte 5 Ziffern eintragen.</span></div>
+              <div class="feld"><label for="rt3-tel">Telefonnummer</label><input id="rt3-tel" name="rt3_tel" type="tel" autocomplete="tel"><span class="fehler" id="rt3-f-tel" hidden>Bitte Nummer eintragen.</span></div><div class="feld"><label for="rt3-mail">E-Mail (optional, für die Bestätigung)</label><input id="rt3-mail" name="rt3_email" type="email" autocomplete="email" maxlength="190"></div>
+            </div>
+            <span class="rt-err-platz"></span><p class="klein">Mit dem Absenden stimmen Sie der Kontaktaufnahme zu. Mehr dazu im <a href="/datenschutz/">Datenschutz</a>.</p><p class="fehler" id="rt3-fehler" role="alert" hidden></p>
+          </div>
+          <div class="ergebnis" style="justify-content:flex-start">
+            <button type="button" class="knopf knopf-haupt weiter" style="margin-top:28px">Rückruf anfordern</button>
+            <button type="button" class="zurueck">Zurück</button>
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="schritt danke" data-schritt="4" hidden>
+        <h2 class="anfrage-titel" tabindex="-1">Rückruf angefordert</h2>
+        <p id="danke-text"></p>
+        <div class="rt-sg"><p class="rt-sg-t">So geht es weiter</p><ol><li><strong>Wir rufen Sie zurück</strong><span>Wir klären kurz Ihre Treppe und Ihre Fragen. Das Gespräch ist kostenlos.</span></li><li><strong>Termin bei Ihnen vor Ort</strong><span>Die Treppe wird vermessen. Erst danach steht ein genauer Preis fest.</span></li><li><strong>Sie entscheiden in Ruhe</strong><span>Sie bekommen ein schriftliches Angebot. Unverbindlich und ohne Kaufzwang.</span></li></ol><p class="rt-sg-v">Während unserer Telefonzeiten melden wir uns in der Regel innerhalb von 2 Stunden.</p></div><p class="klein">Wir melden uns in unseren Telefonzeiten: Mo–Fr 8–19 Uhr, Sa 8–18 Uhr.</p>
+      </div>
+    </form>
+    <ul class="konfi-trust"><li>Kostenlos</li><li>Unverbindlich</li><li>Richtpreis sofort</li></ul>
+  </div>
+<style>
+/* Konfigurator im Seitenkopf (2026-11-07). Gilt nur in .st-hero-form, andere Einbindungen bleiben unverändert. */
+.konfi-kopf,.konfi-trust{display:none}
+.rt #konfi.st-hero-form{position:relative;overflow:hidden;align-items:center;justify-content:center;border-top:0;padding:clamp(16px,2vw,34px);background:radial-gradient(120% 65% at 100% 0%,#FFD9C4 0%,rgba(255,217,196,0) 62%),radial-gradient(95% 60% at 0% 100%,#DCE8EE 0%,rgba(220,232,238,0) 66%),linear-gradient(180deg,#FFF6F0 0%,#F7F3EF 100%)}
+.rt #konfi.st-hero-form::before{content:"";position:absolute;right:-40px;bottom:-30px;width:340px;height:260px;opacity:.13;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 260' fill='none' stroke='%23CF4510' stroke-width='10' stroke-linejoin='round'%3E%3Cpath d='M10 250h60v-48h60v-48h60v-48h60V58h60V10'/%3E%3C/svg%3E") no-repeat}
+.rt #konfi.st-hero-form::after{content:"";position:absolute;left:-60px;top:-60px;width:220px;height:220px;border-radius:50%;border:28px solid rgba(207,69,16,.07);pointer-events:none}
+.rt #konfi.st-hero-form .anfrage{position:relative;z-index:1;width:100%;max-width:520px;background:#fff;border-radius:20px;padding:clamp(18px,1.9vw,28px);box-shadow:0 30px 70px -28px rgba(23,33,43,.45),0 2px 8px rgba(23,33,43,.06);border:1px solid rgba(23,33,43,.06);animation:konfiRein .7s cubic-bezier(.2,.8,.2,1) both}
+.rt #konfi.st-hero-form .anfrage::before{content:"";position:absolute;left:22px;right:22px;top:0;height:4px;border-radius:0 0 6px 6px;background:linear-gradient(90deg,var(--signal),#FF9A6C,var(--signal));background-size:200% 100%;animation:konfiBand 6s linear infinite}
+.rt #konfi.st-hero-form .konfi-kopf{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 0 14px}
+.rt #konfi.st-hero-form .konfi-live{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 10px;border-radius:999px;background:#FFF1E9;color:var(--signal-tief);font-weight:700;font-size:.8125rem;letter-spacing:.06em;text-transform:uppercase}
+.rt #konfi.st-hero-form .konfi-live i{width:8px;height:8px;border-radius:50%;background:var(--signal);box-shadow:0 0 0 0 rgba(207,69,16,.5);animation:konfiPuls 2s infinite}
+.rt #konfi.st-hero-form .konfi-dauer{font-size:.875rem;color:var(--stein);white-space:nowrap}
+.rt #konfi.st-hero-form legend{font-size:clamp(1.45rem,1.1rem + .8vw,1.75rem);margin-bottom:6px}
+.rt #konfi.st-hero-form .fortschritt{gap:10px;font-size:.875rem}
+.rt #konfi.st-hero-form .fortschritt ol{gap:4px}
+.rt #konfi.st-hero-form .fortschritt li{width:38px;height:6px;border-radius:6px;background:#EEE6E0;position:relative;overflow:hidden}
+.rt #konfi.st-hero-form .fortschritt li.an{background:linear-gradient(90deg,var(--signal),#FF8A55)}
+.rt #konfi.st-hero-form .schritt:not([hidden]){animation:konfiSchritt .45s cubic-bezier(.2,.8,.2,1) both}
+.rt #konfi.st-hero-form .wahl{gap:10px}
+.rt #konfi.st-hero-form .wahl label{border-radius:14px;box-shadow:0 0 0 1.5px #E7E1DC,0 6px 16px -12px rgba(23,33,43,.35);transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s;animation:konfiKarte .6s cubic-bezier(.2,.8,.2,1) both}
+.rt #konfi.st-hero-form .wahl label:nth-child(2){animation-delay:.07s}.rt #konfi.st-hero-form .wahl label:nth-child(3){animation-delay:.14s}.rt #konfi.st-hero-form .wahl label:nth-child(4){animation-delay:.21s}
+.rt #konfi.st-hero-form .wahl label:hover{transform:translateY(-3px);box-shadow:0 0 0 2px var(--signal),0 14px 26px -14px rgba(207,69,16,.55)}
+.rt #konfi.st-hero-form .wahl img{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.rt #konfi.st-hero-form .wahl label:hover img{transform:scale(1.06)}
+.rt #konfi.st-hero-form .wahl label::after{content:"";position:absolute;top:8px;right:8px;width:26px;height:26px;border-radius:50%;background:var(--signal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/15px no-repeat;box-shadow:0 4px 10px rgba(207,69,16,.45);transform:scale(0);transition:transform .25s cubic-bezier(.3,1.6,.5,1);z-index:1}
+.rt #konfi.st-hero-form .wahl.text-wahl label::after{top:50%;margin-top:-13px}
+.rt #konfi.st-hero-form .wahl label:has(input:checked){box-shadow:0 0 0 3px var(--signal),0 14px 28px -14px rgba(207,69,16,.6);background:#FFF6F1}
+.rt #konfi.st-hero-form .wahl label:has(input:checked)::after{transform:scale(1)}
+.rt #konfi.st-hero-form .wahl.text-wahl label{padding-right:40px}
+.rt #konfi.st-hero-form .ergebnis-text{font-size:.9375rem}
+.rt #konfi.st-hero-form .ergebnis-text:has(strong){padding:12px 14px;border-radius:12px;background:linear-gradient(120deg,#FFF1E9,#FFF9F5);border:1px dashed rgba(207,69,16,.35);animation:konfiPop .45s cubic-bezier(.3,1.5,.5,1) both}
+.rt #konfi.st-hero-form .ergebnis-text strong{color:var(--signal-tief);font-size:1.5rem}
+.rt #konfi.st-hero-form .knopf-haupt{position:relative;overflow:hidden;border-radius:12px;min-height:58px;font-size:1.125rem;background:linear-gradient(180deg,#E0561F,var(--signal));box-shadow:0 12px 24px -12px rgba(207,69,16,.8),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .15s,box-shadow .15s}
+.rt #konfi.st-hero-form .knopf-haupt::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.38),rgba(255,255,255,0));transform:skewX(-18deg);animation:konfiGlanz 4.5s ease-in-out 1.5s infinite}
+.rt #konfi.st-hero-form .knopf-haupt.weiter:not(:disabled)::before{content:"→";order:2;margin-left:10px;transition:transform .2s}
+.rt #konfi.st-hero-form .knopf-haupt:hover{transform:translateY(-1px);box-shadow:0 16px 28px -12px rgba(207,69,16,.9),inset 0 1px 0 rgba(255,255,255,.25)}
+.rt #konfi.st-hero-form .knopf-haupt:hover::before{transform:translateX(4px)}
+.rt #konfi.st-hero-form .zurueck{border-radius:10px}
+.rt #konfi.st-hero-form .felder input{border-radius:10px}
+.rt #konfi.st-hero-form .konfi-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;list-style:none;margin:16px 0 0;padding:14px 0 0;border-top:1px solid #F0EAE5;font-size:.875rem;color:var(--stein)}
+.rt #konfi.st-hero-form .konfi-trust li{display:inline-flex;align-items:center;gap:6px}
+.rt #konfi.st-hero-form .konfi-trust li::before{content:"";width:16px;height:16px;border-radius:50%;background:#E5F3EA url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231E7A46' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/10px no-repeat}
+@keyframes konfiRein{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes konfiSchritt{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+@keyframes konfiKarte{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes konfiPop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@keyframes konfiPuls{0%{box-shadow:0 0 0 0 rgba(207,69,16,.5)}70%{box-shadow:0 0 0 9px rgba(207,69,16,0)}100%{box-shadow:0 0 0 0 rgba(207,69,16,0)}}
+@keyframes konfiBand{to{background-position:200% 0}}
+@keyframes konfiGlanz{0%,62%{left:-60%}100%{left:130%}}
+@media (max-width:1080px){.rt #konfi.st-hero-form{padding:24px var(--rand,16px)}.rt #konfi.st-hero-form .anfrage{max-width:760px}}
+@media (max-width:560px){.rt #konfi.st-hero-form{padding:18px 12px}.rt #konfi.st-hero-form .anfrage{border-radius:16px;padding:16px 14px}.rt #konfi.st-hero-form .konfi-dauer{display:none}.rt #konfi.st-hero-form .wahl{gap:8px}.rt #konfi.st-hero-form .wahl.text-wahl label{padding-right:26px}.rt #konfi.st-hero-form .wahl label::after{width:22px;height:22px;top:6px;right:6px;background-size:13px}.rt #konfi.st-hero-form .wahl.text-wahl label::after{margin-top:-11px}}
+@media (prefers-reduced-motion:reduce){.rt #konfi.st-hero-form *,.rt #konfi.st-hero-form .anfrage,.rt #konfi.st-hero-form .anfrage::before{animation:none!important;transition:none!important}}
+</style>
+<noscript><p class="klein">Bitte rufen Sie uns an unter <a href="tel:08003562673">0800 3562673</a> oder nutzen Sie das <a href="/kontakt/">Kontaktformular</a>.</p></noscript>
+</div>
+  </section>
+    <div class="st-band"><div class="st-band-reihe"><div><svg class="st-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6zM5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/></svg><p><strong>Bremer Aufbau-Bank</strong><span>Stelle für Landesmittel</span></p></div><div><svg class="st-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.500S3.5 15.5 3.5 9.500A4.5 4.5 0 0 1 12 7.500a4.5 4.5 0 0 1 8.5 2c0 6-8.5 11-8.5 11z"/></svg><p><strong>bis 4.180 €</strong><span>Pflegekasse je Person</span></p></div><div><svg class="st-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6.5A7 7 0 0 0 7 12a7 7 0 0 0 11 5.5"/><path d="M4 10.5h9M4 13.5h8"/></svg><p><strong>KfW 159</strong><span>Kredit bis 50.000 €</span></p></div><div><svg class="st-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg><p><strong>Antrag zuerst</strong><span>vor dem Auftrag</span></p></div></div></div>
+      <section id="ueberblick" class="st-weiss"><div class="container st-ueberblick">
+    <div>
+      <h2>Kurz gesagt</h2>
+      <p class="st-antwort">Für Bremen konnten wir kein Treppenlift-Programm sicher bestätigen. Fragen Sie bei Bremer Aufbau-Bank (BAB) nach. Sicher verfügbar sind die Pflegekasse mit bis zu 4.180 € je Person und der KfW-Kredit 159.</p>
+      <p class="st-stand">Stand: November 2026. Redaktion Regional-Treppenlift. Richtwerte ohne Gewähr.</p>
+    </div>
+      </div></section>
+        <section class="st-weiss"><div class="container">
+      <h2 class="se-h2">Was wir derzeit sicher sagen können</h2>              <div class="se-text"><div><p>Zum Stand November 2026 konnten wir für Bremen kein Programm speziell für Treppenlifte mit Quelle bestätigen. Das heißt nicht, dass es nichts gibt. Fragen Sie direkt bei Bremer Aufbau-Bank (BAB) nach, ob aktuell Mittel für den barrierefreien Umbau bereitstehen und welche Bedingungen gelten.</p><p>Nennen Sie dabei den geplanten Lifttyp, die Kosten laut Angebot, ob Sie Eigentümer oder Mieter sind, und ob ein Pflegegrad oder eine Schwerbehinderung vorliegt. Mit diesen Angaben lässt sich meist schnell klären, ob sich ein Antrag lohnt. <a href="https://www.bab-bremen.de/" rel="noopener">Zur Website der Förderstelle</a></p></div></div>
+                </div></section>
+      <section class="st-nebel"><div class="container">
+      <h2 class="se-h2">Das können Sie kombinieren</h2>              <div class="se-trio"><article><span class="se-trio-ic"><svg class="st-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6zM5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/></svg></span><p class="se-trio-t">Bremer Aufbau-Bank</p><p class="se-trio-z">Beim Land nachfragen</p><p>Bedingungen und Fristen direkt bei der Förderstelle klären.</p></article><article><span class="se-trio-ic"><svg class="st-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.500S3.5 15.5 3.5 9.500A4.5 4.5 0 0 1 12 7.500a4.5 4.5 0 0 1 8.5 2c0 6-8.5 11-8.5 11z"/></svg></span><p class="se-trio-t">Pflegekasse</p><p class="se-trio-z">bis 4.180 €</p><p>Je Person mit Pflegegrad. Antrag möglichst vor dem Auftrag stellen.</p></article><article><span class="se-trio-ic"><svg class="st-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6.5A7 7 0 0 0 7 12a7 7 0 0 0 11 5.5"/><path d="M4 10.5h9M4 13.5h8"/></svg></span><p class="se-trio-t">KfW-Kredit 159</p><p class="se-trio-z">bis 50.000 €</p><p>Kredit über Ihre Hausbank, auch ohne Pflegegrad möglich.</p></article></div>
+                </div></section>
+      <section class="st-sand"><div class="container">
+      <h2 class="se-h2">Die richtige Reihenfolge</h2>              <ol class="se-schritte"><li><span>1</span><h3>Angebot einholen</h3><p>Lassen Sie den Lift aufmessen und jede Position einzeln ausweisen.</p></li><li><span>2</span><h3>Pflegekasse zuerst</h3><p>Bei Pflegegrad 1 bis 5 beantragen Sie den Zuschuss von bis zu 4.180 € je Person.</p></li><li><span>3</span><h3>Bremer Aufbau-Bank fragen</h3><p>Klären Sie Bedingungen, Kombination mit anderen Mitteln und mögliche Fristen.</p></li><li><span>4</span><h3>Bescheid abwarten</h3><p>Erteilen Sie den Auftrag erst danach oder klären Sie Ausnahmen schriftlich.</p></li><li><span>5</span><h3>Nachweise einreichen</h3><p>Reichen Sie Rechnung und Unterlagen ein, damit das Geld ausgezahlt wird.</p></li></ol>
+                </div></section>
+  <section class="abschnitt st-nebel st-kosten" id="rt-eigenanteil">
+  <div class="huelle">
+    <div class="kosten-kopf">
+      <div>
+        <h2>Was Sie am Ende selbst zahlen</h2>
+        <p class="einleitung">Mit Pflegegrad kann die Pflegekasse bis zu 4.180 € pro Person dazugeben. Wählen Sie Ihre Situation.</p>
+      </div>
+      <fieldset>
+        <legend class="schalter-titel" style="font:600 1rem var(--sans);letter-spacing:0;margin-bottom:8px">Personen mit Pflegegrad im Haushalt</legend>
+        <div class="schalter">
+          <label><input type="radio" name="foerd" value="0"><span>Keine</span></label>
+          <label><input type="radio" name="foerd" value="4180" checked><span>Eine Person</span></label>
+          <label><input type="radio" name="foerd" value="8360"><span>Zwei Personen</span></label>
+        </div>
+      </fieldset>
+    </div>
+    <div class="preisband" id="preisband">
+      <div class="preiszeile" data-von="3500" data-bis="5500"><h3>Sitzlift, gerade</h3><div class="schiene" tabindex="0"><div class="voll"></div><div class="netto"></div></div><div class="preis-wert"><b></b><small></small></div></div>
+      <div class="preiszeile" data-von="7500" data-bis="12500"><h3>Sitzlift, kurvig</h3><div class="schiene" tabindex="0"><div class="voll"></div><div class="netto"></div></div><div class="preis-wert"><b></b><small></small></div></div>
+      <div class="preiszeile" data-von="7000" data-bis="14000"><h3>Hublift</h3><div class="schiene" tabindex="0"><div class="voll"></div><div class="netto"></div></div><div class="preis-wert"><b></b><small></small></div></div>
+      <div class="preiszeile" data-von="10000" data-bis="18000"><h3>Plattformlift</h3><div class="schiene" tabindex="0"><div class="voll"></div><div class="netto"></div></div><div class="preis-wert"><b></b><small></small></div></div>
+      <div class="preisachse" aria-hidden="true"><span></span><div><i style="left:0">0 €</i><i style="left:25%">5.000</i><i style="left:50%">10.000</i><i style="left:75%">15.000</i><i style="left:100%">20.000 €</i></div><span></span></div>
+    </div>
+    <div class="legende"><span><i style="background:var(--petrol)"></i>Ihr möglicher Eigenanteil</span><span><i style="background:var(--kalk);box-shadow:inset 0 0 0 1px var(--linie)"></i>Richtpreis ohne Zuschuss</span></div>
+    <p class="fussnote">Rechenbeispiel mit vollem Zuschuss. Über die Bewilligung entscheidet die Pflegekasse, der Antrag muss vor dem Auftrag gestellt werden. Zuschusshöhe laut <a href="https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung">Bundesgesundheitsministerium</a>, Stand 14.09.2026.</p>
+  </div>
+</section>
+    <section class="st-dunkel"><div class="container">
+      <h2 class="se-h2">Rechnen Sie Ihren Lift selbst durch</h2>              <div class="se-rechner"><a href="/sitzlift-rechner/"><svg class="st-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h4v-4h4v-4h4V8h4V4h2"/><path d="M3 12L14 3"/></svg><span><b>Sitzlift-Rechner</b><small>ab 3.500 €, in einer Minute berechnet</small></span></a><a href="/plattformlift-rechner/"><svg class="st-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c.8-4.2 3.7-6.5 7.5-6.500s6.7 2.3 7.5 6.5"/></svg><span><b>Plattformlift-Rechner</b><small>ab 10.000 €, in einer Minute berechnet</small></span></a><a href="/hublift-rechner/"><svg class="st-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="8" width="19" height="8" rx="1"/><path d="M6.5 8v3M10.5 8v4M14.5 8v3M18.5 8v4"/></svg><span><b>Hublift-Rechner</b><small>ab 7.000 €, in einer Minute berechnet</small></span></a></div>
+                </div></section>
+      <section class="st-banner"><img src="/uploads/typen/sitzlift-kurvig.webp" alt="" loading="lazy" decoding="async" srcset="/uploads/_v/480/typen/sitzlift-kurvig.webp 480w, /uploads/_v/960/typen/sitzlift-kurvig.webp 960w, /uploads/_v/1440/typen/sitzlift-kurvig.webp 1440w, /uploads/typen/sitzlift-kurvig.webp 1536w" sizes="(max-width: 700px) 100vw, 900px"><div class="container"><div><h2>Wir erstellen das Angebot für Ihren Antrag.</h2><p>Fordern Sie einen Rückruf an. Die Erstberatung ist kostenlos und unverbindlich.</p></div><p class="st-cta-zeile"><a class="btn btn-cta" href="#anfrage">Rückruf anfordern</a><a class="btn btn-ghost" href="tel:08003562673">0800 3562673</a></p></div></section>
+        <section id="faq" class="st-sand"><div class="container st-faq">
+    <div class="st-faq-seite"><h2>Häufige Fragen zur Förderung in Bremen</h2><div class="st-faq-karte"><img src="/uploads/typen/gebraucht-hero-1600x600.webp" alt="" loading="lazy" width="640" height="300" decoding="async" srcset="/uploads/_v/480/typen/gebraucht-hero-1600x600.webp 480w, /uploads/_v/960/typen/gebraucht-hero-1600x600.webp 960w, /uploads/_v/1440/typen/gebraucht-hero-1600x600.webp 1440w, /uploads/typen/gebraucht-hero-1600x600.webp 1536w" sizes="(max-width: 700px) 100vw, 640px"><div><h3>Ihre Frage ist nicht dabei?</h3><p>Wir beantworten sie gern persönlich und kostenfrei.</p><a class="btn btn-cta" href="tel:08003562673">0800 3562673 anrufen</a></div></div></div>
+    <div><details class="st-frage" open><summary>Kann ich Landesmittel mit der Pflegekasse kombinieren?</summary><p>Das ist je nach Programm möglich. Fragen Sie vor dem Antrag bei der Förderstelle nach, ob der Zuschuss der Pflegekasse angerechnet wird.</p></details><details class="st-frage"><summary>Stellt Regional-Treppenlift den Antrag für mich?</summary><p>Der Antrag kommt von Ihnen. Wir liefern das Angebot und helfen bei den Unterlagen für die Pflegekasse.</p></details><details class="st-frage"><summary>Gibt es noch den KfW-Zuschuss 455-B?</summary><p>Seit dem 31.07.2026 nimmt die KfW keine neuen Anträge an, weil die Mittel für 2026 ausgeschöpft sind. Der Kredit 159 bleibt verfügbar.</p></details></div>
+  </div></section>
+    <section class="st-weiss se-weiter"><div class="container"><h2 class="se-h2">Passende Ratgeber</h2><ul class="se-links"><li><a href="/ratgeber/kfw-foerderung-treppenlift/">KfW Förderung Treppenlift: Zuschuss beendet, Kredit weiter möglich</a></li><li><a href="/ratgeber/deckenlift-fuer-menschen-mit-behinderung-funktionsweise-einbau-und-foerderung/">Deckenlift für Menschen mit Behinderung – Funktionsweise, Einbau &amp; Förderung</a></li><li><a href="/ratgeber/treppenlift-foerderung-2026/">Treppenlift Förderung 2026 – Zuschuss sichern, bevor Mittel aufgebraucht sind</a></li><li><a href="/ratgeber/mdk-begutachtung-treppenlift-foerderung-checkliste/">MDK-Begutachtung: Ablauf, Fragen, Checkliste und Hinweise zur Treppenlift-Förderung</a></li></ul></div></section>    <section class="st-weiss se-weiter"><div class="container"><h2 class="se-h2">Das könnte Sie auch interessieren</h2><ul class="se-links"><li><a href="/bremen/">Treppenlift Bremen</a></li><li><a href="/foerderung/">Förderung im Überblick</a></li><li><a href="/kfw/">KfW</a></li><li><a href="/pflegeversicherung/">Pflegekasse</a></li></ul>
+  <p class="st-klein">Quellen: <a href="https://www.bab-bremen.de/" rel="noopener">Bremer Aufbau-Bank (BAB)</a>, <a href="https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung" rel="noopener">Bundesministerium für Gesundheit</a>. Keine Rechts- oder Finanzberatung.</p></div></section>
+    <section class="st-schluss"><div class="container"><div><h2>Sprechen wir über Ihre Treppe.</h2><p>Die Erstberatung ist kostenlos und unverbindlich. Auch wenn Sie für Ihre Eltern anfragen.</p></div><p class="st-cta-zeile"><a class="btn st-btn-hell" href="#anfrage">Rückruf anfordern</a><a class="btn btn-ghost" href="tel:08003562673">0800 3562673 anrufen</a></p></div></section>
+</main>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.regional-treppenlift.de/bab-wohnraumfoerderung-bremen/#seite","url":"https://www.regional-treppenlift.de/bab-wohnraumfoerderung-bremen/","name":"Bremer Aufbau-Bank: Förderung für den Treppenlift 2026","description":"Treppenlift-Förderung in Bremen: Angebot von Bremer Aufbau-Bank, Bedingungen und die Reihenfolge mit der Pflegekasse. Stand 11/2026.","inLanguage":"de-DE","dateModified":"2026-11-02","primaryImageOfPage":"https://www.regional-treppenlift.de/uploads/bremen/hero-treppenlift-bremen.webp"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://www.regional-treppenlift.de/"},{"@type":"ListItem","position":2,"name":"Bremen","item":"https://www.regional-treppenlift.de/bremen/"},{"@type":"ListItem","position":3,"name":"Bremer Aufbau-Bank","item":"https://www.regional-treppenlift.de/bab-wohnraumfoerderung-bremen/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kann ich Landesmittel mit der Pflegekasse kombinieren?","acceptedAnswer":{"@type":"Answer","text":"Das ist je nach Programm möglich. Fragen Sie vor dem Antrag bei der Förderstelle nach, ob der Zuschuss der Pflegekasse angerechnet wird."}},{"@type":"Question","name":"Stellt Regional-Treppenlift den Antrag für mich?","acceptedAnswer":{"@type":"Answer","text":"Der Antrag kommt von Ihnen. Wir liefern das Angebot und helfen bei den Unterlagen für die Pflegekasse."}},{"@type":"Question","name":"Gibt es noch den KfW-Zuschuss 455-B?","acceptedAnswer":{"@type":"Answer","text":"Seit dem 31.07.2026 nimmt die KfW keine neuen Anträge an, weil die Mittel für 2026 ausgeschöpft sind. Der Kredit 159 bleibt verfügbar."}}]}]}</script>
+ <!-- Footer 8 Blöcke -->
+ <section class="rt-wissen" aria-labelledby="rt-wissen-t"><div class="rt-wissen-in"><div class="rt-wissen-kopf"><h2 id="rt-wissen-t">Wussten Sie schon?</h2><div class="rt-wissen-links"><button type="button" class="rt-wissen-frag" data-elli-ask="Können Sie mir mehr dazu erklären?" hidden>Elli fragen</button><a class="rt-wissen-link" href="/zuschuss-check/">Zuschuss-Check starten</a></div></div><ul><li>… dass die Schiene bei kurvigen Treppen individuell für Ihre Treppe gefertigt wird.</li><li>… dass die Wartung als Richtwert 150 bis 300 € pro Jahr kostet.</li><li>… dass die Krankenkasse einen Treppenlift in der Regel nicht bezahlt.</li></ul></div></section><script>window.RT_ELLI={"anteil":100,"tel":"0800 3562673"}</script><script src="/assets/theme/elli-widget.js?v=2" defer></script><script>window.RT_ERR={"t":{"1":[480,1140],"2":[480,1140],"3":[480,1140],"4":[480,1140],"5":[480,1140],"6":[480,1080],"7":null},"zu":["2026-04-03","2026-04-06","2026-05-14","2026-05-25","2026-01-01","2026-05-01","2026-10-03","2026-12-25","2026-12-26","2027-03-26","2027-03-29","2027-05-06","2027-05-17","2027-01-01","2027-05-01","2027-10-03","2027-12-25","2027-12-26"]}</script><script src="/assets/theme/erreichbar.js?v=1" defer></script><footer class="footer rt-fuss" aria-label="Fußbereich"><div class="container rt-fuss-raster"><div><h4 class="foot-title">Regional Treppenlift</h4><p class="rt-fuss-text">Unabhängige Beratung, transparente Angebote, verlässliche Umsetzung.</p></div><div><h4 class="foot-title">Wichtiges</h4><ul class="foot-links"><li><a href="/foerderung/">Förderung Übersicht</a></li><li><a href="/kfw/">KfW Förderung</a></li><li><a href="/pflegeversicherung/">Pflegeversicherung</a></li></ul></div><div><h4 class="foot-title">Informationen</h4><ul class="foot-links"><li><a href="/preise/">Treppenlift Preise 2026</a></li><li><a href="/typen/">Treppenlift Typen</a></li><li><a href="/einbau/">Treppenlift Einbau</a></li></ul></div><div><h4 class="foot-title">Treppenlift Rechner</h4><ul class="foot-links"><li><a href="/sitzlift-rechner/">Sitzlift Rechner</a></li><li><a href="/plattformlift-rechner/">Plattformlift Rechner</a></li><li><a href="/hublift-rechner/">Hublift Rechner</a></li></ul></div><div><h4 class="foot-title">Gebrauchte &amp; Miete</h4><ul class="foot-links"><li><a href="/gebraucht/">Treppenlift gebraucht</a></li><li><a href="/miete/">Treppenlift Miete</a></li></ul><h4 class="foot-title">Weitere Produkte</h4><ul class="foot-links"><li><a href="/stehlift/">Stehlift</a></li><li><a href="/homelift/">Homelift</a></li><li><a href="/treppenlift-raupe/">Treppenlift Raupe</a></li></ul></div><div><h4 class="foot-title">Produkte</h4><ul class="foot-links"><li><a href="/sitzlift/">Sitzlift / Sitzlifter</a></li><li><a href="/plattformlift/">Plattformlift / Plattformlifter</a></li><li><a href="/hublift/">Hublift / Hublifter</a></li></ul><h4 class="foot-title">Service</h4><ul class="foot-links"><li><a href="/treppenlift-wartung/">Wartung von Treppenliften</a></li><li><a href="/treppenlift-reparatur/">Reparatur Ihres Treppenliftes</a></li><li><a href="/treppenlift-ankauf/">Ankauf Treppenlift</a></li></ul></div><div><h4 class="foot-title">Treppenlift Themen</h4><ul class="foot-links"><li><a href="/treppenlift-fuer-haustiere/">Treppenlift für Haustiere</a></li><li><a href="/treppenlift-selber-bauen/">Treppenlift selber bauen</a></li><li><a href="/treppenlift-krankenkasse/">Treppenlift &amp; Krankenkasse</a></li><li><a href="/treppenlift-enge-treppe/">Treppenlift enge Treppe</a></li><li><a href="/treppenlift-wendeltreppe/">Treppenlift Wendeltreppe</a></li><li><a href="/treppenlift-montagearten/">Treppenlift Montagearten</a></li><li><a href="/treppenlift-stiftung-warentest/">Treppenlift Test und Testsieger</a></li></ul></div><div><h4 class="foot-title">Treppenlift Hersteller</h4><ul class="foot-links"><li><a href="/treppenlift-hersteller/">Hersteller Übersicht</a></li><li><a href="/lifta-treppenlifte/">Lifta Treppenlifte</a></li><li><a href="/tk-elevator-treppenlifte/">TK Elevator Treppenlifte</a></li><li><a href="/hawle-treppenlifte/">Hawle Treppenlifte</a></li><li><a href="/acorn-treppenlifte/">Acorn Treppenlifte</a></li><li><a href="/hiro-treppenlifte/">Hiro Treppenlifte</a></li></ul></div><div><h4 class="foot-title">Kontakt</h4><ul class="foot-links"><li><a href="/einzugsgebiet/">Regional Treppenlift</a></li><li><a href="/kontakt/">Treppenlift Beratung</a></li><li><a href="tel:08003562673">0800 3562673</a></li></ul></div><div><h4 class="foot-title">Hilfreiche Links</h4><ul class="foot-links"><li><a href="https://pflegegeld-rechner.com/" target="_blank" rel="noopener">Pflegegrad Rechner</a></li></ul></div><div><h4 class="foot-title">Karriere</h4><ul class="foot-links"><li><a href="/partnerprogramm/">Partner Programm</a></li></ul></div><div><h4 class="foot-title">Fun mit Treppenliften</h4><ul class="foot-links"><li><a href="/quiz/">Treppenlift Quiz</a></li></ul></div></div><div class="container rt-fuss-siegel"><a href="https://pflege-portal.com" target="_blank" rel="noopener"><img src="https://pflege-portal.com/uploads/media/pflege-portal-com.webp" alt="Pflege Portal Partner" loading="lazy" onerror="this.style.display='none'" decoding="async"></a><span><img src="/uploads/gepruefte-qualitaet.webp" alt="Geprüfte Qualität" loading="lazy" onerror="this.style.display='none'" decoding="async"></span><span><img src="/uploads/euro-datenschutz.webp" alt="Europa Datenschutz Konform" loading="lazy" onerror="this.style.display='none'" decoding="async"></span><span><img src="/uploads/ssl.webp" alt="SSL geschützt" loading="lazy" onerror="this.style.display='none'" decoding="async"></span><span><img src="/uploads/treppenlifte-mit-tuev.webp" alt="Treppenlift mit TÜV" loading="lazy" onerror="this.style.display='none'" decoding="async"></span></div><div class="container"><div class="copyright">© 2026 Regional Treppenlift • Treppenlifte ✓ regionale Experten ✓ kostenlose Beratung vor Ort | <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></div></div></footer>
+<!-- ===== Saubere Icon-Sidebar (Solid, 24px) ===== -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <!-- Ratgeber: Clipboard + Check -->
+  <symbol id="ico-clipboard" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M8 4h8a2 2 0 0 1 2 2v1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1V6a2 2 0 0 1 2-2Zm1 3h6V6H9v1Zm2.1 10.6 4.4-4.4-1.4-1.4-3 3-1.2-1.2-1.4 1.4 2.6 2.6Z"/>
+  </symbol>
+
+  <!-- News: Megafon -->
+  <symbol id="ico-megaphone" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M3 11v2l10.5-3.2V7.8L3 11Zm11.5-3v8.4c0 .9.7 1.7 1.6 1.9 1.8.4 3.5-.9 3.9-2.7l.5-2.6-.5-2.6c-.4-1.8-2.1-3-3.9-2.7-.9.2-1.6 1-1.6 1.9ZM6 14l1.7 5h2.6L8.7 14H6Z"/>
+  </symbol>
+
+  <!-- Barrierefreies Wohnen: Haus + Rampe -->
+  <symbol id="ico-home-ramp" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M12 3 3 10h2v9h5v-6h4v6h5v-9h2L12 3Z"/>
+    <path fill="currentColor" d="M4 20h10a4 4 0 0 0 4-4h-2a2 2 0 0 1-2 2H4v2Z"/>
+  </symbol>
+
+  <!-- FAQ: Kreis + Fragezeichen -->
+  <symbol id="ico-help" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="10" fill="currentColor"/>
+    <path fill="#0e1f53" d="M12 17.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5Zm0-10c2.2 0 3.75 1.38 3.75 3.15 0 1.78-1.3 2.62-2.13 3.11-.67.41-.87.61-.87 1.24v.5h-2v-.65c0-1.38.73-1.99 1.59-2.48.7-.4 1.41-.85 1.41-1.72 0-.69-.68-1.25-1.75-1.25S10 8.46 10 9.25H8c0-1.93 1.79-3.75 4-3.75Z"/>
+  </symbol>
+
+  <!-- Glossar: Offenes Buch -->
+  <symbol id="ico-book" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M12 4h6a3 3 0 0 1 3 3v13c-1-1.3-2.3-2-4-2h-5V4Zm0 0H6a3 3 0 0 0-3 3v13c1-1.3 2.3-2 4-2h5V4Z"/>
+  </symbol>
+</svg>
+
+<nav id="rt-side-nav" aria-label="Hauptnavigation">
+  <ul>
+    <li><a href="/ratgeber/" title="Treppenlift Ratgeber"><svg class="rt-sn-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14" /><path d="M16 12h2" /><path d="M16 8h2" /><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /><path d="M6 12h2" /><path d="M6 8h2" /></svg><span>Treppenlift Ratgeber</span></a></li>
+    <li><a href="/news/" title="Regional Treppenlift News"><svg class="rt-sn-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2" /><path d="M18 14h-8" /><path d="M15 18h-5" /><path d="M10 6h8v4h-8V6Z" /></svg><span>Regional Treppenlift News</span></a></li>
+    <li><a href="/barrierefreies-wohnen/" title="Barrierefreies Wohnen"><svg class="rt-sn-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="4" r="1" /><path d="m18 19 1-7-6 1" /><path d="m5 8 3-3 5.5 3-2.36 3.5" /><path d="M4.24 14.5a5 5 0 0 0 6.88 6" /><path d="M13.76 17.5a5 5 0 0 0-6.88-6" /></svg><span>Barrierefreies Wohnen</span></a></li>
+    <li><a href="/faq/" title="Treppenlift FAQ"><svg class="rt-sn-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" /><path d="M12 17h.01" /></svg><span>Treppenlift FAQ</span></a></li>
+    <li><a href="/glossar/" title="Treppenlift Glossar"><svg class="rt-sn-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /><path d="m8 13 4-7 4 7" /><path d="M9.1 11h5.7" /></svg><span>Treppenlift Glossar</span></a></li>
+  </ul>
+</nav>
+
+<style>
+/* ===== Kapselung & Verhalten ===== */
+#rt-side-nav {
+  position: fixed; left: 0; top: 50%; transform: translateY(-50%);
+  z-index: 999; background: #1B2630;
+  border-radius: 0 12px 12px 0; box-shadow: 3px 0 12px rgba(0,0,0,.28);
+  width: 56px; overflow: hidden; transition: width .18s ease;
+}
+#rt-side-nav:hover { width: 240px; }
+
+#rt-side-nav ul { list-style: none; margin: 0; padding: .4rem 0; }
+#rt-side-nav li { margin: .1rem 0; }
+
+#rt-side-nav a {
+  display: grid; grid-template-columns: 56px 1fr; align-items: center;
+  min-height: 48px; color: #fff; text-decoration: none;
+  transition: background .15s ease, transform .06s ease;
+}
+#rt-side-nav a:hover { background: #CF4510; }
+#rt-side-nav a:active { transform: translateX(1px); }
+
+#rt-side-nav svg { width: 24px; height: 24px; margin: 0 auto; display: block; }
+#rt-side-nav span { opacity: 0; transform: translateX(-4px); white-space: nowrap;
+  font: 600 14px/1.2 system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  letter-spacing: .2px; transition: opacity .15s ease, transform .15s ease;
+}
+#rt-side-nav:hover span { opacity: 1; transform: translateX(0); }
+
+#rt-side-nav a[aria-current="page"],
+#rt-side-nav a.is-active { background: #CF4510; box-shadow: inset 3px 0 0 #ffffffaa; }
+
+@media (max-height: 700px){ #rt-side-nav:hover { width: 56px; } }
+@media (max-width: 900px){ #rt-side-nav { display: none; } }
+</style>
+
+<script>
+(function(){
+  try{
+    var path = location.pathname.replace(/\/+$/,'/') || '/';
+    document.querySelectorAll('#rt-side-nav a').forEach(function(a){
+      var href = (a.getAttribute('href')||'').replace(/\/+$/,'/') || '/';
+      if(path === href) a.setAttribute('aria-current','page');
+      if(path.startsWith(href) && href !== '/') a.classList.add('is-active');
+    });
+  }catch(e){}
+})();
+</script>
+
+
+
+
+
+
+  <script>
+    (function(){
+      // Mobile Nav Toggle + Submenüs
+      var btn=document.querySelector('.rt .nav-toggle');
+      var panel=document.getElementById('mobileNav');
+      if(btn&&panel){
+        btn.addEventListener('click',function(){
+          var open=this.getAttribute('aria-expanded')==='true';
+          this.setAttribute('aria-expanded', String(!open));
+          panel.hidden=open;
+        });
+      }
+      document.querySelectorAll('.rt .m-item .m-link[role="button"]').forEach(function(t){
+        t.addEventListener('click', function(){
+          var parent=t.closest('.m-item');
+          var exp=parent.getAttribute('aria-expanded')==='true';
+          parent.setAttribute('aria-expanded', String(!exp));
+        });
+      });
+
+      // Smooth scroll for in-page links inside .rt
+      var prefersReduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      document.querySelectorAll('.rt a[href^="#"]').forEach(function(a){
+        a.addEventListener('click', function(e){
+          var id=this.getAttribute('href').slice(1);
+          if(!id) return;
+          var el=document.getElementById(id);
+          if(!el) return;
+          if(this.closest('.menu') || this.closest('#mobileNav')) e.preventDefault();
+          if(prefersReduce){ el.scrollIntoView(); }
+          else { el.scrollIntoView({behavior:'smooth', block:'start'}); }
+        });
+      });
+
+      // Lightbox Galerie
+      var lb=document.getElementById('lightbox');
+      var lbImg=document.getElementById('lightImg');
+      var lbCap=document.getElementById('lightCap');
+      document.querySelectorAll('.rt .gallery img').forEach(function(img){
+        img.addEventListener('click', function(){
+          lbImg.src=this.src; lbImg.alt=this.alt||''; lbCap.textContent=this.dataset.cap||''; lb.hidden=false;
+        });
+      });
+      document.querySelector('.rt .lightbox .close')?.addEventListener('click', function(){ lb.hidden=true; });
+      lb?.addEventListener('click', function(e){ if(e.target===lb){ lb.hidden=true; } });
+      document.addEventListener('keydown', function(e){ if(e.key==='Escape'&&lb) lb.hidden=true; });
+
+      // Year
+      var y=document.getElementById('y'); if(y) y.textContent=new Date().getFullYear();
+    })();
+  </script>
+ <script>
+    (function(){
+      // Modal open/close
+      document.querySelectorAll('[data-open]').forEach(function(b){
+        b.addEventListener('click', function(){
+          var id=this.getAttribute('data-open'); var m=document.getElementById(id); if(m) m.hidden=false;
+        });
+      });
+      document.querySelectorAll('[data-close]').forEach(function(b){
+        b.addEventListener('click', function(){ this.closest('.modal').hidden=true; });
+      });
+      document.addEventListener('keydown', function(e){
+        if(e.key==='Escape'){ document.querySelectorAll('.modal').forEach(function(m){ m.hidden=true; }); }
+      });
+      document.querySelectorAll('.modal').forEach(function(m){
+        m.addEventListener('click', function(e){ if(e.target===m) m.hidden=true; });
+      });
+
+      // Slider
+      document.querySelectorAll('[data-slider]').forEach(function(root){
+        var track=root.querySelector('.slides');
+        var slides=root.querySelectorAll('.slide');
+        var idx=0;
+        var dots=root.querySelector('.dots');
+        slides.forEach(function(_,i){
+          var d=document.createElement('button');
+          d.className='dot'+(i===0?' is-active':''); d.setAttribute('aria-label','Gehe zu Slide '+(i+1));
+          d.addEventListener('click', function(){ idx=i; update(); });
+          dots.appendChild(d);
+        });
+        function update(){
+          track.style.transform='translateX(' + (-idx*100) + '%)';
+          dots.querySelectorAll('.dot').forEach(function(d,i){ d.classList.toggle('is-active', i===idx); });
+        }
+        root.querySelector('[data-s="prev"]')?.addEventListener('click', function(){ idx=(idx-1+slides.length)%slides.length; update(); });
+        root.querySelector('[data-s="next"]')?.addEventListener('click', function(){ idx=(idx+1)%slides.length; update(); });
+        var auto=setInterval(function(){ idx=(idx+1)%slides.length; update(); }, 5000);
+        root.addEventListener('mouseenter', function(){ clearInterval(auto); });
+        root.addEventListener('mouseleave', function(){ auto=setInterval(function(){ idx=(idx+1)%slides.length; update(); }, 5000); });
+        update();
+      });
+    })();
+  </script>
+<script>
+    (function(){
+
+      // Tabs
+      document.querySelectorAll('[data-tabs]').forEach(function(root){
+        var tabs=root.querySelectorAll('.tab');
+        function activate(i){
+          tabs.forEach(function(t,idx){
+            var sel=idx===i;
+            t.setAttribute('aria-selected', sel);
+            var pid=t.getAttribute('aria-controls');
+            var p=root.querySelector('#'+pid);
+            if(p) p.hidden=!sel;
+          });
+        }
+        tabs.forEach(function(t,idx){ t.addEventListener('click', function(){ activate(idx); }); });
+      });
+
+      // Reviews slider
+      var track=document.getElementById('revTrack');
+      var idx=0;
+      function go(dir){
+        if(!track)return;
+        var items=track.children;
+        idx = (idx + dir + items.length) % items.length;
+        track.scrollTo({ left: items[idx].offsetLeft, behavior:'smooth' });
+      }
+      document.querySelector('[data-rev="prev"]')?.addEventListener('click', function(){ go(-1); });
+      document.querySelector('[data-rev="next"]')?.addEventListener('click', function(){ go(1); });
+
+      // Year
+      var y=document.getElementById('y'); if(y) y.textContent=new Date().getFullYear();
+    })();
+
+  </script>
+ <script>
+    (function(){
+ 
+
+      // Year
+      var y=document.getElementById('y'); if(y) y.textContent=new Date().getFullYear();
+
+
+      // Tabs behavior
+      document.querySelectorAll('[data-tabs]').forEach(function(root){
+        var tabs=root.querySelectorAll('.tab');
+        function activate(i){
+          tabs.forEach(function(t,idx){
+            var sel=idx===i;
+            t.setAttribute('aria-selected', sel);
+            var p=root.querySelector('#'+t.getAttribute('aria-controls'));
+            if(p) p.hidden=!sel;
+          });
+        }
+        tabs.forEach(function(t,idx){
+          t.addEventListener('click', function(){ activate(idx); });
+        });
+      });
+
+   
+
+      // Reviews slider
+      var track=document.getElementById('revTrack'), idx=0;
+      function slide(delta){
+        if(!track)return;
+        var items=track.children.length;
+        var per = window.innerWidth<600?1:(window.innerWidth<900?2:3);
+        var max = Math.max(0, items - per);
+        idx = Math.min(max, Math.max(0, idx + delta));
+        var width = track.children[0].getBoundingClientRect().width + parseFloat(getComputedStyle(track).gap);
+        track.style.transform='translateX(' + (-idx*width) + 'px)';
+      }
+      document.getElementById('revPrev')?.addEventListener('click', function(){ slide(-1); });
+      document.getElementById('revNext')?.addEventListener('click', function(){ slide(+1); });
+      window.addEventListener('resize', function(){ slide(0); });
+      
+      // Vordruck copy/download
+      var docEl=document.getElementById('docText');
+      document.getElementById('copyDoc')?.addEventListener('click', function(){
+        navigator.clipboard.writeText(docEl.textContent).then(function(){ alert('Vordruck kopiert.'); });
+      });
+      document.getElementById('downloadDoc')?.addEventListener('click', function(){
+        var blob = new Blob([docEl.textContent], {type:'text/plain'});
+        var a = document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='vordruck.txt'; a.click();
+        setTimeout(function(){ URL.revokeObjectURL(a.href); }, 250);
+      });
+    })();
+  </script>
+<script>
+(function(){
+  var OFFSET = 92; // Höhe deines sticky Headers (anpassen falls nötig)
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = this.getAttribute('href').slice(1);
+      if(!id) return; // href="#" ignorieren
+      var el = document.getElementById(id);
+      if(!el) return;
+      e.preventDefault();
+      var y = el.getBoundingClientRect().top + window.pageYOffset - OFFSET;
+      window.scrollTo({ top: y, behavior: 'smooth' });
+      // Hash aus der URL entfernen (keine #ids sichtbar)
+      history.replaceState(null, "", location.pathname + location.search);
+      // Optional: Fokus setzen, aber ohne Scrollen (A11y)
+      try { el.setAttribute('tabindex','-1'); el.focus({preventScroll:true}); el.removeAttribute('tabindex'); } catch(_){}
+    });
+  });
+})();
+</script>
+<link rel="stylesheet" href="/assets/theme/theme.css?v=12">
+<div class="rt-leiste"><a class="a" href="tel:08003562673">Kostenlos anrufen</a><a class="b" href="/angebot/">Angebot anfragen</a></div>
+<script src="/assets/theme/theme.js?v=10" defer></script>
+</body>
+</html>
