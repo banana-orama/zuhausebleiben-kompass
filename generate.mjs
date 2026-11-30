@@ -91,4 +91,5 @@ copyFileSync(join(ROOT,'consent.mjs'),join(OUT,'assets/consent.mjs'));
 copyFileSync(join(ROOT,'measurement.mjs'),join(OUT,'assets/measurement.mjs'));
 for(const p of pages){const f=join(OUT,p.path);mkdirSync(dirname(f),{recursive:true});writeFileSync(f,p.raw??layout(p.title,p.desc,p.body,'/'+p.path.replace('index.html',''),p.home,p.robotsOverride,p.canonicalOverride,p.metaRefresh));}
 try{execFileSync('python3',[join(ROOT,'research/llms-txt.py'),'--out',join(OUT,'llms.txt')],{stdio:'inherit'});}catch(e){console.warn('llms.txt generation skipped:',e.message);}
+try{execFileSync('python3',[join(ROOT,'research/llms-full-txt.py'),'--out',join(OUT,'llms-full.txt')],{stdio:'inherit'});}catch(e){console.warn('llms-full.txt generation skipped:',e.message);}
 console.log(`Built ${pages.length} pages. Mode: ${NOINDEX_MODE?'PREVIEW noindex':'LAUNCH index'}; no lead collection.`);
