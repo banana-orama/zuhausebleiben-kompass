@@ -172,20 +172,16 @@
   "status": "editorial-reviewed-preview",
   "related": [
     {
-      "slug": "hausnotruf-kuendigen",
-      "label": "Hausnotruf kündigen: Regeln und Vorlage"
-    },
-    {
       "slug": "hausnotruf-schluesselhinterlegung",
       "label": "Schlüsselhinterlegung beim Hausnotruf"
     },
     {
       "slug": "hausnotruf-smartwatch-als-ersatz",
-      "label": "Hausnotruf per Smartwatch"
+      "h1": "Smartwatch oder Handy statt Hausnotruf? Was die Quellen sagen"
     },
     {
-      "slug": "hausnotruf-fuer-paare",
-      "label": "Hausnotruf für Paare: Kosten"
+      "slug": "hausnotruf-kuendigen",
+      "h1": "Hausnotruf kündigen: Fristen, Wege und Sonderfälle"
     }
   ]
 }

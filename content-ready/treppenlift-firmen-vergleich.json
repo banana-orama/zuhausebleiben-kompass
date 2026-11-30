@@ -240,12 +240,12 @@
   "status": "editorial-reviewed-preview",
   "related": [
     {
-      "slug": "treppenlift-maximalgewicht",
-      "label": "Maximalgewicht bei Treppenliften"
-    },
-    {
       "slug": "treppenlift-schmale-treppe",
       "label": "Lift für schmale Treppen"
+    },
+    {
+      "slug": "treppenlift-maximalgewicht",
+      "h1": "Treppenlift Maximalgewicht: welche Tragkraft trägt Sie sicher?"
     }
   ]
 }

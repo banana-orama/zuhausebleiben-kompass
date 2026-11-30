@@ -213,16 +213,16 @@
   "status": "editorial-reviewed-preview",
   "related": [
     {
-      "slug": "treppenlift-maximalgewicht",
-      "label": "Treppenlift-Maximalgewicht"
-    },
-    {
       "slug": "treppenlift-schmale-treppe",
       "label": "Treppenlift für schmale Treppen"
     },
     {
       "slug": "treppenlift-mieten-oder-kaufen",
-      "label": "Treppenlift mieten oder kaufen"
+      "h1": "Treppenlift mieten oder kaufen? Die Entscheidung mit Zahlen"
+    },
+    {
+      "slug": "treppenlift-maximalgewicht",
+      "h1": "Treppenlift Maximalgewicht: welche Tragkraft trägt Sie sicher?"
     }
   ]
 }
