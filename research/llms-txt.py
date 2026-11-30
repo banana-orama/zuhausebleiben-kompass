@@ -71,6 +71,7 @@ SUMMARIES = {
     "treppenlift-foerderung-ohne-pflegegrad": "Treppenlift-Förderung ohne Pflegegrad: die drei realen Wege mit gesetzlicher Grundlage — Eingliederungshilfe (Leistungen für Wohnraum, §§ 113/77 SGB IX), Unfallversicherung (§ 26 SGB VII), Sozialamt/Hilfe zur Pflege (§ 64e SGB XII) — plus Einkommens- und Vermögensregeln (§§ 135 ff.), Antragsweg und die Grenzen von Rentenversicherung und Krankenkasse.",
     "treppenlift-eigentumswohnung-weg": "Treppenlift in der Eigentumswohnung: der Weg zum Beschluss nach § 20 WEG (privilegierter Anspruch, einfache Stimmenmehrheit), die beiden BGH-Urteile vom 9. Februar 2024 (V ZR 244/22 und V ZR 33/23, kein ärztliches Attest nötig), Kosten und Nutzungen nach § 21 WEG, der Weg über Verwaltung und Versammlung inkl. Beschlussersetzungsklage (§ 44 WEG) und eine Beschlussantrag-Checkliste.",
     "wohnberatung-anlaufstellen": "Wer bei Wohnraumanpassung kostenlos und unabhängig berät: Beratungsanspruch nach §§ 7a-7c SGB XI, Pflegestützpunkte, kommunale Stellen, Wohlfahrtsverbände und Online-Wohnberatung, mit Ablauf, Fundstellen-Tabelle und Vorbereitungs-Checkliste.",
+    "rollator-versicherung-haftpflicht": "Rollator versichern? Für gewöhnliche Rollatoren ohne Motor gibt es keine Versicherungspflicht (6-km/h-Grenze des Pflichtversicherungsgesetzes). Was die private Haftpflicht bei Schäden an Dritte leistet, wie die Tariffrage bei geliehenen Kassen-Geräten aussieht, wann Hausrat mit Außenversicherung bei Diebstahl greift und warum motorisierte Modelle über 6 km/h eine Kfz-Haftpflicht mit Versicherungskennzeichen brauchen.",
     "treppenlift-mieten-oder-kaufen": "Treppenlift mieten oder kaufen: die widersprüchlichen Faustregeln der Anbieter datiert und mit Interessenlage, eigene Modellrechnung mit Break-even bei 23,6 Monaten, die gegenteiligen Portal-Antworten zur Zuschuss-Anrechnung bei Miete, KfW-Stand (159 vor Vertrag, 455-B gestoppt) und der Prüfpfad in vier Schritten.",
 }
 
@@ -89,7 +90,7 @@ SECTION_MAP = [
     ("Pflegegrad, Hilfsmittel und Sicherheit", ["pflegegrad-antrag-ablauf-fristen",
                                                 "hilfsmittel-pflegekasse-uebernahme", "hilfsmittel-dusch-wc-uebernahme",
                                                 "wohnumfeldverbesserung-beantragen",
-                                                "rollator-auswahl-passform-kosten",
+                                                "rollator-auswahl-passform-kosten", "rollator-versicherung-haftpflicht",
                                                 "hausnotruf-kosten-anbieter-vergleich", "hausnotruf-sturzerkennung-oder-knopf",
                                                 "hausnotruf-mobil-gps-unterwegs", "hausnotruf-schluesselhinterlegung", "hausnotruf-kuendigen",
                                                 "hausnotruf-angehoerige-einrichten", "hausnotruf-alarm-ablauf",
