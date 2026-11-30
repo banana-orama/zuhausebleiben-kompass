@@ -9215,6 +9215,62 @@ Zusätzlich sinnvoll | Ablage für Tragen und Alltagsdinge | Korb, Stockhalter, 
 -  — https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/hilfsmittel-kaufen-im-internet-guenstiger-6909 (geprueft 2026-10-16)
 -  — https://www.recht.bund.de/bgbl/1/2026/228/VO.html (geprueft 2026-11-23)
 
+### https://zuhausebleiben-kompass.de/rollator-versicherung-haftpflicht.html
+# Rollator versichern: Pflicht, Privathaftpflicht und die Regeln für Leihe, Diebstahl und E-Modelle
+Muss ein Rollator versichert sein? Versicherungspflicht gibt es erst ab 6 km/h Motor. Was die Privathaftpflicht leistet und was bei Leihe und Diebstahl gilt.
+Quellenstand: 2026-11-30
+Für einen gewöhnlichen Rollator ohne Motor gibt es keine Versicherungspflicht.[1][3] Versicherungspflicht im Verkehrsrecht beginnt erst bei Fahrzeugen, deren bauartbedingte Höchstgeschwindigkeit 6 Kilometer pro Stunde übersteigt.[3]
+Schäden, die Sie mit dem Rollator anderen zufügen, fallen typischerweise unter Ihre private Haftpflichtversicherung; ob Ihr Tarif solche Fälle einschließt, steht in den Versicherungsbedingungen.[9][10][13] Schäden am eigenen Gerät, Verlust und Diebstahl zahlt keine Versicherung automatisch: Hier kommen je nach Fall Hausrat mit Außenversicherung oder das Gespräch mit Sanitätshaus und Krankenkasse in Betracht.[11][14] Dieser Ratgeber zeigt die Regeln mit Gesetzes- und Verbraucherquellen, Stand 30.11.2026.
+- Schaden unverzüglich der Versicherung melden.[9]
+- Nichts anerkennen und nichts bezahlen, bevor der Versicherer schriftlich zugestimmt hat.[9]
+- Fotos vom Schadenort und Kontaktdaten von Zeugen sichern; bei Diebstahl die Aktenzeichen der Polizei notieren.
+- Wurde Ihr Gerät von einem Dritten beschädigt, Ansprüche gegen diese Person richten; der Versicherer leistet, wenn eine dritte Person Ansprüche erhebt — und Sie selbst erheben Ihre Ansprüche beim Verursacher.[10]
+- Versicherungsnummer und Police bereitlegen, bevor Sie den Schaden melden.[9]
+Schaden an Dritte mit motorlosem Rollator | Privathaftpflicht prüfen; Einschluss von Krankenfahrstühlen ist Bedingungsfrage | [9][13]
+Beschädigung oder Verlust des geliehenen Geräts | Tariffrage zu geliehenen Sachen/Hilfsmitteln; zusätzlich Sanitätshaus und Kasse fragen | [11][13][16]
+Diebstahl des eigenen Geräts unterwegs | Hausrat mit Außenversicherung prüfen; nicht jeder Tarif deckt einfachen Diebstahl | [14]
+E-Rollator oder Elektrorollstuhl über 6 km/h | Kfz-Haftpflicht ist Pflicht; Nachweis über Versicherungskennzeichen | [3][4][12]
+Schaden am eigenen Gerät durch eigene Unachtsamkeit | keine Versicherung zahlt pauschal; Kosten bleiben beim Nutzer | [9]
+- Versicherungsschein und Versicherungsbedingungen bereitlegen; suchen Sie den Abschnitt zu Krankenfahrstühlen oder nicht versicherungspflichtigen Fahrzeugen.
+- Konkret nachfragen, ob Schäden mit Rollator und Krankenfahrstühlen bis 6 km/h eingeschlossen sind, und die Antwort schriftlich bestätigen lassen.[13]
+- Deckungssumme prüfen; die Verbraucherzentrale empfiehlt mindestens 10 Millionen Euro.[9]
+- Bei geliehenen Geräten die Ausgabebedingungen von Sanitätshaus und Krankenkasse zu Verlust und Beschädigung erfragen.[11][16]
+- Prüfen Sie, ob Ihre Privathaftpflicht geliehene Sachen beziehungsweise Hilfsmittel einschließt.[11]
+- Bei Hausrat die Außenversicherung und den einfachen Diebstahl außerhalb der Wohnung prüfen.[14]
+- Bei einem E-Modell über 6 km/h: Kfz-Haftpflicht abschließen, Versicherungskennzeichen führen, Verkehrsjahr vom 1. März bis Ende Februar beachten.[3][4][12]
+- Nach einem Schaden: melden, dokumentieren und nichts anerkennen, bevor der Versicherer zugestimmt hat.[9]
+- Bei Tarifwechsel die Krankenfahrstuhl-Klausel im neuen Tarif prüfen, bevor Sie den alten kündigen.[13]
+- Datum des Gesprächs und genannte Tarifpunkte notieren (Stand dieses Ratgebers: 30.11.2026).
+### FAQ: 
+
+### FAQ: 
+
+### FAQ: 
+
+### FAQ: 
+
+### FAQ: 
+
+### FAQ: 
+
+## Quellen
+-  — https://www.gesetze-im-internet.de/stvg/__1.html (geprueft 2026-11-30)
+-  — https://www.gesetze-im-internet.de/pflvg/__1.html (geprueft 2026-11-30)
+-  — https://www.gesetze-im-internet.de/pflvg/__1a.html (geprueft 2026-11-30)
+-  — https://www.gesetze-im-internet.de/fzv_2023/__52.html (geprueft 2026-11-30)
+-  — https://www.gesetze-im-internet.de/fzv_2023/__4.html (geprueft 2026-11-30)
+-  — https://www.gesetze-im-internet.de/sgb_5/__33.html (geprueft 2026-11-30)
+-  — https://www.gesetze-im-internet.de/sgb_5/__61.html (geprueft 2026-11-30)
+-  — https://www.recht.bund.de/bgbl/1/2026/228/VO.html (geprueft 2026-11-30)
+-  — https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/private-haftpflichtversicherung-ein-absolutes-muss-fuer-alle-13891 (geprueft 2026-11-30)
+-  — https://www.bundderversicherten.de/downloads/infoblaetter/haftpflicht-unfall-und-rechtsschutz/bdv-infoblatt-privathaftpflichtversicherung.pdf (geprueft 2026-11-30)
+-  — https://seniorenportal.de/ratgeber/vorsorge-finanzen/finanz-ratgeber/privathaftpflicht-50-plus (geprueft 2026-11-30)
+-  — https://adac.de/verkehr/verkehrssicherheit/aeltere-autofahrer/elektromobile-fuer-senioren (geprueft 2026-11-30)
+-  — https://rehamed.me/magazin/versicherung-fuer-den-elektrorollstuhl (geprueft 2026-11-30)
+-  — https://www.der-querschnitt.de/rollstuhl-oder-rollator-geklaut-wer-kommt-fuer-den-schaden-auf-79486 (geprueft 2026-11-30)
+-  — https://inshared.de/haftpflichtversicherung/private-haftpflichtversicherung/senioren (geprueft 2026-11-30)
+-  — https://www.ndr.de/ratgeber/gesundheit/Hilfsmittel-So-laeuft-die-Kostenuebernahme-fuer-Rollator-und-Co,hilfsmittel100.html (geprueft 2026-11-30)
+
 ### https://zuhausebleiben-kompass.de/treppenlift-angebote-vergleichen.html
 # Treppenlift-Angebote vergleichen: So erkennen Sie, was wirklich drinsteckt
 Welche Positionen ein Treppenlift-Angebot enthalten muss und wie Sie zwei Angebote wirklich vergleichbar machen — mit Beispielaufstellung und Fallen.
@@ -13159,6 +13215,58 @@ Handicare | Freecurve / 4000 / 1000 / 1000XXL (gerade) | 125 / 115–137 / 160 /
 -  — https://www.treppenliftwissen.de/ratgeber/treppenlift-hohe-traglast/ (geprueft 2026-10-27)
 -  — https://www.treppenlifter.me/treppenlift-fuer-uebergewichtige.html (geprueft 2026-10-27)
 -  — https://hiro.de/preise/ (geprueft 2026-10-27)
+
+### https://zuhausebleiben-kompass.de/treppenlift-mieten-oder-kaufen.html
+# Treppenlift mieten oder kaufen? Die Entscheidung mit Zahlen
+Mieten oder kaufen? Die Faustregeln der Anbieter widersprechen sich. Modellrechnung mit Break-even 23,6 Monate, Zuschuss-Anrechnung, KfW-Stand und Prüfpfad.
+Quellenstand: 2026-11-30
+Mieten und Kauf trennen in jeder Rechnung dieselben zwei Größen: die voraussichtliche Nutzungsdauer und die Form Ihrer Treppe. In unserer Modellrechnung mit offen ausgewiesenen, erfundenen Beispielwerten liegt der rechnerische Gleichstand zwischen Miete und Kauf bei 23,6 Monaten Nutzung – die Faustregeln der Anbieter im Suchverlauf nennen dagegen Grenzen von „2 bis 3“ und „drei bis vier“ Jahren bis hin zu einem Break-even von „rund 44 Monaten“.[12][10][11]
+Diese Ratgeber-Seite zeigt beide Wege mit den belegten Zahlen, dokumentiert, wo die Portale sich widersprechen, und führt in vier Schritten zu einer Entscheidung auf Basis Ihrer eigenen Angebote. Alle Modellwerte sind erfundene Rechenwerte; für Ihre Treppe zählt nur ein verbindliches Angebot nach dem Aufmaß.*
+Siemer Treppenlifte (Händler) | Kauf, wenn Bedarf „länger als 2 bis 3 Jahre“[12] | Verkauft Treppenlifte; Miete gibt es dort „ausschließlich bei Kurven-Treppenliften“[12]
+pflege.net (Vergleichsportal) | Miete bei „weniger als drei bis vier Jahre“[10] | Vermittelt Angebotsanfragen für Kauf und Miete; wir prüfen die Archivfassung vom 09.08.2026, der Live-Abruf am 30.11.2026 war gesperrt[10]
+pflege-panorama.de (Ratgeberportal) | Break-even „rund 44 Monate“ in der eigenen Beispielrechnung[11] | Portalangabe mit eigener Modellrechnung, Annahmen teils offengelegt[11]
+6 Monate | 2.820 Euro | 5.185 Euro | Miete
+12 Monate | 3.690 Euro | 5.250 Euro | Miete
+24 Monate | 5.430 Euro | 5.380 Euro | etwa gleich
+36 Monate | 7.170 Euro | 5.510 Euro | Kauf
+1. Nutzungsdauer schätzen | Realen Bedarf über Monate und Jahre aufschreiben: Reha geplant, Zustand stabil oder veränderlich?* | Erste Tendenz: kurzer Bedarf spricht für Miete, dauerhafter Bedarf für Kauf oder Gebrauchtkauf
+2. Pflegekasse vorab fragen | Konkret nach der Anrechnung bei Miete und bei Kauf fragen; das Gesetz gibt nur den Höchstbetrag von 4 180 Euro je Maßnahme und Fristen von drei bzw. fünf Wochen vor.[1] | Zwei Eigenanteile als Ausgangszahlen
+3. Beide Angebote rechnen | Miet- und Kaufangebot nach Aufmaß über dieselbe Nutzungsdauer summieren, Wartung und Rückbau einbeziehen;[12] Festpreise verlangen.[5] | Ein eigener Break-even in Monaten statt einer übernommenen Faustregel
+4. Förderstand und Vertrag prüfen | KfW-Stand vor dem Vertrag prüfen: 159 vor Unterschied klären,[3] 455-B ist aktuell gestoppt;[2] Mindestlaufzeit, Rückbau und Widerrufsregeln schriftlich fixieren.[5][4] | Entscheidung auf Belegbasis statt auf Portalaussage
+- Gehört die Anlage bei Miete während der gesamten Laufzeit dem Anbieter, und wer arbeitet bei Defekten?*
+- Welche drei Beträge nennt das Mietangebot: Einmalzahlung, monatliche Rate, Rückbau?[12]
+- Wie lang ist die Mindestmietdauer, und welche Raten bleiben bei früherem Ende fällig?*
+- Ist das Kaufangebot ein Festpreis inklusive Montage, oder ist mit einer Überschreitung bis 20 Prozent zu rechnen?[5]
+- Welcher Zahlungsweg gilt: Einmalzahlung, Raten oder ein beworbenes Herstellermodell wie 50 % bei Montage?[7]
+- Welchen Zuschussbetrag bestätigt die Pflegekasse für Miete und für Kauf schriftlich?*
+- Welche Förderung ist vor dem Vertrag zu sichern (KfW 159), und welche ist aktuell gestoppt (455-B)?[3][2]
+- Was passiert bei Mietende: Wer demontiert, wer richtet die Treppe wieder her, welche Kosten bleiben?*
+- Welche Klauseln regeln Widerruf und Rückgabe, und welche Teile gelten als Maßanfertigung ohne Widerruf?[4][5]
+### FAQ: 
+
+### FAQ: 
+
+### FAQ: 
+
+### FAQ: 
+
+### FAQ: 
+
+### FAQ: 
+
+## Quellen
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-11-30)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/ (geprueft 2026-11-30)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/ (geprueft 2026-11-30)
+-  — https://www.gesetze-im-internet.de/bgb/__312g.html (geprueft 2026-11-30)
+-  — https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/treppenlifte-das-muessen-sie-ueber-planung-und-umsetzung-wissen-10711 (geprueft 2026-11-30)
+-  — https://www.tke-homesolutions.de/ (geprueft 2026-11-30)
+-  — https://www.tke-homesolutions.de/preise/treppenlift-finanzierung/ (geprueft 2026-11-30)
+-  — https://hiro.de/treppenlift-mieten/ (geprueft 2026-11-30)
+-  — https://treppenlift.io/miete/ (geprueft 2026-11-30)
+-  — https://pflege.net/ratgeber/treppenlift-mieten-oder-kaufen (geprueft 2026-11-30)
+-  — https://pflege-panorama.de/ratgeber/treppenlift-mieten-lohnt-sich-die-miete-oder-kauf (geprueft 2026-11-30)
+-  — https://www.siemer-treppenlifte.de/ratgeber/treppenlift-finanzierung/mieten-oder-kaufen (geprueft 2026-11-30)
 
 ### https://zuhausebleiben-kompass.de/treppenlift-mieten.html
 # Treppenlift mieten: Wann die Miete passt und wann nicht

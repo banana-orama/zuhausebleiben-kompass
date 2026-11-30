@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="780" viewBox="0 0 1100 780" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">Treppenlift mieten oder kaufen? Das Modell in Zahlen</title>
+  <desc id="svgDesc">Gegenüberstellung der erfundenen Modellwerte für Miete (Bereitstellungspauschale 1.950 Euro, monatlich 145 Euro inklusive Wartung, Mindestlaufzeit beachten, Eigentum bleibt beim Anbieter) und Kauf (Anschaffung inklusive Montage 5.120 Euro, Wartung 130 Euro pro Jahr, Pflegekassen-Zuschuss als Ermessensleistung bis höchstens 4.180 Euro, Eigentum geht über). Der rechnerische Gleichstand liegt im Modell bei 23,6 Monaten Nutzung. Darunter der Entscheidungspfad in vier Schritten: Nutzungsdauer schätzen, Pflegekasse fragen, beide Angebote rechnen, Förderstand und Vertrag prüfen.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <style>
+    .box { fill:#ffffff; stroke:#cbd5e1; stroke-width:1.5; }
+    .miete { fill:#eef6f1; stroke:#2f6f4f; stroke-width:2; }
+    .kauf { fill:#f4f7fb; stroke:#3b6ea5; stroke-width:2; }
+    .mid { fill:#fdf7ec; stroke:#b08330; stroke-width:2; }
+    .lbl { font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif; font-size:17px; fill:#1f2937; }
+    .lbl-b { font-weight:700; }
+    .small { font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif; font-size:14px; fill:#475569; }
+    .marker { font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif; font-size:15px; font-weight:700; fill:#ffffff; }
+    .circ { stroke:#ffffff; stroke-width:2; }
+    .line { stroke:#374151; stroke-width:2; fill:none; }
+  </style>
+
+  <rect x="0" y="0" width="1100" height="780" fill="#f8fafc"/>
+  <text x="550" y="44" text-anchor="middle" class="lbl lbl-b" font-size="22">Treppenlift mieten oder kaufen? Das Modell in Zahlen</text>
+
+  <!-- Panel Miete -->
+  <rect class="box miete" x="40" y="70" width="500" height="280" rx="12"/>
+  <text x="64" y="102" class="lbl lbl-b" font-size="18">Miete</text>
+  <text x="140" y="102" class="small">Beispielwerte erfunden</text>
+  <text x="64" y="138" class="lbl">Bereitstellungspauschale: 1.950 Euro</text>
+  <text x="64" y="170" class="lbl">Monatsrate: 145 Euro inkl. Wartung</text>
+  <text x="64" y="202" class="lbl">Mindestlaufzeit: Raten laufen weiter</text>
+  <text x="64" y="234" class="lbl">Eigentum bleibt beim Anbieter</text>
+  <text x="64" y="272" class="small">kurvige Treppe: Schiene wird zur</text>
+  <text x="64" y="292" class="small">Einzelanfertigung und bleibt unbrauchbar</text>
+
+  <!-- Panel Kauf -->
+  <rect class="box kauf" x="560" y="70" width="500" height="280" rx="12"/>
+  <text x="584" y="102" class="lbl lbl-b" font-size="18">Kauf</text>
+  <text x="640" y="102" class="small">Beispielwerte erfunden</text>
+  <text x="584" y="138" class="lbl">Anschaffung inkl. Montage: 5.120 Euro</text>
+  <text x="584" y="170" class="lbl">Wartung: 130 Euro pro Jahr</text>
+  <text x="584" y="202" class="lbl">Pflegekasse: Ermessen, max. 4.180 Euro</text>
+  <text x="584" y="234" class="lbl">Eigentum geht über</text>
+  <text x="584" y="272" class="small">Herstellerangabe gerade Treppe:</text>
+  <text x="584" y="292" class="small">ab 5.300 EUR, kurvig ab 10.000 EUR</text>
+
+  <!-- Mittelstreifen Break-even -->
+  <rect class="box mid" x="40" y="380" width="1020" height="70" rx="12"/>
+  <text x="550" y="409" text-anchor="middle" class="lbl lbl-b">Rechnerischer Gleichstand im Modell: 23,6 Monate Nutzung</text>
+  <text x="550" y="433" text-anchor="middle" class="small">davor Miete günstiger, danach Kauf – in den Faustregeln der Anbieter liegen die Grenzen zwischen 2–3 und 3–4 Jahren bzw. 44 Monaten</text>
+
+  <!-- Entscheidungspfad -->
+  <text x="40" y="488" class="lbl lbl-b" font-size="18">Entscheidungspfad in vier Schritten</text>
+
+  <rect class="box" x="40" y="506" width="235" height="118" rx="12"/>
+  <circle class="circ" cx="70" cy="536" r="14" fill="#2f6f4f"/>
+  <text x="70" y="541" text-anchor="middle" class="marker">1</text>
+  <text x="94" y="541" class="lbl lbl-b">Nutzungsdauer</text>
+  <text x="94" y="562" class="lbl lbl-b">schätzen</text>
+  <text x="64" y="590" class="small">kurz, dauerhaft</text>
+  <text x="64" y="608" class="small">oder unklar?</text>
+
+  <path class="line" d="M275,565 L298,565" marker-end="url(#arr)"/>
+
+  <rect class="box" x="300" y="506" width="235" height="118" rx="12"/>
+  <circle class="circ" cx="330" cy="536" r="14" fill="#b08330"/>
+  <text x="330" y="541" text-anchor="middle" class="marker">2</text>
+  <text x="354" y="541" class="lbl lbl-b">Pflegekasse</text>
+  <text x="354" y="562" class="lbl lbl-b">vorab fragen</text>
+  <text x="324" y="590" class="small">Anrechnung bei Miete</text>
+  <text x="324" y="608" class="small">und Kauf, Ermessen</text>
+
+  <path class="line" d="M535,565 L558,565" marker-end="url(#arr)"/>
+
+  <rect class="box" x="560" y="506" width="235" height="118" rx="12"/>
+  <circle class="circ" cx="590" cy="536" r="14" fill="#b08330"/>
+  <text x="590" y="541" text-anchor="middle" class="marker">3</text>
+  <text x="614" y="541" class="lbl lbl-b">Beide Angebote</text>
+  <text x="614" y="562" class="lbl lbl-b">rechnen</text>
+  <text x="584" y="590" class="small">gleicher Zeithorizont,</text>
+  <text x="584" y="608" class="small">eigener Break-even</text>
+
+  <path class="line" d="M795,565 L818,565" marker-end="url(#arr)"/>
+
+  <rect class="box" x="820" y="506" width="235" height="118" rx="12"/>
+  <circle class="circ" cx="850" cy="536" r="14" fill="#3b6ea5"/>
+  <text x="850" y="541" text-anchor="middle" class="marker">4</text>
+  <text x="874" y="541" class="lbl lbl-b">Förderstand und</text>
+  <text x="874" y="562" class="lbl lbl-b">Vertrag prüfen</text>
+  <text x="844" y="590" class="small">KfW 159 vor Vertrag,</text>
+  <text x="844" y="608" class="small">455-B gestoppt</text>
+
+  <!-- Hinweis -->
+  <rect class="box" x="40" y="650" width="1020" height="56" rx="12"/>
+  <text x="550" y="674" text-anchor="middle" class="small">Die Faustregeln der Anbieter widersprechen sich (2–3 Jahre, 3–4 Jahre, 44 Monate) – jede Rechnung setzt andere Annahmen.</text>
+  <text x="550" y="694" text-anchor="middle" class="small">Entscheidend sind die eigenen Angebotszahlen über denselben Zeithorizont.</text>
+
+  <text x="550" y="742" text-anchor="middle" class="small">Schematische KI-Illustration mit erfundenen Beispielwerten wie im Mieten-Ratgeber. Quellen abgerufen am 30.11.2026.</text>
+</svg>

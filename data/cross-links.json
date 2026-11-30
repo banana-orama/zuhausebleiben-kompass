@@ -2,28 +2,117 @@
   "version": 1,
   "purpose": "Redaktionelle Related-Link-Empfehlungen aus der Magnet-Analyse (GROWTH-BACKLOG.md, 19.10.2026). Der Renderer setzt diese Ziele VOR die Cluster-Pool-Auswahl; die Related-Liste bleibt genau 3 Einträge. Rollator → Hilfsmittel-Kostenübernahme ist als Early-CTA über die specialMap bereits umgesetzt und daher hier NICHT doppelt geführt. Gate: test_cross_links.py liest dieselbe Datei (eine Quelle der Wahrheit).",
   "links": {
-    "pflegegrad-antrag-ablauf-fristen": ["verhinderungspflege-tagespflege-ueberblick", "tuerbreiten-schwellen-schnellcheck"],
-    "treppenlift-mietwohnung": ["tuerbreiten-schwellen-schnellcheck"],
-    "hausnotruf-kosten-anbieter-vergleich": ["treppenlift-zuschuss"],
-    "hausnotruf-sturzerkennung-oder-knopf": ["treppenlift-zuschuss"],
-    "beleuchtung-orientierung-im-alter": ["hilfsmittel-pflegekasse-uebernahme"],
-    "wohnumfeldverbesserung-beantragen": ["hilfsmittel-pflegekasse-uebernahme", "pflegegrad-antrag-ablauf-fristen"],
-    "wohnung-anpassen-nach-krankenhausentlassung": ["treppenlift-foerderung-ohne-pflegegrad", "hausnotruf-kosten-anbieter-vergleich", "treppenlift-mieten"],
-    "hausnotruf-mobil-gps-unterwegs": ["hausnotruf-sturzerkennung-oder-knopf", "hausnotruf-kosten-anbieter-vergleich", "hilfsmittel-pflegekasse-uebernahme"],
-    "hausnotruf-schluesselhinterlegung": ["hausnotruf-kosten-anbieter-vergleich", "hausnotruf-sturzerkennung-oder-knopf"],
-    "hausnotruf-kuendigen": ["hausnotruf-kosten-anbieter-vergleich", "hilfsmittel-pflegekasse-uebernahme"],
-    "hausnotruf-smartwatch-als-ersatz": ["hausnotruf-kosten-anbieter-vergleich", "hausnotruf-sturzerkennung-oder-knopf", "hausnotruf-mobil-gps-unterwegs"],
-    "hausnotruf-angehoerige-einrichten": ["hausnotruf-kosten-anbieter-vergleich", "hausnotruf-schluesselhinterlegung", "hausnotruf-mobil-gps-unterwegs"],
-    "treppenlift-unserioese-anbieter": ["treppenlift-angebote-vergleichen", "treppenlift-mieten", "treppenlift-kosten"],
-    "treppenlift-foerderung-ohne-pflegegrad": ["treppenlift-zuschuss", "treppenlift-finanzierung", "treppenlift-gebraucht-oder-neu"],
-    "treppenlift-aufmass-termin": ["treppenlift-angebote-vergleichen", "treppenlift-unserioese-anbieter", "treppenlift-schmale-treppe"],
-    "wanne-zur-dusche": ["badumbau-angebote-vergleichen"],
-    "badumbau-kosten": ["badumbau-angebote-vergleichen", "wohnumfeldverbesserung-beantragen", "wanne-zur-dusche"],
-    "hausnotruf-fuer-paare": ["hausnotruf-kosten-anbieter-vergleich", "hausnotruf-alarm-ablauf", "hausnotruf-angehoerige-einrichten"],
-    "treppenlift-eigentumswohnung-weg": ["treppenlift-mietwohnung", "wohnumfeldverbesserung-beantragen", "treppenlift-kosten"],
-    "wohnberatung-anlaufstellen": ["wohnumfeldverbesserung-beantragen", "hilfsmittel-pflegekasse-uebernahme", "tuerbreiten-schwellen-schnellcheck"],
-    "treppenlift-mieten-oder-kaufen": ["treppenlift-mieten", "treppenlift-gebraucht-oder-neu", "treppenlift-finanzierung"],
-    "rollator-versicherung-haftpflicht": ["rollator-auswahl-passform-kosten", "hilfsmittel-pflegekasse-uebernahme", "pflegegrad-antrag-ablauf-fristen"]
+    "pflegegrad-antrag-ablauf-fristen": [
+      "verhinderungspflege-tagespflege-ueberblick",
+      "tuerbreiten-schwellen-schnellcheck"
+    ],
+    "treppenlift-mietwohnung": [
+      "tuerbreiten-schwellen-schnellcheck"
+    ],
+    "hausnotruf-kosten-anbieter-vergleich": [
+      "treppenlift-zuschuss",
+      "hausnotruf-kuendigen",
+      "hausnotruf-smartwatch-als-ersatz"
+    ],
+    "hausnotruf-sturzerkennung-oder-knopf": [
+      "treppenlift-zuschuss"
+    ],
+    "beleuchtung-orientierung-im-alter": [
+      "hilfsmittel-pflegekasse-uebernahme"
+    ],
+    "wohnumfeldverbesserung-beantragen": [
+      "hilfsmittel-pflegekasse-uebernahme",
+      "pflegegrad-antrag-ablauf-fristen"
+    ],
+    "wohnung-anpassen-nach-krankenhausentlassung": [
+      "treppenlift-foerderung-ohne-pflegegrad",
+      "hausnotruf-kosten-anbieter-vergleich",
+      "treppenlift-mieten"
+    ],
+    "hausnotruf-mobil-gps-unterwegs": [
+      "hausnotruf-sturzerkennung-oder-knopf",
+      "hausnotruf-kosten-anbieter-vergleich",
+      "hilfsmittel-pflegekasse-uebernahme"
+    ],
+    "hausnotruf-schluesselhinterlegung": [
+      "hausnotruf-kosten-anbieter-vergleich",
+      "hausnotruf-sturzerkennung-oder-knopf"
+    ],
+    "hausnotruf-kuendigen": [
+      "hausnotruf-kosten-anbieter-vergleich",
+      "hilfsmittel-pflegekasse-uebernahme"
+    ],
+    "hausnotruf-smartwatch-als-ersatz": [
+      "hausnotruf-kosten-anbieter-vergleich",
+      "hausnotruf-sturzerkennung-oder-knopf",
+      "hausnotruf-mobil-gps-unterwegs"
+    ],
+    "hausnotruf-angehoerige-einrichten": [
+      "hausnotruf-kosten-anbieter-vergleich",
+      "hausnotruf-schluesselhinterlegung",
+      "hausnotruf-mobil-gps-unterwegs"
+    ],
+    "treppenlift-unserioese-anbieter": [
+      "treppenlift-angebote-vergleichen",
+      "treppenlift-mieten",
+      "treppenlift-kosten"
+    ],
+    "treppenlift-foerderung-ohne-pflegegrad": [
+      "treppenlift-zuschuss",
+      "treppenlift-finanzierung",
+      "treppenlift-gebraucht-oder-neu"
+    ],
+    "treppenlift-aufmass-termin": [
+      "treppenlift-angebote-vergleichen",
+      "treppenlift-unserioese-anbieter",
+      "treppenlift-schmale-treppe"
+    ],
+    "wanne-zur-dusche": [
+      "badumbau-angebote-vergleichen"
+    ],
+    "badumbau-kosten": [
+      "badumbau-angebote-vergleichen",
+      "wohnumfeldverbesserung-beantragen",
+      "wanne-zur-dusche"
+    ],
+    "hausnotruf-fuer-paare": [
+      "hausnotruf-kosten-anbieter-vergleich",
+      "hausnotruf-alarm-ablauf",
+      "hausnotruf-angehoerige-einrichten"
+    ],
+    "treppenlift-eigentumswohnung-weg": [
+      "treppenlift-mietwohnung",
+      "wohnumfeldverbesserung-beantragen",
+      "treppenlift-kosten"
+    ],
+    "wohnberatung-anlaufstellen": [
+      "wohnumfeldverbesserung-beantragen",
+      "hilfsmittel-pflegekasse-uebernahme",
+      "tuerbreiten-schwellen-schnellcheck"
+    ],
+    "treppenlift-mieten-oder-kaufen": [
+      "treppenlift-mieten",
+      "treppenlift-gebraucht-oder-neu",
+      "treppenlift-finanzierung"
+    ],
+    "rollator-versicherung-haftpflicht": [
+      "rollator-auswahl-passform-kosten",
+      "hilfsmittel-pflegekasse-uebernahme",
+      "pflegegrad-antrag-ablauf-fristen"
+    ],
+    "bad-umbau-barrierefrei": [
+      "hilfsmittel-dusch-wc-uebernahme"
+    ],
+    "treppenlift-kosten": [
+      "treppenlift-maximalgewicht",
+      "treppenlift-mieten-oder-kaufen"
+    ],
+    "treppenlift-sitzlift-oder-stehlift": [
+      "treppenlift-plattformlift-rollstuhllift"
+    ],
+    "treppenlift-mieten": [
+      "treppenlift-mieten-oder-kaufen"
+    ]
   },
   "rationale": {
     "pflegegrad-antrag-ablauf-fristen": "Entlastungs-Pfad nach Bescheid (verhinderungspflege-ueberblick) + Wohnraumanpassung nach Pflegegrad (tuerbreiten): natürliche Anschlussfragen",

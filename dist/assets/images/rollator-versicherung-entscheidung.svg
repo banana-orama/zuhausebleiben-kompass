@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="640" viewBox="0 0 1180 640" role="img" aria-labelledby="title desc">
+<title id="title">Rollator Versicherung: Entscheidungshilfe mit drei Faellen</title>
+<desc id="desc">Schematische Entscheidungshilfe mit drei Wegen: Schaden an Dritte mit einem Rollator ohne Motor fuehrt zur Pruefung der Privathaftpflicht mit Krankenfahrstuhl-Bedingungsfrage, Schaden oder Diebstahl am eigenen Geraet zu Sanitaetshaus und Krankenkasse bei Leihe beziehungsweise Hausrat mit Aussenversicherung, motorisierte Modelle ueber 6 km/h zur Pflicht der Kfz-Haftpflicht mit Versicherungskennzeichen.</desc>
+<rect width="1180" height="640" fill="#f7f5ef"/>
+<text x="44" y="48" fill="#245b47" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="1">ROLLATOR · VERSICHERUNG</text>
+<text x="44" y="98" fill="#243b35" font-family="Georgia,'Times New Roman',serif" font-size="34">Welche Absicherung greift bei welchem Fall?</text>
+<text x="44" y="130" fill="#5a6b64" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="17">Versicherungspflicht beginnt erst bei Fahrzeugen über 6 km/h — für alles andere gilt die Tariffrage.</text>
+
+<rect x="44" y="164" width="400" height="92" rx="10" fill="#ffffff" stroke="#245b47" stroke-width="2"/>
+<text x="64" y="196" fill="#243b35" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="20" font-weight="600">Rollator ohne Motor</text>
+<text x="64" y="220" fill="#41544d" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="15">Schaden an andere Personen</text>
+<text x="64" y="242" fill="#41544d" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="15">oder fremdes Eigentum?</text>
+<path d="M452 210 L496 210" stroke="#245b47" stroke-width="3"/>
+<path d="M496 202 L512 210 L496 218 Z" fill="#245b47"/>
+<rect x="520" y="164" width="616" height="92" rx="10" fill="#e7f0ea" stroke="#245b47" stroke-width="2"/>
+<text x="540" y="196" fill="#245b47" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="20" font-weight="600">Privathaftpflicht prüfen</text>
+<text x="540" y="220" fill="#2f4a40" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="15">Sie deckt Schäden an Dritte; ob der Tarif Kranken-</text>
+<text x="540" y="242" fill="#2f4a40" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="15">fahrstühle einschließt, vorab schriftlich bestätigen lassen</text>
+
+<rect x="44" y="284" width="400" height="92" rx="10" fill="#ffffff" stroke="#245b47" stroke-width="2"/>
+<text x="64" y="316" fill="#243b35" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="20" font-weight="600">Schaden am eigenen Gerät</text>
+<text x="64" y="340" fill="#41544d" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="15">geliehen: Beschädigung, Verlust</text>
+<text x="64" y="362" fill="#41544d" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="15">eigen: Sturz, Diebstahl unterwegs</text>
+<path d="M452 330 L496 330" stroke="#245b47" stroke-width="3"/>
+<path d="M496 322 L512 330 L496 338 Z" fill="#245b47"/>
+<rect x="520" y="284" width="616" height="92" rx="10" fill="#e7f0ea" stroke="#245b47" stroke-width="2"/>
+<text x="540" y="316" fill="#245b47" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="20" font-weight="600">Erst fragen, dann ersetzen</text>
+<text x="540" y="340" fill="#2f4a40" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="15">Leihe: Sanitätshaus und Kasse; geliehene Sachen</text>
+<text x="540" y="362" fill="#2f4a40" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="15">sind Tariffrage. Diebstahl: Hausrat-Außenversicherung prüfen</text>
+
+<rect x="44" y="404" width="400" height="92" rx="10" fill="#ffffff" stroke="#245b47" stroke-width="2"/>
+<text x="64" y="436" fill="#243b35" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="20" font-weight="600">Motorisiert über 6 km/h?</text>
+<text x="64" y="460" fill="#41544d" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="15">E-Rollator, Elektrorollstuhl,</text>
+<text x="64" y="482" fill="#41544d" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="15">Elektromobil</text>
+<path d="M452 450 L496 450" stroke="#245b47" stroke-width="3"/>
+<path d="M496 442 L512 450 L496 458 Z" fill="#245b47"/>
+<rect x="520" y="404" width="616" height="92" rx="10" fill="#e7f0ea" stroke="#245b47" stroke-width="2"/>
+<text x="540" y="436" fill="#245b47" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="20" font-weight="600">Kfz-Haftpflicht ist Pflicht</text>
+<text x="540" y="460" fill="#2f4a40" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="15">Nachweis: Versicherungskennzeichen</text>
+<text x="540" y="482" fill="#2f4a40" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="15">Verkehrsjahr 1. März bis Ende Februar</text>
+
+<rect x="44" y="528" width="22" height="22" fill="#ffffff" stroke="#245b47" stroke-width="2"/>
+<text x="76" y="545" fill="#41544d" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="15">Auslöser</text>
+<rect x="204" y="528" width="22" height="22" fill="#e7f0ea" stroke="#245b47" stroke-width="2"/>
+<text x="236" y="545" fill="#41544d" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="15">Erste Adresse</text>
+<rect x="420" y="528" width="22" height="22" fill="#f6e3c5" stroke="#b58a3c" stroke-width="2"/>
+<text x="452" y="545" fill="#7a5a24" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="15">Tarif- bzw. Bedingungsfrage prüfen</text>
+
+<rect x="44" y="572" width="770" height="44" rx="10" fill="#f6e3c5" stroke="#b58a3c" stroke-width="2"/>
+<text x="64" y="600" fill="#7a5a24" font-family="'Avenir Next','Segoe UI',Arial,sans-serif" font-size="16">Maßgeblich sind Ihre Versicherungsbedingungen — keine Tarifempfehlung, keine Rechtsberatung.</text>
+</svg>
