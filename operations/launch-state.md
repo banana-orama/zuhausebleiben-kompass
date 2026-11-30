@@ -342,3 +342,8 @@ Aktualisiert: 2026-11-13, 16:47 (Wochenbericht-Lauf: **Liftstar-Follow-up gesend
 - Keine 40–60-€-Zahlen mehr als aktuell — Referenz ist das Awin-Profil (50/500 €).
 - Keine Gesundheitsdaten, keine PII in Messung; Consent-Revision bump vor jeder Aktivierung neuer Tracker.
 - Vor jedem Commit fremde WIP-Dateien prüfen; nur eigene Artefakte stagen.
+
+## Prioritätsentscheid 30.11. (Nutzer): Traffic vor Monetarisierung
+- Keine neuen Partner-Aktivierungen/Pushes bis Traffic-Phase steht; bestehende Live-Strecken (Malteser, Aroundhome) laufen unangetastet.
+- Lifta-Qualifizierungsrunde ehrlich beantwortet (Sent 1035, 30.11.): unter 5.000-Schwelle offen benannt, Testzeitraum oder Wiedervorlage angeboten.
+- Traffic-Hebel aktiv: GSC-API-Integration (gcloud ADC, Quota gen-lang-client-0840820042), GSC-Miner-Cron 3a3336602ccc (täglich 7:30), llms-full.txt (211 KB Korpus), IndexNow 61 URLs, 4 Daten-Asset-Gists, Blitz-Leads auf Top-3-Impressions-Seiten.
