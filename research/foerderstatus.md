@@ -2,7 +2,32 @@
 
 # Prüflauf-Einträge: neuester oben, Marker "AKTUELL" wandert mit.
 
-## Prüflauf 23.11.2026, 08:20–08:55 CET (cron, autonomous) — AKTUELL
+## Prüflauf 30.11.2026, 08:20–08:45 CET (cron, autonomous) — AKTUELL
+
+**Ergebnis in einem Satz:** Alle förderrelevanten Zahlen und Rechtsaussagen des Live-Contents stimmen zum Quellenstand vom 30.11.2026 — **null sachliche Abweichungen** (49 curl-Volltext-Assertionen PASS, Browser-Check 11/11, Link-Check 242/254 HTTP 200 — 12 Fails, davon 11 Domain-weite Bot-Wall/503-Klassifikationen und 1 Egress-TLS-Fall → **1 kosmetischer URL-Normalisierungs-Fix als einziger Content-Fix**). Geändert wurden: DRV-Zitier-URL → www-Form, 38 × `checked_at` → 2026-11-30, 9 sichtbare KfW-Abrufdaten „23. → 30. November 2026" + Ampel-Header „Status am 30.11.2026".
+
+**DRV-URL-Fix (der einzige Content-Fix heute):** `treppenlift-foerderung-ohne-pflegegrad` [20] zitierte die **Nicht-www-Form** `https://deutsche-rentenversicherung.de/DRV/DE/Reha/Berufliche-Reha/berufliche-reha.html` — diese scheitert von unserem Egress am TLS-Handshake (curl 000, wiederholt), während die **www-Form direkt 200** antwortet (kein Redirect; canonical = www-Form ohne Trailing Slash). Vor der Normalisierung wurden die **4 Verbatim-Zitate** des Artikels inhaltlich auf der www-Form geprüft: „Um- und Ausbau Ihres Wohnbereichs", „Ihren Arbeitsplatz möglichst barrierefrei und selbständig zu erreichen", „nicht in erster Linie einer besseren Lebensqualität dienen", „vor der Haus- bzw. vor der Wohnungstür" — **4/4 PASS** (Belege `research/verify_drv_301126.py` + `foerder-301126-drv-berufliche-reha.html`). Kosmetischer Zitier-Fix wie die KfW-Kanonikalisierung am 02.11., kein Inhaltsfehler; `checked_at` → heute.
+
+**Verifiziert am 30.11.2026 (Belege `research/evidence/foerder-301126-*.html`, Skripte `research/fetch_foerder_301126.py` / `verify_foerder_301126.py`, Logs je *.log):**
+- **§ 40 SGB XI** (gesetze-im-internet, ISO-8859-1): 15/15 PASS — Abs. 2 „42 Euro" ✓, Abs. 3 „zehn vom Hundert, höchstens jedoch 25 Euro je Pflegehilfsmittel" ✓, Abs. 4 „subsidiär"/Zweckformel/„4 180 Euro je Maßnahme"/Ganzsatz-verbatim/„16 720 Euro"/anteilig ✓, Abs. 7 „drei Wochen"/„fünf Wochen"/„als genehmigt" ✓, Fußnote „ab dem 1.1.2025" ✓ — unverändert.
+- **KfW 455-B**: 7/7 PASS (curl) + 6/6 im Browser sichtbar — Antragstopp inkl. Money-Page-Verbatim, „ausgeschöpft", „Laufende Anträge nicht betroffen", „reserviert", 2027 (bedingt), „noch nicht mit Ihrem Vorhaben begonnen". **Kein Neustart-Hinweis**: einziger „2026"-Treffer = Copyright-Footer.
+- **KfW 159**: 9/9 PASS (curl) + 5/5 Browser (1 sichtbar, 4 Akkordeon/DOM) — 50.000 €/WE, Haushaltsvorbehalt, kein Rechtsanspruch, Fachunternehmen, vor Vertragsabschluss, Treppenlifte, Kombinations-Ausschluss, Nachfinanzierungs-Ausschluss. Canonical = zitierte Umlaut+Slash-Form.
+- **BMG Zuschüsse Wohnungsanpassung**: 4/4 PASS + 2.090 € Wohngemeinschaft ✓ + **Zinspassage unverändert**: „…zinsvergünstigte Kredite ab 2,19 Prozent (Stand: 10. Juli 2025) bis zu einer Höhe von 50.000 Euro…" → Artikel-Zitat `hilfsmittel-dusch-wc` bleibt exakt korrekt.
+- **NRW.BANK** (Eigentumsförderung – Modernisierung): „220.000" + „zinsgünstige Darlehen" verbatim ✓.
+- **StMB Bayern**: „10.000" + „leistungsfrei" + „Baudarlehen" ✓.
+- **§ 35a EStG** (badumbau-kosten): 5/5 PASS — „um 20 Prozent…", „höchstens jedoch um 1 200 Euro", Abs. 3 Satz 2 verbatim, „gilt nur für Arbeitskosten", Rechnung/Konto.
+
+**159-Zins-Beobachtung (seit 09.11.):** Browser-Check heute: **weiterhin „Zinssatz: ab 3,00 % effektivem Jahreszins"** — unverändert zum 16.11./23.11. (09.11.: 3,19 %). Statischer Abruf zeigt weiterhin den Platzhalter „ab -,-- %" (client-seitig gerendert). Kein Content-Bezug: Kein Artikel nennt einen konkreten KfW-Zins.
+
+**Link-Status:** 242/254 distinct URLs HTTP 200 (`research/check_foerder_links_301126.py`, Log; Scope 41 Artikel). Die 12 Fails, je 1 Retry geprüft (`research/classify_link_fails_301126.py` + `probe_drv_301126.py`): **bundesgerichtshof.de ×3 (403 ganze Domain inkl. Homepage = Bot-Wall — neu im Scope über den WEG-Artikel `treppenlift-eigentumswohnung-weg`)**, **pflege.net ×3 (403 ganze Domain, Klassifikation unverändert)**, **recht.bund.de ×2 (403 ganze Domain)**, **rehadat-gkv.de ×2 (503 ganze Domain)** — alles kein Link-Rot, Links bleiben mit altem checked_at. DRV (000 → s. o. Fix) und **fliesenwerker.de (im Batch 000/Fail, direkter Re-Probe 200 = transient)** behoben. Artikel #41 (`treppenlift-eigentumswohnung-weg`, seit 23.11. neu): **0 neue Förder-Claims** (nur WEG-Recht/BGH) — Assertionssatz unverändert korrekt.
+
+**Geänderte Dateien:** 20 × `content-ready/*.json` — 38 `checked_at` → 2026-11-30 (Scope: §40, §35a, 455-B, 159, BMG, NRW.BANK, StMB, DRV-reha; **bewusst nicht** hochgesetzt: §554/§20 WEG/BGB/GKV-PDFs/BGH/pflege.net/rehadat (heute nur Link-Status bzw. WAF-Klassifikation), Gesamtdisclaimer „2. November" in wohnumfeldverbesserung, historische Datumsaussagen) + DRV-URL → www-Form ×1 + 9 sichtbare KfW-Prüfdatumsangaben → „30. November 2026" (bad-umbau ×2, bodengleiche ×2, wanne ×1, money-page ×3 + „Status am 30.11.2026" ×1; alle durch heutigen curl+Browser-Check gedeckt). `data/content.json` unangetastet (Altentwürfe, Renderer überschreibt).
+
+**Build/Deploy:** build:launch (62 Seiten, Mode: LAUNCH index) + test_site.py (68 HTML, Sitemap 60 locs) + test_articles.py (41 Artikel) + test_partner_links.py PASS; `npm test` exit 0. Dist-Readback: money-page 4× „30. November 2026" + „Status am 30.11.2026" ×1 + 0× 23-November; bad-umbau/bodengleiche je 3× (2 Prosa + 1 JSON-LD-Spiegel), wanne 1×, je 0× Rest; DRV www-Form gerendert, 0× Nicht-www; 20 Dateien mit „geprüft 2026-11-30"-Footer. Commit + CI + Live-Readback: siehe unten (nachgetragen).
+
+---
+
+## Prüflauf 23.11.2026, 08:20–08:55 CET (cron, autonomous)
 
 **Ergebnis in einem Satz:** Alle förderrelevanten Zahlen und Rechtsaussagen des Live-Contents stimmen zum Quellenstand vom 23.11.2026 — **null sachliche Abweichungen** (47 curl-Volltext-Assertionen PASS, Browser-Check 11/11 sichtbar/im DOM, Link-Check 234/241 HTTP 200 — 7 Fails, davon 6 Bot-Wall/503 und 1 echtes Link-Rot → **1 Quellen-Swap als einziger Content-Fix**). Geändert wurden: VZ-Zitatquelle, 38 × `checked_at` → 2026-11-23 (nur heute re-verifizierte Quellen), 9 sichtbare KfW-Abrufdaten „16./18. → 23. November 2026".
 

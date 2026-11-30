@@ -1,0 +1,14 @@
+000  DRV Ziel  https://deutsche-rentenversicherung.de/DRV/DE/Reha/Berufliche-Reha/berufliche-reha.html
+404  DRV Homepage  https://www.deutsche-rentenversicherung.de/DRV/DE/Home/home2_node.html
+403  BGH PDF 244-22  https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2022/V_ZR_244-22.pdf?__blob=publicationFile&v=1
+403  BGH PDF 33-23  https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/V_ZS/2023/V_ZR__33-23.pdf?__blob=publicationFile&v=1
+403  BGH PM 2024026  https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2024/2024026.html
+403  BGH Homepage  https://www.bundesgerichtshof.de/DE/Home/home_node.html
+200  Fliesenwerker Ziel  https://www.fliesenwerker.de/faq/kann-ich-eine-bodengleiche-dusche-auch-im-altbau-einbauen
+200  Fliesenwerker Homepage  https://www.fliesenwerker.de/
+404  Fliesenwerker Geschwister  https://www.fliesenwerker.de/faq
+403  pflege.net Homepage (Bekannt)  https://www.pflege.net/
+403  recht.bund Homepage (Bekannt)  https://www.recht.bund.de/
+503  rehadat Homepage (Bekannt)  https://www.rehadat-gkv.de/
+
+Kein echtes Link-Rot: alle Ziels-FAILs passen zu Domain-weiten WAF/Server-Klassifikationen.
