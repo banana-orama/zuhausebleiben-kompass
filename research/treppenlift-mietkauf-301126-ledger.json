@@ -1,0 +1,111 @@
+{
+  "batch": "treppenlift-mietkauf-301126",
+  "article": "content-ready/treppenlift-mieten-oder-kaufen.json",
+  "checked_at": "2026-11-30",
+  "method": "Alle Primär-/Marktquellen am 30.11.2026 live abgerufen (curl, UA-Chrome); pflege.net 403/WAF → Wayback-Snapshot 09.08.2026 (id_-Suffix-frei, Status 200) + SERP-Snippet vom 30.11. als Live-Indiz, ehrlich datiert. Roh-HTML uncommitted, Extrakte committed.",
+  "serp_gate": {
+    "queries": ["treppenlift mieten oder kaufen", "treppenlift kaufen kosten miete vergleich"],
+    "date": "2026-11-30",
+    "finding": "Intent dicht belegt: Positionen 1-10 überwiegend kommerziell (pflege.net Leadgen-Portal, siemer/bb-treppenlifte/treppenlift-gurus/regional-treppenlift Händler, einfach-zum-angebot Leadgen, pflege.de Portal, sanier.de, vdbmedical Händler). SERP-Konkurrenten decken die Vergleichsentscheidung als Kostenvergleich ab, KEINER als Betroffenen-Fahrplan mit offengelegter Modellrechnung.",
+    "divergence_documented": [
+      "Siemer (Händler): 'länger als 2 bis 3 Jahre' → Kauf; Miete dort ausschließlich bei Kurven-Treppenliften",
+      "pflege.net (Vergleichsportal, Archiv 09.08.2026): Miete bei 'weniger als drei bis vier Jahre'; 455-B als 'seit dem 8. April 2026' 'wieder aktiv' (STALE: KfW-Wortlaut heute 'Diesen Zuschuss können Sie nicht mehr beantragen')",
+      "pflege-panorama.de: Break-even 'rund 44 Monate' in eigener Beispielrechnung (Miete bis 36 Monate noch günstiger)",
+      "treppenlift.io: Zuschuss 'bis 4.180 € – auch bei Miete' GEGEN pflege.net-Tabelle 'oft nicht anrechenbar' — direkter Widerspruch zweier Portale zur Anrechnungsfrage"
+    ],
+    "recalibration": "Artikel bleibt (delegierter Auftrag), kalibriert als Entscheidungs-Ratgeber, der die SERP-Divergenz selbst zum Inhalt macht: datierte Verbatim-Faustregeln mit Interessenkennzeichnung (Abschnitt 2), eigene Modellrechnung mit offengelaten erfundenen Werten konsistent zum Mieten-Ratgeber (23,6 Monate), Anrechnungs-Widerspruch dokumentiert statt entschieden, 455-B-Stale-Echo-Warnung gegen den KfW-Wortlaut, Entscheidungspfad in 4 Schritten + Checkliste. Keine eigenen Marktpreise; Hersteller-/Portalangaben als solche gekennzeichnet."
+  },
+  "model_arithmetic": {
+    "assumptions": {"kauf_einmal": 5120, "kauf_wartung_jahr": 130, "miete_einmal": 1950, "miete_monat": 145, "disclosure": "erfundene Beispielwerte, identisch zu content-ready/treppenlift-mieten.json"},
+    "break_even_months": 23.6,
+    "check": "1950 + 145*m = 5120 + 130*m/12  =>  m = 3170 / (145 - 130/12) = 23.63",
+    "table_rows": [
+      {"months": 6, "miete": 2820, "kauf": 5185},
+      {"months": 12, "miete": 3690, "kauf": 5250},
+      {"months": 24, "miete": 5430, "kauf": 5380},
+      {"months": 36, "miete": 7170, "kauf": 5510}
+    ],
+    "mindestlaufzeit_check": {"6_monate_raten": 870, "2_monate_gezahlt": 290, "pflicht_rest": 580}
+  },
+  "quotes_by_source": {
+    "gii-sgb11-40-extract.txt": [
+      "Die Pflegekassen können subsidiär finanzielle Zuschüsse für Maßnahmen zur Verbesserung des individuellen Wohnumfeldes des Pflegebedürftigen gewähren",
+      "Die Zuschüsse dürfen einen Betrag in Höhe von 4 180 Euro je Maßnahme nicht übersteigen",
+      "spätestens bis zum Ablauf von drei Wochen nach Antragseingang",
+      "innerhalb von fünf Wochen nach Antragseingang"
+    ],
+    "kfw-455-extract.txt": [
+      "Diesen Zuschuss können Sie nicht mehr beantragen",
+      "Keine Antragstellung mehr möglich"
+    ],
+    "kfw-159-extract.txt": [
+      "Treppenlifte, Senkrecht-, Hebe- oder Plattformlifte installieren",
+      "von einem Fachunternehmen durchgeführt werden",
+      "Sprechen Sie vor dem Abschluss von Lieferungs- oder Leistungsverträgen oder dem Kaufvertrag mit einem Finanzierungspartner"
+    ],
+    "gii-bgb-312g-extract.txt": [
+      "Dem Verbraucher steht bei außerhalb von Geschäftsräumen geschlossenen Verträgen und bei Fernabsatzverträgen ein Widerrufsrecht gemäß § 355 zu",
+      "nicht bei folgenden Verträgen",
+      "Verträge zur Lieferung von Waren, die nicht vorgefertigt sind und für deren Herstellung eine individuelle Auswahl oder Bestimmung durch den Verbraucher maßgeblich ist"
+    ],
+    "vz-treppenlifte-extract.txt": [
+      "Untergeschobene Verträge, Verweigerung des Verbraucher-Widerrufsrechtes, Planungsfehler beim Einbau, Sicherheitsmängel, schludrige Wartung und nachlässiger Service",
+      "Verkauf und Montage von Treppenliften sind als Werkvertrag anzusehen",
+      "möglichst einen Festpreis",
+      "eine Überschreitung bis zu 20 Prozent ohne Anzeige möglich",
+      "Werden Sie beim Abschluss eines Vertrages nicht über das Widerrufsrecht informiert oder wird gar behauptet, dass kein Widerruf möglich ist, verlängert sich die Möglichkeit des Widerrufs"
+    ],
+    "tke-home-extract.txt": [
+      "Ab 5.300 EUR",
+      "Ab 10.000 EUR",
+      "ab € 5.300,-",
+      "ab € 10.000,-"
+    ],
+    "tke-finanzierung-extract.txt": [
+      "Nur 50 % des Kaufpreises bei Montage",
+      "Die restlichen 50 % innerhalb eines Jahres – ohne Zinsen"
+    ],
+    "hiro-mieten-extract.txt": [
+      "eine einmalige Bereitstellungssumme oder Teilzahlung",
+      "Insbesondere bei längeren und kurvigen Fahrbahnverläufen rentiert sich die Miete einer Treppenliftanlage nur selten",
+      "Bei einem geraden Treppenverlauf und einer kurzen Nutzungsdauer kann eine Mietanlage hingegen ihren Zweck erfüllen",
+      "in der Regel jede Fahrbahn eine Einzelanfertigung",
+      "nicht für eine andere Treppe weiter Verwendung finden"
+    ],
+    "treppenlift-io-extract.txt": [
+      "bis zu 50% des Kaufpreises",
+      "bis 4.180 € – auch bei Miete"
+    ],
+    "pflege-net-wb-extract.txt": [
+      "weniger als drei bis vier Jahre",
+      "ca. 80 bis 200 Euro monatlich plus Einmalkosten",
+      "oft nicht anrechenbar",
+      "seit dem 8. April 2026",
+      "wieder aktiv",
+      "ab ca. 1.500 Euro",
+      "jedoch Risiken",
+      "ausschließlich über den zertifizierten Fachhandel"
+    ],
+    "pflege-panorama-extract.txt": [
+      "Break-even bei rund 44 Monaten"
+    ],
+    "siemer-extract.txt": [
+      "länger als 2 bis 3 Jahre",
+      "drei verschiedene Kostenblöcke",
+      "nur auf die monatliche Rate zu reduzieren",
+      "ausschließlich bei Kurven-Treppenliften"
+    ]
+  },
+  "absences": [
+    {"check": "kein 16.720 im Artikel-JSON (Multi-Personen-Band bewusst nicht übernommen)", "value": "16.720"},
+    {"check": "keine Partner-Marker im Artikel-JSON", "value": "awin"},
+    {"check": "keine sponsored-Marker im Artikel-JSON", "value": "sponsored"},
+    {"check": "kein Em-Dash U+2014 im Artikel-JSON", "value": "\u2014"},
+    {"check": "kein Soft-Hyphen U+00AD im Artikel-JSON", "value": "\u00ad"}
+  ],
+  "flags": [
+    "pflege.net: Live-Abruf 30.11.2026 → HTTP 403 (WAF). Belegbasis: Wayback-Snapshot 09.08.2026 (200) + SERP-Snippet 30.11.2026 (gleiche Aussagen weiterhin sichtbar). Im Artikel ehrlich als Archivprüfung gekennzeichnet (Abschnitt 9 + Quellenzeile).",
+    "455-B-Stale-Echo: pflege.net (Archiv 08/2026, Snippet auch 30.11.) nennt 455-B 'wieder aktiv'; KfW-Wortlaut heute = Stopp. Artikel warnt explizit (Abschnitt 4, FAQ 5).",
+    "Anrechnungs-Divergenz Miete: treppenlift.io 'auch bei Miete' vs. pflege.net 'oft nicht anrechenbar' — Artikel dokumentiert beide, keine eigene Praxisbehauptung."
+  ]
+}

@@ -71,6 +71,7 @@ SUMMARIES = {
     "treppenlift-foerderung-ohne-pflegegrad": "Treppenlift-Förderung ohne Pflegegrad: die drei realen Wege mit gesetzlicher Grundlage — Eingliederungshilfe (Leistungen für Wohnraum, §§ 113/77 SGB IX), Unfallversicherung (§ 26 SGB VII), Sozialamt/Hilfe zur Pflege (§ 64e SGB XII) — plus Einkommens- und Vermögensregeln (§§ 135 ff.), Antragsweg und die Grenzen von Rentenversicherung und Krankenkasse.",
     "treppenlift-eigentumswohnung-weg": "Treppenlift in der Eigentumswohnung: der Weg zum Beschluss nach § 20 WEG (privilegierter Anspruch, einfache Stimmenmehrheit), die beiden BGH-Urteile vom 9. Februar 2024 (V ZR 244/22 und V ZR 33/23, kein ärztliches Attest nötig), Kosten und Nutzungen nach § 21 WEG, der Weg über Verwaltung und Versammlung inkl. Beschlussersetzungsklage (§ 44 WEG) und eine Beschlussantrag-Checkliste.",
     "wohnberatung-anlaufstellen": "Wer bei Wohnraumanpassung kostenlos und unabhängig berät: Beratungsanspruch nach §§ 7a-7c SGB XI, Pflegestützpunkte, kommunale Stellen, Wohlfahrtsverbände und Online-Wohnberatung, mit Ablauf, Fundstellen-Tabelle und Vorbereitungs-Checkliste.",
+    "treppenlift-mieten-oder-kaufen": "Treppenlift mieten oder kaufen: die widersprüchlichen Faustregeln der Anbieter datiert und mit Interessenlage, eigene Modellrechnung mit Break-even bei 23,6 Monaten, die gegenteiligen Portal-Antworten zur Zuschuss-Anrechnung bei Miete, KfW-Stand (159 vor Vertrag, 455-B gestoppt) und der Prüfpfad in vier Schritten.",
 }
 
 # NOTE (2026-11-03, audit #9): the legacy entry page pflegegrad-beantragen was folded
@@ -79,7 +80,7 @@ SUMMARIES = {
 
 SECTION_MAP = [
     ("Treppenlift", ["treppenlift-kosten", "treppenlift-angebote-vergleichen", "treppenlift-firmen-vergleich", "treppenlift-gebraucht-oder-neu",
-                     "treppenlift-mieten", "treppenlift-mietwohnung", "treppenlift-zuschuss", "treppenlift-steuerlich-absetzen",
+                     "treppenlift-mieten", "treppenlift-mieten-oder-kaufen", "treppenlift-mietwohnung", "treppenlift-zuschuss", "treppenlift-steuerlich-absetzen",
                      "treppenlift-schmale-treppe", "treppenlift-maximalgewicht", "treppenlift-aussentreppen-aussenlift", "treppenlift-plattformlift-rollstuhllift", "treppenlift-sitzlift-oder-stehlift", "treppenlift-finanzierung", "treppenlift-unserioese-anbieter", "treppenlift-foerderung-ohne-pflegegrad", "treppenlift-aufmass-termin", "treppenlift-eigentumswohnung-weg"]),
     ("Bad barrierefrei umbauen", ["bad-umbau-barrierefrei", "badumbau-kosten", "badumbau-angebote-vergleichen",
                                   "bodengleiche-dusche-altbau", "wanne-zur-dusche"]),
