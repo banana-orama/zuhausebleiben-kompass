@@ -269,5 +269,11 @@
     "alt": "Schema-Grafik: Acht Positionen, die ein Treppenlift-Mietangebot ausweisen sollte – von der Bereitstellungspauschale über die monatliche Rate und Mindestmietdauer bis zum Rückbau – samt erfundener Beispielrechnung, in der der Kauf ab rund 24 Monaten Nutzung vorn liegt",
     "caption": "Schematische KI-Illustration mit erfundenen Beispielwerten; keine konkrete Einbausituation."
   },
-  "status": "editorial-reviewed-preview"
+  "status": "editorial-reviewed-preview",
+  "related": [
+    {
+      "slug": "treppenlift-mieten-oder-kaufen",
+      "label": "Mieten oder kaufen?"
+    }
+  ]
 }

@@ -226,5 +226,11 @@
     "alt": "Schematischer Antragsweg für Pflegehilfsmittel: Antrag bei der Pflegekasse, Entscheidung in drei oder fünf Wochen, Versorgung leihweise oder als Kauf über Vertragsanbieter, mit Eigenanteil 10 Prozent max 25 Euro beziehungsweise 42 Euro Verbrauchspauschale",
     "caption": "Schematische KI-Illustration; Fristen und Beträge nach SGB XI, BMG und Verbraucherzentrale, Stand 19.10.2026."
   },
-  "status": "editorial-reviewed-preview"
+  "status": "editorial-reviewed-preview",
+  "related": [
+    {
+      "slug": "rollator-auswahl-passform-kosten",
+      "label": "Rollator: Passform und Kosten"
+    }
+  ]
 }

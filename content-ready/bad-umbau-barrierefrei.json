@@ -211,5 +211,11 @@
     "alt": "Schematische Badplanung mit Dusche, Haltemöglichkeit, Waschbecken und Freiraumfläche ohne Normmaße",
     "caption": "Schematische KI-Illustration; keine technische Ausführungsplanung."
   },
-  "status": "editorial-reviewed-preview"
+  "status": "editorial-reviewed-preview",
+  "related": [
+    {
+      "slug": "hilfsmittel-dusch-wc-uebernahme",
+      "label": "Dusch-WC über die Pflegekasse"
+    }
+  ]
 }

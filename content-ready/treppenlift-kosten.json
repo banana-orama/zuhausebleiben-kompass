@@ -210,5 +210,19 @@
     "alt": "Schematische Treppe ohne Liftinstallation mit Fragen zu Zugang, Treppenverlauf sowie Ein- und Ausstieg vor dem Aufmaß",
     "caption": "Schematische KI-Illustration; keine konkrete Einbausituation."
   },
-  "status": "editorial-reviewed-preview"
+  "status": "editorial-reviewed-preview",
+  "related": [
+    {
+      "slug": "treppenlift-maximalgewicht",
+      "label": "Treppenlift-Maximalgewicht"
+    },
+    {
+      "slug": "treppenlift-schmale-treppe",
+      "label": "Treppenlift für schmale Treppen"
+    },
+    {
+      "slug": "treppenlift-mieten-oder-kaufen",
+      "label": "Treppenlift mieten oder kaufen"
+    }
+  ]
 }

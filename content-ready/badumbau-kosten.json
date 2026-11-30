@@ -28,14 +28,42 @@
         "Die Tabelle fasst die aktuellen Ratgeber-Seiten zusammen. Vergleichen Sie die Werte nicht 1:1: Ein Portal rechnet mit einem 6-m²-Bad, das nächste mit 6–8 m²; mal sind Fliesen enthalten, mal nicht; mal heißt das Thema Badsanierung allgemein, mal barrierefreier Umbau."
       ],
       "table": {
-        "headers": ["Quelle (Abruf 17.11.2026)", "Angabe zum Komplettumbau", "Einordnung"],
+        "headers": [
+          "Quelle (Abruf 17.11.2026)",
+          "Angabe zum Komplettumbau",
+          "Einordnung"
+        ],
         "rows": [
-          ["badumbau-ratgeber.de[6]", "15.000 bis 30.000 € (ca. 6 m²)", "Portal mit Anbieter-Fokus; nennt zusätzlich Teilspannen je Maßnahme"],
-          ["konstruktionsfuhrer.de[7]", "15.000 bis 25.000 € (Standard DIN 18040-2), Teilumbau 8.000 bis 15.000 €", "nennt selbst „Stand Oktober 2026“ und erklärt ausdrücklich, keine Handwerksbetriebe zu vermitteln"],
-          ["kostenwelt.de[8]", "15.000 bis 25.000 € (6–8 m²)", "rechnet eine regionale Abweichung von bis zu ±20 % ein"],
-          ["bauguru24.de[10]", "13.000 bis 28.000 € (6–8 m²)", "ergänzt Baustein-Angaben und ein Rechenbeispiel"],
-          ["badklar.de[11]", "12.000 bis 25.000 €", "Thema ist Badsanierung allgemein — nicht speziell barrierefrei"],
-          ["pflege-panorama.de[9]", "Light ab 8.000 €, Komfort 18.000 bis 25.000 €, Luxus über 40.000 €", "Magazin mit Vermittlungsoption, nennt einen Vermittler namentlich[9]"]
+          [
+            "badumbau-ratgeber.de[6]",
+            "15.000 bis 30.000 € (ca. 6 m²)",
+            "Portal mit Anbieter-Fokus; nennt zusätzlich Teilspannen je Maßnahme"
+          ],
+          [
+            "konstruktionsfuhrer.de[7]",
+            "15.000 bis 25.000 € (Standard DIN 18040-2), Teilumbau 8.000 bis 15.000 €",
+            "nennt selbst „Stand Oktober 2026“ und erklärt ausdrücklich, keine Handwerksbetriebe zu vermitteln"
+          ],
+          [
+            "kostenwelt.de[8]",
+            "15.000 bis 25.000 € (6–8 m²)",
+            "rechnet eine regionale Abweichung von bis zu ±20 % ein"
+          ],
+          [
+            "bauguru24.de[10]",
+            "13.000 bis 28.000 € (6–8 m²)",
+            "ergänzt Baustein-Angaben und ein Rechenbeispiel"
+          ],
+          [
+            "badklar.de[11]",
+            "12.000 bis 25.000 €",
+            "Thema ist Badsanierung allgemein — nicht speziell barrierefrei"
+          ],
+          [
+            "pflege-panorama.de[9]",
+            "Light ab 8.000 €, Komfort 18.000 bis 25.000 €, Luxus über 40.000 €",
+            "Magazin mit Vermittlungsoption, nennt einen Vermittler namentlich[9]"
+          ]
         ]
       },
       "paragraphs_after": [
@@ -48,16 +76,52 @@
         "Die Bandbreiten stammen aus verschiedenen Portalrechnungen und gelten nicht für dasselbe Badezimmer. Sie zeigen vor allem, welche Posten in Angeboten auftauchen und in welcher Größenordnung sie liegen."
       ],
       "table": {
-        "headers": ["Baustein", "Veröffentlichte Bandbreite", "Quelle (Abruf 17.11.2026)"],
+        "headers": [
+          "Baustein",
+          "Veröffentlichte Bandbreite",
+          "Quelle (Abruf 17.11.2026)"
+        ],
         "rows": [
-          ["Bodengleiche Dusche", "3.000 bis 7.000 €", "konstruktionsfuhrer.de[7]"],
-          ["Bodengleiche Dusche", "3.000 bis 6.000 €", "kostenwelt.de[8]"],
-          ["Barrierefreie Dusche inkl. Fliesenarbeiten", "6.000 bis 12.000 €", "badumbau-ratgeber.de[6]"],
-          ["Badewanne zur Dusche umbauen", "4.000 bis 10.000 €", "badumbau-ratgeber.de[6]"],
-          ["Sanitär-Rohinstallation inkl. Bodenablauf", "2.500 bis 5.500 €", "bauguru24.de[10]"],
-          ["Haltegriffe, je Stück inkl. Montage", "60 bis 180 €", "pflege-panorama.de[9]"],
-          ["Bodenabsenkung im Altbau (Zusatz)", "1.000 bis 2.500 €", "kostenwelt.de[8]"],
-          ["Asbest-Entsorgung bei Altfliesen (vor 1995)", "800 bis 2.500 €", "pflege-panorama.de[9]"]
+          [
+            "Bodengleiche Dusche",
+            "3.000 bis 7.000 €",
+            "konstruktionsfuhrer.de[7]"
+          ],
+          [
+            "Bodengleiche Dusche",
+            "3.000 bis 6.000 €",
+            "kostenwelt.de[8]"
+          ],
+          [
+            "Barrierefreie Dusche inkl. Fliesenarbeiten",
+            "6.000 bis 12.000 €",
+            "badumbau-ratgeber.de[6]"
+          ],
+          [
+            "Badewanne zur Dusche umbauen",
+            "4.000 bis 10.000 €",
+            "badumbau-ratgeber.de[6]"
+          ],
+          [
+            "Sanitär-Rohinstallation inkl. Bodenablauf",
+            "2.500 bis 5.500 €",
+            "bauguru24.de[10]"
+          ],
+          [
+            "Haltegriffe, je Stück inkl. Montage",
+            "60 bis 180 €",
+            "pflege-panorama.de[9]"
+          ],
+          [
+            "Bodenabsenkung im Altbau (Zusatz)",
+            "1.000 bis 2.500 €",
+            "kostenwelt.de[8]"
+          ],
+          [
+            "Asbest-Entsorgung bei Altfliesen (vor 1995)",
+            "800 bis 2.500 €",
+            "pflege-panorama.de[9]"
+          ]
         ]
       },
       "paragraphs_after": [
@@ -84,13 +148,37 @@
         "Die Rechnung ist ein fiktives Beispiel und zeigt nur die Mechanik — keine Markt- oder Durchschnittspreise. Der Angebotsbetrag von 18.000 Euro liegt in der veröffentlichten Komplett-Spanne mehrerer Portale (15.000 bis 25.000 Euro für Bäder mit 6–8 m²).[7][8]"
       ],
       "table": {
-        "headers": ["Schritt", "Betrag", "Grundlage"],
+        "headers": [
+          "Schritt",
+          "Betrag",
+          "Grundlage"
+        ],
         "rows": [
-          ["Angebot mit Einzelpositionen (fiktiv)", "18.000 €", "Rechenbeispiel innerhalb der Portal-Spannen[7][8]"],
-          ["minus Pflegekassen-Zuschuss (Ermessen)", "− 4.180 €", "Höchstbetrag nach § 40 Abs. 4 SGB XI[1]"],
-          ["Eigenanteil", "13.820 €", "Rechnung"],
-          ["davon Arbeitskosten laut Positionen (Beispiel)", "6.000 €", "Annahme für den Steuer-Schritt"],
-          ["Steuerermäßigung 20 % davon (Höchstbetrag)", "− 1.200 €", "§ 35a Abs. 3 EStG — nur ohne öffentliche Förderung[2]"]
+          [
+            "Angebot mit Einzelpositionen (fiktiv)",
+            "18.000 €",
+            "Rechenbeispiel innerhalb der Portal-Spannen[7][8]"
+          ],
+          [
+            "minus Pflegekassen-Zuschuss (Ermessen)",
+            "− 4.180 €",
+            "Höchstbetrag nach § 40 Abs. 4 SGB XI[1]"
+          ],
+          [
+            "Eigenanteil",
+            "13.820 €",
+            "Rechnung"
+          ],
+          [
+            "davon Arbeitskosten laut Positionen (Beispiel)",
+            "6.000 €",
+            "Annahme für den Steuer-Schritt"
+          ],
+          [
+            "Steuerermäßigung 20 % davon (Höchstbetrag)",
+            "− 1.200 €",
+            "§ 35a Abs. 3 EStG — nur ohne öffentliche Förderung[2]"
+          ]
         ]
       },
       "paragraphs_after": [
@@ -229,5 +317,11 @@
     "alt": "Ablauf-Schema: vom Angebot mit Einzelpositionen über Pflegekassen-Zuschuss, Steuerermäßigung mit Förder-Ausnahme und KfW-Status zum Eigenanteil",
     "caption": "Schematische Redaktionsgrafik (KI-Illustration); keine finanzielle oder steuerliche Beratung."
   },
-  "status": "editorial-reviewed-preview"
+  "status": "editorial-reviewed-preview",
+  "related": [
+    {
+      "slug": "hilfsmittel-dusch-wc-uebernahme",
+      "label": "Dusch-WC: Kostenübernahme"
+    }
+  ]
 }

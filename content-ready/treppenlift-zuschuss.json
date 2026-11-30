@@ -263,5 +263,11 @@
     "alt": "Schematischer Förderablauf von Bedarfsklärung und Angebot über Förderentscheidung bis Einbau und Nachweisen",
     "caption": "Schematische KI-Illustration; keine technische Ausführungsplanung."
   },
-  "status": "editorial-reviewed-preview"
+  "status": "editorial-reviewed-preview",
+  "related": [
+    {
+      "slug": "treppenlift-foerderung-ohne-pflegegrad",
+      "label": "Förderung ohne Pflegegrad"
+    }
+  ]
 }

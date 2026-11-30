@@ -187,5 +187,15 @@
     "alt": "Schematischer Entscheidungsbaum: Sensor erkennt Sturz und Reglosigkeit, Vorlaufphase mit Abbruchmöglichkeit, dann Alarm an die Zentrale; daneben der direkte Weg über den manuellen Knopf",
     "caption": "Schematische KI-Illustration; keine Erkennungsquote und kein konkretes Gerät."
   },
-  "status": "editorial-reviewed-preview"
+  "status": "editorial-reviewed-preview",
+  "related": [
+    {
+      "slug": "hausnotruf-kuendigen",
+      "label": "Hausnotruf kündigen"
+    },
+    {
+      "slug": "hausnotruf-smartwatch-als-ersatz",
+      "label": "Smartwatch als Hausnotruf-Ersatz?"
+    }
+  ]
 }

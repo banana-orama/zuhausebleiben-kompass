@@ -149,5 +149,11 @@
     "alt": "Messplan fuer eine schmale Treppe in Draufsicht: lichte Weite von der Wand bis zur Innenkante des Handlaufs an der engsten Stelle, Klappmass des Sitzlifts ab Wand mit 31 bis 34 cm, daneben frei bleibende Restlaufbreite, Platz vor der untersten Stufe und Steckdosenort. Hinweis: Das Aufmass vor Ort entscheidet.",
     "caption": "Grafik: ZuhauseBleiben Kompass, eigene Darstellung. KI-unterstützt erstellte Schema-Grafik nach Hersteller- und Fachportalangaben (Stand 26.10.2026); Werte sind Beispiele, kein Aufmaß."
   },
-  "status": "editorial-reviewed-preview"
+  "status": "editorial-reviewed-preview",
+  "related": [
+    {
+      "slug": "treppenlift-plattformlift-rollstuhllift",
+      "label": "Plattformlift und Rollstuhllift"
+    }
+  ]
 }
