@@ -8,7 +8,7 @@ Letzte Aktualisierung: 2026-11-30 (Batch 33 — Briefing 11 Wohnberatung-Anlaufs
 2. **Verifikation:** Quote-Gate **24/24** (`verify_wohnberatung_quotes_301126.py`: 20 Verbatim je Quellendatei + 23 JSON-Zitate gegen Gesamttext + Integrität + Hygiene), Content-Gate **ALL PASS** (`verify_wohnberatung_content_301126.py`, LAUNCH: JSON-vs-HTML 0 fehlend über alle Keys, Related 3× care-intern, Early-CTA sec6+wohnumfeld, JSON-LD 3 Typen, 4 Absenzen 0×), SVG getBBox/Pairwise 0, Mobile 390 px **0 px Overflow** + imgH 246 px (neue Lektion: neuer Artikel + LAUNCH = Asset-URL 404 auf Produktion bis Deploy → Mobile-Check routet Asset-URLs auf lokale dist).
 3. **Gates:** npm test EXIT 0 (test_articles **42**, test_site, cross_links, titles, measurement, consent, partner), verify_checklists_build ALL PASS (**RSS 42**), Quote+Content-Gate grün.
 4. **Renderer/Config:** isCare-Regex +`wohnberatung` in article-renderer.mjs UND test_cross_links.py (BOTH-Stellen-Regel), specialMap +1, INLINE_LINK_HREFS +wohnumfeld, cross-links links+rationale +1, llms SUMMARIES+SECTION_MAP „Wohnen im Alltag“ +1, test_articles 41→42, RSS-Assert 41→42.
-5. **Deploy/Live-Readback/IndexNow:** siehe launch-state/Docs-Commit 30.11.
+5. **Deploy/Live-Readback/IndexNow:** Commit `a3454ba`, CI-Run 46384055692 success (volle SHA), **Live-Readback 34/34 PASS**, IndexNow 200 ×2 — Details launch-state 30.11.
 6. **Refresh-Trigger:** §§ 7a–7c SGB XI (PNOG-Kette), KBV-Beispiel-Stand, digitale-wohnberatung.bayern (jährlich), VZ-Sätze beim Care-Refresh.
 
 ### Batch 32 (2026-11-27, Cron-Lauf 14:23) — Region Mecklenburg-Vorpommern (siebte Region; 41 Artikel unverändert)

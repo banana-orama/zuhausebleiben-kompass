@@ -33,8 +33,11 @@
 - Zähler: test_articles 41→42, verify_checklists_build RSS 41→42. (test_partner_links A3 ≥38 läuft weiter.)
 - SVG `assets/images/wohnberatung-stellen-weg.svg` (nummerierte Marker + Legende, Quellenzeile datiert).
 
-## Deploy/Live (nach CI ergänzt)
-- Commit + Push + CI-Wait + Live-Readback + IndexNow: siehe research/verify_wohnberatung_live_301126.py und den Docs-Commit.
+## Deploy/Live (30.11.)
+- Commit `a3454ba` (volle SHA a3454ba7f65a3a6873b14ea6cd625189200d881f), Push 8a5adc8..a3454ba fast-forward.
+- **CI-Run 46384055692 success** auf voller SHA (`research/wait_ci_wohnberatung_301126.py`).
+- **Live-Readback 34/34 PASS** (`research/verify_wohnberatung_live_301126.py`): Deploy-Poll bis 200, robots index,follow, Canonical, 11 Kern-Needles live, 5 Absenzen 0× (4.180/awin/sponsored/Anzeige/noindex), 54 Sups, source-Anker 1–7, FAQ 6, SVG 200, Sitemap (Artikel + 7 Regionen), RSS 42 items, Homepage + llms.txt mit Summary.
+- **IndexNow 200 ×2** (/wohnberatung-anlaufstellen.html + Homepage). Skript-Fix dokumentiert: keyLocation = `/indexnow-key.txt` (Dateiname, nicht Key-Name) + `json.dumps` statt `str(dict)`.
 
 ## Refresh-Trigger
 - § 7a–7c SGB XI (PNOG-Folgen laufen über bestehende Trigger-Kette) — Gesetzestext-Änderungen → Zitate re-verifizieren.
