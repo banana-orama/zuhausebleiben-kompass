@@ -1,0 +1,30 @@
+Deploy-Live nach 1 Poll(s).
+PASS  money-page HTTP+robots index,follow
+PASS  money-page 30. November 2026 x3+ (Intro/Sektion/FAQ+JSON-LD)
+PASS  money-page Status am 30.11.2026 x1
+PASS  money-page 0x 23. November / Status am 23.11
+PASS  money-page geprüft 2026-11-30 x6 (7 Quellen, §554 bleibt alt)
+PASS  money-page 0x geprüft 2026-11-23 (altstempel weg)
+PASS  money-page Ampel-Rows unverändert: 220.000 x1+, 10.000 x1+
+PASS  money-page 455-B-Verbatim „Diesen Zuschuss können Sie nicht mehr beantragen" x1+
+PASS  money-page §40-Zahlen: 4.180/16.720
+PASS  /bad-umbau-barrierefrei.html: robots index,follow
+PASS  /bad-umbau-barrierefrei.html: 30. November 2026 >= 2 (JSON-LD-Duplikate möglich)
+PASS  /bad-umbau-barrierefrei.html: 0x 23. November
+PASS  /bad-umbau-barrierefrei.html: geprüft 2026-11-30 x4
+PASS  /bodengleiche-dusche-altbau.html: robots index,follow
+PASS  /bodengleiche-dusche-altbau.html: 30. November 2026 >= 2 (JSON-LD-Duplikate möglich)
+PASS  /bodengleiche-dusche-altbau.html: 0x 23. November
+PASS  /bodengleiche-dusche-altbau.html: geprüft 2026-11-30 x4
+PASS  /wanne-zur-dusche.html: robots index,follow
+PASS  /wanne-zur-dusche.html: 30. November 2026 >= 1 (JSON-LD-Duplikate möglich)
+PASS  /wanne-zur-dusche.html: 0x 23. November
+PASS  /wanne-zur-dusche.html: geprüft 2026-11-30 x4
+PASS  ohne-pflegegrad: robots index,follow
+PASS  ohne-pflegegrad: DRV www-URL im Quellenblock x1
+PASS  ohne-pflegegrad: 0x Nicht-www-DRV-URL
+PASS  ohne-pflegegrad: DRV geprüft 2026-11-30 x1 (Restquellen bleiben 11-11)
+PASS  ohne-pflegegrad: geprüft 2026-11-11 x27 unverändert
+PASS  Homepage robots index,follow
+======================================================================
+ERGEBNIS: alle 22 Checks PASS — Deploy live verifiziert.
