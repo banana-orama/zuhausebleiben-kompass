@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="780" viewBox="0 0 1100 780" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">Wohnberatung: Welcher Weg passt zu Ihrer Frage?</title>
+  <desc id="svgDesc">Entscheidungspfad in drei Wegen: Fragen zu Leistungen und Anträgen führen zur Pflegekasse oder zum Pflegestützpunkt nach den Paragraphen 7a bis 7c SGB XI, die konkrete Planung vor Ort zur Wohnberatungsstelle in der Nähe, die erste Orientierung zur Online-Wohnberatung. Hinweis: Wohnberatung ersetzt keine Bewilligungs- oder Rechtsberatung.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <style>
+    .box { fill:#ffffff; stroke:#cbd5e1; stroke-width:1.5; }
+    .start { fill:#eef6f1; stroke:#2f6f4f; stroke-width:2; }
+    .q { fill:#fdf7ec; stroke:#b08330; stroke-width:2; }
+    .result { fill:#f4f7fb; stroke:#3b6ea5; stroke-width:2; }
+    .note { fill:#fff7f7; stroke:#c0392b; stroke-width:1.5; }
+    .lbl { font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif; font-size:17px; fill:#1f2937; }
+    .lbl-b { font-weight:700; }
+    .small { font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif; font-size:14px; fill:#475569; }
+    .marker { font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif; font-size:15px; font-weight:700; fill:#ffffff; }
+    .circ { stroke:#ffffff; stroke-width:2; }
+    .line { stroke:#374151; stroke-width:2; fill:none; }
+  </style>
+
+  <rect x="0" y="0" width="1100" height="780" fill="#f8fafc"/>
+  <text x="550" y="44" text-anchor="middle" class="lbl lbl-b" font-size="22">Wohnberatung: Welcher Weg passt zu Ihrer Frage?</text>
+
+  <!-- (1) Start -->
+  <rect class="box start" x="390" y="72" width="320" height="56" rx="12"/>
+  <circle class="circ" cx="420" cy="100" r="14" fill="#2f6f4f"/>
+  <text x="420" y="105" text-anchor="middle" class="marker">1</text>
+  <text x="445" y="95" class="lbl lbl-b">Ihre Frage rund ums Wohnen</text>
+  <text x="445" y="116" class="small">im Alter oder bei Einschränkungen</text>
+
+  <!-- Verzweigungen -->
+  <path class="line" d="M470,128 C470,165 200,165 200,200" marker-end="url(#arr)"/>
+  <path class="line" d="M550,128 L550,200" marker-end="url(#arr)"/>
+  <path class="line" d="M630,128 C630,165 900,165 900,200" marker-end="url(#arr)"/>
+
+  <!-- (2) Frage Leistungen -->
+  <rect class="box q" x="40" y="202" width="320" height="76" rx="12"/>
+  <circle class="circ" cx="70" cy="240" r="14" fill="#b08330"/>
+  <text x="70" y="245" text-anchor="middle" class="marker">2</text>
+  <text x="95" y="230" class="lbl lbl-b">Leistungen und Anträge</text>
+  <text x="95" y="252" class="lbl lbl-b">klären</text>
+  <text x="95" y="270" class="small">Pflegekasse, Pflegegrad, Zuschüsse</text>
+
+  <!-- (3) Frage vor Ort -->
+  <rect class="box q" x="390" y="202" width="320" height="76" rx="12"/>
+  <circle class="circ" cx="420" cy="240" r="14" fill="#b08330"/>
+  <text x="420" y="245" text-anchor="middle" class="marker">3</text>
+  <text x="445" y="230" class="lbl lbl-b">Umbau konkret</text>
+  <text x="445" y="252" class="lbl lbl-b">vor Ort planen</text>
+  <text x="445" y="270" class="small">Ablauf, Kosten, Fachfirmen, Vermieter</text>
+
+  <!-- (4) Frage Orientierung -->
+  <rect class="box q" x="740" y="202" width="320" height="76" rx="12"/>
+  <circle class="circ" cx="770" cy="240" r="14" fill="#b08330"/>
+  <text x="770" y="245" text-anchor="middle" class="marker">4</text>
+  <text x="795" y="230" class="lbl lbl-b">Erste Orientierung,</text>
+  <text x="795" y="252" class="lbl lbl-b">auch von unterwegs</text>
+  <text x="795" y="270" class="small">ohne Termin vor Ort</text>
+
+  <!-- Verbindungen Frage -> Ergebnis -->
+  <path class="line" d="M200,278 L200,318" marker-end="url(#arr)"/>
+  <path class="line" d="M550,278 L550,318" marker-end="url(#arr)"/>
+  <path class="line" d="M900,278 L900,318" marker-end="url(#arr)"/>
+
+  <!-- (2a) Ergebnis Pflegekasse/PSP -->
+  <rect class="box result" x="40" y="320" width="320" height="112" rx="12"/>
+  <circle class="circ" cx="70" cy="358" r="14" fill="#3b6ea5"/>
+  <text x="70" y="363" text-anchor="middle" class="marker">2</text>
+  <text x="95" y="348" class="lbl lbl-b">Pflegekasse oder</text>
+  <text x="95" y="370" class="lbl lbl-b">Pflegestützpunkt</text>
+  <text x="60" y="392" class="small">Beratung nach §§ 7a, 7b, 7c SGB XI,</text>
+  <text x="60" y="412" class="small">kostenlos und freiwillig; PSP gibt es,</text>
+  <text x="60" y="425" class="small">wo das Bundesland sie bestimmt</text>
+
+  <!-- (3a) Ergebnis Wohnberatungsstelle -->
+  <rect class="box result" x="390" y="320" width="320" height="112" rx="12"/>
+  <circle class="circ" cx="420" cy="358" r="14" fill="#3b6ea5"/>
+  <text x="420" y="363" text-anchor="middle" class="marker">3</text>
+  <text x="445" y="348" class="lbl lbl-b">Wohnberatungsstelle</text>
+  <text x="445" y="370" class="lbl lbl-b">in Ihrer Nähe</text>
+  <text x="410" y="392" class="small">über die bundesweite Liste der</text>
+  <text x="410" y="412" class="small">Landes-Anlaufstellen erfragen;</text>
+  <text x="410" y="425" class="small">Angebot regional unterschiedlich</text>
+
+  <!-- (4a) Ergebnis Online -->
+  <rect class="box result" x="740" y="320" width="320" height="112" rx="12"/>
+  <circle class="circ" cx="770" cy="358" r="14" fill="#3b6ea5"/>
+  <text x="770" y="363" text-anchor="middle" class="marker">4</text>
+  <text x="795" y="348" class="lbl lbl-b">Online-Wohnberatung</text>
+  <text x="760" y="392" class="small">z. B. Verein Barrierefrei Leben</text>
+  <text x="760" y="412" class="small">(bundesweit) oder die digitale</text>
+  <text x="760" y="425" class="small">Wohnberatung in Bayern</text>
+
+  <!-- (5) Hinweis -->
+  <rect class="box note" x="170" y="470" width="760" height="66" rx="12"/>
+  <circle class="circ" cx="200" cy="503" r="14" fill="#c0392b"/>
+  <text x="200" y="508" text-anchor="middle" class="marker">5</text>
+  <text x="225" y="496" class="lbl">Wohnberatung ersetzt keine Bewilligungs- oder Rechtsberatung.</text>
+  <text x="225" y="519" class="small">Achten Sie darauf, dass die Stelle anbieterneutral berät.</text>
+
+  <!-- Legende -->
+  <text x="40" y="580" class="lbl lbl-b" font-size="18">Legende</text>
+  <circle class="circ" cx="52" cy="606" r="12" fill="#2f6f4f"/>
+  <text x="52" y="611" text-anchor="middle" class="marker" font-size="13">1</text>
+  <text x="76" y="611" class="small">Ausgangsfrage: Was soll konkret geklärt werden?</text>
+  <circle class="circ" cx="52" cy="636" r="12" fill="#b08330"/>
+  <text x="52" y="641" text-anchor="middle" class="marker" font-size="13">2</text>
+  <text x="76" y="641" class="small">Je Weg gleiche Nummer oben und unten: Frage-Typ (2 bis 4) und die passende Anlaufstelle darunter</text>
+  <circle class="circ" cx="52" cy="666" r="12" fill="#c0392b"/>
+  <text x="52" y="671" text-anchor="middle" class="marker" font-size="13">5</text>
+  <text x="76" y="671" class="small">Grenze der Wohnberatung, gilt für alle Wege</text>
+
+  <text x="40" y="740" class="small">Quellen der Angaben: §§ 7a–7c SGB XI (gesetze-im-internet.de, geprüft 30.11.2026),</text>
+  <text x="40" y="758" class="small">Bundesfachstelle Barrierefreiheit (geprüft 30.11.2026), Verbraucherzentrale (geprüft 30.11.2026)</text>
+</svg>

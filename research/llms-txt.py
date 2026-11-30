@@ -70,6 +70,7 @@ SUMMARIES = {
     "treppenlift-unserioese-anbieter": "Unseriöse Treppenlift-Anbieter erkennen: die dokumentierten Verkaufs-Tricks (Zeitdruck, unterschobener Widerrufs-Verzicht, Anzahlung ohne Voranschlag, Kaltakquise, intransparente Portale), die VZ-Betroffenen-Umfrage, die Verbandsklage gegen 18 Vertragsklauseln (I-13 UKl 17/26) und Ihre Rechte aus §§ 4a/5a/7 UWG und § 312g BGB.",
     "treppenlift-foerderung-ohne-pflegegrad": "Treppenlift-Förderung ohne Pflegegrad: die drei realen Wege mit gesetzlicher Grundlage — Eingliederungshilfe (Leistungen für Wohnraum, §§ 113/77 SGB IX), Unfallversicherung (§ 26 SGB VII), Sozialamt/Hilfe zur Pflege (§ 64e SGB XII) — plus Einkommens- und Vermögensregeln (§§ 135 ff.), Antragsweg und die Grenzen von Rentenversicherung und Krankenkasse.",
     "treppenlift-eigentumswohnung-weg": "Treppenlift in der Eigentumswohnung: der Weg zum Beschluss nach § 20 WEG (privilegierter Anspruch, einfache Stimmenmehrheit), die beiden BGH-Urteile vom 9. Februar 2024 (V ZR 244/22 und V ZR 33/23, kein ärztliches Attest nötig), Kosten und Nutzungen nach § 21 WEG, der Weg über Verwaltung und Versammlung inkl. Beschlussersetzungsklage (§ 44 WEG) und eine Beschlussantrag-Checkliste.",
+    "wohnberatung-anlaufstellen": "Wer bei Wohnraumanpassung kostenlos und unabhängig berät: Beratungsanspruch nach §§ 7a-7c SGB XI, Pflegestützpunkte, kommunale Stellen, Wohlfahrtsverbände und Online-Wohnberatung, mit Ablauf, Fundstellen-Tabelle und Vorbereitungs-Checkliste.",
 }
 
 # NOTE (2026-11-03, audit #9): the legacy entry page pflegegrad-beantragen was folded
@@ -94,7 +95,7 @@ SECTION_MAP = [
                                                 "hausnotruf-smartwatch-als-ersatz", "hausnotruf-fuer-paare",
                                                 "wohnung-anpassen-nach-krankenhausentlassung"]),
     ("Wohnen im Alltag", ["tuerbreiten-schwellen-schnellcheck", "beleuchtung-orientierung-im-alter",
-                          "verhinderungspflege-tagespflege-ueberblick"]),
+                          "verhinderungspflege-tagespflege-ueberblick", "wohnberatung-anlaufstellen"]),
 ]
 
 

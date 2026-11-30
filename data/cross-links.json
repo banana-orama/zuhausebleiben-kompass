@@ -20,7 +20,8 @@
     "wanne-zur-dusche": ["badumbau-angebote-vergleichen"],
     "badumbau-kosten": ["badumbau-angebote-vergleichen", "wohnumfeldverbesserung-beantragen", "wanne-zur-dusche"],
     "hausnotruf-fuer-paare": ["hausnotruf-kosten-anbieter-vergleich", "hausnotruf-alarm-ablauf", "hausnotruf-angehoerige-einrichten"],
-    "treppenlift-eigentumswohnung-weg": ["treppenlift-mietwohnung", "wohnumfeldverbesserung-beantragen", "treppenlift-kosten"]
+    "treppenlift-eigentumswohnung-weg": ["treppenlift-mietwohnung", "wohnumfeldverbesserung-beantragen", "treppenlift-kosten"],
+    "wohnberatung-anlaufstellen": ["wohnumfeldverbesserung-beantragen", "hilfsmittel-pflegekasse-uebernahme", "tuerbreiten-schwellen-schnellcheck"]
   },
   "rationale": {
     "pflegegrad-antrag-ablauf-fristen": "Entlastungs-Pfad nach Bescheid (verhinderungspflege-ueberblick) + Wohnraumanpassung nach Pflegegrad (tuerbreiten): natürliche Anschlussfragen",
@@ -41,6 +42,7 @@
     "treppenlift-aufmass-termin": "Aufmass-Journey: Angebot nach dem Termin Position fuer Position vergleichen (angebote-vergleichen), Druckmuster und Warnzeichen am Termin erkennen (unserioese), Treppe vor dem Termin selbst pruefen (schmale-treppe) — lift-intern, kein Cross-Cluster",
     "badumbau-kosten": "Kosten-Architektur des Bad-Clusters: Portal-Spannen einordnen und Streuung erklären, Kostenbausteine mit Quellen-Ankern, Eigenanteil-Mechanik (Pflegekasse Ermessen, Steuer mit Förder-Ausnahme, KfW-Stand), fiktive Beispielrechnung und Budget-Checkliste — Angebotsvergleich als nächster Schritt (Cluster-intern, Förderantrags-Strecke als bewusster Care-Cross)",
     "hausnotruf-fuer-paare": "Paar-Anschluss: Kosten/Anbieter-Hub (Vertragsanbieter-Zuschuss), Alarmkette fuer zwei Personen, Massnahmenplan/Einrichtung mit Angehoerigen — care-intern.",
-    "treppenlift-eigentumswohnung-weg": "Wohnsituation-Zwilling fuer Eigentümer: Mieter-Pfad im Schwester-Ratgeber (mietwohnung), Pflegekassen-Antragsstrecke als Care-Cross (wohnumfeldverbesserung, whitelistet) und der Kosten-/Angebots-Pfad (kosten) nach dem Beschluss."
+    "treppenlift-eigentumswohnung-weg": "Wohnsituation-Zwilling fuer Eigentümer: Mieter-Pfad im Schwester-Ratgeber (mietwohnung), Pflegekassen-Antragsstrecke als Care-Cross (wohnumfeldverbesserung, whitelistet) und der Kosten-/Angebots-Pfad (kosten) nach dem Beschluss.",
+    "wohnberatung-anlaufstellen": "Beratungs-Journey-Einstieg vor allen Antrags-/Kaufmomenten: die Antragstrecke der Pflegekasse (wohnumfeldverbesserung, care-intern), die Hilfsmittel-Grundlagen (hilfsmittel-pflegekasse-uebernahme) und der Wohnalltag-Schnellcheck (tuerbreiten) als erste Massnahmen-Orientierung — kein Cross in einen Kauf-Funnel."
   }
 }

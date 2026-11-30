@@ -1,0 +1,156 @@
+{
+  "slug": "wohnberatung-anlaufstellen",
+  "title": "Wohnberatung: Kostenlose Anlaufstellen",
+  "description": "Wer bei Wohnraumanpassung kostenlos berät: Pflegestützpunkt, Pflegekasse, kommunale Stellen und Online-Angebote, plus Ablauf und Vorbereitungs-Checkliste.",
+  "h1": "Wohnberatung für Wohnraumanpassung: Wer berät Sie kostenlos?",
+  "intro": [
+    "Sie möchten Ihre Wohnung für das Alter anpassen und wissen nicht, wer Sie dabei unabhängig berät? Die kurze Antwort: Beratung zu Pflegeleistungen ist im Sozialgesetzbuch verankert[1], sie ist kostenlos und freiwillig[5]. Neben Pflegekasse und Pflegestützpunkten[3] gibt es kommunale Beratungsstellen, Wohlfahrtsverbände und Online-Angebote.[4][5]",
+    "Dieser Ratgeber zeigt, welche Anlaufstelle für welche Frage zuständig ist, wie ein Beratungstermin abläuft und wie Sie sich darauf vorbereiten. Alle Angaben sind mit Abrufdatum belegt; regionale Unterschiede kennzeichnen wir ehrlich."
+  ],
+  "sections": [
+    {
+      "heading": "Kurz beantwortet: Was Wohnberatung leistet",
+      "paragraphs": [
+        "Wohnberatung hilft, wenn die Wohnung nicht mehr zu den eigenen Bedürfnissen passt. Die Bundesfachstelle Barrierefreiheit beschreibt es so: „Wenn die Wohnung aufgrund von Alter, Krankheit oder Behinderung nicht oder nicht mehr zu den eigenen Bedürfnissen passt, ist eine Wohnraumanpassung nötig. Beratungsstellen informieren über die verschiedenen Möglichkeiten, den Wohnraum an die jeweiligen Bedürfnisse anzupassen.“[4]",
+        "Besprochen werden dabei Ihre konkrete Wohnsituation und die möglichen Wege: „Bei einer Wohnberatung werden die individuellen Lebens- und Wohnbedingungen berücksichtigt. Themen sind zum Beispiel die Wohnungsanpassung, Wohnalternativen vor Ort, Hilfsmittel und deren Beschaffung, hilfreiche Technik im Haushalt und für unterwegs, Finanzierungshilfen, Beratung zu Verhandlungen und Abstimmungen mit Vermietern sowie Beratung zur Beauftragung von Handwerkern.“[4]",
+        "Zwei Grenzen vorab: Eine Beratung ist keine Bewilligungszusage. Ob ein Zuschuss oder eine Leistung tatsächlich fließt, entscheidet der jeweilige Träger nach Prüfung Ihres Antrags. Und dieses Portal vermittelt selbst keine Beratungstermine, es ordnet die Landschaft für Sie."
+      ]
+    },
+    {
+      "heading": "Ihr Anspruch auf kostenlose Beratung nach dem Sozialgesetzbuch",
+      "paragraphs": [
+        "Wer Leistungen der Pflegeversicherung erhält, hat einen gesetzlichen Beratungsanspruch: „Personen, die Leistungen nach diesem Buch erhalten, haben Anspruch auf individuelle Beratung und Hilfestellung durch einen Pflegeberater oder eine Pflegeberaterin bei der Auswahl und Inanspruchnahme von bundes- oder landesrechtlich vorgesehenen Sozialleistungen“[1]. Die Verbraucherzentrale ergänzt: „Die Beratung ist für Sie kostenlos und freiwillig. Sie können sie entweder bei Ihrer Pflegekasse in Anspruch nehmen oder bei einer unabhängigen Beratungsstelle, zum Beispiel einem Pflegestützpunkt.“[5]",
+        "Pflegestützpunkte sind die wohnortnahen Gemeinschaftsbüros von Pflege- und Krankenkassen: „Zur wohnortnahen Beratung, Versorgung und Betreuung der Versicherten richten die Pflegekassen und Krankenkassen Pflegestützpunkte ein, sofern die zuständige oberste Landesbehörde dies bestimmt“[3]. Sie beraten ausdrücklich unabhängig, das Gesetz nennt als Aufgabe „umfassende sowie unabhängige Auskunft und Beratung zu den Rechten und Pflichten nach dem Sozialgesetzbuch“[3]. Wichtig für Ihre Erwartung: Ein Pflegestützpunkt existiert nur dort, wo das jeweilige Bundesland ihn bestimmt.[3]",
+        "Nach einem Antrag greift eine Frist: Die Pflegekasse muss eine Beratung anbieten, die „spätestens innerhalb von zwei Wochen nach Antragseingang durchzuführen ist“, oder einen „Beratungsgutschein“ ausstellen, mit dem Sie zu benannten Beratungsstellen auf Kosten der Pflegekasse gehen können.[2]",
+        "Auch Angehörige haben einen Weg in die Beratung: „Auch pflegende Angehörige und ehrenamtliche Pflegepersonen haben Anspruch auf Pflegeberatung, vorausgesetzt, die pflegebedürftige Person stimmt zu.“[5]"
+      ]
+    },
+    {
+      "heading": "Die Anlaufstellen im Überblick",
+      "paragraphs": [
+        "Es gibt nicht die eine Beratungsstelle: „Es gibt unterschiedliche Institutionen, die Wohnberatungen anbieten.“[4] Die folgende Tabelle ordnet die wichtigsten Typen nach Beleglage. Sie sehen: Für die Pflegekassen-Beratung steht der Kostenpunkt im Gesetz, für freie Träger klären Sie Gebühren vor dem Termin."
+      ],
+      "table": {
+        "headers": ["Anlaufstelle", "Hintergrund", "Kosten", "Passt, wenn Sie …"],
+        "rows": [
+          ["Pflegekasse (Pflegeberatung)", "Beratungsanspruch für Personen mit Pflegeleistungen nach SGB XI[1]", "kostenlos[5]", "bereits Pflegeleistungen nutzen oder einen Antrag planen"],
+          ["Pflegestützpunkt", "gemeinsame Anlaufstelle von Pflege- und Krankenkassen, Aufgaben im Gesetz[3]", "kostenlos[5]", "Beratung, Versorgung und Betreuung wohnortnah unter einem Dach suchen"],
+          ["Kommunale Beratungsstellen", "Angebote der Stadt oder des Kreises, Teil der VZ-Liste[5]", "vor dem Termin erfragen", "ein Angebot direkt in Ihrer Kommune nutzen wollen"],
+          ["Wohlfahrtsverbände und kirchliche Anbieter", "Beratungsangebote nach der VZ-Liste[5]", "vor dem Termin erfragen", "eine Träger-Anlaufstelle mit sozialem Auftrag bevorzugen"],
+          ["Online-Wohnberatung (Verein Barrierefrei Leben)", "bundesweit tätig, laut Bundesfachstelle Barrierefreiheit[4]", "vor dem Termin erfragen", "eine erste Einschätzung von überall brauchen"],
+          ["Digitale Wohnberatung Bayern", "gefördert durch das Bayerische Ministerium für Familie, Arbeit und Soziales[7]", "PLZ-Suche für Beratungsstellen in Bayern[7]", "in Bayern leben und Stellen plus Ausstellungen suchen"]
+        ],
+        "note": "Was eine einzelne Stelle konkret anbietet und ob Kosten entstehen, erfahren Sie verbindlich bei der Stelle selbst; die Angebote unterscheiden sich regional.[4]"
+      }
+    },
+    {
+      "heading": "So finden Sie eine Beratungsstelle in Ihrer Nähe",
+      "paragraphs": [
+        "Der bundesweite Wegweiser läuft über die Landes-Anlaufstellen: „Auf der Website der Bundesarbeitsgemeinschaft Wohnraumanpassung sind zu allen 16 Bundesländern die jeweiligen Landesarbeitsgemeinschaften und/oder die regionalen Ansprechpartner mit Kontaktdaten gelistet.“[4] Über diese zentralen Adressen erfragen Sie die Wohnberatungsstellen vor Ort in Ihrer Region, Ihrem Kreis oder Ihrer Kommune.",
+        "In Bayern gibt es zusätzlich ein eigenes Online-Portal: „Finden Sie schnell und einfach Wohnberatungsstellen und Ausstellungen in Ihrer Nähe über eine Postleitzahlensuche und nehmen Sie direkt Kontakt auf.“[7] Die Seite ist gefördert durch das Bayerische Ministerium für Familie, Arbeit und Soziales.[7]",
+        "Wie so ein lokales Angebot konkret aussieht, zeigt ein Beispiel aus Nordrhein-Westfalen: „Die Wohnberatungsstelle des Kompetenzzentrums Barrierefreiheit (KBV) berät alle Bürgerinnen und Bürger, die im nördlichen Ennepe-Ruhr-Kreis wohnen.“[6] Die Beratung dort ist „unabhängig vom Einkommen, Pflegegrad und Schwerbehinderung immer kostenlos und anbieterneutral“[6]; Träger ist die Evangelische Stiftung Volmarstein.[6] Das Beispiel zeigt auch die Grenze: Diese Stelle berät ausdrücklich nur im nördlichen Ennepe-Ruhr-Kreis, Ihre Stelle wird eine andere Reichweite haben. Wir nennen das Beispiel zur Einordnung der Qualität, nicht als Empfehlung für Ihren Wohnort."
+      ]
+    },
+    {
+      "heading": "Wie ein Beratungstermin abläuft",
+      "paragraphs": [
+        "In der Pflegeberatung ermittelt die Beraterin oder der Berater Ihren Hilfebedarf und erstellt bei Bedarf einen Plan: Das Gesetz nennt als Aufgabe, „einen individuellen Versorgungsplan mit den im Einzelfall erforderlichen Sozialleistungen und gesundheitsfördernden, präventiven, kurativen, rehabilitativen oder sonstigen medizinischen sowie pflegerischen und sozialen Hilfen zu erstellen“[1].",
+        "Der Termin findet auf Wunsch bei Ihnen statt: Die Beratung findet „normalerweise in der eigenen Wohnung statt“[5], das Gesetz sieht die Beratung „in der häuslichen Umgebung oder in der Einrichtung, in der diese Person lebt“ vor.[1]",
+        "Timing-Tipp der Verbraucherzentrale: „Nutzen Sie das Beratungsangebot so früh wie möglich, um die Pflege von Anfang an gut zu organisieren.“[5] Nach einem Antrag gilt die Zweiwochen-Frist aus Abschnitt 2.[2]"
+      ]
+    },
+    {
+      "heading": "Checkliste: So bereiten Sie das Beratungsgespräch vor",
+      "bullets": [
+        "Ziel in einem Satz formulieren: Welcher Alltagsschritt macht Schwierigkeiten, zum Beispiel Treppe, Bad, Türschwellen oder Beleuchtung.",
+        "Unterlagen bereitlegen: Pflegegrad-Bescheid, falls vorhanden, Grundriss oder einfache Skizze der Wohnung und Ihre Fragenliste.",
+        "Zuständigkeit klären: Sind Sie schon in Leistungen der Pflegeversicherung? Dann hat die Pflegekasse die Beratung sicherzustellen.[1] Gilt das nicht, führen Pflegestützpunkt oder kommunale Stellen zum Ziel.[3][5]",
+        "Kosten vorab erfragen: Bei Pflegekasse und Pflegestützpunkt ist die Beratung kostenlos.[5] Bei freien Trägern und Online-Angeboten fragen Sie vor dem Termin nach Gebühren.",
+        "Anbieterneutralität als Qualitätskriterium nutzen: Frage an die Stelle, ob sie wie das KBV-Beispiel „anbieterneutral“ berät.[6]",
+        "Nach dem Termin: Versorgungsplan oder Empfehlungen schriftlich anfordern[1], nächste Schritte notieren und Anträge erst nach Beratung einreichen.",
+        "Erwartung sortieren: Keine Zusage vor Bescheid. Die Beratung ordnet Wege, der Träger entscheidet über Zuschüsse."
+      ],
+      "paragraphs_after": [
+        "Wenn nach der Beratung ein Antrag auf den Wohnumfeld-Zuschuss der Pflegekasse ansteht, zeigt unser Ratgeber zur Wohnraumanpassung die Antragstrecke mit Unterlagen und Fristen: [Wohnumfeld-Zuschuss beantragen](/wohnumfeldverbesserung-beantragen.html)."
+      ]
+    },
+    {
+      "heading": "Grenzen und ehrliche Einordnung",
+      "paragraphs": [
+        "Beratung ersetzt keine behördliche Entscheidung: Ob Wohnumfeld-Zuschuss, Eingliederungshilfe oder ein Landesprogramm greifen, prüft der zuständige Träger nach Ihrem Antrag. Keine Beraterin und kein Berater kann Ihnen eine Bewilligung versprechen.",
+        "Beratung ist auch keine Rechts-, Steuer- oder medizinische Beratung. Für Steuerfragen rund um Handwerkerleistungen und Pflegesituationen lesen Sie unseren Ratgeber zum steuerlichen Absetzen, für juristische Einzelfragen eine anwaltliche Beratung.",
+        "Die Verfügbarkeit ist regional unterschiedlich: Nicht jedes Bundesland hat überall Pflegestützpunkte eingerichtet, sie bestehen nur, wo das Land sie bestimmt.[3] Was eine einzelne Wohnberatungsstelle anbietet, variiert ebenfalls.[4]",
+        "Und zu diesem Portal selbst: ZuhauseBleiben Kompass vermittelt keine Beratungstermine und keine Handwerksfirmen. Wir ordnen die Anlaufstellen mit belegten Quellen, damit Sie selbst entscheiden, wen Sie kontaktieren."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Brauche ich einen Pflegegrad, um Wohnberatung zu bekommen?",
+      "answer": "Für die Pflegeberatung durch die Pflegekasse gilt der Beratungsanspruch für Personen, die Leistungen nach dem SGB XI erhalten.[1] Ein Pflegegrad ist aber nicht überall Bedingung: Das Beispiel KBV berät „unabhängig vom Einkommen, Pflegegrad und Schwerbehinderung“ und eine anerkannte Schwerbehinderung oder ein Pflegegrad ist dafür nicht erforderlich.[6] Auch pflegende Angehörige haben Anspruch, wenn die pflegebedürftige Person zustimmt.[5]"
+    },
+    {
+      "question": "Was kostet eine Wohnberatung?",
+      "answer": "Beratung durch die Pflegekasse oder eine unabhängige Beratungsstelle wie einen Pflegestützpunkt ist „kostenlos und freiwillig“.[5] Bei freien Trägern und Online-Angeboten fragen Sie vor dem Termin nach Kosten, weil die Angebote regional unterschiedlich sind.[4]"
+    },
+    {
+      "question": "Wie schnell bekomme ich nach einem Antrag einen Beratungstermin?",
+      "answer": "Nach Antragseingang muss die Pflegekasse entweder eine Beratung anbieten, die „spätestens innerhalb von zwei Wochen nach Antragseingang durchzuführen ist“, oder einen Beratungsgutschein ausstellen, den Sie innerhalb von zwei Wochen nach Antragseingang bei benannten Beratungsstellen einlösen können.[2]"
+    },
+    {
+      "question": "Kann die Wohnberatung auch bei Förderanträgen helfen?",
+      "answer": "Ja, Finanzierungshilfen gehören zu den Themen, die die Bundesfachstelle Barrierefreiheit ausdrücklich nennt.[4] Die Beratung bereitet Ihren Antrag vor, die Bewilligung entscheidet aber der Träger. Für den Wohnumfeld-Zuschuss der Pflegekasse zeigt Ihnen unser Ratgeber zur Wohnraumanpassung den Antragsweg: [Wohnumfeld-Zuschuss beantragen](/wohnumfeldverbesserung-beantragen.html)."
+    },
+    {
+      "question": "Was ist der Unterschied zwischen Pflegestützpunkt und Wohnberatungsstelle?",
+      "answer": "Der Pflegestützpunkt ist die gesetzlich geregelte Gemeinschaftsstelle von Pflege- und Krankenkassen für wohnortnahe Beratung, Versorgung und Betreuung.[3] Eine Wohnberatungsstelle ist fachlich auf Wohnraumanpassung spezialisiert, angefangen bei der Wohnungsanpassung über Hilfsmittel bis zu Finanzierungshilfen.[4] Beide Wege können zusammenpassen: Der Stützpunkt nennt Ihnen die Wohnberatungsstelle in Ihrer Region."
+    },
+    {
+      "question": "Gibt es Online-Beratung, ohne dass ein Termin vor Ort nötig ist?",
+      "answer": "Ja. Die Bundesfachstelle Barrierefreiheit nennt den Verein Barrierefrei Leben, der „in Ergänzung zu den Wohnberatungsstellen vor Ort eine bundesweit tätige Online-Wohnberatung“ anbietet, mit Themen von der Hilfsmittelberatung bis zur Finanzierungsberatung.[4] Für Bayern bietet die digitale Wohnberatung eine Postleitzahlensuche für Beratungsstellen und Ausstellungen.[7]"
+    }
+  ],
+  "sources": [
+    {
+      "title": "§ 7a SGB XI Pflegeberatung (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__7a.html",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "title": "§ 7b SGB XI Pflicht zum Beratungsangebot und Beratungsgutscheine (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__7b.html",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "title": "§ 7c SGB XI Pflegestützpunkte, Verordnungsermächtigung (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__7c.html",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "title": "Bundesfachstelle Barrierefreiheit: Wohnberatung",
+      "url": "https://www.bundesfachstelle-barrierefreiheit.de/DE/Fachwissen/Wohnungen/Wohnraum/Wohnberatung",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "title": "Verbraucherzentrale: Pflegende Angehörige: Unterstützung durch Beratung und Anleitung",
+      "url": "https://verbraucherzentrale.de/wissen/gesundheit-pflege/alles-fuer-pflegende-angehoerige/pflegende-angehoerige-unterstuetzung-durch-beratung-und-anleitung-43190",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "title": "Wohnberatungsstelle des Kompetenzzentrums Barrierefreiheit (KBV), Evangelische Stiftung Volmarstein (regionales Beispiel)",
+      "url": "https://www.wohnberatung-nrw.de/",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "title": "Digitale Wohnberatung Bayern (gefördert durch das Bayerische Ministerium für Familie, Arbeit und Soziales)",
+      "url": "https://digitale-wohnberatung.bayern/",
+      "checked_at": "2026-11-30"
+    }
+  ],
+  "image": {
+    "src": "assets/images/wohnberatung-stellen-weg.svg",
+    "alt": "Entscheidungshilfe: Ihre Frage rund ums Wohnen führt über drei Wege. Fragen zu Leistungen und Anträgen (Marker 2) gehen zur Pflegekasse oder zum Pflegestützpunkt nach den Paragraphen 7a bis 7c SGB XI, kostenlos und freiwillig. Die konkrete Planung vor Ort (Marker 3) geht zur Wohnberatungsstelle in der Nähe, erfragt über die bundesweite Liste der Landes-Anlaufstellen. Die erste Orientierung von unterwegs (Marker 4) geht zur Online-Wohnberatung, zum Beispiel Verein Barrierefrei Leben oder die digitale Wohnberatung in Bayern. Hinweis (Marker 5): Wohnberatung ersetzt keine Bewilligungs- oder Rechtsberatung, achten Sie auf anbieterneutrale Stellen.",
+    "caption": "Grafik: ZuhauseBleiben Kompass, eigene Darstellung. KI-unterstützt erstellte Schema-Grafik nach §§ 7a–7c SGB XI, Bundesfachstelle Barrierefreiheit und Verbraucherzentrale (Stand 30.11.2026), keine Rechtsberatung."
+  },
+  "status": "editorial-reviewed-preview"
+}
