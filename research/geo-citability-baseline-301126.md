@@ -12,3 +12,21 @@ Schwachprofil (alle Seiten): statistical_density ~0, uniqueness_signals 0, answe
 Rezept: verifizierte Eigenzahlen (4.180 €, 42 €/Monat, 27–40 €, „Ab 5.300/10.000 EUR", 721–2.085 €, 23,6 Monate) in
 selbstständige 134–167-Wort-Antwortblöcke einweben — KEINE neuen Zahlen erfinden, nur Artikel-Ledger-Werte.
 Ziel: Ø-Score je Seite +10 Punkte (Gate für Optimierungs-Subagenten), gemessen mit demselben Scorer.
+
+## Nachher Batch 1 (bf492c0, lokal gemessen)
+
+| Seite | vorher | nachher (lokal) |
+|---|---|---|
+| treppenlift-kosten | 35.3 | 51.6 |
+| hausnotruf-kosten-anbieter-vergleich | 38.1 | 50.8 |
+
+## Nachher Batch 2 (7864098 / 88efda2 / 78d4f62, CI 46506141813 grün, LIVE gemessen am 30.11.2026)
+
+| Seite | vorher | nachher (live) | Δ | Noten nachher |
+|---|---|---|---|---|
+| treppenlift-zuschuss | 42.9 | 53.4 | +10.5 | 2B/7C/3D/2F |
+| treppenlift-mieten-oder-kaufen | 37.6 | 48.5 | +10.9 | 9C/3D/2F |
+| bad-umbau-barrierefrei | 40.3 | 51.2 | +10.9 | 8C/2D/2F |
+
+Alle drei Seiten über dem +10-Gate. Verbleibende D/F-Blöcke sind unveränderliche Seitenrahmen
+(Intro/lead, FAQ-Sammelblock, Quellenliste, Passend-dazu, CTA) bzw. wurden bewusst nicht angetastet.
