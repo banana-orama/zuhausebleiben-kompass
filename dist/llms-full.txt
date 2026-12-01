@@ -3850,14 +3850,22 @@ r
 c
 h
 .
+Malteser Hausnotruf | monatlicher Fixpreis; Installation und Wartung inklusive; drei Ausbaustufen von Grundsicherheit bis Komplettsicherheit Plus | Kündigung zum Monatsende, Frist ein Monat | Herstellerangabe, 04.11.2026.[3]
+Marktspanne Basistarif | meist 27 bis 40 Euro monatlich | je Anbieter prüfen | Portalangabe Verbraucherzentrale (November 2026), Abruf 04.11.2026.[1]
+Regionale Träger (DRK, Johanniter, ASB) | keine Pauschalpreise in diesem Ratgeber | regional schriftlich erfragen | Hinweis, Stand 04.11.2026
 Geräte | Was gehört zum Basistarif, was ist Zubehör? Wem gehören die Geräte, was gilt bei Verlust oder Beschädigung?
 Reichweite | Funktioniert der Knopf im Garten, Keller, Aufzug? Die Verbraucherzentrale nennt als typische Reichweite bis zu 50 Meter.[1]
-Sprechverbindung | Wo steht die Gegenstelle: in der Basisstation, in der Zentrale? Können Sie im ganzen Wohnbereich gehört werden?
+Sprechverbindung | Wo steht die Gegenstelle – Basisstation oder Zentrale? Können Sie im ganzen Wohnbereich gehört werden?
 Ausfallverhalten | Was passiert bei Strom- oder Internetausfall? SIM-Backup, Akkulaufzeit, Alarmierung der Zentrale bei Störung?
 Einsatzregeln | Wer wird in welcher Reihenfolge benachrichtigt: Vertrauensperson, Pflegedienst, Rettungsdienst? Sind Einsatzkosten ausgeschlossen?
 Datenhaltung | Welche Daten werden in der Zentrale gespeichert, wer kann sie einsehen, wie werden sie gelöscht?
 Service | Wer behebt Störungen, wie schnell, zu welchen Zeiten? Gibt es Ersatzgeräte während der Reparatur?
 Vertragsende | Wie kündigen Sie, was geschieht mit Geräten und hinterlegten Schlüsseln?
+Pflegegrad 1 | nicht pauschal zugesichert — Pflegeberatung einschalten.[1] | Bescheid der Pflegekasse abwarten
+Pflegegrad 2 | bis zu 27 Euro monatlich netto.[1] | Medizinischer Dienst prüft.[1]
+Pflegegrad 3 | wie Pflegegrad 2.[1] | Höhe bleibt gleich.[2]
+Pflegegrad 4 | wie Pflegegrad 2.[1] | Höhe bleibt gleich.[2]
+Pflegegrad 5 | wie Pflegegrad 2.[1] | Anbieter muss Pflegekassen-Vertragspartner sein.[1]
 - Anbieter, Region, Datum des Gesprächs: ____________________.
 - Ist die Notrufzentrale ganzjährig rund um die Uhr besetzt? Von wem wird sie betrieben?
 - Was genau enthält der Basistarif: Gerät, Sender, Installation, Einweisung, Störungsdienst?
@@ -3869,6 +3877,8 @@ Vertragsende | Wie kündigen Sie, was geschieht mit Geräten und hinterlegten Sc
 - Welche Laufzeit, Kündigungsfrist und welches Widerrufsrecht gelten?
 - Wie werden meine Daten gespeichert, wer liest mit, wann werden sie gelöscht?
 - Wer installiert, wartet und repariert regional – mit welcher Reaktionszeit?
+### FAQ: 
+
 ### FAQ: 
 
 ### FAQ: 
@@ -12405,14 +12415,18 @@ Gesamtbetrag | Endpreis einschließlich Umsatzsteuer, klar benannte Ausschlüsse
 Wartung | Intervall und Preis inklusive Anfahrt, Arbeitszeit und genannter Prüfarbeiten.
 Reparaturen und Verschleiß | Abrechnung außerhalb einer vereinbarten Garantie, Ersatzteile, Akkus und Einsatzkosten.
 Späterer Ausbau | Rückbau, Entsorgung oder Umzug: enthalten, gesondert angeboten oder noch ungeklärt?
-Gerät und vereinbarte Ausstattung | 5.200 Euro | 5.700 Euro
-Schiene und Planung | 1.600 Euro | 1.400 Euro
-Montage und Einweisung | 900 Euro | 1.000 Euro
+Gerät und vereinbarte Ausstattung | 5200 Euro | 5700 Euro
+Schiene und Planung | 1600 Euro | 1400 Euro
+Montage und Einweisung | 900 Euro | 1000 Euro
 Lieferung | 300 Euro | 200 Euro
-Anschaffung gesamt | 8.000 Euro | 8.300 Euro
+Anschaffung gesamt | 8000 Euro | 8300 Euro
 Eine jährliche Wartung | 260 Euro | 180 Euro
-Fünf Wartungen | 1.300 Euro | 900 Euro
-Anschaffung plus fünf Wartungen | 9.300 Euro | 9.200 Euro
+Fünf Wartungen | 1300 Euro | 900 Euro
+Anschaffung plus fünf Wartungen | 9300 Euro | 9200 Euro
+Hersteller-Ab-Preis laut Anbieterangabe. | 5300 EUR | 10000 EUR
+Pflegekassen-Zuschuss, Höchstbetrag § 40 Absatz 4 SGB XI. | minus 4180 EUR | minus 4180 EUR
+Verbleibender Eigenanteil im Beispielmodell | 1120 EUR | 5820 EUR
+Wartung, Verbrauch und Zusatzarbeiten | nicht enthalten | nicht enthalten.
 - Anbieter und Datum: __________; Angebot bzw. Versionsnummer: __________.
 - Ist das Angebot nach Aufmaß verbindlich, und welche Voraussetzungen gelten für den genannten Endpreis?
 - Welche Ausstattung ist enthalten, und welche empfohlenen Extras kosten zusätzlich?
@@ -13232,14 +13246,14 @@ pflege-panorama.de (Ratgeberportal) | Break-even „rund 44 Monate“ in der eig
 1. Nutzungsdauer schätzen | Realen Bedarf über Monate und Jahre aufschreiben: Reha geplant, Zustand stabil oder veränderlich?* | Erste Tendenz: kurzer Bedarf spricht für Miete, dauerhafter Bedarf für Kauf oder Gebrauchtkauf
 2. Pflegekasse vorab fragen | Konkret nach der Anrechnung bei Miete und bei Kauf fragen; das Gesetz gibt nur den Höchstbetrag von 4 180 Euro je Maßnahme und Fristen von drei bzw. fünf Wochen vor.[1] | Zwei Eigenanteile als Ausgangszahlen
 3. Beide Angebote rechnen | Miet- und Kaufangebot nach Aufmaß über dieselbe Nutzungsdauer summieren, Wartung und Rückbau einbeziehen;[12] Festpreise verlangen.[5] | Ein eigener Break-even in Monaten statt einer übernommenen Faustregel
-4. Förderstand und Vertrag prüfen | KfW-Stand vor dem Vertrag prüfen: 159 vor Unterschied klären,[3] 455-B ist aktuell gestoppt;[2] Mindestlaufzeit, Rückbau und Widerrufsregeln schriftlich fixieren.[5][4] | Entscheidung auf Belegbasis statt auf Portalaussage
+4. Förderstand und Vertrag prüfen | KfW-Stand vor dem Vertrag prüfen: 159 vor Unterschrift klären,[3] 455-B ist aktuell gestoppt;[2] Mindestlaufzeit, Rückbau und Widerrufsregeln schriftlich fixieren.[5][4] | Entscheidung auf Belegbasis statt auf Portalaussage
 - Gehört die Anlage bei Miete während der gesamten Laufzeit dem Anbieter, und wer arbeitet bei Defekten?*
 - Welche drei Beträge nennt das Mietangebot: Einmalzahlung, monatliche Rate, Rückbau?[12]
 - Wie lang ist die Mindestmietdauer, und welche Raten bleiben bei früherem Ende fällig?*
 - Ist das Kaufangebot ein Festpreis inklusive Montage, oder ist mit einer Überschreitung bis 20 Prozent zu rechnen?[5]
 - Welcher Zahlungsweg gilt: Einmalzahlung, Raten oder ein beworbenes Herstellermodell wie 50 % bei Montage?[7]
 - Welchen Zuschussbetrag bestätigt die Pflegekasse für Miete und für Kauf schriftlich?*
-- Welche Förderung ist vor dem Vertrag zu sichern (KfW 159), und welche ist aktuell gestoppt (455-B)?[3][2]
+- Welche Förderung ist vor dem Vertrag zu sichern (KfW 159, geprüft am 30.11.2026), und welche ist aktuell gestoppt (455-B)?[3][2]
 - Was passiert bei Mietende: Wer demontiert, wer richtet die Treppe wieder her, welche Kosten bleiben?*
 - Welche Klauseln regeln Widerruf und Rückgabe, und welche Teile gelten als Maßanfertigung ohne Widerruf?[4][5]
 ### FAQ: 

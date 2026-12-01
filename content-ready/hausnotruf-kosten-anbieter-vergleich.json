@@ -15,15 +15,46 @@
     {
       "heading": "Anbieterlandschaft: Wohlfahrtsverbände, private Firmen und regionale Träger",
       "paragraphs": [
-        "Am Markt stehen große Hilfsorganisationen, private Unternehmen und örtliche Träger nebeneinander. Sie unterscheiden sich in Tarifstruktur, Dienstleistungstiefe und Regionsabdeckung, was pauschale Preistabellen nicht abbilden. Entscheidend ist, welcher Betrieb in Ihrer Gemeinde tatsächlich installiert, wartet und im Notfall besetztes Personal stellt.",
-        "Als konkretes Beispiel, direkt am 4. November 2026 abgerufen, bewirbt der Malteser Hausnotruf mit monatlichem Fixpreis, Installation und Wartung inklusive sowie Kündigung mit einer Frist von einem Monat zum Monatsende; angegeben werden drei Ausbaustufen von der Grundsicherheit bis zur Komplettsicherheit Plus.[3] Das ist eine Anbieterangabe, kein Preisvergleich und keine Empfehlung. Vergleichen Sie solche Angaben immer mit regionalen Trägern wie DRK, Johanniter, ASB oder kommunalen Pflegediensten, und lassen Sie sich Zusagen schriftlich geben.",
-        "Fragen Sie jeden Anbieter konkret, was die monatliche Gebühr enthält und welche Leistungen extra kosten; erst zwei schriftlich beantwortete Angebote ergeben einen echten Vergleich."
+        "Die monatliche Gebühr zahlt vor allem die rund um die Uhr besetzte Notrufzentrale; zum Basistarif gehören laut Verbraucherzentrale vier Bausteine: 1) das Gerät, 2) der Funksender als Armband oder Halskette, 3) Installation und Einweisung, 4) die 24-Stunden-Erreichbarkeit. Was fehlt, ist nicht im Basistarif enthalten – lassen Sie sich das schriftlich erklären.[1]",
+        "Als konkretes Beispiel ist der Malteser Hausnotruf aufgeführt (November 2026): eine Herstellerangabe, kein Preisvergleich und keine Empfehlung.[3]"
+      ],
+      "table": {
+        "headers": [
+          "Anbieter bzw. Angabe",
+          "Basistarif / Leistungsumfang",
+          "Vertrag & Kündigung",
+          "Art der Angabe & Abrufdatum"
+        ],
+        "rows": [
+          [
+            "Malteser Hausnotruf",
+            "monatlicher Fixpreis; Installation und Wartung inklusive; drei Ausbaustufen von Grundsicherheit bis Komplettsicherheit Plus",
+            "Kündigung zum Monatsende, Frist ein Monat",
+            "Herstellerangabe, 04.11.2026.[3]"
+          ],
+          [
+            "Marktspanne Basistarif",
+            "meist 27 bis 40 Euro monatlich",
+            "je Anbieter prüfen",
+            "Portalangabe Verbraucherzentrale (November 2026), Abruf 04.11.2026.[1]"
+          ],
+          [
+            "Regionale Träger (DRK, Johanniter, ASB)",
+            "keine Pauschalpreise in diesem Ratgeber",
+            "regional schriftlich erfragen",
+            "Hinweis, Stand 04.11.2026"
+          ]
+        ],
+        "note": "Alle Angaben geprüft im November 2026; Herstellerangaben sind Marketing des jeweiligen Anbieters, kein Produkttest; regionale Preise können abweichen."
+      },
+      "paragraphs_after": [
+        "Fragen Sie jeden Anbieter konkret, was die monatliche Gebühr enthält und was extra kostet; erst zwei schriftlich beantwortete Angebote ergeben einen echten Vergleich."
       ]
     },
     {
       "heading": "Zusatzleistungen sauber vom Basistarif trennen",
       "paragraphs": [
-        "Die Verbraucherzentrale nennt typische Zusatzleistungen: 1) Schlüsselhinterlegung, 2) regelmäßige Kontrollanrufe, 3) Falldetektoren und 4) mobile Notrufsysteme für unterwegs; der mögliche Aufwand liegt bei 30 bis 80 Euro zusätzlich im Monat.[1] Die Tabelle zeigt, was Sie zu jedem Baustein schriftlich klären lassen.",
+        "Die Verbraucherzentrale nennt typische Zusatzleistungen (November 2026): 1) Schlüsselhinterlegung, 2) regelmäßige Kontrollanrufe, 3) Falldetektoren und 4) mobile Notrufsysteme für unterwegs; der mögliche Aufwand liegt bei 30 bis 80 Euro zusätzlich im Monat.[1] Die Tabelle zeigt, was Sie zu jedem Baustein schriftlich klären lassen.",
         "Buchen Sie nicht pauschal das größte Paket, sondern genau das, was Ihre Alltagssituation erfordert."
       ],
       "table": {
@@ -42,7 +73,7 @@
           ],
           [
             "Sprechverbindung",
-            "Wo steht die Gegenstelle: in der Basisstation, in der Zentrale? Können Sie im ganzen Wohnbereich gehört werden?"
+            "Wo steht die Gegenstelle – Basisstation oder Zentrale? Können Sie im ganzen Wohnbereich gehört werden?"
           ],
           [
             "Ausfallverhalten",
@@ -70,9 +101,46 @@
     {
       "heading": "Pflegekasse: 27 Euro monatlich, aber nur unter Voraussetzungen",
       "paragraphs": [
-        "Was die Pflegekasse zum Hausnotruf beiträgt, ist im Basistarif gedeckelt: Bis zu 27 Euro monatlich übernimmt sie nach Angaben der Verbraucherzentrale, beschrieben als Stand seit dem 1. April 2026.[1] Die Voraussetzungen prüft der Medizinische Dienst. Ein Pflegegrad muss vorliegen. Die Person muss fast den ganzen Tag allein sein. Im Notfall darf Hilfe über ein handelsübliches Telefon nicht erreichbar sein.[1]",
+        "Was die Pflegekasse zum Hausnotruf beiträgt, ist im Basistarif gedeckelt: bis zu 27 Euro monatlich netto (April 2026) nach Angaben der Verbraucherzentrale.[1] Pflegegrad, weitgehendes Alleinsein und die Notfallkriterien prüft der Medizinische Dienst.[1]"
+      ],
+      "table": {
+        "headers": [
+          "Pflegegrad",
+          "Zuschuss zum Basistarif",
+          "Hinweis"
+        ],
+        "rows": [
+          [
+            "Pflegegrad 1",
+            "nicht pauschal zugesichert — Pflegeberatung einschalten.[1]",
+            "Bescheid der Pflegekasse abwarten"
+          ],
+          [
+            "Pflegegrad 2",
+            "bis zu 27 Euro monatlich netto.[1]",
+            "Medizinischer Dienst prüft.[1]"
+          ],
+          [
+            "Pflegegrad 3",
+            "wie Pflegegrad 2.[1]",
+            "Höhe bleibt gleich.[2]"
+          ],
+          [
+            "Pflegegrad 4",
+            "wie Pflegegrad 2.[1]",
+            "Höhe bleibt gleich.[2]"
+          ],
+          [
+            "Pflegegrad 5",
+            "wie Pflegegrad 2.[1]",
+            "Anbieter muss Pflegekassen-Vertragspartner sein.[1]"
+          ]
+        ],
+        "note": "Die Höhe ist pflegegrad-unabhängig: von Pflegegrad 2 bis 5 bleibt es bei bis zu 27 Euro monatlich netto, Stand seit dem 1. April 2026, geprüft am 04.11.2026."
+      },
+      "paragraphs_after": [
         "Notrufsysteme gehören zu den technischen Pflegehilfsmitteln; das Bundesgesundheitsministerium nennt sie ausdrücklich als Beispiel neben Pflegebett und Lagerungshilfen, und der Anspruch folgt aus § 40 SGB XI.[2] Liegen die Voraussetzungen nicht vor, tragen Sie die Kosten selbst; eventuell kann das Sozialamt unterstützen.[1] Der Anbieter muss außerdem Vertragspartner Ihrer Pflegekasse sein.[1]",
-        "Rechnen Sie zunächst mit dem vollen Betrag, bis die Übernahme schriftlich bestätigt ist. Die Zusatzleistungen bleiben nach Angaben der Verbraucherzentrale privat zu zahlen.[1] Das schützt Ihr Budget, falls der Antrag nicht wie erhofft ausgeht."
+        "Rechnen Sie zunächst mit dem vollen Betrag, bis die Übernahme schriftlich bestätigt ist; die Zusatzleistungen bleiben nach Angaben der Verbraucherzentrale privat zu zahlen.[1]"
       ]
     },
     {
@@ -105,7 +173,7 @@
     {
       "heading": "Wann ein Hausnotruf sinnvoll ist – und wann eher nicht",
       "paragraphs": [
-        "Ob ein Hausnotruf zu Ihrer Situation passt, hängt davon ab, was im Notfall passieren soll. Ein Hausnotruf verbindet den Notfallknopf mit einer besetzten Zentrale, die im Ernstfall erste Schritte einleitet; diese Grundfunktion ist laut Verbraucherzentrale der Kern jedes Systems.[1] Typische Konstellationen: 1) Alleinleben, 2) Sturzgefährdung oder Unsicherheit beim Gehen, 3) Gleichgewichtsstörungen, 4) chronische Erkrankungen, die Notfälle möglich machen, oder ein bereits erlebter Notfall.[1] Auch Angehörige profitieren von der besetzten Gegenstelle.[1]",
+        "Ob ein Hausnotruf zu Ihrer Situation passt, hängt davon ab, was im Notfall passieren soll. Ein Hausnotruf verbindet den Notfallknopf mit einer besetzten Zentrale, die im Ernstfall erste Schritte einleitet; diese Grundfunktion ist laut Verbraucherzentrale der Kern jedes Systems.[1] Typische Konstellationen: 1) Alleinleben, 2) Sturzgefährdung oder Unsicherheit beim Gehen, 3) Gleichgewichtsstörungen, 4) chronische Erkrankungen, die Notfälle möglich machen, oder ein bereits erlebter Notfall.[1] Auch Angehörige profitieren von der rund um die Uhr besetzten Gegenstelle.[1]",
         "Grenzen benennt die Verbraucherzentrale ebenfalls: Bei Demenz sei das System weniger geeignet, weil Betroffene den Notruf häufig nicht gezielt auslösen können.[1] Fehlende Handlungsfähigkeit, stark wechselnde Aufenthaltsorte oder ein Wohnort ohne Anbieterservice sprechen für Alternativen, etwa ein mobiles System mit GPS oder eine begleitende Pflegelösung, die vor Ort geprüft werden sollte. Was im Einzelfall passt, sollte eine fachliche Beratung vor Ort klären, kein Produktkauf via Telefon."
       ]
     },
@@ -126,6 +194,10 @@
     {
       "question": "Übernimmt die Pflegekasse die Kosten?",
       "answer": "Möglich ist eine Übernahme von bis zu 27 Euro monatlich für den Basistarif, wenn unter anderem Pflegegrad, weitgehendes Alleinsein und fehlende Fähigkeit, per normalen Telefon Hilfe zu rufen, zusammentreffen; der Medizinische Dienst prüft das.[1] Der Anbieter muss Vertragspartner der Pflegekasse sein.[1] Es ist keine Automatik, sondern ein Einzelfallbescheid."
+    },
+    {
+      "question": "Hausnotruf: Gilt der Zuschuss bei jedem Pflegegrad?",
+      "answer": "Die Höhe ist pflegegrad-unabhängig: Bei Pflegegrad 2 oder höher übernimmt die Pflegekasse für den Basistarif einheitlich bis zu 27 Euro monatlich netto (April 2026); ein höherer Grad – Pflegegrad 3, 4 oder 5 – erhöht den Betrag nicht.[1] Rechtsgrundlage ist § 40 SGB XI, weil der Hausnotruf zu den technischen Pflegehilfsmitteln zählt.[2] Immer nötig bleiben die übrigen Voraussetzungen: Die Person ist fast den ganzen Tag allein und kann im Notfall keine Hilfe über ein handelsübliches Telefon rufen; der Medizinische Dienst prüft das, und der Anbieter muss Vertragspartner der Pflegekasse sein.[1] Beim Pflegegrad 1 oder ohne Pflegegradbescheid lohnt der Weg über die Pflegeberatung: Sie prüft den Einzelfall und bereitet die Begutachtung vor – den Antrag mit Fristen bereitet der Ratgeber zum Pflegegrad-Antrag vor (Link am Seitenanfang)."
     },
     {
       "question": "Auf welchen Preis darf ich mich bei einem konkreten Anbieter verlassen?",
