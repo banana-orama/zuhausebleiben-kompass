@@ -139,6 +139,45 @@
       ]
     },
     {
+      "heading": "Treppenlift-Kostenrechner: Was bleibt vom Ab-Preis nach dem Pflegekassen-Zuschuss?",
+      "paragraphs": [
+        "Dieser statische Kostenrechner zeigt an zwei Beispielrechnungen, wie weit der Pflegekassen-Zuschuss den beworbenen Ab-Preis senken kann. Es bleibt ein Beispielmodell: kein Angebot, kein Aufmaß und keine Förderzusage. Die Zahlen stammen aus diesem Ratgeber. TK Home Solutions bewirbt den S100 für gerade Treppen ab 5300 EUR und den S200 für kurvige Treppen ab 10000 EUR (Abruf 2026).[3]"
+      ],
+      "table": {
+        "headers": [
+          "Rechenposition im Beispiel",
+          "Gerade Treppe (TK S100)",
+          "Kurvige Treppe (TK S200)"
+        ],
+        "rows": [
+          [
+            "Hersteller-Ab-Preis laut Anbieterangabe.",
+            "5300 EUR",
+            "10000 EUR"
+          ],
+          [
+            "Pflegekassen-Zuschuss, Höchstbetrag § 40 Absatz 4 SGB XI.",
+            "minus 4180 EUR",
+            "minus 4180 EUR"
+          ],
+          [
+            "Verbleibender Eigenanteil im Beispielmodell",
+            "1120 EUR",
+            "5820 EUR"
+          ],
+          [
+            "Wartung, Verbrauch und Zusatzarbeiten",
+            "nicht enthalten",
+            "nicht enthalten."
+          ]
+        ],
+        "note": "Statische Beispielrechnung auf Basis der im Artikel belegten Zahlen (Herstellerangaben vom 14.10.2026, § 40 Absatz 4 SGB XI); keine Preisangabe für Ihre Treppe und kein Angebot."
+      },
+      "paragraphs_after": [
+        "Worauf es ankommt: 1) Ab-Preise gelten für beworbene Modellkonfigurationen; Schiene, Einbau und Zusatzarbeiten können den Endpreis erhöhen.[3] 2) Der Höchstbetrag von 4180 Euro ist keine automatische Zusage; die Pflegekasse entscheidet über Ihren Antrag.[2] 3) Reichen Sie den Kostenvoranschlag vor der Maßnahme ein und warten Sie die Bewilligung ab, wie die Verbraucherzentrale empfiehlt.[1]"
+      ]
+    },
+    {
       "heading": "Fragenliste zum Ausdrucken",
       "paragraphs": [
         "Nehmen Sie die Liste zu Ihrem Termin mit und notieren Sie, was der Betrieb zu jedem Punkt antwortet, mit Angebotsseite oder Versionsnummer; fehlende Antworten lassen Sie schriftlich ergänzen. Die Herstellerab-Preise wurden am 14. Oktober 2026 abgerufen, ein späteres Angebot kann anders ausfallen. Gern kann eine vertraute Person mitlesen; entscheiden müssen Sie am Termin nicht sofort."
