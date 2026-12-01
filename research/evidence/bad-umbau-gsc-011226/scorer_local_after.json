@@ -1,0 +1,366 @@
+/Users/mac/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+{
+  "url": "http://localhost:8647/bad-umbau-barrierefrei.html",
+  "total_blocks_analyzed": 13,
+  "average_citability_score": 51.4,
+  "optimal_length_passages": 7,
+  "grade_distribution": {
+    "A": 0,
+    "B": 0,
+    "C": 9,
+    "D": 3,
+    "F": 1
+  },
+  "top_5_citable": [
+    {
+      "heading": "Kosten vergleichen, ohne einen Durchschnittspreis zu erfinden",
+      "word_count": 160,
+      "total_score": 62,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was ein Vergleich aussagt, entscheidet sich am Leistungsumfang: Eine pauschale Preisspanne w\u00c3\u00bcrde die Unterschiede zwischen einem Wannentausch und einer umfassenden Badver\u00c3\u00a4nderung verdecken. F\u00c3\u00bcr diesen Ratgeber liegen keine belastbaren Marktpreisdaten vor...."
+    },
+    {
+      "heading": "KfW: Zuschussstatus und Kredit auseinanderhalten",
+      "word_count": 163,
+      "total_score": 62,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was 455-B und 159 unterscheiden, zeigt der gepr\u00c3\u00bcfte Stand vom 30. November 2026: Zum Investitionszuschuss 455-B meldet die direkt abgerufene KfW-Produktseite, dass neue Antr\u00c3\u00a4ge wegen ausgesch\u00c3\u00b6pfter F\u00c3\u00b6rdermittel nicht mehr m\u00c3\u00b6glich..."
+    },
+    {
+      "heading": "Entscheidungsmatrix: Teilumbau oder gesamte Badplanung?",
+      "word_count": 153,
+      "total_score": 60,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 30,
+        "self_containment": 25,
+        "structural_readability": 5,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was die Matrix in der Tabelle leisten soll: Sie ist eine redaktionelle Gespr\u00c3\u00a4chshilfe, keine technische Einstufung Ihres Badezimmers. W\u00c3\u00a4hlen Sie nicht automatisch die gr\u00c3\u00b6\u00c3\u009fte Ma\u00c3\u009fnahme. Lassen Sie pr\u00c3\u00bcfen, ob eine..."
+    },
+    {
+      "heading": "Barrierefreiheit als konkreten Leistungsumfang festhalten",
+      "word_count": 169,
+      "total_score": 59,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 22,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was im Angebot statt W\u00c3\u00b6rtern wie seniorengerecht oder barrierearm stehen sollte, ist eine konkrete Nutzungsbeschreibung. Lassen Sie beschreiben, f\u00c3\u00bcr welche Nutzung das Bad geplant wird, welche Planungsgrundlage der Betrieb verwendet..."
+    },
+    {
+      "heading": "Pflegekasse: Der Pflegegrad allein reicht nicht",
+      "word_count": 159,
+      "total_score": 57,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 21,
+        "self_containment": 25,
+        "structural_readability": 9,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was der Pflegegrad bewirkt und was nicht: Das Bundesgesundheitsministerium beschreibt Zusch\u00c3\u00bcsse f\u00c3\u00bcr Pflegebed\u00c3\u00bcrftige der Pflegegrade 1 bis 5 und nennt ausdr\u00c3\u00bccklich den pflegegerechten Badumbau als m\u00c3\u00b6gliche Ma\u00c3\u009fnahme.[4]Nach \u00c2\u00a7 40 Absatz..."
+    }
+  ],
+  "bottom_5_citable": [
+    {
+      "heading": "Erst informieren.Dann in Ruhe entscheiden.",
+      "word_count": 41,
+      "total_score": 32,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 17,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "ZuhauseBleiben Kompass nimmt bewusst keine Kontaktdaten oder Angaben zur Pflegebed\u00c3\u00bcrftigkeit entgegen. Gekennzeichnete Partnerplatzierungen (Anzeige, rel-sponsored) verweisen auf Partnerprogramme \u00e2\u0080\u0094 die Kontakt- und Angebots\u00c3\u00bcbergabe erfolgt vollst\u00c3\u00a4ndig auf deren Seiten. Nutzen Sie..."
+    },
+    {
+      "heading": "Quellen und Anbieterangaben",
+      "word_count": 92,
+      "total_score": 35,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 19,
+        "structural_readability": 5,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Herstellerquellen beschreiben deren eigene Angebote; sie sind kein unabh\u00c3\u00a4ngiger Produkttest. \u00c2\u00a7 40 SGB XI \u00e2\u0080\u0093 insbesondere Absatz 4\u00e2\u0080\u0094 gepr\u00c3\u00bcft 2026-11-30KfW 455-B \u00e2\u0080\u0093 aktueller Antragstatus (Barrierereduzierung)\u00e2\u0080\u0094 gepr\u00c3\u00bcft 2026-11-30KfW 159 \u00e2\u0080\u0093 Altersgerecht..."
+    },
+    {
+      "heading": "Barrierefreies Bad umbauen: Was Sie vor dem Auftrag kl\u00c3\u00a4ren sollten",
+      "word_count": 184,
+      "total_score": 37,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 5,
+        "self_containment": 22,
+        "structural_readability": 8,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Herausgeber:Tobias Batke\u00c2\u00b7 Mit KI-Unterst\u00c3\u00bctzung erstellt \u00c2\u00b7 Quellenstand: 2026-11-30 Barrierefreies Bad umbauen beginnt mit dem tats\u00c3\u00a4chlichen Bedarf \u00e2\u0080\u0094 und die Pflegekasse unterst\u00c3\u00bctzt die Umsetzung mit bis zu 4.180 \u00e2\u0082\u00ac je Ma\u00c3\u009fnahme..."
+    },
+    {
+      "heading": "H\u00c3\u00a4ufige Fragen",
+      "word_count": 243,
+      "total_score": 41,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 8,
+        "self_containment": 19,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Nein, beurteilen Sie nicht nur den Einstieg. Zugang, Bewegungsm\u00c3\u00b6glichkeiten und Bedienbarkeit m\u00c3\u00bcssen zur vorgesehenen Nutzung passen. Lassen Sie die vereinbarte Planungsgrundlage und verbleibende Einschr\u00c3\u00a4nkungen schriftlich beschreiben; dieser Artikel best\u00c3\u00a4tigt keine..."
+    },
+    {
+      "heading": "Wie plane ich ein barrierefreies Badezimmer?",
+      "word_count": 288,
+      "total_score": 54,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 30,
+        "self_containment": 17,
+        "structural_readability": 5,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die bekanntesten Planungsma\u00c3\u009fe stammen aus DIN 18040-2 (Barrierefreies Bauen, Teil 2: Wohnungen). Danach sieht ein barrierefreies Bad vor WC, Waschtisch, Dusche und Wanne je eine Bewegungsfl\u00c3\u00a4che von 120 \u00c3\u0097 120..."
+    }
+  ],
+  "all_blocks": [
+    {
+      "heading": "Barrierefreies Bad umbauen: Was Sie vor dem Auftrag kl\u00c3\u00a4ren sollten",
+      "word_count": 184,
+      "total_score": 37,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 5,
+        "self_containment": 22,
+        "structural_readability": 8,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Herausgeber:Tobias Batke\u00c2\u00b7 Mit KI-Unterst\u00c3\u00bctzung erstellt \u00c2\u00b7 Quellenstand: 2026-11-30 Barrierefreies Bad umbauen beginnt mit dem tats\u00c3\u00a4chlichen Bedarf \u00e2\u0080\u0094 und die Pflegekasse unterst\u00c3\u00bctzt die Umsetzung mit bis zu 4.180 \u00e2\u0082\u00ac je Ma\u00c3\u009fnahme..."
+    },
+    {
+      "heading": "Zuerst den Alltag beschreiben, dann Ausstattung ausw\u00c3\u00a4hlen",
+      "word_count": 159,
+      "total_score": 56,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 25,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was im Bad wirklich fehlt, zeigt ein gew\u00c3\u00b6hnlicher Badbesuch: Gehen Sie ihn gemeinsam gedanklich durch, vom \u00c3\u0096ffnen der T\u00c3\u00bcr \u00c3\u00bcber Waschen und Toilettennutzung bis zum Duschen. Notieren Sie f\u00c3\u00bcr jeden..."
+    },
+    {
+      "heading": "Wie plane ich ein barrierefreies Badezimmer?",
+      "word_count": 288,
+      "total_score": 54,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 30,
+        "self_containment": 17,
+        "structural_readability": 5,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die bekanntesten Planungsma\u00c3\u009fe stammen aus DIN 18040-2 (Barrierefreies Bauen, Teil 2: Wohnungen). Danach sieht ein barrierefreies Bad vor WC, Waschtisch, Dusche und Wanne je eine Bewegungsfl\u00c3\u00a4che von 120 \u00c3\u0097 120..."
+    },
+    {
+      "heading": "Entscheidungsmatrix: Teilumbau oder gesamte Badplanung?",
+      "word_count": 153,
+      "total_score": 60,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 30,
+        "self_containment": 25,
+        "structural_readability": 5,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was die Matrix in der Tabelle leisten soll: Sie ist eine redaktionelle Gespr\u00c3\u00a4chshilfe, keine technische Einstufung Ihres Badezimmers. W\u00c3\u00a4hlen Sie nicht automatisch die gr\u00c3\u00b6\u00c3\u009fte Ma\u00c3\u009fnahme. Lassen Sie pr\u00c3\u00bcfen, ob eine..."
+    },
+    {
+      "heading": "Barrierefreiheit als konkreten Leistungsumfang festhalten",
+      "word_count": 169,
+      "total_score": 59,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 22,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was im Angebot statt W\u00c3\u00b6rtern wie seniorengerecht oder barrierearm stehen sollte, ist eine konkrete Nutzungsbeschreibung. Lassen Sie beschreiben, f\u00c3\u00bcr welche Nutzung das Bad geplant wird, welche Planungsgrundlage der Betrieb verwendet..."
+    },
+    {
+      "heading": "Kosten vergleichen, ohne einen Durchschnittspreis zu erfinden",
+      "word_count": 160,
+      "total_score": 62,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was ein Vergleich aussagt, entscheidet sich am Leistungsumfang: Eine pauschale Preisspanne w\u00c3\u00bcrde die Unterschiede zwischen einem Wannentausch und einer umfassenden Badver\u00c3\u00a4nderung verdecken. F\u00c3\u00bcr diesen Ratgeber liegen keine belastbaren Marktpreisdaten vor...."
+    },
+    {
+      "heading": "Pflegekasse: Der Pflegegrad allein reicht nicht",
+      "word_count": 159,
+      "total_score": 57,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 21,
+        "self_containment": 25,
+        "structural_readability": 9,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was der Pflegegrad bewirkt und was nicht: Das Bundesgesundheitsministerium beschreibt Zusch\u00c3\u00bcsse f\u00c3\u00bcr Pflegebed\u00c3\u00bcrftige der Pflegegrade 1 bis 5 und nennt ausdr\u00c3\u00bccklich den pflegegerechten Badumbau als m\u00c3\u00b6gliche Ma\u00c3\u009fnahme.[4]Nach \u00c2\u00a7 40 Absatz..."
+    },
+    {
+      "heading": "KfW: Zuschussstatus und Kredit auseinanderhalten",
+      "word_count": 163,
+      "total_score": 62,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was 455-B und 159 unterscheiden, zeigt der gepr\u00c3\u00bcfte Stand vom 30. November 2026: Zum Investitionszuschuss 455-B meldet die direkt abgerufene KfW-Produktseite, dass neue Antr\u00c3\u00a4ge wegen ausgesch\u00c3\u00b6pfter F\u00c3\u00b6rdermittel nicht mehr m\u00c3\u00b6glich..."
+    },
+    {
+      "heading": "Mietwohnung und Bauphase rechtzeitig kl\u00c3\u00a4ren",
+      "word_count": 135,
+      "total_score": 56,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 25,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was Mieter vor einem Badumbau rechtlich wissen sollten, nennt \u00c2\u00a7 554 BGB: einen Anspruch auf Erlaubnis bestimmter baulicher Ver\u00c3\u00a4nderungen f\u00c3\u00bcr den Gebrauch durch Menschen mit Behinderungen, begrenzt durch die Zumutbarkeit..."
+    },
+    {
+      "heading": "Abnahme: Das Ergebnis am vereinbarten Alltag messen",
+      "word_count": 144,
+      "total_score": 57,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 24,
+        "self_containment": 25,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was bei der Abnahme z\u00c3\u00a4hlt, ist der vereinbarte Alltag: Gehen Sie den Leistungsumfang nach Fertigstellung mit dem Betrieb durch. Lassen Sie sich die Bedienung zeigen und vergleichen Sie Modelle, Oberfl\u00c3\u00a4chen..."
+    },
+    {
+      "heading": "H\u00c3\u00a4ufige Fragen",
+      "word_count": 243,
+      "total_score": 41,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 8,
+        "self_containment": 19,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Nein, beurteilen Sie nicht nur den Einstieg. Zugang, Bewegungsm\u00c3\u00b6glichkeiten und Bedienbarkeit m\u00c3\u00bcssen zur vorgesehenen Nutzung passen. Lassen Sie die vereinbarte Planungsgrundlage und verbleibende Einschr\u00c3\u00a4nkungen schriftlich beschreiben; dieser Artikel best\u00c3\u00a4tigt keine..."
+    },
+    {
+      "heading": "Quellen und Anbieterangaben",
+      "word_count": 92,
+      "total_score": 35,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 19,
+        "structural_readability": 5,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Herstellerquellen beschreiben deren eigene Angebote; sie sind kein unabh\u00c3\u00a4ngiger Produkttest. \u00c2\u00a7 40 SGB XI \u00e2\u0080\u0093 insbesondere Absatz 4\u00e2\u0080\u0094 gepr\u00c3\u00bcft 2026-11-30KfW 455-B \u00e2\u0080\u0093 aktueller Antragstatus (Barrierereduzierung)\u00e2\u0080\u0094 gepr\u00c3\u00bcft 2026-11-30KfW 159 \u00e2\u0080\u0093 Altersgerecht..."
+    },
+    {
+      "heading": "Erst informieren.Dann in Ruhe entscheiden.",
+      "word_count": 41,
+      "total_score": 32,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 17,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "ZuhauseBleiben Kompass nimmt bewusst keine Kontaktdaten oder Angaben zur Pflegebed\u00c3\u00bcrftigkeit entgegen. Gekennzeichnete Partnerplatzierungen (Anzeige, rel-sponsored) verweisen auf Partnerprogramme \u00e2\u0080\u0094 die Kontakt- und Angebots\u00c3\u00bcbergabe erfolgt vollst\u00c3\u00a4ndig auf deren Seiten. Nutzen Sie..."
+    }
+  ]
+}

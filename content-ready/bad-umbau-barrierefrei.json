@@ -1,9 +1,12 @@
 {
   "slug": "bad-umbau-barrierefrei",
   "title": "Barrierefreies Bad umbauen: Planung",
-  "description": "Barrierefreies Bad umbauen beginnt mit dem tatsächlichen Bedarf: Entscheidungsmatrix, Angebotscheckliste, Förderung durch Pflegekasse (4.180 €) und KfW.",
+  "description": "Barrierefreies Bad umbauen: Bedarf klären, Maße nach DIN 18040-2, Entscheidungsmatrix, Angebotscheckliste, Förderung Pflegekasse (4.180 €) und KfW.",
   "h1": "Barrierefreies Bad umbauen: Was Sie vor dem Auftrag klären sollten",
-  "intro": "Barrierefreies Bad umbauen beginnt mit dem tatsächlichen Bedarf — und die Pflegekasse unterstützt die Umsetzung mit bis zu 4.180 € je Maßnahme (§ 40 Abs. 4 SGB XI). Ein gutes Badumbau-Konzept beginnt nicht mit einer neuen Dusche, sondern mit den Alltagshürden: Welche Handgriffe fallen schwer, wo wird Hilfe gebraucht und welche Bereiche müssen erreichbar bleiben? Entscheiden Sie erst danach zwischen einzelnen Anpassungen und einer umfassenden Sanierung. Dieser Ratgeber hilft Ihnen und Ihren Angehörigen, den Bedarf zu beschreiben, Angebote vergleichbar zu machen und die Finanzierung vor einem Auftrag zu klären. Er ersetzt kein Aufmaß und keine individuelle Fachberatung.",
+  "intro": [
+    "Barrierefreies Bad umbauen beginnt mit dem tatsächlichen Bedarf — und die Pflegekasse unterstützt die Umsetzung mit bis zu 4.180 € je Maßnahme (§ 40 Abs. 4 SGB XI). Ein gutes Badumbau-Konzept beginnt nicht mit einer neuen Dusche, sondern mit den Alltagshürden: Welche Handgriffe fallen schwer, wo wird Hilfe gebraucht und welche Bereiche müssen erreichbar bleiben? Entscheiden Sie erst danach zwischen einzelnen Anpassungen und einer umfassenden Sanierung. Dieser Ratgeber hilft Ihnen und Ihren Angehörigen, den Bedarf zu beschreiben, Angebote vergleichbar zu machen und die Finanzierung vor einem Auftrag zu klären. Er ersetzt kein Aufmaß und keine individuelle Fachberatung.",
+    "Direkt geantwortet: Für ein barrierefreies Bad planen Fachbetriebe nach DIN 18040-2 vor WC, Waschtisch, Dusche und Wanne je eine Bewegungsfläche von 120 × 120 Zentimetern, rollstuhlgerecht 150 × 150 Zentimeter; die Badezimmertür erhält mindestens 80 Zentimeter lichte Durchgangsbreite.[7] Welche Grenzen diese Faustwerte haben und wie Sie sie gegen Ihren Grundriss prüfen, steht im Abschnitt „Wie plane ich ein barrierefreies Badezimmer?“."
+  ],
   "sections": [
     {
       "heading": "Zuerst den Alltag beschreiben, dann Ausstattung auswählen",
@@ -17,6 +20,47 @@
         "Welche Gehhilfe oder welcher Rollstuhl soll bei der Planung berücksichtigt werden?",
         "Wo wird eine unterstützende Person benötigt und wo soll sie stehen können?",
         "Welche Nutzung muss während der Bauarbeiten weiter möglich sein?"
+      ]
+    },
+    {
+      "heading": "Wie plane ich ein barrierefreies Badezimmer?",
+      "paragraphs": [
+        "Die bekanntesten Planungsmaße stammen aus DIN 18040-2 (Barrierefreies Bauen, Teil 2: Wohnungen). Danach sieht ein barrierefreies Bad vor WC, Waschtisch, Dusche und Wanne je eine Bewegungsfläche von 120 × 120 Zentimetern vor, in der rollstuhlgerechten Planung 150 × 150 Zentimeter; die Bewegungsflächen dürfen sich überlagern, was bei kleinen Grundrissen der entscheidende Planungshebel ist.[7][8] Für die Badezimmertür gilt eine lichte Durchgangsbreite von mindestens 80 Zentimeter, rollstuhlgerecht mindestens 90 Zentimeter; der Duschplatz wird bodengleich geplant, eine Absenkung von höchstens 2 Zentimeter mit abgeschrägtem Übergang ist üblich.[7][9]",
+        "Diese Werte sind keine Rechtsvorschrift für Ihr privates Bad. In Planungshilfen wird die Norm für private Umbauten meist als Orientierung beschrieben; verbindlich bleibt die individuelle Prüfung durch den Fachbetrieb mit Aufmaß vor Ort.[7] Für den Zuschuss nach § 40 Absatz 4 SGB XI kommt es auf den Nutzungszweck der Maßnahme an: ob sie häusliche Pflege ermöglicht oder erheblich erleichtert oder eine möglichst selbständige Lebensführung wiederherstellt. Das Gesetz nennt keine Normmaße als Anspruchsvoraussetzung.[1]",
+        "Zur Norm selbst gehört die Einordnung: DIN hat im Februar 2023 Entwürfe einer Überarbeitung der Reihe DIN 18040 veröffentlicht; die Einspruchsfrist für den Entwurf von Teil 2 endete im März 2023.[6] Welche Fassung für Ihr Vorhaben maßgeblich ist, etwa bei einem Bauantrag, klären Sie mit dem Fachbetrieb."
+      ],
+      "table": {
+        "headers": [
+          "Planungsmerkmal",
+          "Barrierefrei",
+          "Rollstuhlgerecht"
+        ],
+        "rows": [
+          [
+            "Bewegungsfläche vor WC, Waschtisch, Dusche, Wanne",
+            "120 × 120 cm",
+            "150 × 150 cm"
+          ],
+          [
+            "Lichte Türbreite",
+            "mindestens 80 cm",
+            "mindestens 90 cm"
+          ],
+          [
+            "Duschplatz",
+            "bodengleich, Absenkung höchstens 2 cm",
+            "bodengleich, Absenkung höchstens 2 cm"
+          ],
+          [
+            "Haltegriff, Oberkante",
+            "85 cm über Fertigfußboden",
+            "85 cm über Fertigfußboden"
+          ]
+        ],
+        "note": "Zusammenfassung aus öffentlich zugänglichen Planungshilfen zu DIN 18040-2 (Quellen 7 bis 9). Die kostenpflichtige Originalnorm haben wir nicht vollständig geprüft; für private Umbauten dient sie meist als Planungshilfe, nicht als Rechtsstandard."
+      },
+      "paragraphs_after": [
+        "Ob Ihr vorhandenes Bad diese Flächen tatsächlich hergibt, beantwortet kein Online-Rechner: Türanschlag, Fenster, Heizkörper und Rohrlagen entscheiden mit. Lassen Sie den Betrieb im Grundriss zeigen, wo die Bewegungsflächen liegen und welche Nutzung dann möglich ist. Genau dieses Ergebnis gehört in das Angebot; wie Sie Angebote auf denselben Umfang bringen und den Eigenanteil rechnen, zeigt unser Ratgeber [Badumbau-Kosten](/badumbau-kosten.html)."
       ]
     },
     {
@@ -62,7 +106,7 @@
     {
       "heading": "Barrierefreiheit als konkreten Leistungsumfang festhalten",
       "paragraphs": [
-        "Was im Angebot statt Wörtern wie seniorengerecht oder barrierearm stehen sollte, ist eine konkrete Nutzungsbeschreibung. Lassen Sie beschreiben, für welche Nutzung das Bad geplant wird, welche Planungsgrundlage der Betrieb verwendet und welche Einschränkungen bleiben. Dieser Ratgeber nennt keine technischen Mindestmaße, weil eine vollständige Originalnorm für diesen Artikel nicht geprüft wurde.",
+        "Was im Angebot statt Wörtern wie seniorengerecht oder barrierearm stehen sollte, ist eine konkrete Nutzungsbeschreibung. Lassen Sie beschreiben, für welche Nutzung das Bad geplant wird, welche Planungsgrundlage der Betrieb verwendet und welche Einschränkungen bleiben. Konkrete Planungsmaße der DIN 18040-2 haben wir im Abschnitt „Wie plane ich ein barrierefreies Badezimmer?“ aus öffentlich zugänglichen Planungshilfen zusammengefasst; die kostenpflichtige Originalnorm selbst haben wir nicht vollständig geprüft. Da die Maße keine Rechtsvorschrift für private Bäder sind, zählt im Angebot die beschriebene Nutzung, nicht das Zertifikat.",
         "Fragen Sie bei einem KfW-finanzierten Vorhaben ausdrücklich nach den technischen Mindestanforderungen des Programms; den Programmstand prüfen Sie vor dem Auftrag erneut, hier zuletzt am 30. November 2026.[3] KfW 159 verlangt die Ausführung durch ein Fachunternehmen, Eigenleistungen sind nicht förderfähig.[3] Eine Förderanforderung ersetzt jedoch nicht die Prüfung, ob das Ergebnis zu Ihrem persönlichen Alltag passt.",
         "Lassen Sie insbesondere die Entwässerung, den Bodenaufbau, die Abdichtung sowie die Befestigung vorgesehener Sitze und Griffe vor Ort beurteilen, bevor der Auftrag fixiert wird. Wir haben keine Produkte oder Umbauten physisch getestet und geben keine Montageanweisungen."
       ]
@@ -177,6 +221,10 @@
     {
       "question": "Kann ich Badumbau und Treppenlift gemeinsam finanzieren lassen?",
       "answer": "KfW 159 nennt verschiedene Maßnahmen als mögliche Ausnahme vom Ausschluss pflegeversicherungsgeförderter Maßnahmen, zum Beispiel Badumbau über die Pflegeversicherung und Treppenlift über den Kredit.[3] Lassen Sie vorher sowohl die Maßnahmeabgrenzung bei der Pflegekasse als auch die Kostenzuordnung beim Finanzierungspartner prüfen; daraus folgt kein automatischer Gesamtanspruch."
+    },
+    {
+      "question": "Wie plane ich ein barrierefreies Badezimmer?",
+      "answer": "Gehen Sie in zwei Schritten vor: Erst beschreiben Sie die Alltagshürden, dann prüfen Sie die Platzverhältnisse gegen Planungsmaße. Nach DIN 18040-2 planen Fachbetriebe vor WC, Waschtisch, Dusche und Wanne Bewegungsflächen von 120 × 120 Zentimetern, rollstuhlgerecht 150 × 150 Zentimeter, und eine Türbreite von mindestens 80 Zentimeter.[7][8] Diese Werte sind eine Planungshilfe, keine Rechtsvorschrift; die Bewegungsflächen dürfen sich überlagern. Ob Ihr Bad sie umsetzen kann, zeigt der Fachbetrieb im Grundriss und mit Aufmaß vor Ort.[7]"
     }
   ],
   "sources": [
@@ -204,6 +252,26 @@
       "title": "[5] § 554 BGB – bauliche Veränderungen in der Mietwohnung",
       "url": "https://www.gesetze-im-internet.de/bgb/__554.html",
       "checked_at": "2026-10-19"
+    },
+    {
+      "title": "[6] DIN Verbraucherrat – Norm-Entwürfe der Reihe DIN 18040 (Februar 2023)",
+      "url": "https://www.din.de/de/ueber-normen-und-standards/nutzen-fuer-den-verbraucher/verbraucherrat/ueber-uns/veroeffentlichung-norm-entwuerfe-der-reihe-din-18040-barrierefreies-bauen--892112",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "title": "[7] mobil-bleiben.de – Barrierefreies Bad planen (Planungsmaße, Norm als Planungshilfe)",
+      "url": "https://www.mobil-bleiben.de/mobil-zu-hause/barrierefreies-wohnen/bad-barrierefrei/barrierefreies-oder-barrierearmes-badezimmer-richtig-planen/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "title": "[8] nullbarriere.de (HyperJoint GmbH) – DIN 18040-2: Flächen und Platzbedarf",
+      "url": "https://nullbarriere.de/din18040-2-flaechen.htm",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "title": "[9] SeniorBad GmbH – Barrierefreie Dusche: Maße nach DIN 18040-2 (Anbieter-Planungstabelle)",
+      "url": "https://www.seniorbad.de/barrierefreie-dusche-masse",
+      "checked_at": "2026-12-01"
     }
   ],
   "image": {

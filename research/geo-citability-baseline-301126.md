@@ -30,3 +30,13 @@ Ziel: Ø-Score je Seite +10 Punkte (Gate für Optimierungs-Subagenten), gemessen
 
 Alle drei Seiten über dem +10-Gate. Verbleibende D/F-Blöcke sind unveränderliche Seitenrahmen
 (Intro/lead, FAQ-Sammelblock, Quellenliste, Passend-dazu, CTA) bzw. wurden bewusst nicht angetastet.
+
+## GSC-Query-Kalibrierung Batch 8 (01.12.2026, lokal gemessen an dist LAUNCH)
+
+| Seite | vorher (live) | nachher (lokal) | Blöcke | Noten nachher |
+|---|---|---|---|---|
+| bad-umbau-barrierefrei | 51.2 | 51.4 | 13 | 9C/3D/1F |
+
+Anlass: GSC-Empfehlungen 2+5 (DIN-18040-Maße-Sektion mit exakter GSC-Frageform als H2, Anchor-Text-Links
+aus Türbreiten-/Wohnumfeld-Seite). Keine Regression; 7 Blöcke optimaler Länge (vorher 4 im 40.3-Baseline).
+Messungen: research/evidence/bad-umbau-gsc-011226/scorer_live_before.json, scorer_local_after.json.

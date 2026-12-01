@@ -2,7 +2,7 @@ import {readFileSync,readdirSync} from 'node:fs';
 import {join} from 'node:path';
 const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 // Inline-Links in Artikeldaten ([Label](/pfad.html)): nur whitelisted-intern, unbekannte Ziele brechen den Build.
-const INLINE_LINK_HREFS=['/region/nordrhein-westfalen.html','/region/bayern.html','/treppenlift-zuschuss.html','/wohnumfeldverbesserung-beantragen.html','/treppenlift-mieten.html','/treppenlift-gebraucht-oder-neu.html'];
+const INLINE_LINK_HREFS=['/region/nordrhein-westfalen.html','/region/bayern.html','/treppenlift-zuschuss.html','/wohnumfeldverbesserung-beantragen.html','/treppenlift-mieten.html','/treppenlift-gebraucht-oder-neu.html','/bad-umbau-barrierefrei.html','/badumbau-kosten.html'];
 const safeJson=d=>JSON.stringify(d).replace(/</g,'\\u003c');
 function loadPartnerConfig(root){
  const p=process.env.PARTNER_LINKS_CONFIG||join(root,'data/partner-links.json');
