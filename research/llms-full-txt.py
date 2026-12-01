@@ -15,16 +15,25 @@ def md_from_article(d):
     for p in (d.get('intro') or []):
         out.append(str(p))
     for sec in (d.get('sections') or []):
-        if sec.get('h2'): out.append('## ' + sec['h2'])
-        for para in (sec.get('p') or []): out.append(str(para))
+        h = sec.get('heading') or sec.get('h2')
+        if h: out.append('## ' + str(h))
+        # Artikel-Schema nutzt 'paragraphs'; aeltere Konvention 'p' weiter gelesen.
+        for para in (sec.get('paragraphs') or sec.get('p') or []): out.append(str(para))
         for b in (sec.get('bullets') or []): out.append('- ' + str(b))
-        if sec.get('table'):
-            head = sec['table'].get('head') or []
-            if head: out.append(' | '.join(str(h) for h in head))
-            for r in sec['table'].get('rows') or []: out.append(' | '.join(str(c) for c in r))
+        t = sec.get('table')
+        if isinstance(t, dict):
+            head = t.get('headers') or t.get('head') or []
+            if head: out.append(' | '.join(str(x) for x in head))
+            for r in (t.get('rows') or []): out.append(' | '.join(str(c) for c in r))
+            note = t.get('note')
+            if note: out.append('Hinweis: ' + str(note))
+        for para in (sec.get('paragraphs_after') or []): out.append(str(para))
     for f in (d.get('faqs') or []):
-        out.append('### FAQ: ' + str(f.get('q', '')))
-        out.append(str(f.get('a', '')))
+        # Artikel-Schema nutzt 'question'/'answer'; aeltere Konvention 'q'/'a' weiter gelesen.
+        q = f.get('question') or f.get('q') or ''
+        ans = f.get('answer') or f.get('a') or ''
+        out.append('### FAQ: ' + str(q))
+        out.append(str(ans))
     if d.get('sources'):
         out.append('## Quellen')
         for s in d['sources']:
@@ -49,6 +58,19 @@ def main():
     sitemap_hint = 'Vollstaendiger Textkorpus fuer KI-Retrieval. Strukturuebersicht: https://zuhausebleiben-kompass.de/llms.txt'
     body = sitemap_hint + chr(10)*2 + (chr(10)+chr(10)).join(chunks)
     out = pathlib.Path(ROOT / a.out)
+    if a.check:
+        existing = out.read_text(encoding='utf-8') if out.exists() else ''
+        if existing == body:
+            print('llms-full --check: dist frisch (', len(body), 'chars,', len(chunks), 'articles )')
+            return
+        # Erstfindung der Drift melden, ohne die ganze Datei zu dumpen
+        for i, (la, lb) in enumerate(zip(existing.splitlines(), body.splitlines())):
+            if la != lb:
+                print('llms-full --check: STALE, erste Abweichung in Zeile', i + 1)
+                break
+        else:
+            print('llms-full --check: STALE (Laengen-Differenz)', len(existing), '->', len(body))
+        sys.exit(1)
     if str(a.out).startswith('dist'): out.parent.mkdir(exist_ok=True)
     out.write_text(body, encoding='utf-8')
     print('llms-full:', str(out), len(body), 'chars,', len(chunks), 'articles')
