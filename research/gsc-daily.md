@@ -92,3 +92,86 @@ Erster Eintrag der Datei: **alle 24 Queries sind neu** — Basislineal für kün
    Hebel.
 
 ---
+
+## 2026-12-02 — Fenster 2026-11-22 bis 2026-11-30
+
+API-Antwort: 20 Query-Zeilen (rowLimit 25), 3 Seiten-Zeilen (rowLimit 15). Summe Query-Impressionen: 38, Clicks: 0. Summe Seiten-Impressionen: 43, Clicks: 0. Differenz 5 wie am Vortag (ergänzende/anonyme Queries unterhalb Top-25).
+
+**Hinweis: 0 Clicks im zweiten Fenster in Folge** — kein geranktes Ergebnis erreicht die Clickzone; Snippet-Gewinner ziehen die Klicks an sich.
+
+### Top-Queries (Impressionen, Position, Clicks)
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| altersgerechter badumbau | 2 | 89.5 | 0 |
+| asb hausnotruf kosten | 1 | 69.0 | 0 |
+| badezimmer altersgerecht umbauen | 1 | 79.0 | 0 |
+| badezimmer barrierefrei umbauen | 1 | 41.0 | 0 |
+| badumbau behindertengerecht | 1 | 76.0 | 0 |
+| barrierefreier badumbau | 1 | 49.0 | 0 |
+| barrierefreier umbau | 1 | 95.0 | 0 |
+| barrierefreies bad umbau | 8 | 76.9 | 0 |
+| behindertengerechter umbau bad | 1 | 70.0 | 0 |
+| caritas hausnotruf kosten | 1 | 39.0 | 0 |
+| hausnotruf anbieter | 7 | 68.3 | 0 |
+| hausnotruf kosten pflegegrad 2 | 3 | 39.7 | 0 |
+| hausnotruf kostenübernahme | 1 | 65.0 | 0 |
+| hausnotruf-anbieter | 3 | 39.3 | 0 |
+| kosten für hausnotruf drk | 1 | 69.0 | 0 |
+| malteser hausnotruf kosten | 1 | 98.0 | 0 |
+| malteser hausnotruf preise | 1 | 100.0 | 0 |
+| treppenlift kostenrechner | 1 | 18.0 | 0 |
+| was kostet der malteser hausnotruf | 1 | 87.0 | 0 |
+| wie plane ich ein barrierefreies badezimmer? | 1 | 5.0 | 0 |
+
+### Top-Seiten
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| /bad-umbau-barrierefrei.html | 19 | 69.3 | 0 |
+| /hausnotruf-kosten-anbieter-vergleich.html | 23 | 62.5 | 0 |
+| /treppenlift-kosten.html | 1 | 18.0 | 0 |
+
+### NEUE Queries (nicht in vorherigen Einträgen dieser Datei)
+
+**Keine neuen Queries** — alle 20 Queries standen bereits im Eintrag vom 01.12. Dafür 4 rausgefallen (alles 1-Impression-Queries): behindertengerechter badumbau, hausnotruf asb kosten, hausnotruf caritas kosten, hausnotruf malteser kosten (war Pos 93.0).
+
+Bewegung im Verlauf (Fenster übergreifend): „badezimmer altersgerecht umbauen" 67.5 → 79.0 (verschlechtert), „barrierefreies bad umbau" 9 → 8 Imp bei ~76, /bad-umbau 22 → 19 Imp, /hausnotruf-vergleich 27 → 23 Imp (Pos 64.8 → 62.5, leicht verbessert). Alles andere stabil auf 1-Dezimalstelle.
+
+### Page-2-Chancen (Impressionen > 5 UND Position 11-30)
+
+**Keine Zeile erfüllt den Filter** (Imp>5 ∧ Pos 11-30).
+- Grenzfall (Pos im Ziel, Imps ≤ 5): /treppenlift-kosten.html — 1 Imp, Pos 18.0 (Query „treppenlift kostenrechner")
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-02)
+
+1. **„treppenlift kostenrechner" (Pos 18.0, unverändert, /treppenlift-kosten.html)**:
+   Live-SERP weiterhin 100 % Rechner — auf Platz 1 neu liftrechner.de (Eigenanteil nach
+   Pflegekassen-Zuschuss), dahinter treppenliftagentur.de, projectyards.com (rechnet offen mit
+   Formel: Schiene × Preis/Meter), regional-treppenlift.de, pflege.topbeispiele.de,
+   siemer-treppenlifte.de, lifta.de. Statischer Rechner-Block (Modellspannen-Tabelle +
+   2 Rechenbeispiele mit §40-Abs.4-Abzug) bleibt Hebel Nr. 1 für die einzige Page-2-Position.
+2. **„hausnotruf anbieter" (7 Imp, Pos 68.3) + „hausnotruf-anbieter" (3 Imp, Pos 39.3)**:
+   SERP-Bestätigung des Tabellen-Musters mit Prüfdatum: pflegehilfsmittelparadies
+   („alle Einträge zuletzt geprüft am 27.07.2026"), hausnotruf-kosten.de („Stand 12.11.2026",
+   5-Anbieter-Tabelle je Zeile mit Quelle), hausnotruf-testsieger.com (7 Anbieter mit
+   Bewertungen + Testsiegel-Bausteinen: Stiftung Warentest 2018 ASB Gesamtsieger,
+   DISQ 2021 Vitakt). → 7-Verbände-Tabelle mit Quellenstand je Zeile auf der Vergleichsseite
+   nachrüsten; Testsiegel-Erwähnungen als Trust-Element ergänzen.
+3. **Preis-Verify Malteser: „hausnotruf kosten pflegegrad 2" (3 Imp, Pos 39.7)**:
+   SERP Platz 2 (malteser.de/hausnotruf/kosten.html) zeigt „bereits ab 25,50 € monatlich" —
+   die Vergleichsseite steht noch auf Grundsicherheit 27,00 €. Vor nächster Artikel-Änderung
+   live verifizieren (Promo vs. Preisänderung) und mit Abrufdatum korrigieren; Johanniter (#1)
+   und DRK-Basispaket (#3) bestätigen weiterhin 27,00 €.
+4. **„badezimmer barrierefrei umbauen" (1 Imp, Pos 41.0 — nächster Hebel im Bad-Cluster)**:
+   Live-SERP ist intent-gemischt: 2 der 7 Top-Resultate sind Fördermittel-Seiten
+   (badumbau-ratgeber.de „Zuschüsse", mobil-bleiben.de „Fördermittel"), der Rest
+   Umbau-Anleitungen (adac.de, bauhaus.info). → Umbau-Intent auf /bad-umbau-barrierefrei.html
+   mit Kosten-und-Zuschuss-Modul (§40 Abs. 4: 4.180 €/Person, KfW 455-B) + interne Anchors
+   aus den Förder-Checklisten mit exakt „barrierefreies Bad umbauen" stärken — deckt beide
+   SERP-Intents ab.
+5. **„wie plane ich ein barrierefreies badezimmer?" (1 Imp, Pos 5.0, volatil)**:
+   Live-SERP weiterhin ohne unsere Domain in Top 7 (pflege.net DIN-18040-2-Checkliste #1,
+   obi.de, mobil-bleiben.de, adac.de, geberit.de, bauhaus.info) — GSC-Durchschnitt
+   überschätzt weiter. Verteidigungs-Empfehlung unverändert: DIN-18040-Maße-Tabelle
+   (120×120 / 150×150 cm, Tür ≥ 80 cm) + Planungs-FAQ exakt in der GSC-Frageform unter der H1.
