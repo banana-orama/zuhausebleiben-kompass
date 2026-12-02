@@ -15,37 +15,67 @@
     {
       "heading": "Anbieterlandschaft: Wohlfahrtsverbände, private Firmen und regionale Träger",
       "paragraphs": [
-        "Die monatliche Gebühr zahlt vor allem die rund um die Uhr besetzte Notrufzentrale; zum Basistarif gehören laut Verbraucherzentrale vier Bausteine: 1) das Gerät, 2) der Funksender als Armband oder Halskette, 3) Installation und Einweisung, 4) die 24-Stunden-Erreichbarkeit. Was fehlt, ist nicht im Basistarif enthalten – lassen Sie sich das schriftlich erklären.[1]",
-        "Als konkretes Beispiel ist der Malteser Hausnotruf aufgeführt (November 2026): eine Herstellerangabe, kein Preisvergleich und keine Empfehlung.[3]"
+        "Drei große Anbieter nennen auf ihren Bundesseiten einen Einstiegspreis: Malteser (Grundsicherheit 27,00 €), Johanniter (Basispaket „ab 27,00 €“) und das DRK („> 27 Euro monatlich“).[5][6][7] ASB, Caritas, Diakonie und AWO veröffentlichen bundesweit keine Preise, weil örtliche Gliederungen und Kreisverbände ihre Tarife selbst festlegen – die Beispiele aus zwei Regionen zeigen, wie stark das nach oben abweichen kann.[9][10][11][12]",
+        "Alle Angaben sind Hersteller- bzw. Verbandsangaben, geprüft am 02.12.2026 – kein Preisvergleich mit Testurteil und keine Empfehlung. Verbindlich ist allein das schriftliche Angebot des regionalen Anbieters; bitten Sie genau um diesen Preis."
       ],
       "table": {
         "headers": [
-          "Anbieter bzw. Angabe",
-          "Basistarif / Leistungsumfang",
-          "Vertrag & Kündigung",
-          "Art der Angabe & Abrufdatum"
+          "Anbieter bzw. Verband",
+          "Basis-/Einstiegspreis (monatlich)",
+          "Art der Angabe",
+          "Quelle & Abrufdatum"
         ],
         "rows": [
           [
-            "Malteser Hausnotruf",
-            "monatlicher Fixpreis; Installation und Wartung inklusive; drei Ausbaustufen von Grundsicherheit bis Komplettsicherheit Plus",
-            "Kündigung zum Monatsende, Frist ein Monat",
-            "Herstellerangabe, 04.11.2026.[3]"
+            "Malteser",
+            "Grundsicherheit 27,00 €; Ausbaustufen Komplettsicherheit 60,40 € und Komplettsicherheit Plus 64,90 €",
+            "Bundesseite (Preisübersicht)",
+            "Herstellerangabe, 02.12.2026.[5]"
+          ],
+          [
+            "Johanniter",
+            "Basispaket „ab 27,00 €“ (ohne Pflegegrad); laut Seite können Preise je nach Verfügbarkeit regional abweichen",
+            "Bundesseite (Kosten-Übersicht)",
+            "Herstellerangabe, 02.12.2026.[6]"
+          ],
+          [
+            "DRK",
+            "Bundesseite nennt für das Basispaket „> 27 Euro monatlich“; Regionalbeispiel Rhein-Hunsrück: 54,99 € (bei Pflegekassen-Übernahme Eigenanteil 27,99 € zuzüglich 49,99 € Anschlusspauschale)",
+            "Bundesseite + Regionalbeispiel",
+            "Verbandsangaben, 02.12.2026.[7][8]"
+          ],
+          [
+            "ASB",
+            "keine bundesweite Preisangabe; Kosten und Verfügbarkeit nennt die örtliche ASB-Gliederung; Hausnotrufzentrale laut Bundesseite rund um die Uhr erreichbar",
+            "Bundesseite (ohne Preis)",
+            "Verbandsangabe, 02.12.2026.[9]"
+          ],
+          [
+            "Caritas",
+            "kein zentrales Tarifangebot; laut Caritas-Glossar sind „die entstehenden Kosten … sehr unterschiedlich“",
+            "Glossarseite (ohne Preis)",
+            "Verbandsangabe, 02.12.2026.[10]"
+          ],
+          [
+            "Diakonie",
+            "keine Bundespreisangabe; Regionalbeispiel Diakonia Viersen: 25,50 € Grundpauschale zuzüglich 21,50 € Bereitschaftspauschale (Preisliste Stand 03/2024)",
+            "Regionalbeispiel (Preisliste)",
+            "Regionalbeispiel, abgerufen 02.12.2026.[11]"
+          ],
+          [
+            "AWO",
+            "keine Bundespreisangabe; Regionalbeispiel AWO Duisburg: Paket 1 mit 27,00 €, Paket 2 mit 50,50 €, Paket 3 mit 60,50 € je Monat",
+            "Regionalbeispiel (Angebotsseite)",
+            "Regionalbeispiel, 02.12.2026.[12]"
           ],
           [
             "Marktspanne Basistarif",
             "meist 27 bis 40 Euro monatlich",
-            "je Anbieter prüfen",
-            "Portalangabe Verbraucherzentrale (November 2026), Abruf 04.11.2026.[1]"
-          ],
-          [
-            "Regionale Träger (DRK, Johanniter, ASB)",
-            "keine Pauschalpreise in diesem Ratgeber",
-            "regional schriftlich erfragen",
-            "Hinweis, Stand 04.11.2026"
+            "Portalangabe Verbraucherzentrale",
+            "Portalangabe, geprüft 02.12.2026.[1]"
           ]
         ],
-        "note": "Alle Angaben geprüft im November 2026; Herstellerangaben sind Marketing des jeweiligen Anbieters, kein Produkttest; regionale Preise können abweichen."
+        "note": "Alle Preise sind Hersteller- bzw. Verbandsangaben, kein Produkttest und kein Preisvergleich mit Testurteil. DRK-Regionalpreis und Diakonia-Preisliste zeigen exemplarisch, wie stark Tarife regional abweichen; die Verbraucherzentrale-Spanne wurde am 02.12.2026 auf der Quellenseite geprüft."
       },
       "paragraphs_after": [
         "Fragen Sie jeden Anbieter konkret, was die monatliche Gebühr enthält und was extra kostet; erst zwei schriftlich beantwortete Angebote ergeben einen echten Vergleich."
@@ -192,6 +222,10 @@
       "answer": "Die Verbraucherzentrale nennt für den Basistarif meist 27 bis 40 Euro monatlich, abhängig von Leistung und Region.[1] Zusatzleistungen können laut Verbraucherzentrale 30 bis 80 Euro monatlich dazukosten.[1] Vergleichen Sie den Gesamtumfang, nicht nur die Grundgebühr."
     },
     {
+      "question": "Was kosten die Hausnotruf-Angebote der großen Verbände?",
+      "answer": "Malteser (Grundsicherheit 27,00 €), Johanniter (Basispaket „ab 27,00 €“) und das DRK („> 27 Euro monatlich“) nennen auf ihren Bundesseiten Einstiegspreise.[5][6][7] ASB, Caritas, Diakonie und AWO veröffentlichen bundesweit keine Preise; dort legt die örtliche Gliederung den Tarif fest.[9][10] Regionalbeispiele reichen von 25,50 € zuzüglich Bereitschaftspauschale (Diakonia Viersen, Stand 03/2024) über 27,00 € (AWO Duisburg, Paket 1) bis zu 54,99 € (DRK Rhein-Hunsrück).[8][11][12] Fragen Sie Ihren regionalen Anbieter schriftlich nach dessen aktuellem Preis."
+    },
+    {
       "question": "Übernimmt die Pflegekasse die Kosten?",
       "answer": "Möglich ist eine Übernahme von bis zu 27 Euro monatlich für den Basistarif, wenn unter anderem Pflegegrad, weitgehendes Alleinsein und fehlende Fähigkeit, per normalen Telefon Hilfe zu rufen, zusammentreffen; der Medizinische Dienst prüft das.[1] Der Anbieter muss Vertragspartner der Pflegekasse sein.[1] Es ist keine Automatik, sondern ein Einzelfallbescheid."
     },
@@ -220,7 +254,7 @@
     {
       "title": "Verbraucherzentrale: Hausnotrufsysteme erklärt – Funktionen, Vorteile, Kosten",
       "url": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/hausnotrufsysteme-erklaert-so-helfen-sie-im-notfall-funktionen-vorteile-kosten-10566",
-      "checked_at": "2026-11-04"
+      "checked_at": "2026-12-02"
     },
     {
       "title": "Bundesgesundheitsministerium: Pflegehilfsmittel",
@@ -230,12 +264,52 @@
     {
       "title": "Malteser: Hausnotruf – Anbieterangaben zu Tarifstruktur und Kündigung",
       "url": "https://www.malteser.de/hausnotruf.html",
-      "checked_at": "2026-11-04"
+      "checked_at": "2026-12-02"
     },
     {
       "title": "Verbraucherzentrale: Verträge wirksam widerrufen – Form, Frist, Zugang",
       "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/vertraege-wirksam-widerrufen-per-email-sms-oder-fax-das-muessen-sie-beachten-22947",
       "checked_at": "2026-11-04"
+    },
+    {
+      "title": "Malteser: Hausnotruf – Preisübersicht der drei Leistungspakete",
+      "url": "https://www.malteser.de/hausnotruf/kosten.html",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "title": "Johanniter: Hausnotruf-Kosten – Basispaket ab 27,00 € pro Monat",
+      "url": "https://www.johanniter.de/dienste-leistungen/pflege-und-begleitung/hausnotruf/kosten/",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "title": "DRK: Hausnotruf – Leistungen und Kosten (Basispaket)",
+      "url": "https://www.drk.de/hilfe-in-deutschland/senioren/altersgerechtes-wohnen/hausnotruf/",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "title": "DRK Kreisverband Rhein-Hunsrück e.V.: Übersichten der Hausnotrufsysteme (Regionalpreis-Beispiel)",
+      "url": "https://www.rhk.drk.de/angebote/alltagshilfen/hausnotruf/drk-watch.html",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "title": "ASB: Ambulante Pflege zu Hause – Hausnotruf-Angebot ohne Bundespreisangabe",
+      "url": "https://www.asb.de/unsere-arbeit/pflege/pflege-zu-hause",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "title": "Caritas: Glossar Hausnotruf – Kosten „sehr unterschiedlich“ (kein Zentralestarif)",
+      "url": "https://caritas.de/glossare/hausnotruf",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "title": "Diakonia Viersen: Preisliste Hausnotruf (Regionalbeispiel, Datei-Stand 03/2024)",
+      "url": "https://diakonia-viersen.de/wp-content/uploads/2024/03/Preisliste-Hausnotruf.pdf",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "title": "AWO Duisburg: Hausnotruf – Paketpreise (Regionalbeispiel)",
+      "url": "https://www.awo-duisburg.de/senioren-wohnen-pflege/hausnotruf/",
+      "checked_at": "2026-12-02"
     }
   ],
   "image": {
