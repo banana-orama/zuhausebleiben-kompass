@@ -175,3 +175,11 @@ Bewegung im Verlauf (Fenster übergreifend): „badezimmer altersgerecht umbauen
    obi.de, mobil-bleiben.de, adac.de, geberit.de, bauhaus.info) — GSC-Durchschnitt
    überschätzt weiter. Verteidigungs-Empfehlung unverändert: DIN-18040-Maße-Tabelle
    (120×120 / 150×150 cm, Tür ≥ 80 cm) + Planungs-FAQ exakt in der GSC-Frageform unter der H1.
+
+## 02.12. Nachtrag: Preis-Verify Malteser (Empfehlung 3 des Miner-Runs 02.12.)
+- SERP-Snippet „ab 25,50 €/Monat“ (malteser.de) konnte auf der Live-Seite NICHT bestätigt werden:
+  malteser.de/hausnotruf/ nennt heute nur den 27,00-€-Zuschuss („Bereits ab Pflegegrad 1“), keine 25,50-€-Produktangabe;
+  preise.html existiert nicht (Soft-404). Snippet vermutlich Promo-/JS-Kontext oder Google-Cache.
+- Unsere Angabe (Grundsicherheit 27,00 €, VZ-Spanne 27–40 €) bleibt unverändert korrekt belegt (Quellenkette 04.11.).
+- Offen: bei nächstem Malteser-Kontakt (Premium-Partner-Kanal) den aktuellen Grundsicherheits-Preis direkt verifizieren.
+- Hinweis an Miner-Läufe: Rechner-Block auf /treppenlift-kosten.html ist seit 30.11. live (Commit 714ea0f) — Empfehlung 1 als erledigt behandeln.
