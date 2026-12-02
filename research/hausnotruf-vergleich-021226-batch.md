@@ -58,7 +58,13 @@ bzw. Regionalpreisen, nicht aus einem einheitlichen DRK-Bundespreis.
 - Diakonia-Beispiel trägt Datei-Stand 03/2024 (ältester Beleg, bewusst gekennzeichnet).
 - DRK-„>"-Beschriftung nicht interpretiert, sondern verbatim wiedergegeben.
 
-## Gates (Stand Abschluss)
-- npm test / test_site / test_articles / cross-links / partner / llms-full: s. Commit-Message
-- Mobilcheck 390 px: s. Commit-Message
-- Live-Readback + IndexNow: s. Commit-Message
+## Gates (Ist-Ergebnis, 02.12.2026)
+- npm test: VOLL Pass (build + build:launch + test_site + test_articles + cross-links +
+  titles_meta + test_llms_full + measurement + 22 Consent-Playwrights + test:partner ALL PASS)
+- Mobilcheck 390 px (research/mobile_check_hausnotruf_021226.mjs): overflowX 0, alle
+  Preis-/Verbands-Needles im Build, 8-Zeilen-Tabelle, Sichtkontrolle Screenshot ok
+- Commit a571231, CI 46842241042 success, Deploy live
+- Live-Readback: 17/17 Needle-Patterns in https://zuhausebleiben-kompass.de/
+  hausnotruf-kosten-anbieter-vergleich.html, robots index,follow, Sitemap-Eintrag ok,
+  home/llms 200; IndexNow 200 (2 URLs)
+- Miner-Note: gsc-daily.md Nachtrag um „Empf. 2+3 erledigt" ergänzt

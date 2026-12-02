@@ -183,3 +183,4 @@ Bewegung im Verlauf (Fenster übergreifend): „badezimmer altersgerecht umbauen
 - Unsere Angabe (Grundsicherheit 27,00 €, VZ-Spanne 27–40 €) bleibt unverändert korrekt belegt (Quellenkette 04.11.).
 - Offen: bei nächstem Malteser-Kontakt (Premium-Partner-Kanal) den aktuellen Grundsicherheits-Preis direkt verifizieren.
 - Hinweis an Miner-Läufe: Rechner-Block auf /treppenlift-kosten.html ist seit 30.11. live (Commit 714ea0f) — Empfehlung 1 als erledigt behandeln.
+- Hinweis an Miner-Läufe (02.12., Commit a571231): Empfehlung 2 (7-Verbände-Tabelle mit Quellenstand je Zeile) und Empfehlung 3 (Preis-Verify) sind erledigt — /hausnotruf-kosten-anbieter-vergleich.html führt jetzt Malteser/Johanniter/DRK-Bundespreise + ASB/Caritas/Diakonie/AWO-Zeilen mit Abrufdatum 02.12.2026; DRK korrekt als „> 27 Euro monatlich“ (Bundesseite) mit 54,99-€-Regionalbeispiel.
