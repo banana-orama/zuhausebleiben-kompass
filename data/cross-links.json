@@ -21,6 +21,7 @@
       "hilfsmittel-pflegekasse-uebernahme"
     ],
     "wohnumfeldverbesserung-beantragen": [
+      "bad-umbau-barrierefrei",
       "hilfsmittel-pflegekasse-uebernahme",
       "pflegegrad-antrag-ablauf-fristen"
     ],
@@ -121,7 +122,7 @@
     "hausnotruf-sturzerkennung-oder-knopf": "Sturzprävention + Wohnung: Förderpfad als redaktioneller Anschluss, kein Werbecharakter; Cross-Cluster bewusst whitelistet",
     "beleuchtung-orientierung-im-alter": "Bewegungsmelder/Nachtlicht teils Hilfsmittelkontext — Brücke zum Link-Magnet hilfsmittel-pflegekasse-uebernahme",
     "wanne-zur-dusche": "Angebotsvergleich als nächster Schritt nach der Variantenwahl (Cluster-intern)",
-    "wohnumfeldverbesserung-beantragen": "Abgrenzung zum Hilfsmittel-Antrag (Aufsatz vs. kompletter Umbau) + Widerspruchs-Weg nach einer Ablehnung (Cluster-intern care)",
+    "wohnumfeldverbesserung-beantragen": "Abgrenzung zum Hilfsmittel-Antrag (Aufsatz vs. kompletter Umbau) + Widerspruchs-Weg nach einer Ablehnung (Cluster-intern care); vorangestellt der Planungs-Ratgeber bad-umbau-barrierefrei als bewusst whitelisteder Care→Bad-Cross (GSC-Kalibrierung 02.12.2026: Förderantrags-Leser brauchen die Umbau-Planung vor dem Antrag; Anker trägt die Query-Wortform des Bad-Clusters)",
     "wohnung-anpassen-nach-krankenhausentlassung": "Krankenhaus-Journey: Förderungs-Ratgeber (Träger ohne Pflegegrad) als tiefere Route, Hausnotruf-Vergleich als Uebergangs-Absicherung, Treppenlift-Miete als Brücke vor dem Umbau (Whitelist: 2x Lift-Cross + care-pool)",
     "hausnotruf-mobil-gps-unterwegs": "Entscheidung stationaer vs. mobil: Sturzerkennung als Funktions-Follow-up, Kosten-/Vertragsratgeber mit Partner-Placements, Hilfsmittel-Antragsroute als Kassen-Weg (Cluster-intern care)",
     "hausnotruf-smartwatch-als-ersatz": "Ersatz-Entscheidung: Smartwatch/Handy gegen den klassischen Hausnotruf — wer nimmt ab, Sturzerkennung, belegte Kosten beider Wege, Pflegekassen-Stand seit 1. April 2026, Demenz-Grenze, Profile und Checkliste für das Familiengespräch (Cluster-intern care).",

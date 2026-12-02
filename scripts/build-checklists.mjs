@@ -83,6 +83,12 @@ const CHECKLISTS = [
     checklistTitle: 'Checkliste: Türbreiten und Schwellen schnell prüfen (Messbogen)',
     intro: 'Der Messbogen für den Rundgang durch die Wohnung: lichte Breiten, Schwellenhöhen und Bewegungsflächen in einem Durchgang erfassen – als Grundlage für Vermieter, Fachbetrieb und Pflegekassen-Antrag.',
     howto: 'Legen Sie Maßband oder Zollstock bereit und gehen Sie Tür für Tür vor. Übertragen Sie die Werte später in den Pflegekassen-Antrag; der Antrag kommt vor dem Auftrag.',
+    related: {
+      href: '/bad-umbau-barrierefrei.html',
+      label: 'barrierefreies Bad umbauen: Planung vor dem Auftrag',
+      before: 'Nach dem Messprotokoll geht es in die Planung: Der Ratgeber',
+      after: 'fasst Bedarf, Planungsmaße und Förderwege vor dem ersten Angebot zusammen.'
+    },
     blocks: [
       {t: 'ul', sec: 0, title: 'Messprotokoll: In fünf Minuten erfasst'},
       {t: 'table', sec: 2, title: 'Schwellen entschärfen: Ansatz je Ausgangslage'},
@@ -97,6 +103,12 @@ const CHECKLISTS = [
     checklistTitle: 'Checkliste: Badumbau-Angebote vergleichen (Positionen + Fragen)',
     intro: 'Angebote für denselben Umbau können tausende Euro auseinanderliegen. Diese Checkliste gleicht Kostenaufstellungen Position für Position ab und liefert die Fragen pro Betrieb.',
     howto: 'Fordern Sie zunächst bei jedem Betrieb ein Angebot für dieselbe Beschreibung an. Prüfen Sie dann mit der Positionstabelle, was wirklich enthalten ist – und fragen Sie Lücken an, statt sie zu übersehen.',
+    related: {
+      href: '/bad-umbau-barrierefrei.html',
+      label: 'barrierefreies Bad umbauen: Planung vor dem Auftrag',
+      before: 'Vor den Angeboten steht die Planung: Der Ratgeber',
+      after: 'zeigt, wie Sie Alltagshürden und Planungsmaße vor der Angebotsanfrage festhalten.'
+    },
     blocks: [
       {t: 'table', sec: 2, title: 'Kostenaufstellung Position für Position lesen'},
       {t: 'ol', sec: 7, title: 'Ihre Fragen pro Betrieb'},
@@ -111,6 +123,12 @@ const CHECKLISTS = [
     checklistTitle: 'Checkliste: Badumbau-Budget planen (10 Schritte + Kostenbausteine)',
     intro: 'Vom Bedarf bis zur Förderabrechnung: Diese Budget-Checkliste begleitet den Badumbau in zehn Schritten — mit den Kostenbausteinen für Angebote und einer Rechenzeile für den Eigenanteil.',
     howto: 'Arbeiten Sie die zehn Schritte in dieser Reihenfolge ab. Prüfen Sie mit der Bausteine-Tabelle, was in jedem Angebot stehen muss, und rechnen Sie den Eigenanteil mit eigenen Zahlen durch.',
+    related: {
+      href: '/bad-umbau-barrierefrei.html',
+      label: 'barrierefreies Bad umbauen: Planung vor dem Auftrag',
+      before: 'Passend dazu: Der Ratgeber',
+      after: 'beschreibt, wie Sie den Bedarf beschreiben und die Förderverfahren vor dem ersten Angebot klären.'
+    },
     blocks: [
       {t: 'ol', sec: 6, title: 'In dieser Reihenfolge: das Budget schützen'},
       {t: 'table', sec: 2, title: 'Kostenbausteine: was in einem Angebot ausgewiesen sein muss'},
@@ -132,6 +150,15 @@ const CHECKLISTS = [
     ]
   }
 ];
+
+// Kontextuelle Related-Zeile auf Checklisten (GSC-Kalibrierung 02.12.2026): bewusst allowlist-gated,
+// damit keine unkontrollierten Ausgehlinks entstehen.
+const RELATED_ALLOWED = new Set(['/bad-umbau-barrierefrei.html']);
+const relatedLine = cfg => {
+  if (!cfg.related) return '';
+  if (!RELATED_ALLOWED.has(cfg.related.href)) throw Error('Unallowed checklist related target ' + cfg.slug + ': ' + cfg.related.href);
+  return `<p class="check-related">${esc(cfg.related.before)} <a href="${url(cfg.related.href)}">${esc(cfg.related.label)}</a> ${esc(cfg.related.after)}</p>`;
+};
 
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const url = p => B.base_url.replace(/\/$/, '') + p;
@@ -164,6 +191,8 @@ const CHECK_CSS = `
 .check-meta .box{width:15px;height:15px;border:1.5px solid var(--muted);border-radius:3px;display:inline-block}
 .source-back{background:#e8ede5;border-radius:4px;padding:20px 24px;margin:10px 0 34px;font-size:16px}
 .source-back a{font-weight:600}
+.check-related{background:#fff;border:1px dashed var(--line);border-radius:4px;padding:14px 18px;margin:0 0 26px;font-size:15px}
+.check-related a{font-weight:600;color:var(--green)}
 .print-hint{font-size:14px;color:var(--muted);margin:0 0 8px}
 .check-footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);line-height:1.7}
 .check-footer a{color:var(--green)}
@@ -246,6 +275,7 @@ ${printButton}
 <p class="print-hint no-print">Drucken ergibt ein A4-Arbeitsblatt mit Abhakkästchen, Schreiblinien und Quellenangabe – ohne Navigation und ohne Banner.</p>
 <div class="check-headerline"><span><strong>${esc(a.h1)}</strong></span><span>Checkliste · Stand ${esc(a.sources[0].checked_at)}</span></div>
 <div class="source-back"><strong>Woher stammt diese Checkliste?</strong> Aus dem ausführlichen Ratgeber <a href="${articlePath}">${esc(a.h1)}</a>. Dort finden Sie alle Begründungen, Quellen und Grenzen — diese Übersicht ersetzt die Lektüre nicht.</div>
+${relatedLine(cfg)}
 ${blocks}
 <div class="check-meta"><span><span class="box" aria-hidden="true"></span>Erledigt am: <span class="fill-line"></span></span><span>Von: <span class="fill-line"></span></span></div>
 ${backLink}

@@ -64,6 +64,43 @@
       ]
     },
     {
+      "heading": "Badezimmer barrierefrei umbauen: Kosten und Zuschüsse im Überblick",
+      "paragraphs": [
+        "Umbaukosten und Förderung sollten Sie getrennt rechnen: Den Kostenrahmen legen schriftliche Angebote für denselben Leistungsumfang fest, die Förderung steht daneben. Die wichtigsten Zahlen vorab: Die Pflegekasse kann nach § 40 Absatz 4 SGB XI subsidiär Zuschüsse von bis zu 4.180 Euro je Maßnahme gewähren; leben mehrere Pflegebedürftige in einer gemeinsamen Wohnung, sind es höchstens 4.180 Euro je Person und insgesamt höchstens 16.720 Euro je gemeinsamer Maßnahme.[1] Ein Anspruch entsteht daraus nicht automatisch — die Pflegekasse prüft den Einzelfall.",
+        "Fördermittel-Seiten im Netz nennen Umbau und Zuschuss oft in einem Atemzug. Für Ihre Planung gilt dieselbe Trennung: erst der geprüfte Angebotsbetrag, dann der bewilligte Zuschuss — der Unterschied ist Ihr Eigenanteil. Warum dieser Ratgeber keine eigene Preisspanne nennt, steht im Abschnitt „Kosten vergleichen, ohne einen Durchschnittspreis zu erfinden“; die Details beider Förderwege folgen in den Abschnitten zur Pflegekasse und zur KfW."
+      ],
+      "table": {
+        "headers": [
+          "Förderweg",
+          "Leistung und Stand",
+          "Vor einer Entscheidung beachten"
+        ],
+        "rows": [
+          [
+            "Pflegekasse — § 40 Absatz 4 SGB XI",
+            "Subsidiärer Zuschuss bis 4.180 Euro je Maßnahme; bei mehreren Pflegebedürftigen je Person bis 4.180 Euro und insgesamt bis 16.720 Euro.[1]",
+            "Zweckgebunden: häusliche Pflege ermöglichen oder erheblich erleichtern oder möglichst selbständige Lebensführung wiederherstellen; Verfahren vor dem Auftrag klären"
+          ],
+          [
+            "KfW 455-B (Investitionszuschuss)",
+            "Neue Anträge waren zuletzt nicht möglich — Fördermittel ausgeschöpft; geprüft am 2. Dezember 2026.[2]",
+            "Möglicher Neustart 2027 bleibt unter Vorbehalt; Status vor jeder Planung erneut prüfen"
+          ],
+          [
+            "KfW 159 (Kredit)",
+            "Rückzahlbarer Kredit bis zu 50.000 Euro je Wohneinheit, beantragt über einen Finanzierungspartner; geprüft am 2. Dezember 2026.[3]",
+            "Ausführung durch ein Fachunternehmen; vor Abschluss von Lieferungs- oder Leistungsverträgen mit dem Finanzierungspartner sprechen"
+          ],
+          [
+            "Eigenanteil",
+            "Angebotsbetrag laut schriftlichen Angeboten minus bewilligte Zuschüsse",
+            "Keine Marktpreisdaten in diesem Ratgeber; Angebote auf denselben Umfang bringen"
+          ]
+        ],
+        "note": "Alle Beträge sind gesetzliche Obergrenzen bzw. Produktkonditionen aus den Quellen 1 bis 3; der Zuschussanspruch ergibt sich erst aus der individuellen Bewilligung. Quellen 1 bis 3 am 2. Dezember 2026 erneut geprüft."
+      }
+    },
+    {
       "heading": "Entscheidungsmatrix: Teilumbau oder gesamte Badplanung?",
       "paragraphs": [
         "Was die Matrix in der Tabelle leisten soll: Sie ist eine redaktionelle Gesprächshilfe, keine technische Einstufung Ihres Badezimmers. Wählen Sie nicht automatisch die größte Maßnahme. Lassen Sie prüfen, ob eine kleinere Anpassung das konkrete Problem löst. Manchmal verschiebt eine kleine Lösung die Schwierigkeit nur an eine andere Stelle. Eine kleinere Lösung bleibt meist günstiger und schneller umsetzbar. Ob sie genügt, entscheidet die Nutzung vor Ort."
@@ -107,7 +144,7 @@
       "heading": "Barrierefreiheit als konkreten Leistungsumfang festhalten",
       "paragraphs": [
         "Was im Angebot statt Wörtern wie seniorengerecht oder barrierearm stehen sollte, ist eine konkrete Nutzungsbeschreibung. Lassen Sie beschreiben, für welche Nutzung das Bad geplant wird, welche Planungsgrundlage der Betrieb verwendet und welche Einschränkungen bleiben. Konkrete Planungsmaße der DIN 18040-2 haben wir im Abschnitt „Wie plane ich ein barrierefreies Badezimmer?“ aus öffentlich zugänglichen Planungshilfen zusammengefasst; die kostenpflichtige Originalnorm selbst haben wir nicht vollständig geprüft. Da die Maße keine Rechtsvorschrift für private Bäder sind, zählt im Angebot die beschriebene Nutzung, nicht das Zertifikat.",
-        "Fragen Sie bei einem KfW-finanzierten Vorhaben ausdrücklich nach den technischen Mindestanforderungen des Programms; den Programmstand prüfen Sie vor dem Auftrag erneut, hier zuletzt am 30. November 2026.[3] KfW 159 verlangt die Ausführung durch ein Fachunternehmen, Eigenleistungen sind nicht förderfähig.[3] Eine Förderanforderung ersetzt jedoch nicht die Prüfung, ob das Ergebnis zu Ihrem persönlichen Alltag passt.",
+        "Fragen Sie bei einem KfW-finanzierten Vorhaben ausdrücklich nach den technischen Mindestanforderungen des Programms; den Programmstand prüfen Sie vor dem Auftrag erneut, hier zuletzt am 2. Dezember 2026.[3] KfW 159 verlangt die Ausführung durch ein Fachunternehmen, Eigenleistungen sind nicht förderfähig.[3] Eine Förderanforderung ersetzt jedoch nicht die Prüfung, ob das Ergebnis zu Ihrem persönlichen Alltag passt.",
         "Lassen Sie insbesondere die Entwässerung, den Bodenaufbau, die Abdichtung sowie die Befestigung vorgesehener Sitze und Griffe vor Ort beurteilen, bevor der Auftrag fixiert wird. Wir haben keine Produkte oder Umbauten physisch getestet und geben keine Montageanweisungen."
       ]
     },
@@ -167,13 +204,13 @@
       "paragraphs": [
         "Was der Pflegegrad bewirkt und was nicht: Das Bundesgesundheitsministerium beschreibt Zuschüsse für Pflegebedürftige der Pflegegrade 1 bis 5 und nennt ausdrücklich den pflegegerechten Badumbau als mögliche Maßnahme.[4] Nach § 40 Absatz 4 SGB XI können subsidiäre Zuschüsse gewährt werden, wenn die Maßnahme häusliche Pflege ermöglicht oder erheblich erleichtert oder eine möglichst selbständige Lebensführung wiederherstellt.[1] Ein Pflegegrad allein ist deshalb keine Bewilligungszusage.",
         "Die gesetzliche Obergrenze beträgt 4.180 Euro je Maßnahme. Für mehrere Pflegebedürftige in einer gemeinsamen Wohnung gelten höchstens 4.180 Euro je Person und insgesamt höchstens 16.720 Euro je gemeinsamer Maßnahme.[1] Planen Sie nicht mit einem eigenen Zuschuss für jedes einzelne Sanitärobjekt. Lassen Sie die Pflegekasse erklären, welche Arbeiten sie in Ihrem Vorhaben als eine Maßnahme beurteilt.",
-        "Bereiten Sie eine Beschreibung der Alltagshürde, der geplanten Verbesserung und den Kostenvoranschlag vor. Unser vorsichtiger Planungsrat lautet: Klären Sie das Verfahren vor dem Auftrag und warten Sie die schriftliche Entscheidung ab. Diese Empfehlung ist keine pauschale gesetzliche Ausschlussregel für bereits begonnene Arbeiten. Quellenstand: 30. November 2026."
+        "Bereiten Sie eine Beschreibung der Alltagshürde, der geplanten Verbesserung und den Kostenvoranschlag vor. Unser vorsichtiger Planungsrat lautet: Klären Sie das Verfahren vor dem Auftrag und warten Sie die schriftliche Entscheidung ab. Diese Empfehlung ist keine pauschale gesetzliche Ausschlussregel für bereits begonnene Arbeiten. Quellenstand: 2. Dezember 2026."
       ]
     },
     {
       "heading": "KfW: Zuschussstatus und Kredit auseinanderhalten",
       "paragraphs": [
-        "Was 455-B und 159 unterscheiden, zeigt der geprüfte Stand vom 30. November 2026: Zum Investitionszuschuss 455-B meldet die direkt abgerufene KfW-Produktseite, dass neue Anträge wegen ausgeschöpfter Fördermittel nicht mehr möglich sind. Bereits gestellte Anträge werden weiter bearbeitet; erteilte Zusagen bleiben reserviert.[2] Ein möglicher Neustart 2027 steht unter der Voraussetzung neuer Bundesmittel und ist nicht zugesagt.[2] Prüfen Sie den Status vor Ihrer Entscheidung erneut.",
+        "Was 455-B und 159 unterscheiden, zeigt der geprüfte Stand vom 2. Dezember 2026: Zum Investitionszuschuss 455-B meldet die direkt abgerufene KfW-Produktseite, dass neue Anträge wegen ausgeschöpfter Fördermittel nicht mehr möglich sind. Bereits gestellte Anträge werden weiter bearbeitet; erteilte Zusagen bleiben reserviert.[2] Ein möglicher Neustart 2027 steht unter der Voraussetzung neuer Bundesmittel und ist nicht zugesagt.[2] Prüfen Sie den Status vor Ihrer Entscheidung erneut.",
         "KfW 159 ist dagegen ein rückzahlbarer Kredit von bis zu 50.000 Euro je Wohneinheit. Den Antrag stellen Sie über einen Finanzierungspartner, nicht direkt bei der KfW; die Förderung steht unter Haushaltsmittelvorbehalt.[3] Für den regulären Ablauf sollen Sie vor Abschluss von Lieferungs- oder Leistungsverträgen mit dem Finanzierungspartner sprechen und erst nach Zusage Verträge schließen und starten.[3]",
         "KfW 159 schließt Maßnahmen aus, die über die soziale Pflegeversicherung oder private Pflege-Pflichtversicherung gefördert werden. Die KfW nennt als Ausnahme verschiedene Maßnahmen, etwa Badumbau über die Pflegeversicherung und Treppenlift über den Kredit.[3] Das ist keine Erlaubnis, dieselbe Badrechnung doppelt fördern zu lassen. Lassen Sie die Zuordnung vorab schriftlich prüfen."
       ]
@@ -216,7 +253,7 @@
     },
     {
       "question": "Ist der KfW-Zuschuss 455-B derzeit offen?",
-      "answer": "Beim direkten Abruf am 30. November 2026 waren neue Anträge laut KfW wegen ausgeschöpfter Mittel nicht möglich. Bereits gestellte Anträge und Zusagen werden gesondert behandelt. Ein Neustart hängt von neuen Bundesmitteln ab.[2]"
+      "answer": "Beim direkten Abruf am 2. Dezember 2026 waren neue Anträge laut KfW wegen ausgeschöpfter Mittel nicht möglich. Bereits gestellte Anträge und Zusagen werden gesondert behandelt. Ein Neustart hängt von neuen Bundesmitteln ab.[2]"
     },
     {
       "question": "Kann ich Badumbau und Treppenlift gemeinsam finanzieren lassen?",
@@ -231,17 +268,17 @@
     {
       "title": "[1] § 40 SGB XI – insbesondere Absatz 4",
       "url": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-02"
     },
     {
       "title": "[2] KfW 455-B – aktueller Antragstatus (Barrierereduzierung)",
       "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/",
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-02"
     },
     {
       "title": "[3] KfW 159 – Altersgerecht Umbauen, Kredit",
       "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/",
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-02"
     },
     {
       "title": "[4] BMG – Zuschüsse zur Wohnungsanpassung",
