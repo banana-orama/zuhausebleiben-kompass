@@ -74,3 +74,13 @@ barrierefreie-immobilie.de #3) plus die Türrichtung, die im Artikel komplett fe
 
 „wie plane ich ein barrierefreies badezimmer?" (Pos 5.3-Baseline) und „hausnotruf-anbieter"
 (Pos 26.5, Empf. 1) im nächsten GSC-Fenster (Miner läuft täglich) ablesen.
+
+## Ausbau abgeschlossen (03.12., Commit 18ba446, CI-Run 47067476723 success)
+
+- Push origin main: cfad496..18ba446.
+- Live-Readback (research/verify_badumbau_planung_live_031226.py): **15/15 PASS** — robots
+  index,follow; Türregel, 2-%-Dusche, 3-Fragen-FAQ, Normtext 5.5.2, Tabellen-Note, 12 Quellen,
+  neue Quellen-URLs, canonical, H1, Sitemap 200 + Seite gelistet, Homepage 200, SVG 200,
+  IndexNow-Key 200, IndexNow-Submit HTTP 200 (bad-umbau-barrierefrei + Homepage).
+- **Live-Scorer 52.7** (evidence/scorer_live_after.json) = lokal 52.7; Gate „>= 52.5 live“
+  erfüllt (Baseline cfad496), 15 Blöcke, 9 optimale Passagen.
