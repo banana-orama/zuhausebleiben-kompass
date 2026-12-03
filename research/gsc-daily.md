@@ -185,3 +185,109 @@ Bewegung im Verlauf (Fenster übergreifend): „badezimmer altersgerecht umbauen
 - Hinweis an Miner-Läufe: Rechner-Block auf /treppenlift-kosten.html ist seit 30.11. live (Commit 714ea0f) — Empfehlung 1 als erledigt behandeln.
 - Hinweis an Miner-Läufe (02.12., Commit a571231): Empfehlung 2 (7-Verbände-Tabelle mit Quellenstand je Zeile) und Empfehlung 3 (Preis-Verify) sind erledigt — /hausnotruf-kosten-anbieter-vergleich.html führt jetzt Malteser/Johanniter/DRK-Bundespreise + ASB/Caritas/Diakonie/AWO-Zeilen mit Abrufdatum 02.12.2026; DRK korrekt als „> 27 Euro monatlich“ (Bundesseite) mit 54,99-€-Regionalbeispiel.
 - Hinweis an Miner-Läufe (02.12., Commit 7dafbfe): **Empfehlung 4 ist erledigt** — /bad-umbau-barrierefrei.html trägt das Kosten-und-Zuschuss-Modul als abschnitt-3 (H2 in exakter Query-Wortform „Badezimmer barrierefrei umbauen: …“, Tabelle Pflegekasse/455-B/159/Eigenanteil mit Prüfdatum je Zeile); interne Anker in der Query-Wortform jetzt auf badumbau-kosten (Inline), wohnumfeldverbesserung (Related-Frontposition) und 3 Checklisten (badumbau-kosten, badumbau-angebote-vergleichen, tuerbreiten — `.check-related`-Zeile). Wirkung erst nach Re-Crawl bewerten (IndexNow 200 ×7 am 02.12.); Quellen [1][2][3] am 02.12. re-verifiziert, checked_at gebumpt.
+
+---
+
+## 2026-12-03 — Fenster 2026-11-23 bis 2026-12-01
+
+API-Antwort: 21 Query-Zeilen (rowLimit 25), 3 Seiten-Zeilen (rowLimit 15). Summe Query-Impressionen: 43, Clicks: 0. Summe Seiten-Impressionen: 49, Clicks: 0. Differenz 6 wie am 01.12 (ergänzende/anonyme Queries unterhalb Top-25).
+
+**Hinweis: 0 Clicks im dritten Fenster in Folge.**
+
+### Top-Queries (Impressionen, Position, Clicks)
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| altersgerechter badumbau | 1 | 85.0 | 0 |
+| asb hausnotruf kosten | 1 | 69.0 | 0 |
+| bad barrierefrei umbauen kosten | 1 | 61.0 | 0 |
+| badezimmer altersgerecht umbauen | 1 | 79.0 | 0 |
+| badezimmer barrierefrei umbauen | 2 | 69.5 | 0 |
+| barrierefreier badumbau | 1 | 49.0 | 0 |
+| barrierefreier umbau | 1 | 95.0 | 0 |
+| barrierefreies bad umbau | 11 | 67.2 | 0 |
+| behindertengerechter umbau bad | 1 | 70.0 | 0 |
+| caritas hausnotruf kosten | 1 | 39.0 | 0 |
+| hausnotruf anbieter | 5 | 62.4 | 0 |
+| hausnotruf kosten pflegegrad 2 | 4 | 45.8 | 0 |
+| hausnotruf-anbieter | 2 | 26.5 | 0 |
+| kosten für hausnotruf drk | 1 | 69.0 | 0 |
+| malteser hausnotruf kosten | 2 | 94.5 | 0 |
+| malteser hausnotruf kosten pflegegrad 2 | 1 | 89.0 | 0 |
+| malteser hausnotruf preise | 1 | 100.0 | 0 |
+| malteser notrufknopf kosten | 1 | 93.0 | 0 |
+| treppenlift kostenrechner | 1 | 18.0 | 0 |
+| was kostet der malteser hausnotruf | 1 | 87.0 | 0 |
+| wie plane ich ein barrierefreies badezimmer? | 3 | 5.3 | 0 |
+
+### Top-Seiten
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| /bad-umbau-barrierefrei.html | 25 | 57.8 | 0 |
+| /hausnotruf-kosten-anbieter-vergleich.html | 23 | 64.3 | 0 |
+| /treppenlift-kosten.html | 1 | 18.0 | 0 |
+
+### NEUE Queries (nicht in vorherigen Einträgen dieser Datei)
+
+3 neue Queries, alle 1 Imp:
+
+- **bad barrierefrei umbauen kosten** (Pos 61.0) — expliziter Kosten-Intent im Bad-Cluster; badumbau-kosten als Ziel-Kandidatin.
+- **malteser hausnotruf kosten pflegegrad 2** (Pos 89.0) — Kreuzung aus Malteser-Brand- und Pflegegrad-Cluster.
+- **malteser notrufknopf kosten** (Pos 93.0) — Brand-Variante („Notrufknopf" statt „Hausnotruf").
+
+Damit wächst der Malteser-Brand-Cluster auf 5 Varianten (alles Pos 87-100, zusammen 6 Imp) — typisches Brand-SERP-Bild (malteser.de dominiert die eigenen Queries), Priorität niedrig.
+
+Rausgefallen gegenüber 02.12-Fenster: badumbau behindertengerecht, hausnotruf kostenübernahme (beide 1 Imp).
+
+Bewegung im Verlauf (Fenster übergreifend):
+
+- **„hausnotruf-anbieter" 39.3 → 26.5** — erste echte Page-2-Position der Domain; zeitlich nach der 7-Verbände-Tabelle (live 02.12., Commit a571231). Vorsicht: Fenster endet 01.12., volle Re-Crawl-Wirkung erst in den nächsten Fenstern ablesbar.
+- „barrierefreies bad umbau" 8 → 11 Imp bei 76.9 → 67.2; /bad-umbau-barrierefrei.html 19 → 25 Imp, 69.3 → 57.8 — bester Seitenwert bisher.
+- „badezimmer barrierefrei umbauen" 41.0 → 69.5 (2 Imp) — verschlechtert, beobachten.
+- „wie plane ich ein barrierefreies badezimmer?" 5.0 → 5.3 bei 3 Imp — stabil vorn, weiterhin volatil.
+- „treppenlift kostenrechner" unverändert 18.0 — Rechner-Block (live 30.11.) noch nicht im Fenster sichtbar.
+
+### Page-2-Chancen (Impressionen > 5 UND Position 11-30)
+
+**Keine Zeile erfüllt den Filter** (Imp>5 ∧ Pos 11-30).
+
+- Grenzfall (Pos im Zielband, Imps ≤ 5): „hausnotruf-anbieter" — 2 Imp, Pos 26.5 (nächste Page-2-Chance überhaupt)
+- Grenzfall (wie Vortage): „treppenlift kostenrechner" — 1 Imp, Pos 18.0
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-03)
+
+1. **„hausnotruf-anbieter" (2 Imp, Pos 26.5 — Page-2-Debüt, /hausnotruf-kosten-anbieter-vergleich.html)**:
+   Live-SERP: hausnotruf-vergleichen.com (#1) gewinnt über 10-Kriterien-Katalog (Laufzeit, Kündigungsfrist,
+   Geräterückgabe bei Vertragsende, DSGVO), #2 hausnotruf-ratgeber.de über Stiftung-Warentest-Sieger-Framing,
+   #5 bild.de führt die Preis-Spanne („25,50 € bis 89,00 €") direkt im Snippet. → Nach der Tabellen-Errichtung
+   (a571231) nächsten Hebel setzen: Prüf-/Kriterien-Abschnitt (Laufzeit, Kündigung, Rückgabe, Datenschutz) +
+   Testsiegel-Zeile (Stiftung Warentest 2018, ASB Gesamtsieger) unter der 7-Verbände-Tabelle. Pos-26.5-Verlauf
+   im nächsten Fenster als Erfolgsmessung nehmen.
+2. **„barrierefreies bad umbau" (11 Imp, Pos 67.2) + /bad-umbau-barrierefrei.html (25 Imp, 57.8)**: Bester
+   Verlauf des Fensters nach dem 02.12-Kostenmodul (7dafbfe). Kosten-SERP (siehe Emp. 3) zeigt: Gewinner
+   rechnen je Maßnahme mit Stand (Wanne→Dusche 2.200-5.200 € wohlumsorgt #5, 4.000-5.000 € aroundhome #1,
+   3.000-7.000 € pflegeanteil #6). → Kostenmodul um je-Maßnahme-Zeilen ergänzen bzw. auf badumbau-kosten
+   verweisen; zusätzlich H2-Variante in exakter GSC-Wortform „Barrierefreies Bad umbauen …" (aktuell nur
+   „Badezimmer …") — deckt beide Wortordnungen der 11-Imp-Query ab.
+3. **NEU „bad barrierefrei umbauen kosten" (1 Imp, Pos 61)**: Kosten-Intent explizit; beste Zielseite ist
+   badumbau-kosten. Gewinner-Muster (aroundhome #1, altersgerecht-modernisieren #3, pflegeanteil #6):
+   Drei-Stufen-Spanne Nachrüstung 100-1.000 € / Teilumbau 3.000-8.000 € / Komplettsanierung 12.000-25.000 €
+   + Hinweis „Antrag vor Auftragserteilung". → Kosten-Tabelle auf badumbau-kosten als Drei-Stufen-Spanne
+   anheben + interne Anchors vom Bad-Umbau-Kostenmodul mit exakt „Bad barrierefrei umbauen Kosten". Achtung
+   SERP-Konflikt KfW 455-B (bild.de: „seit Frühjahr 2026 wieder verfügbar" vs. altersgerecht-modernisieren.de:
+   „nimmt seit 31.07.2026 keine Anträge mehr an"): unsere im Modul geprüfte Angabe (02.12.) nicht ohne
+   kfw.de-Beleg ändern; im ohnehin anstehenden 455-B-Refresh klären.
+4. **„treppenlift kostenrechner" (1 Imp, Pos 18.0 unverändert, /treppenlift-kosten.html)**: SERP weiterhin
+   rechner-dominiert, aber #3 ts-treppenlifte.de rankt OHNE interaktiven Rechner allein über Typ-Preis-Tabelle
+   mit Eigenanteil-Spalte (gerade 3.500-8.000 €, kurvig 8.000-15.000 €) — validiert unseren statischen Block
+   (live 30.11., Commit 714ea0f); das Fenster endete vor dessen Re-Crawl-Wirkung, Position als Baseline
+   behalten. Nächste Ausbaustufe: Eigenanteil-Spalte je Lifttyp + Wartungspauschale 150-300 €/Jahr
+   (Verbraucherzentrale-Basis; auch hausnah24 #4 und tke-homesolutions #7 nennen sie).
+5. **„wie plane ich ein barrierefreies badezimmer?" (3 Imp, Pos 5.3, volatil)**: Live-SERP weiterhin ohne
+   unsere Domain in den Top 8; #2 verbraucherzentrale.de und #3 barrierefreie-immobilie.de (DIN-18040-2-
+   Badplanung, Update 10.11.2026) setzen beide auf denselben differentierenden Satz: **Bewegungsflächen
+   dürfen sich überlagern** (120×120 cm reicht einmal richtig angeordnet, nicht je Objekt; rollstuhlgerecht
+   150×150 cm). #3 zusätzlich mit 3-Fragen-Schnell-Check (Türrichtung → Flächen → Rollstuhlbedarf). →
+   Planungs-FAQ auf /bad-umbau-barrierefrei.html um Überlagerungs-Satz + Mini-Schnell-Check erweitern —
+   exakter Differenzierungs-Content gegen das pflege.net/obi-Muster.
