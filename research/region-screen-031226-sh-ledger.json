@@ -1,0 +1,412 @@
+{
+  "batch": "region-screen-031226-sh",
+  "checked_at": "2026-12-03",
+  "evidence_dir": "research/evidence/region-screen-031226/schleswig-holstein",
+  "notes": "Maschineller Verbatim-Check research/check_quotes_region_screen_031226.py (Normalisierung identisch zum 271126-Lauf: U+00AD strippen, NBSP/U+202F -> Leerzeichen, De-Hyphenation am Zeilenumbruch mit Grossbuchstaben-Heuristik, Whitespace-Collapse). Alle Abrufe live am 03.12.2026 per curl/Browser (zufish per Browser-Render wegen ALTCHA-Gate). WoFoerL-2026-PDF hat kaputten Textlayer (Font-Encoding, pdftotext liefert Glyphen-Gibberish) -> Quelle ohne Zitate, nur Needle-Check. SGB IX (gesetze-im-internet/sgb_9-Knoten) lief am 03.12.2026 durchgehend 404 (sgb_11 und BGB funktionieren) -> Paragraphen 77/113 SGB IX nicht neu gefuehrt, Bundesrecht unveraendert, siehe 271126-Evidenz.",
+  "sources": [
+    {
+      "id": 1,
+      "label": "IB.SH — Produktseite „Modernisierungszuschuss für Selbstnutzer – aktuell keine Antragstellung mehr möglich“ (Kernquelle Weg 2, Antragsstopp-Banner; live 03.12.2026)",
+      "url": "https://www.ib-sh.de/produkt/modernisierungszuschuss-fuer-selbstnutzer-aktuell-keine-antragstellung-mehr-moeglich/",
+      "evidence": "ibsh-modernisierungszuschuss-selbstnutzer.txt",
+      "quotes": [
+        "Modernisierungszuschuss für Selbstnutzer - aktuell keine Antragstellung mehr möglich",
+        "Zuschuss 2.000 Euro",
+        "Ihre Energieeinsparung und Barrierereduzierung",
+        "Im Zuschussprogramm für private Vermieterinnen oder Vermieter und Selbstnutzerinnen oder Selbstnutzer können keine Anträge mehr gestellt werden. Die zur Verfügung gestellten Mittel sind aufgebraucht.",
+        "Bereits durch die IB.SH erteilte Zusagen sind von einem Antragsstopp nicht berührt.",
+        "Privatpersonen als Eigentümer einer selbst genutzten Immobilie in Schleswig-Holstein",
+        "Ferienwohnungen und Zweitwohnsitze sind von der Förderung ausgenommen.",
+        "barrierereduzierende Maßnahmen",
+        "Zuschuss für energetische oder Barriere reduzierende Maßnahmen",
+        "Das Investitionsvolumen beträgt mindestens 12.000 Euro.",
+        "Unabhängig von den anfallenden Kosten betragt die Zuschusshöhe 2.000 Euro.",
+        "Der Zuschuss wird nach Fertigstellung der Maßnahmen in einer Summe ausgezahlt.",
+        "Der Zuschuss kann mit allen Darlehen und Zuschüssen der KfW und mit allen IB.SH-Darlehen und -Zuschüssen kombiniert werden.",
+        "Für die Durchführung von energetischen und barrierereduzierenden Maßnahmen kann nur ein einziger Zuschuss gewährt werden.",
+        "Der Zuschuss muss vor Beginn der Maßnahme beantragt und bewilligt werden.",
+        "Die Beratung wird in erster Linie durch die Haus & Grund Ortsvereine und den Verband Wohneigentum Siedlerbund Schleswig-Holstein e.V. durchgeführt.",
+        "Produktinformationen Modernisierungszuschuss für Selbstnutzer - aktuell keine Antragstellung mehr möglich",
+        ", erstellt am 04.02.2020"
+      ],
+      "needles_absent": {
+        "Treppenlift": 0
+      },
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0x auf der Produktseite — Maßnahmen nur als 'barrierereduzierende Maßnahmen' beschrieben. 'betragt' [sic, ohne a-Umlaut] im Original-HTML der IB.SH-Seite, wörtlich übernommen. Kein Stopp-Datum auf der Seite; verlinkte Produktinformation-PDF trägt 'erstellt am 04.02.2020' (Alt-Stand vor Programm-Ende)."
+    },
+    {
+      "id": 2,
+      "label": "IB.SH — Gemeindeliste Modernisierungszuschuss für Selbstnutzer (PDF, 3 Seiten; Fördergebiet-Begrenzung des Stopp-Programms)",
+      "url": "https://www.ib-sh.de/fileadmin/user_upload/downloads/immobilienkunden/modernisierungszuschuss_fuer_selbstnutzer/modernisierungszuschuss-fuer-selbstnutzer_gemeindeliste.pdf",
+      "evidence": [
+        "ibsh-gemeindeliste-mzs.txt",
+        "ibsh-gemeindeliste-mzs.layout.txt"
+      ],
+      "quotes": [
+        "Modernisierungszuschuss Selbstnutzerinnen und Selbstnutzer",
+        "Gemeinden nach § 10 Abs. 1 Spiegelstrich 1, 2 und 5 der Förderrichtlinie",
+        "Zuschussprogramm für private Vermieterinnen oder Vermieter und Selbstnutzerinnen oder Selbstnutzer ab 2019"
+      ],
+      "needles_absent": {
+        "Treppenlift": 0
+      },
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0x. Liste benennt nur die förderfähigen Gemeinden (3-spaltiges Layout, Gemeindenamen nicht als Zitate geführt)."
+    },
+    {
+      "id": 3,
+      "label": "IB.SH — Produktseite „Soziale Wohnraumförderung für Eigentumsmaßnahmen“ (Landes-Darlehen, live 03.12.2026)",
+      "url": "https://www.ib-sh.de/produkt/soziale-wohnraumfoerderung-fuer-eigentumsmassnahmen/",
+      "evidence": "ibsh-wohnraumfoerderung-eigentumsmassnahmen.txt",
+      "quotes": [
+        "Soziale Wohnraumförderung für Eigentumsmaßnahmen",
+        "Förderdarlehen von bis zu 100.000 Euro",
+        "Zinssatz von 0,0 %",
+        "Zinsbindung 20 Jahre",
+        "Die IB.SH stellt Ihnen im Rahmen der sozialen Wohnraumförderung des Landes besonders zinsgünstige Darlehen für den Erwerb oder den Bau von selbst genutztem Wohnraum in Schleswig-Holstein zur Verfügung. Die Förderung richtet sich an Familien mit Kindern (auch Alleinerziehende) und/oder schwerbehinderte Menschen.",
+        "zinsloses Darlehen mit geringer Verwaltungsgebühr von 0,5 % jährlich",
+        "langfristige Zinsbindung von 20 Jahren",
+        "Private Haushalte mit mindestens einem Kind und/oder einem schwerbehindertem Angehörigen, die",
+        "Maßnahmen, die der Schaffung von selbstgenutztem Wohnraum dienen",
+        "Neubau/Ersterwerb von Wohneigentum",
+        "Erwerb von vorhandenem Wohnraum",
+        "Ausbau oder Erweiterung von Wohneigentum, wenn der vorhandene Wohnraum für einen Haushaltsangehörigen mit Behinderung nicht mehr angemessen ist",
+        "Grundförderung in Höhe von bis zu 100.000 Euro",
+        "Zusatzdarlehen bis zu 50.000 Euro für besondere bauliche Maßnahmen für Schwerbehinderte",
+        "Zusatzdarlehen bis zu 15.000 Euro zur Sicherung der Zukunftsfähigkeit der Immobilie",
+        "Beim Erwerb einer Gebrauchtimmobilie ist die Kostengrenze von 2.500 Euro/m 2 Wohnfläche einzuhalten.",
+        "Vor Bewilligung des Förderdarlehens darf grundsätzlich nicht mit den Bauarbeiten begonnen oder ein Kaufvertrag geschlossen worden sein.",
+        "Fördermittel stehen nur in begrenztem Umfang zur Verfügung, es besteht daher auch bei Vorliegen der Fördervoraussetzungen kein Rechtsanspruch auf Erhalt des Förderdarlehens.",
+        "2025 wurden 1.990 bezahlbare Wohneinheiten im Rahmen der sozialen Wohnraumförderung neu errichtet, modernisiert oder saniert.",
+        "Stand: 21.04.2021 – alle Konditionen sind freibleibend!",
+        "Produktinformationen Soziale Wohnraumförderung für Eigentumsmaßnahmen",
+        ", erstellt am 28.07.2026",
+        "Wohnraumförderungsrichtlinie WoFöRL",
+        "Wohnraumförderrichtlinie des Landes Schleswig-Holstein",
+        "SHWoFG",
+        "Gesetz über Wohnraumförderung in Schleswig-Holstein (SHWoFG)",
+        "Landesverordnung zur Durchführung des SHWoFG"
+      ],
+      "needles_absent": {
+        "Treppenlift": 0
+      },
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0x. Zielgruppe gebunden an Kind und/oder schwbehinderung, Fördergegenstand nur Neubau/Ersterwerb/Erwerb/Ausbau-Erweiterung — kein Bestands-Umbau im Bestand. Finanzierungsbeispiel datiert 'Stand: 21.04.2021 – alle Konditionen sind freibleibend!'. 'schwerbehindertem' [sic, Grammatik im Original] wörtlich. '2.500 Euro/m 2' = Layout-Sic (Hochstellung als Leerzeichen)."
+    },
+    {
+      "id": 4,
+      "label": "IB.SH — „Information für Förderdarlehen des Landes Schleswig-Holstein für selbst genutzte Eigentumsmaßnahmen“ (PDF, Stand: Juli 2024; Einkommensgrenzen)",
+      "url": "https://www.ib-sh.de/fileadmin/user_upload/downloads/immobilienkunden/soziale_wohnraumfoerderung_fuer_eigentumsmassnahmen/information_soziale_wohnraumfoerderung_fuer_eigentumsmassnahmen.pdf",
+      "evidence": [
+        "ibsh-information-wohnraumfoerderung-etm.txt",
+        "ibsh-information-wohnraumfoerderung-etm.layout.txt"
+      ],
+      "quotes": [
+        "Soziale Wohnraumförderung",
+        "Information für Förderdarlehen",
+        "des Landes Schleswig-Holstein",
+        "für selbst genutzte",
+        "Eigentumsmaßnahmen",
+        "Stand: Juli 2024",
+        "Die Förderung richtet sich an Familien mit Kindern (auch Alleinerziehende) und/oder",
+        "schwerbehinderte Menschen.",
+        "Förderfähig sind nur Maßnahmen, die der Bildung selbst genutzten Wohnraums dienen. Hierzu",
+        "der Neubau oder der Ersterwerb eines Eigenheims oder einer Eigentumswohnung",
+        "der unter wesentlichem Bauaufwand durchzuführende Ausbau oder die Erweiterung eines",
+        "Eigenheims, wenn der vorhandene Wohnraum für die Unterbringung eines",
+        "Haushaltsangehörigen mit Behinderung nicht angemessen ist",
+        "Einkommensgrenzen p.a. am Beispiel von Haushalten mit schwerbehinderten Personen, Familien",
+        "1 Person (Schwerbehinderung liegt",
+        "21.500 €",
+        "2 Personen",
+        "(Schwerbehinderung mindestens 1",
+        "Person liegt vor)",
+        "29.700 €",
+        "Wie ermittelt man die Einkommensgrenze?"
+      ],
+      "needles_absent": {
+        "Treppenlift": 0
+      },
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0x. Einkommensgrenztabelle mehrspaltig — Werte nur als kurze Zeilen-Zitate geführt (Layout-Modus). Rechtsgrundlage (WoFöRL/SHWoFG/DVO) selbst nicht zitierbar, s. Quelle 7/Offene Fragen."
+    },
+    {
+      "id": 5,
+      "label": "IB.SH — Produktseite „KfW-Programm Altersgerecht Umbauen (für Wohneigentum) [159]“ (KfW-Durchleitung direkt an Privat, live 03.12.2026)",
+      "url": "https://www.ib-sh.de/produkt/kfw-programm-altersgerecht-umbauen-wohneigentum/",
+      "evidence": "ibsh-kfw-159-altersgerecht-umbauen-wohneigentum.txt",
+      "quotes": [
+        "KfW-Programm Altersgerecht Umbauen (für Wohneigentum) [159]",
+        "Förderdarlehen bis zu 50.000 Euro je Wohneinheit",
+        "Mehr Wohnkomfort, weniger Barrieren und Einbruchschutz in Ihrem Wohneigentum",
+        "Das Programm Altersgerecht Umbauen unterstützt den Abbau von Barrieren in bestehenden Wohngebäuden durch zinsgünstige Darlehen - unabhängig vom Alter und jeglicher Einschränkung der Nutzer.",
+        "IB.SH Finanz@ss – unser interaktives Online-Tool, mit dem Sie die für Sie passende Finanzierungslösung ermitteln und den entsprechenden Darlehensantrag erstellen können.",
+        "Altersgerecht Umbauen – Kredit"
+      ],
+      "needles_absent": {
+        "Treppenlift": 0,
+        "Rollstuhl": 0
+      },
+      "needles_note": "Absenz-Needles: 'Treppenlift' 0x und 'Rollstuhl' 0x auf der IB.SH-159-Seite — Maßnahmenkatalog nur verlinkt zur KfW-Produktseite (https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/). 'Nutzer.' = Bindestrich-Satz im Original ('Darlehen - unabhängig')."
+    },
+    {
+      "id": 6,
+      "label": "IB.SH — Produktseite „IB.SH WEGfinanz“ (WEG-Kleinstdarlehen inkl. KfW-159, live 03.12.2026)",
+      "url": "https://www.ib-sh.de/produkt/ibsh-wegfinanz/",
+      "evidence": "ibsh-wegfinanz.txt",
+      "quotes": [
+        "Darlehen ab 5.000 Euro bis 35.000 Euro je Wohneinheit",
+        "Vereinfachtes Antragsverfahren und Vergabe ohne Grundbucheintragung",
+        "IB.SH WEGfinanz bietet Ihnen als Wohnungseigentümergemeinschaft (WEG) günstige Fördermittel der Kreditanstalt für Wiederaufbau (KfW) und der IB.SH für Kleinstdarlehen ab 5.000 Euro für Modernisierungs- und Sanierungsvorhaben in Schleswig-Holstein. Jedes WEG-Mitglied haftet ausschließlich für das eigene Darlehen.",
+        "Kleinstdarlehen ab 5.000 Euro möglich",
+        "Jeder Wohnungseigentümer haftet ausschließlich für sein Darlehen.",
+        "Die IB.SH bietet aktuell folgende Darlehen im Rahmen von IB.SH WEGfinanz an: KfW Bundesförderung für effiziente Gebäude (BEG) Wohngebäude – Kredit, KfW Altersgerecht Umbauen – Kredit und IB.SH Immofix",
+        "Vergabe ohne Grundschuldeintragung bis 35.000 Euro",
+        "Darlehensbetrag: min. 5.000 Euro und max. 35.000 Euro pro Wohnungseigentümer"
+      ],
+      "needles_absent": {
+        "Treppenlift": 0
+      },
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0x — WEG-Lift-Fälle laufen in SH nur über den genannten KfW-159-Anteil innerhalb von WEGfinanz, ohne namentliche Lift-Nennung."
+    },
+    {
+      "id": 7,
+      "label": "IB.SH — Wohnraumförderungsrichtlinie WoFöRL (PDF „gültig ab 19.01.2026“, 83 Seiten; Textlayer nicht extrahierbar — nur Needle-Check, KEINE Zitate)",
+      "url": "https://www.ib-sh.de/fileadmin/user_upload/downloads/immobilienkunden/soziale_wohnraumfoerderung_fuer_mietwohnungsmassnahmen/wofoerl_mit_anlagen_-gueltig_ab_19.01.2026.pdf",
+      "evidence": [
+        "ibsh-wofoerl-2026.txt",
+        "ibsh-wofoerl-2026.layout.txt"
+      ],
+      "quotes": [],
+      "needles_absent": {
+        "Treppenlift": 0,
+        "barrierefrei": 0
+      },
+      "needles_note": "TEXTLAYER KAPUTT: pdftotext liefert Glyphen-Gibberish (eigene Font-CMap ohne ToUnicode). Needle-Check 0x ist damit nur ein Zustandsbeleg ('keine extrahierbare Treppenlift-Erwähnung im Textlayer'), kein echter Wortlaut-Beleg. Zitate zur Wohnraumförderung laufen über Produktseite (Quelle 3) + Information-PDF (Quelle 4). OCR/Alternativ-Quelle offen (s. Offene Fragen im Screen-Report)."
+    },
+    {
+      "id": 8,
+      "label": "Land Schleswig-Holstein (Landesportal) — UN-BRK-Themenseite mit Fonds-Sektion (live 03.12.2026, Vergangenheits-Tempus)",
+      "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/soziales/unbrk",
+      "evidence": "sh-unbrk-fonds.txt",
+      "quotes": [
+        "Land förderte Projekte zur Barrierefreiheit",
+        "Von 2019 bis 2026 stellte die Landesregierung 17,8 Millionen Euro in einem Fonds für Barrierefreiheit bereit.",
+        "Seit 2019 hat es bereits acht Förderperioden gegeben, in denen insgesamt 250 Vorhaben gefördert wurden.",
+        "Weitere Informationen und Online-Antrag zum Fonds für Barrierefreiheit",
+        "Förderrichtlinien und Merkblatt für Arztpraxen"
+      ],
+      "needles_absent": {},
+      "needles_note": "Vergangenheits-Tempus ('stellte', 'förderte') + keine Antragsfenster-Angabe mehr auf der Themanseite (die Suchindex-Snippet-Version 'Seit dem 2.1. und bis zum 1.4.2026' ist nicht mehr im Live-Markup) — aktueller Status nur über Quelle 9/10."
+    },
+    {
+      "id": 9,
+      "label": "Land Schleswig-Holstein — Fonds-Übersicht (fonds_node, „Letzte Aktualisierung: 17.11.2026“; Auslauf-Status datiert)",
+      "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/soziales/unbrk/FondsFuerBarrierefreiheit/fonds_node",
+      "evidence": "sh-fonds-uebersicht.txt",
+      "quotes": [
+        "In den Jahren 2019 bis 2026 hat die Landesregierung innovative Ansätze zur Barrierefreiheit mit einem speziellen Förderprogramm unterstützt.",
+        "Letzte Aktualisierung: 17.11.2026",
+        "Die Förderrichtlinie \"Fonds für Barrierefreiheit\" wird zum Ende des Jahres 2026 auslaufen. Im Jahr 2027 wird es keine Fördermöglichkeiten aus dem Fonds für Barrierefreiheit geben, da die Mittel vollständig vergeben worden sind. Die Förderung wird – je nach Verfügbarkeit von Haushaltsmitteln – evtl. in 2028 wieder aufgenommen.",
+        "Aus dem 17,8 Millionen Euro umfassenden Fonds für Barrierefreiheit konnten in acht Jahren (2019 – 2026) bereits 250 investive (bauliche), nichtinvestive Projekte zur Bewusstseinsbildung und digitale Vorhaben gefördert werden.",
+        "Zur Förderrichtlinie ab 2024, die voerst bis zum 31.12.2026 Bestand hat.",
+        "Förderanträge für den Abbau baulicher Barrieren konnten letztmalig bis zum 1.4.2026 gestellt werden.",
+        "einen Antrag auf Gewährung einer Zuwendung für ein investives Vorhaben (derzeit nicht mehr möglich)"
+      ],
+      "needles_absent": {},
+      "needles_note": "Datierter Auslauf-Status: Förderrichtlinie läuft zum 31.12.2026 aus, 2027 keine Mittel, evtl. Wiederaufnahme 2028; letztes Antragsfenster für bauliche Barrieren endete 01.04.2026. 'voerst' [sic, fehlendes t] im Original. Zwölf-Satz-Ausnahme: 'nicht mehr möglich' bezieht sich auf den investiven Zuwendungsantrag im Service-Portal."
+    },
+    {
+      "id": 10,
+      "label": "Land Schleswig-Holstein — Förderrichtlinien-Seite zum Fonds („Letzte Aktualisierung: 28.09.2026“)",
+      "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/soziales/unbrk/FondsFuerBarrierefreiheit/foerderrichtlinie",
+      "evidence": "sh-fonds-foerderrichtlinie.txt",
+      "quotes": [
+        "Letzte Aktualisierung: 28.09.2026",
+        "Richtlinie \"Fonds für Barrierefreiheit\" (PDF, 168KB, Datei ist barrierefrei)",
+        "Die Förderrichtlinie \"Fonds für Barrierefreiheit\" wird zum Ende des Jahres 2026 auslaufen. Im Jahr 2027 wird es keine Fördermöglichkeiten aus dem Fonds für Barrierefreiheit geben, da die Mittel vollständig vergeben worden sind. Die Förderung wird – je nach Verfügbarkeit von Haushaltsmitteln – eventuell in 2028 wieder aufgenommen.",
+        "Insgesamt standen von Seiten der Staatskanzlei 17,8 Millionen Euro Fördergelder zur Herstellung von Barrierefreiheit in Schleswig-Holstein zur Verfügung.",
+        "Förderanträge konnten vorerst letztmalig bis zum 1.4.2026 online gestellt werden. Die Förderung wird – je nach Verfügbarkeit von Haushaltsmitteln – eventuell in 2028 wieder aufgenommen."
+      ],
+      "needles_absent": {},
+      "needles_note": "Konsistenter Auslauf-Status zur Quelle 9 (Varianten 'evtl.'/'eventuell' je Seite, wörtlich je Text)."
+    },
+    {
+      "id": 11,
+      "label": "Staatskanzlei SH — Richtlinie „Fonds für Barrierefreiheit“ (PDF, Bekanntmachung v. 01.11.2023 – StK 260, ab 01.01.2024, befristet bis 31.12.2026; Empfängerkreis)",
+      "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/soziales/unbrk/FondsFuerBarrierefreiheit/Downloads/foerderrichtlinie.pdf",
+      "evidence": [
+        "fonds-foerderrichtlinie.txt",
+        "fonds-foerderrichtlinie.layout.txt"
+      ],
+      "quotes": [
+        "Richtlinie „Fonds für Barrierefreiheit“ zur Förderung der",
+        "Barrierefreiheit gemäß UN-Behindertenrechtskonvention",
+        "Bekanntmachung des Ministerpräsidenten des Landes Schleswig-Holstein –",
+        "Staatskanzlei vom 01.11.2023 – StK 260",
+        "genannten Vorhaben sind vorrangig juristische Personen des Privatrechts, juristische",
+        "Personen des öffentlichen Rechts mit Ausnahme der Städte, Gemeinden, Ämter, Kreise",
+        "und kommunalen Verbände, Personengesellschaften und Sonstige antragsberechtigt.",
+        "Andere",
+        "Antragsteller werden nachrangig berücksichtigt. Ausgenommen von der Förderung sind",
+        "natürliche Personen und juristische Personen des öffentlichen Rechts innerhalb der",
+        "unmittelbaren Landesverwaltung.",
+        "9. Geltungsdauer",
+        "Die geänderte Richtlinie „Fonds für Barrierefreiheit“ tritt zum 01.01.2024 in Kraft.",
+        "Sie ist befristet bis zum 31.12.2026.",
+        "Die Richtlinie „Fonds für Barrierefreiheit“ vom",
+        "1. Dezember 2022 – Amtsbl. Schl.-H. S. 1733 – Gl.Nr. 6668.3) wird hiermit aufgehoben."
+      ],
+      "needles_absent": {},
+      "needles_note": "Empfängerkreis: vorrangig juristische Personen; Privatpersonen (= 'Andere Antragsteller') nur 'nachrangig berücksichtigt', nur Landesverwaltung ausgeschlossen. Privatpersonen sind also nicht generell ausgeschlossen — aber nachrangig, und das Fenster ist seit 01.04.2026 geschlossen."
+    },
+    {
+      "id": 12,
+      "label": "Land Schleswig-Holstein — Themenseite Teilhabe/BTHG (Trägerschaft Eingliederungshilfe, live 03.12.2026)",
+      "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/soziales/teilhabe-bundesteilhabegesetzes",
+      "evidence": "sh-teilhabe-bthg.txt",
+      "quotes": [
+        "Mit dem Bundesteilhabegesetz werden ab 2020 die Aufgaben der Eingliederungshilfe aus dem Recht der Sozialhilfe herausgelöst und im neuen Recht der Rehabilitation und Teilhabe verankert.",
+        "Mit dem Teilhabestärkungsgesetz des Landes wird zur Umsetzung des Bundesteilhabegesetzes (BTHG) die Trägerschaft der Eingliederungshilfe landesrechtlich auf die Kreise und kreisfreien Städte und das Land übertragen.",
+        "Sowohl aus Sicht der Landesregierung als auch der Kreise und kreisfreien Städte hat sich die Kommunalisierung in der Eingliederungshilfe bewährt.",
+        "Mit der Neuregelung der Trägerschaft für Eingliederungshilfe bleibt es bei einer umfassenden kommunalen Zuständigkeit für die Leistungen im Einzelfall einschließlich der Zuständigkeit für Leistungs- und Vergütungsvereinbarungen mit den Leistungserbringern.",
+        "Das Land bleibt mit der Übernahme zentraler Koordinations- und Steuerungsfunktionen in der Verantwortung für eine Eingliederungshilfe, die die Situation der Menschen mit Behinderung verbessert und dem Ziel von mehr gesellschaftlicher Inklusion dient."
+      ],
+      "needles_absent": {},
+      "needles_note": "Trägerstruktur SH: Kreise + kreisfreie Städte im Einzelfall, Land für zentrale Koordination (kein separater überörtlicher EGH-Träger im Landeswortlaut)."
+    },
+    {
+      "id": 13,
+      "label": "Land Schleswig-Holstein — Landesrahmenvertrag-Eingliederungshilfe-Seite (§ 131 SGB IX, unterzeichnet 15.11.2024)",
+      "url": "https://www.schleswig-holstein.de/DE/fachinhalte/M/menschenMitBehinderungen/vertragsrecht_egh",
+      "evidence": "sh-vertragsrecht-egh.txt",
+      "quotes": [
+        "Der Landesrahmenvertrag nach § 131 SGB IX zur Erbringung von Leistungen der Eingliederungshilfe in Schleswig-Holstein wurde am 15. November 2024 von Sozialministerin Aminata Touré, den Verbänden der Leistungserbringer sowie den Kreisen und kreisfreien Städten unterzeichnet.",
+        "Der Landesrahmenvertrag ist Grundlage für die Leistungs- und Vergütungsvereinbarungen zwischen den kommunalen Trägern der Eingliederungshilfe und den Leistungsanbietern.",
+        "Landesrahmenvertrag nach § 131 SGB IX",
+        "Rahmenvertrag nach § 131 SGB IX zur Erbringung von Leistungen der Eingliederungshilfe in Schleswig-Holstein"
+      ],
+      "needles_absent": {},
+      "needles_note": "Bestätigt kommunale Trägerschaft ('kommunale Träger der Eingliederungshilfe') in der Vertragspraxis; im Einzelnorm-Layout fehlt 'kommunalen' (Einfügung durch HTML-Span) — Zitate bewusst auf den Fließtext-Satz ohne Inline-Glossar gelegt."
+    },
+    {
+      "id": 14,
+      "label": "Zuständigkeitsfinder/ZuFiSh SH — Leistungsbeschreibung „Eingliederungshilfe für Erwachsene mit Behinderungen … beantragen“ (SPA mit ALTCHA, per Browser gerendert 03.12.2026; Ausgabe-Ort default Kreis Segeberg)",
+      "url": "https://zufish.schleswig-holstein.de/detail?infotype=0&areaId=25928&pstId=8969232",
+      "evidence": "sh-zufish-egh-erwachsene-rendered.txt",
+      "quotes": [
+        "Gewählte Leistung: Eingliederungshilfe für Erwachsene mit Behinderungen oder für Minderjährige mit körperlichen, geistigen oder Sinnesbeeinträchtigungen beantragen",
+        "Die vielfältigen Leistungen der Eingliederungshilfe sollen helfen, eine Teilhabe in allen Bereichen des gesellschaftlichen Lebens zu ermöglichen.",
+        "Die Leistungen der Eingliederungshilfe werden in 4 Leistungsgruppen eingeteilt:",
+        "Leistungen zur medizinischen Rehabilitation",
+        "Leistungen zur Teilhabe an Bildung",
+        "Leistungen zur Teilhabe am Arbeitsleben",
+        "Leistungen zur Sozialen Teilhabe",
+        "Wohnen",
+        "Sie erhalten Leistungen der Eingliederungshilfe, sofern Sie die erforderliche Leistung nicht von anderen Sozialleistungs- oder Rehabilitationsträgern, zum Beispiel der Krankenkasse, dem Rentenversicherungsträger, der Agentur für Arbeit, dem Unfallversicherungsträger, erhalten.",
+        "Die Kosten für die Leistungen übernimmt der zuständige Träger der Eingliederungshilfe. Die Bundesländer legen fest, wer Träger der Eingliederungshilfe ist.",
+        "Bei den Leistungen der Eingliederungshilfe müssen Sie grundsätzlich einen Beitrag aus Ihrem Einkommen sowie aus Ihrem Vermögen, sofern es eine festgesetzte Grenze überschreitet, zahlen.",
+        "Quelle: Zuständigkeitsfinder Schleswig-Holstein (Linie6Plus)"
+      ],
+      "needles_absent": {
+        "Treppenlift": 0
+      },
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0x in der Leistungsbeschreibung (Beispielliste 'Wohnen' ohne konkrete Umbaumaßnahmen). SPA-Akkordeons (Verfahrensablauf/Fristen/Bearbeitungsdauer/Rechtsgrundlage) nicht expandiert (ALTCHA-Gate + Runtime-Timeout analog NDS-Lauf) — SH-EGH-Fristen NICHT zitiert. Die Seite rendert mit Default-Ort 'Schieren (23795)' (Kreis Segeberg); Leistungsbeschreibung ist landesweit gleichlautend, die Stellenliste ist ortsabhängig."
+    },
+    {
+      "id": 15,
+      "label": "Land Schleswig-Holstein — Pflegestützpunkte SH (Landesportal, live 03.12.2026; Flächendeckung + Finanzierung)",
+      "url": "https://www.schleswig-holstein.de/DE/fachinhalte/P/pflege/beratung/Pflegestuetzpunkte",
+      "evidence": "sh-pflegestuetzpunkte.txt",
+      "quotes": [
+        "Pflegestützpunkte Schleswig-Holstein",
+        "Die Pflegestützpunkte informieren Sie umfassend zu Themen wie Leben und Wohnen im Alter, zu Pflege und Betreuung.",
+        "Im Pflegestützpunkt erhalten Sie individuelle, unabhängige und kostenfreie Beratung.",
+        "Pflegestützpunkte sind in allen Kreisen und kreisfreien Städten eingerichtet.",
+        "Die Pflegestützpunkte werden von den Pflege- und Krankenkassen, dem zuständigen Kreis oder der zuständigen kreisfreien Stadt und dem Land Schleswig-Holstein finanziert.",
+        "Umfassende sowie unabhängige Auskunft und Beratung zu den Rechten und Pflichten nach dem Sozialgesetzbuch sowie zur Auswahl und Inanspruchnahme der bundes- oder landesrechtlich vorgesehenen Sozialleistungen und sonstigen Hilfsangebote",
+        "Pflegestützpunkte gibt es inzwischen in fast allen Kreisen und kreisfreien Städten in Schleswig-Holstein."
+      ],
+      "needles_absent": {},
+      "needles_note": "Doppel-Satz 'in allen Kreisen ... eingerichtet' (Haupttext) vs. 'in fast allen Kreisen' (Intro-Sektion) — beide wörtlich; Flächendeckungs-Behauptung für Content bevorzugt aus dem Satz mit Finanzierungsstruktur ableiten."
+    },
+    {
+      "id": 16,
+      "label": "Bund — § 40 SGB XI (wohnumfeldverbessernde Maßnahmen, 4.180 €/16.720 €; gesetze-im-internet, ISO-8859-1 -> UTF-8, live 03.12.2026)",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
+      "evidence": "../shared/sgb11-40.iso.txt",
+      "quotes": [
+        "§ 40 Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen",
+        "Die Pflegekassen können subsidiär finanzielle Zuschüsse für Maßnahmen zur Verbesserung des individuellen Wohnumfeldes des Pflegebedürftigen gewähren, beispielsweise für technische Hilfen im Haushalt, wenn dadurch im Einzelfall die häusliche Pflege ermöglicht oder erheblich erleichtert oder eine möglichst selbständige Lebensführung des Pflegebedürftigen wiederhergestellt wird.",
+        "Die Zuschüsse dürfen einen Betrag in Höhe von 4 180 Euro je Maßnahme nicht übersteigen.",
+        "Der Gesamtbetrag je Maßnahme nach Satz 3 ist auf 16 720 Euro begrenzt und wird bei mehr als vier Anspruchsberechtigten anteilig auf die Versicherungsträger der Anspruchsberechtigten aufgeteilt.",
+        "Die Pflegekasse hat über einen Antrag auf Pflegehilfsmittel oder Zuschüsse zu wohnumfeldverbessernden Maßnahmen zügig, spätestens bis zum Ablauf von drei Wochen nach Antragseingang oder in Fällen, in denen eine Pflegefachperson oder der Medizinische Dienst nach Absatz 1 Satz 2 beteiligt wird, innerhalb von fünf Wochen nach Antragseingang zu entscheiden."
+      ],
+      "needles_absent": {},
+      "needles_note": "Bundesweite Pflegekassen-Route mit Beträgen; 4 180/16 720 mit Leerzeichen (amtliche Schreibweise), Content später Portal-Schreibweise (4.180 €)."
+    },
+    {
+      "id": 17,
+      "label": "Bund — § 554 BGB (Barrierereduzierung, Mieter-Route; gesetze-im-internet, ISO-8859-1 -> UTF-8, live 03.12.2026)",
+      "url": "https://www.gesetze-im-internet.de/bgb/__554.html",
+      "evidence": "../shared/bgb-554.iso.txt",
+      "quotes": [
+        "§ 554 Barrierereduzierung, E-Mobilität, Einbruchsschutz und Steckersolargeräte",
+        "(1) Der Mieter kann verlangen, dass ihm der Vermieter bauliche Veränderungen der Mietsache erlaubt, die dem Gebrauch durch Menschen mit Behinderungen, dem Laden elektrisch betriebener Fahrzeuge, dem Einbruchsschutz oder der Stromerzeugung durch Steckersolargeräte dienen.",
+        "Der Anspruch besteht nicht, wenn die bauliche Veränderung dem Vermieter auch unter Würdigung der Interessen des Mieters nicht zugemutet werden kann.",
+        "(2) Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam."
+      ],
+      "needles_absent": {},
+      "needles_note": "Mieter-Route für beide Regionen identisch (Bundesrecht); relevant, da IB.SH-Modernisierungszuschuss gestoppt und IFB-Programm auf Eigentümer beschränkt ist."
+    },
+    {
+      "id": 18,
+      "label": "KfW — Themenseite „Barrieren reduzieren mit Förderung“ (Treppenlift-Satz + Kredit 159; live 03.12.2026)",
+      "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Barrierereduzierung/",
+      "evidence": "../shared/kfw-159-barrierereduzierung.txt",
+      "quotes": [
+        "Am leichtesten aufwärts geht’s natürlich per Fahrstuhl – eine gute Unterstützung für Familien und ältere Menschen. Wir fördern auch den Umbau von bestehenden Fahrstuhlanlagen. Wenn kein Fahrstuhl vorhanden ist, fördern wir den Einbau eines Treppenlifts.",
+        "Kredit Nr. 159",
+        "Altersgerecht Umbauen – Kredit",
+        "Kreditbetrag: bis zu 50.000 Euro je Wohneinheit",
+        "Handläufe ohne Unterbrechungen"
+      ],
+      "needles_absent": {
+        "Treppenlift": 1
+      },
+      "needles_note": "Count-Needle: 'Treppenlift' 1x (Treppenlift-Satz). Funktionsabdeckung des KfW-159 für die Treppenlift-Route bundesweit."
+    },
+    {
+      "id": 19,
+      "label": "KfW — Produktseite 455-B „Barrierereduzierung – Investitionszuschuss“ + Newsroom-Antragstopp-Meldung (Stopp-Bestätigung live 03.12.2026 inkl. 2027-Blick)",
+      "url": "https://kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/F%C3%B6rderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/",
+      "evidence": [
+        "../shared/kfw-455b.txt",
+        "../shared/kfw-455b-antragstopp-news.txt"
+      ],
+      "quotes": [
+        "Zuschuss Nr. 455-B Barrierereduzierung – Investitionszuschuss",
+        "Diesen Zuschuss können Sie nicht mehr beantragen.",
+        "Der Zuschuss wird aus Mitteln des Bundes finanziert. Wegen der hohen Nachfrage sind die Fördermittel für Maßnahmen zur Barrierereduzierung bereits ausgeschöpft. Ab sofort können Sie daher keine Anträge mehr im Produkt „Altersgerecht Umbauen – Barrierereduzierung“ (455-B) stellen.",
+        "Sollten im Jahr 2027 erneut Bundesmittel für barrierereduzierende Maßnahmen bereitgestellt werden, wird eine Antragstellung wieder möglich sein.",
+        "Alternativ können Sie für Maßnahmen zum Abbau von Barrieren in Wohngebäuden unseren zinsverbilligten Kredit „Altersgerecht Umbauen“ (159) beantragen.",
+        "Meldung vom 31.07.2026 / KfW, Inlandsförderung Wichtige Information zur Zuschussförderung Altersgerecht Umbauen – Barrierereduzierung: Antragstopp",
+        "Die Zuschüsse für Altersgerechtes Umbauen - Barrierereduzierung werden stark nachgefragt, so dass die der KfW vom Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen (BMWSB) für das Jahr 2026 bereitgestellten Mittel vollständig mit Anträgen belegt sind.",
+        "Ab sofort können daher keine Anträge mehr in diesem Förderprogramm gestellt werden."
+      ],
+      "needles_absent": {},
+      "needles_note": "Stopp konsistent zu BW-/NDS-/Berlin-Bremen-Läufen (25.-27.11.2026), live am 03.12.2026 bestätigt. NEU gegenüber den Vorgänger-Läufen: produktseitiger 2027-Ausblick-Satz. Google-Snippet-Variante 'Antragstellung wieder möglich' war ein veralteter/vermischter Cache-Eintrag — Live-Seite dominiert. Achtung Join-File: 455-B-Zitate je Belegfile geprüft."
+    },
+    {
+      "id": 20,
+      "label": "SEKUNDÄR — treppenliftwissen.de (Treppenlift-Anbieter-Portal, TL 21×; kontextualisiert den Alt-Mythos „IB.SH-Zuschuss Wohnen im Alter bis 5.000 €“; keine Zahlen übernommen)",
+      "url": "https://www.treppenliftwissen.de/foerderung/schleswig-holstein/",
+      "evidence": "SEKUNDAER-treppenliftwissen-sh.txt",
+      "quotes": [
+        "Treppenlift-Förderung in Schleswig-Holstein: kein Landesprogramm, Pflegekasse und KfW",
+        "In Treppenlift-Ratgebern kursiert ein IB.SH-Zuschuss „Wohnen im Alter“ (bis 5.000 €). Auf der IB.SH-Website ist dieses Produkt nicht auffindbar (Stand: Oktober 2026); verlassen Sie sich nicht darauf, sondern fragen Sie im Zweifel direkt bei der IB.SH nach.",
+        "Schleswig-Holstein hat kein Landesprogramm, das den Treppenlift-Einbau im bestehenden Zuhause fördert.",
+        "Kein offenes Landesprogramm für den Barriereabbau im Bestand; der IB.SH-Modernisierungszuschuss für Selbstnutzer nimmt derzeit keine Anträge an"
+      ],
+      "needles_absent": {},
+      "needles_note": "Treppenlift-Verkaufsinteresse; nur als Mythos-/Lage-Kontext geführt — die amtliche Beleglage (Quellen 1-19) ist identisch: Stopp + kein offener Landes-Zuschussweg. 'Wohnen im Alter'-Produkt auf ib-sh.de nicht auffindbar (auch eigene Products-Sitemap-Prüfung 03.12.2026)."
+    }
+  ]
+}

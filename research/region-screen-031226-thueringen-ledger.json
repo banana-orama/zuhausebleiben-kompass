@@ -1,0 +1,171 @@
+{
+  "batch": "region-screen-031226-thueringen",
+  "checked_at": "2026-12-03",
+  "evidence_dir": "research/evidence/region-screen-031226/thueringen",
+  "notes": "Maschineller Verbatim-Check research/check_quotes_region_screen_031226_th_sa.py (Normalisierung: U+00AD strippen, NBSP/U+202F -> Leerzeichen, De-Hyphenation am Zeilenumbruch mit Grossbuchstaben-Heuristik, Whitespace-Collapse inkl. Formfeed). Alle Abrufe live am 03.12.2026 via curl; keine Wayback-Fallbacks noetig (aufbaubank.de und thueringen.de liefern serverseitigen Content). Parallel-Lauf SH/Hamburg im gleichen Repo wird nicht beruehrt (eigene Praefixe).",
+  "sources": [
+    {
+      "id": 1,
+      "label": "Thüringer Aufbaubank — ThüBaFF Programmjahre 2026-2030 (Programmseite, Kernquelle Weg 2; STATUS: geschlossen)",
+      "url": "https://www.aufbaubank.de/foerderprogramme/thueringer-barrierefreiheitsfoerderprogramm-thuebaff-ab-2026",
+      "evidence": "tab-thubaff-ab-2026.txt",
+      "quotes": [
+        "Barrierefreiheitsförderprogramm - ThüBaFF Programmjahre 2026 - 2030",
+        "zuletzt aktualisiert am 27.07.2026",
+        "Die Antragstellung ist aktuell nicht mehr möglich. Auf Grund der begrenzt zur Verfügung stehenden Haushaltsmittel musste das Programm geschlossen werden.",
+        "Mithilfe des Förderprogramms soll die Grundlage für ein inklusives Miteinander und soziale Vielfalt in allen Regionen Thüringens entsprechend den Maßstäben der UN-Behindertenrechtskonvention geschaffen werden.",
+        "Zuwendungsempfänger können natürliche Personen und juristische Personen privaten und öffentlichen Rechts mit Sitz im Freistaat Thüringen sein.",
+        "(max. 110.000 EUR bzw. 8.000EUR für Fahrzeug/Treppenlift)",
+        "Per ein Treppenlift max. 10.000 EUR Ausgaben förderfähig",
+        "Mit dem Vorhaben darf erst nach Erteilung des Zuwendungsbescheides begonnen werden. Im Einzelfall kann ein formloser Antrag auf vorzeitigen Maßnahmebeginn gestellt werden.",
+        "Die zuwendungsfähigen Gesamtausgaben müssen 7.500,00EUR übersteigen. Bitte beachten Sie, dass Rechnungen, deren Rechnungsbeträge (netto) 100,00EUR nicht übersteigen, bei der Abrechnung unberücksichtigt bleiben.",
+        "Die Zuwendung beträgt bis zu 110.000,00EUR. Für natürliche Personen beträgt die Zuwendung bis zu 11.000,00EUR. Wird die Zuwendung als de-minimis-Beihilfe gewährt (nur bei Unternehmen), gelten zusätzlich zu diesen Höchstgrenzen auch die Grenzwerte nach de-minimis-Verordnung.",
+        "Zur Antragstellung muss der Antragsteller eine Stellungnahme des zuständigen kommunalen Behindertenbeauftragten (ggf. unter Einbeziehung der Landesfachstelle für Barrierefreiheit beim TLMB) im Thüringer Förderportal hochladen.",
+        "Ein beantragtes Vorhaben/Objekt wird nur einmal gefördert.",
+        "Des Weiteren müssen Fördergegenstände, die unterschiedliche Obergrenzen haben ( z.B. Treppenlift, Fahrzeug), einzeln beantragt werden.",
+        "Das Förderprogramm ist nachrangig zu anderen Förderprogrammen zu verstehen. Kombinationen mit anderen Landesprogrammen sind ausgeschlossen.",
+        "Aufzüge sind grundsätzlich förderfähig. Treppenlifte nur im begründeten Einzelfall. Der Einsatz von Treppenliften ist vornehmlich im Bereich des Wohnens zulässig. Ist die Treppe in diesem Gebäude der erste und einzige bauliche Rettungsweg, muss ein Nachweis zur ThürVVTB Anlage A4 2/1 zu DIN 18065 Absatz 2 beigefügt sein.",
+        "Sowohl beim Einsatz von Aufzügen als auch bei Liftanlagen ist die barrierefreie Erreichbarkeit und Nutzbarkeit der erschlossenen Nutzungseinheiten und die Zugänglichkeit von der Verkehrsfläche nachzuweisen.",
+        "Der Verwendungsnachweis ist innerhalb von sechs Monaten nach Ende des Bewilligungszeitraums vorzulegen.",
+        "FBF: Richtlinie"
+      ],
+      "needles_absent": {"Treppenlift": 6},
+      "needles_note": "Count-Needle: 'Treppenlift*' 6× auf der Programmseite (Konditionstabelle 'Fahrzeug/Treppenlift' + 'Per ein Treppenlift', FAQ 'z.B. Treppenlift, Fahrzeug', FAQ-Heading 'Treppenlifte/Aufzüge', FAQ 'Treppenlifte nur im begründeten Einzelfall', FAQ 'Einsatz von Treppenliften'). Sic's wörtlich: 'Per ein Treppenlift', '8.000EUR', '7.500,00EUR' (fehlende Leerzeichen = TAB-Seite). Status-Satz datiert via 'zuletzt aktualisiert am 27.07.2026'."
+    },
+    {
+      "id": 2,
+      "label": "RL ThüBaFF — Richtlinie zur Förderung der Barrierefreiheit, Programmjahre 2026-2030 (PDF, Erl. 17.03.2026; Rechtsgrundlage)",
+      "url": "https://dokumente.aufbaubank.de/712057-FBF-Richtlinie.pdf",
+      "evidence": ["tab-rl-thubaff.txt", "tab-rl-thubaff.layout.txt", "tab-rl-thubaff.raw.txt"],
+      "quotes": [
+        "Richtlinie zur Förderung der Barrierefreiheit (Thüringer Barrierefreiheitsförderprogramm – ThüBaFF) – Programmjahre 2026 - 2030",
+        "Treppenlifte sind nur in begründeten Einzelfällen und nur zur Erschließung eines Treppenhauses je Gebäude förderfähig.",
+        "Zuwendungsempfänger können natürliche Personen und juristische Personen privaten und öffentlichen Rechts mit Sitz im Freistaat Thüringen sein.",
+        "Zuwendungen können nur für solche Leistungen bewilligt werden, die noch nicht begonnen wurden.",
+        "Beginn des Vorhabens ist grundsätzlich der Abschluss eines der Ausführung zuzurechnenden Lieferungs- oder Leistungsvertrages.",
+        "muss den Betrag von 7 500 Euro im Ganzen übersteigen.",
+        "Die Förderung wird den Zuwendungsempfängern im Rahmen einer Projektförderung als nicht rückzahlbare Zuwendung (Zuschuss) in Form einer Anteilsfinanzierung in Höhe von 50 Prozent, im Falle von Gebietskörperschaften in Höhe von 60 Prozent der zuwendungsfähigen Ausgaben gewährt.",
+        "Ist das Vorhaben Bestandteil eines kommunalen Maßnahmenplans gemäß § 6 Absatz 2 ThürGIG, so beträgt der Fördersatz 80 Prozent der zuwendungsfähigen Ausgaben. Alle genannten Fördersätze sind Höchstsätze.",
+        "Die Zuwendung darf den Betrag von 110 000 € nicht übersteigen. Im Falle antragstellender natürlicher Personen darf die Zuwendung den Betrag von 11 000 € nicht übersteigen, sofern das Vorhaben keinen unternehmerischen Zwecken dient.",
+        "Bei Ausgaben für den Einbau von Treppenliften (nur in begründeten Einzelfällen förderfähig, Ziffer 2 a)) sind je Treppenlift höchstens 10 000 € berücksichtigungsfähig.",
+        "Die Zuwendungen nach dieser Richtlinie sind zusätzliche Hilfen, welche nachrangig gewährt werden.",
+        "Auf die Gewährung der Zuwendung besteht kein Rechtsanspruch.",
+        "Die Förderanträge müssen vor Beginn des Investitionsvorhabens über das Antragsportal bei der Thüringer Aufbaubank eingereicht werden.",
+        "Über die Gewährung der Zuwendung entscheidet die Thüringer Aufbaubank als Bewilligungsbehörde namens und im Auftrag des Freistaates Thüringen per schriftlichem oder elektronischem Bescheid.",
+        "Der zuständige kommunale Behindertenbeauftragte hat eine Stellungnahme (ggf. unter Einbeziehung der Landesfachstelle für Barrierefreiheit beim TLMB) abzugeben.",
+        "Diese Richtlinie tritt am Tag nach der Veröffentlichung im Internet in Kraft und mit Ablauf des 31. Dezember 2030 außer Kraft.",
+        "Erfurt, den 17.03.2026"
+      ],
+      "needles_absent": {"Treppenlift": 9},
+      "needles_note": "Count-Needle ueber den Join der 3 Extrakt-Modi (.txt/.layout/.raw, je 3 Fundstellen = 9): 'Treppenlift(en)' 3× in der RL — Ziff. 2 a) (Erschließung eines Treppenhauses je Gebäude) UND Ziff. 5 (je Treppenlift max. 10 000 €, 2 Treffer im selben Satz). Namentliche Nennung im amtlichen RL-Wortlaut, aber mit starker Einschränkung ('nur in begründeten Einzelfällen')."
+    },
+    {
+      "id": 3,
+      "label": "Thüringer Aufbaubank — ThüBaFF 2024-2025 (Programmseite der ausgelaufenen Vorgänger-Richtlinie, Abruf 03.12.2026)",
+      "url": "https://www.aufbaubank.de/Foerderprogramme/Barrierefreiheitsfoerderprogramm",
+      "evidence": "tab-thubaff.txt",
+      "quotes": [
+        "Thüringer Barrierefreiheitsförderprogramm - ThüBaFF 2024-2025",
+        "Die Antragstellung für die bisherige Richtlinie zum Thüringer Barrierefreiheitsförderprogramm, Programmjahre 2024-2025 , ist nicht mehr möglich.",
+        "Für die zum 31.12.2025 außer Kraft getretene Richtlinie zur Förderung der Barrierefreiheit (Thüringer Barrierefreiheitsförderprogramm ThüBaFF, Programmjahre 2024-2025) können keine Anträge mehr gestellt werden.",
+        "Auf dieser Seite finden Zuwendungsempfänger aber weiterhin alle benötigten Dokumente, die zum Abruf bereits bewilligter Mittel und der Führung des Verwendungsnachweises notwendig sind."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0× auf der 2024-2025-Seite. Sic wörtlich: 'Programmjahre 2024-2025 , ist' (Leerzeichen vor Komma). Verlinkt auf die 2026-2030-Seite (Quelle 1)."
+    },
+    {
+      "id": 4,
+      "label": "Thüringer Aufbaubank — EigenheimPlus (Erwerb/Modernisierung Kredit, zuletze aktualisiert 06.10.2026; Weg 2b-Darlehen ohne Barrierereduzierungs-Fokus)",
+      "url": "https://www.aufbaubank.de/foerderprogramme/eigenheimplus",
+      "evidence": "tab-eigenheimplus.txt",
+      "quotes": [
+        "zuletzt aktualisiert am 06.10.2026",
+        "Mit EigenheimPlus unterstützt der Freistaat Thüringen den Erwerb und/oder die Modernisierung von überwiegend selbst genutztem Wohneigentums in Thüringen mit einem zinsgünstigen Kredit.",
+        "Erwerb und/oder Modernisierung überwiegend selbst genutzten Wohneigentums (Bestandimmobilie) in Thüringen",
+        "Umschuldung und Nachfinanzierung bereits begonnener bzw. abgeschlossener Vorhaben",
+        "Finanzierungsbetrag | 5.000,00 EUR, max. 250.000,00 EUR |",
+        "Kombinierbarkeit mit anderen Förderprogrammen: | ja |"
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0× auf der EigenheimPlus-Seite; auch 'Barrierereduzierung' kommt im Programmkontext nicht vor (die 4 'barrierefrei'-Treffer sind Seiten-Furniture: 'Barriere melden', BFSG-Hinweis, Dateikürzel 'barrierearm_KI' der PDF-Barrierefreiheitsoptimierung). Sic's wörtlich: 'Wohneigentums', 'Bestandimmobilie'."
+    },
+    {
+      "id": 5,
+      "label": "TMASGFF (soziales.thueringen.de) — Weiterentwicklung der Eingliederungshilfe (Weg 3: örtliche/überörtliche Träger)",
+      "url": "https://soziales.thueringen.de/soziales/inklusion/eingliederungshilfe",
+      "evidence": "tmb-egh.txt",
+      "quotes": [
+        "Im Zuge der Umsetzung des Bundesteilhabegesetzes wurde in Thüringen gemäß § 131 Abs. 1 SGB IX ein Landesrahmenvertrag geschlossen.",
+        "Die Teilhabekommission setzt sich aus Vertreterinnen und Vertretern des Landes (überörtlicher Träger der Eingliederungshilfe), der Landkreise und kreisfreien Städte (örtliche Träger der Eingliederungshilfe), der Leistungserbringerverbände und der Interessenvertretung der Menschen mit Behinderungen zusammen.",
+        "Derzeit gibt es thüringenweit 29 Angebote der PKL (Stand: März 2025)."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0×. Träger-Satz verbatim (Land = überörtlich, Landkreise/kreisfreie Städte = örtlich); keine Formlosigkeits-/Fristen-Aussage auf dieser Seite (zentrales Antragsformular SGB-086-DE-FL im Zentralen Thüringer Formularservice, s. Offene Fragen im Screen-Report)."
+    },
+    {
+      "id": 6,
+      "label": "TMASGFF — Kontakt- und Beratungsstellen (Pflegestützpunkte Thüringen; 7 Stützpunkte + Kommunen-Beratungsangebote)",
+      "url": "https://www.tmasgff.de/gesundheit/pflege/kontakt-und-beratungsstellen",
+      "evidence": "tmasgff-pflegestuetzpunkte.txt",
+      "quotes": [
+        "Pflegestützpunkte sind Anlaufstellen, in denen Pflegebedürftige und ihre Angehörigen umfassende Informationen und Beratung zu allen Angeboten der Pflege erhalten.",
+        "Die Pflegestützpunkte werden von den Kranken- und Pflegekassen gemeinsam mit den Kommunen eingerichtet. Durch die Vernetzung der Leistungen bietet ein Pflegestützpunkt eine wohnortnahe, umfassende und unabhängige Auskunft und Beratung.",
+        "Folgende Pflegestützpunkte stehen Ihnen im Freistaat als Anlaufstelle zur Verfügung:",
+        "Pflegestützpunkt Jena",
+        "Pflegestützpunkt Kyffhäuserkreis",
+        "Pflegestützpunkt Landkreis Nordhausen",
+        "Pflegestützpunkt Saale-Holzland-Kreis",
+        "Pflegestützpunkt Landkreis Schmalkalden-Meiningen",
+        "Pflegestützpunkt Suhl",
+        "Pflegestützpunkt Weimar",
+        "Weiterhin haben einige Kommunen, in denen kein Pflegestützpunkt existiert, eigene Beratungsangebote für den Fall der Pflegebedürftigkeit."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0×. Die amtliche Liste nennt genau 7 Pflegestützpunkte (Jena, Kyffhäuserkreis, Nordhausen, Saale-Holzland-Kreis, Schmalkalden-Meiningen, Suhl, Weimar) — KEINE flächendeckende Abdeckung der 17 Landkreise + 6 kreisfreien Städte; Ergänzungssatz über kommunale Beratungsangebote verbatim gesichert."
+    },
+    {
+      "id": 7,
+      "label": "§ 40 SGB XI — Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen (gesetze-im-internet, fresh 03.12.2026; Weg 1/4 Bund)",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
+      "evidence": "cl-sgb11-40.txt",
+      "quotes": [
+        "§ 40 Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen",
+        "(4) Die Pflegekassen können subsidiär finanzielle Zuschüsse für Maßnahmen zur Verbesserung des individuellen Wohnumfeldes des Pflegebedürftigen gewähren, beispielsweise für technische Hilfen im Haushalt, wenn dadurch im Einzelfall die häusliche Pflege ermöglicht oder erheblich erleichtert oder eine möglichst selbständige Lebensführung des Pflegebedürftigen wiederhergestellt wird. Die Zuschüsse dürfen einen Betrag in Höhe von 4 180 Euro je Maßnahme nicht übersteigen.",
+        "Der Gesamtbetrag je Maßnahme nach Satz 3 ist auf 16 720 Euro begrenzt und wird bei mehr als vier Anspruchsberechtigten anteilig auf die Versicherungsträger der Anspruchsberechtigten aufgeteilt.",
+        "(7) Die Pflegekasse hat über einen Antrag auf Pflegehilfsmittel oder Zuschüsse zu wohnumfeldverbessernden Maßnahmen zügig, spätestens bis zum Ablauf von drei Wochen nach Antragseingang oder in Fällen, in denen eine Pflegefachperson oder der Medizinische Dienst nach Absatz 1 Satz 2 beteiligt wird, innerhalb von fünf Wochen nach Antragseingang zu entscheiden.",
+        "Erfolgt keine Mitteilung eines hinreichenden Grundes, gilt die Leistung nach Ablauf der Frist als genehmigt."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0× (§ 40 Abs. 4 nennt keine Geräteliste). Tausendertrenner '4 180'/'16 720' mit Amts-Leerzeichen via Normalisierung neutral."
+    },
+    {
+      "id": 8,
+      "label": "§ 113 + § 77 SGB IX — Leistungen zur Sozialen Teilhabe / Leistungen für Wohnraum (gesetze-im-internet, fresh 03.12.2026; Weg 3 Bund)",
+      "url": "https://www.gesetze-im-internet.de/sgb_9_2018/__113.html",
+      "evidence": ["cl-sgb9-113.txt", "cl-sgb9-77.txt"],
+      "quotes": [
+        "§ 113 Leistungen zur Sozialen Teilhabe",
+        "Hierzu gehört, Leistungsberechtigte zu einer möglichst selbstbestimmten und eigenverantwortlichen Lebensführung im eigenen Wohnraum sowie in ihrem Sozialraum zu befähigen oder sie hierbei zu unterstützen.",
+        "Leistungen zur Sozialen Teilhabe sind insbesondere 1. Leistungen für Wohnraum,",
+        "§ 77 Leistungen für Wohnraum",
+        "(1) Leistungen für Wohnraum werden erbracht, um Leistungsberechtigten zu Wohnraum zu verhelfen, der zur Führung eines möglichst selbstbestimmten, eigenverantwortlichen Lebens geeignet ist.",
+        "Die Leistungen umfassen Leistungen für die Beschaffung, den Umbau, die Ausstattung und die Erhaltung von Wohnraum, der den besonderen Bedürfnissen von Menschen mit Behinderungen entspricht."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0× in beiden Einzelnormen. URL-Pfad sgb_9_2018 (sgb_9 ohne Jahreszusatz liefert 404)."
+    },
+    {
+      "id": 9,
+      "label": "§ 554 BGB — Barrierereduzierung, E-Mobilität, Einbruchsschutz und Steckersolargeräte (gesetze-im-internet, fresh 03.12.2026; Mieter-Route)",
+      "url": "https://www.gesetze-im-internet.de/bgb/__554.html",
+      "evidence": "cl-bgb-554.txt",
+      "quotes": [
+        "§ 554 Barrierereduzierung, E-Mobilität, Einbruchsschutz und Steckersolargeräte",
+        "Der Mieter kann verlangen, dass ihm der Vermieter bauliche Veränderungen der Mietsache erlaubt, die dem Gebrauch durch Menschen mit Behinderungen, dem Laden elektrisch betriebener Fahrzeuge, dem Einbruchsschutz oder der Stromerzeugung durch Steckersolargeräte dienen.",
+        "Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0×. Titelfassung identisch zum MV/RP-Lauf 27.11.2026 (Bundesrecht unverändert)."
+    }
+  ]
+}

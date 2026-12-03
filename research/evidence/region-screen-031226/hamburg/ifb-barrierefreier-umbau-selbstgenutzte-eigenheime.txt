@@ -1,0 +1,237 @@
+Eigenheim barrierefrei umbauen | IFB Hamburg
+Ihre Einstellungen zu Cookies für diese Website
+Um unsere Website optimal zu gestalten und zu verbessern verwenden wir Cookies. Wir nutzen Cookies zum Speichern Ihrer Anmeldedaten für eine sichere Anmeldung, zur Erhebung statistischer Daten und zur Optimierung der Website-Funktionen. Klicken Sie auf „Alle akzeptieren“, um in alle Verarbeitungen Ihrer personenbezogenen Daten einzuwilligen bzw. „Alle ablehnen“, sofern Sie Ihre Einwilligung in die Verarbeitungen nicht erteilen möchten oder klicken Sie unten auf "Cookie Einstellungen verwalten“, um eine detaillierte Beschreibung der von uns verwendeten Arten von Cookies und Informationen über die entsprechenden Anbieter zu erhalten sowie diese Einstellungen aufzurufen, um Cookies jederzeit auch nachträglich abzuwählen bzw. Ihre Einwilligung in das Setzen der Cookies zu widerrufen (z.B. über den Fingerprint-Button unten links auf der Website). Bitte beachten Sie, dass eine Einwilligung in das Setzen essentieller bzw. technisch notwendiger Cookies nicht erforderlich ist. Weitere Informationen finden Sie in unserer Datenschutzerklärung.
+ALLE AKZEPTIEREN
+ALLE ABLEHNEN
+Cookie-Einstellungen verwalten
+Datenschutzerklärung
+Impressum
+Cookies
+Cookies verwalten
+Notwendig
+Notwendige Cookies und lokaler Speicher (Web Storage) helfen dabei, eine Website nutzbar zu machen, indem sie Grundfunktionen wie Seitennavigation und Zugriff auf sichere Bereiche der Website ermöglichen. Ohne diese Daten kann die Funktionsfähigkeit der Website nicht gewährleistet werden.
+ifb
+track
+Dieses Cookie enthält die Information, ob der Nutzer dem Tracking zugestimmt hat oder nicht.
+Type: Persistent - läuft nach 1 Monat ab
+cookieconsent_dismissed
+Dieses Cookie enthält die Information, ob dem Cookie Consent zugestimmt wurde oder nicht.
+Type: Persistent - läuft nach 1 Monat ab
+closedModal
+Dieser Speichereintrag (localStorage) enthält die Information, ob der Nutzer das Hinweis Modal geschlossen hat.
+Type: Lokaler Speicher / Web Storage - Dauerhaft / Bis zur Löschung
+crisisBanner
+Dieser Speichereintrag (sessionStorage) enthält die Information, ob der Nutzer das Hinweis Banner geschlossen hat.
+Type: Sitzungsspeicher / Session Storage - Speicherdauer bis zum Ende der Browsersitzung (Tab-Schließen)
+Tracking
+Tracking Cookies sammeln Informationen darüber, wie eine Webseite genutzt wird, um die Attraktivität, Inhalt und Funktionalität der Webseite zu verbessern und sicherzustellen.
+Matomo
+mtm_consent
+Dieses Cookie enthält die Information, dass der Nutzer dem Tracking zugestimmt hat. Sobald der Nutzer das Cookie abwählt, wird das Cookie "mtm_consent" wieder durch "mtm_consent_removed" ersetzt.
+Type: Persistent - läuft nach 1 Monat ab
+_pk_ses.*
+Dieses Cookie wird genutzt, um das Verhalten der Besucher auf der Website festzuhalten. Es wird genutzt, um Statistiken über die Websitenutzung zu sammeln wie zum Beispiel den Zeitpunkt des letzten Besuches auf der Website.
+Type: Persistent - läuft nach 30 Minuten ab
+_pk_id.*
+Dieses Cookie wird genutzt, um das Verhalten der Besucher auf der Website festzuhalten. Es wird genutzt, um Statistiken über die Websitenutzung zu sammeln wie zum Beispiel den Zeitpunkt des letzten Besuches auf der Website. Das Cookie enthält keine personenbezogenen Daten und wird einzig für die Websiteanalyse eingesetzt.
+Type: Persistent - läuft nach 1 Monat ab
+Änderungen werden automatisch gespeichert.
+Datenschutzerklärung
+Impressum
+ALLE AKZEPTIEREN
+ALLE ABLEHNEN
+SCHLIEßEN
+Downloads
+Nachhaltigkeit
+Leichte Sprache
+Kontakt
+Privatpersonen
+Privatpersonen
+Übersicht
+Eigenheim kaufen & bauen
+Sie möchten ein Eigenheim kaufen, bauen oder
+gemeinschaftlich bauen?
+Eigenheim modernisieren
+Sie möchten Ihre Immobilie energetisch
+modernisieren oder barrierefrei umbauen?
+Berufsqualifikation
+Sie möchten Ihre ausländischen Abschluss anerkennen lassen?
+Rückzahlung von Studiengebühren
+Wir informieren Sie über die Rückzahlung Ihrer
+gestundeten Studiengebühren.
+Menü schließen
+Gründer & Unternehmen
+Gründer & Unternehmen
+Übersicht
+IFB Beratungscenter Wirtschaft - Orientierung in Förderfragen
+Sie möchten sich zu öffentlichen Förderungen Hamburgs, des Bundes und der EU in den Bereichen Wirtschaft, Innovation und Umwelt beraten lassen?
+Gründen & Nachfolgen
+Sie möchten ein Unternehmen gründen, übernehmen oder als Startup loslegen?
+Investieren & Liquidität sichern
+Sie möchten mit Ihrem Unternehmen weiter wachsen oder liquide bleiben?
+Innovationen realisieren
+Sie möchten als Startup oder Unternehmen innovative Ideen entwickeln und realisieren?
+Energie & Ressourcen einsparen
+Sie möchten als Unternehmen Gebäude, Anlagen oder die Produktion ressourceneffizienter gestalten?
+Infrastruktur ausbauen
+Sie möchten in soziale Infrastruktur oder in Sport- und Kulturstätten investieren?
+Social Entrepreneurship / Sozialunternehmen
+Sie wollen mit Ihrem gemeinwohlorientierten Unternehmen gesellschaftliche Wirkung generieren und wichtige Impulse für eine lebenswerte Stadt für alle geben?
+EU-Förderungen
+Die IFB Hamburg setzt verschiedene Förderprogramme um, die aus europäischen Mitteln finanziert werden.
+Menü schließen
+Immobilienwirtschaft
+Immobilienwirtschaft
+Übersicht
+Mietwohnungen bauen
+Sie möchten Mietwohnungen bauen und dabei besondere Maßnahmen vornehmen?
+Mietwohnungen modernisieren
+Sie möchten Mietwohnungen umfassend, energetisch oder barrierefrei modernisieren?
+Gefördertes Wohnen im Bestand
+Sie möchten bestehende Wohnungen für soziale Wohnraumförderung bereitstellen?
+Energie & Ressourcen einsparen
+Sie möchten energetisch modernisieren oder nachhaltige Energien nutzen?
+Nichtwohngebäude bauen & modernisieren
+Sie möchten Nichtwohngebäude mit einer Förderung bauen oder modernisieren?
+Infrastruktur ausbauen
+Sie möchten in die soziale Infrastruktur oder in Sport- und Kulturstätten investieren?
+Menü schließen
+Die IFB Hamburg
+Über uns
+Presse
+Aktiv- / Passivmanagement
+Hinweisgeberstelle
+Beratungscenter Wirtschaft
+Sichere E-Mail Kommunikation
+Streitbeilegung
+Karriere
+Menü schließen
+Karriere
+Karriere
+Übersicht
+Berufseinstieg / Ausbildung
+Direkteinstieg
+Menü schließen
+Magazin
+Downloads
+Nachhaltigkeit
+Leichte Sprache
+Kontakt
+Start
+Barrierefreier Umbau von selbstgenutzten Eigenheimen
+Zuschuss
+Barrierefreier Umbau von selbstgenutzten Eigenheimen
+Zuschüsse bis 20.000 € für verschiedene Einzelmaßnahmen
+Einhaltung von Einkommensgrenzen
+Wen fördern wir?
+Was fördern wir?
+Förderkonditionen
+Voraussetzungen
+Ablauf
+Ansprechpartner
+Downloads
+Download
+Einkommensgrenzen für die Förderung
+Wir informieren Sie, bei welchem Einkommen Sie von einer Förderung profitieren können.
+Download
+Ihr Eigentum barrierefrei machen? Wir unterstützen Sie!
+Wir fördern den barrierefreien Umbau von selbstgenutztem Wohneigentum mit Zuschüssen, damit ältere Menschen, Menschen mit Behinderung und Rollstuhlbenutzer ihre eigene Immobilie altersgerecht und barrierefrei nutzen können.
+Wen fördern wir?
+Antragsberechtigt sind natürliche Personen, die Eigentümer oder Erbbauberechtigte einer selbstgenutzten Wohnimmobilie sind.
+Eigentümer dürfen die Einkommensgrenzen der Hamburger Wohnraumförderung um nicht mehr als 100 % überschreiten.
+Was fördern wir?
+Umbaumaßnahmen zum barrierefreien Wohnen, zum Beispiel:
+Treppenlift
+Barrierefreies Badezimmer
+Ausreichend breite Türen
+Geeignete Bodenbeläge
+Stufenfreie Zuwegung
+Wie sind die Förderkonditionen?
+Zuschüsse für verschiedene Einzel-Maßnahmen zwischen 3.000 € und 20.000 €
+Was ist noch zu beachten?
+Der Antrag ist vor Beginn des Vorhabens bei der IFB Hamburg zu stellen. Planungs- und Beratungsleistungen gelten nicht als Beginn des Vorhabens. Die Förderung ist grundsätzlich mit anderen Förderprogrammen der IFB Hamburg und mit KfW-Darlehen kombinierbar. Diese können auch bei der IFB Hamburg beantragt werden.
+Gerne informieren wir Sie zu weiteren Details – unsere Förder-Experten beraten Sie!
+So funktioniert´s
+Nehmen Sie frühzeitig Kontakt mit uns auf.
+Wir prüfen die Einhaltung der Einkommens- und Kostengrenzen und beraten Sie zu Anforderungen.
+Stellen Sie Ihren Antrag auf dem entsprechenden Vordruck und reichen Sie ihn zusammen mit allen erforderlichen Unterlagen ein.
+Wir prüfen Ihren Antrag so schnell wie möglich und entscheiden über eine Bewilligung.
+Nach Erhalt der Bewilligung starten Sie Ihr Vorhaben.
+Wir sind für Sie da:
+Rufen Sie uns an oder schreiben Sie uns. Wir beantworten gerne Ihre Fragen und informieren Sie über die Angebote der IFB Hamburg.
+Beratung Privatkunden
+Team Eigenheimförderung
+040/248 46-480
+privatkunden@ifbhh.de
+Downloads zu dieser Förderung
+Richtlinien
+Förderrichtlinie Barrierefreier Umbau von selbstgenutztem Wohneigentum (PDF, 302 KB)
+Informationen
+Flyer barrierefreier Umbau (PDF, 705 KB)
+Einkommensvoraussetzungen bei einkommensabhängiger Förderung (PDF, 202 KB)
+Informationsblatt De-minimis-Beihilfen (PDF, 152 KB)
+Antrag
+Antragsformular für barrierefreien Umbau im Wohnungsbestand für Antragsteller von Wohneigentum (PDF, 2 MB)
+De-minimis Erklärung im Sinne der Verordnung (EU) 2023/2831 für De-minimis-Beihilfen (PDF, 898 KB)
+Bild Credits
+Kontakt
+Wir beraten Sie gern
+Zur Kontaktseite
+Hamburgische Investitions- und Förderbank
+Besenbinderhof 31
+20097 Hamburg
+Sie planen einen Termin bei uns? Sie erreichen uns am besten mit den öffentlichen Verkehrsmitteln, vom Hauptbahnhof sind es nur 5 Minuten zu Fuß zu uns. Von Montag bis Donnerstag sind wir zwischen 08:00 und 17:00 Uhr und am Freitag zwischen 08:00 und 15:00 Uhr für Sie da.
+Die IFB-Hinweise zum Datenschutz im Falle der Routenberechnung mit Google Maps finden Sie hier .
+Route mit Google Maps berechnen
+Privatpersonen
+Privatpersonen
+Eigenheim kaufen & bauen
+Eigenheim modernisieren
+Berufsqualifikation
+Rückzahlung von Studiengebühren
+Gründer & Unternehmen
+Gründer & Unternehmen
+IFB Beratungscenter Wirtschaft - Orientierung in Förderfragen
+Gründen & Nachfolgen
+Investieren & Liquidität sichern
+Innovationen realisieren
+Energie & Ressourcen einsparen
+Infrastruktur ausbauen
+Social Entrepreneurship / Sozialunternehmen
+EU-Förderungen
+Immobilienwirtschaft
+Immobilienwirtschaft
+Mietwohnungen bauen
+Mietwohnungen modernisieren
+Gefördertes Wohnen im Bestand
+Energie & Ressourcen einsparen
+Nichtwohngebäude bauen & modernisieren
+Infrastruktur ausbauen
+Magazin
+Magazin
+Aktuelles
+Förderportraits
+Veranstaltungen
+Kontakt
+Die IFB Hamburg
+Über uns
+Presse
+Aktiv- / Passivmanagement
+Hinweisgeberstelle
+Beratungscenter Wirtschaft
+Sichere E-Mail Kommunikation
+Streitbeilegung
+Karriere
+Downloads
+Programminformationen
+Richtlinien
+Allgemeine Informationen
+Newsletter
+Wir bieten Ihnen Themen-Newsletter speziell zugeschnitten zu Ihrem Interessensgebiet an. Melden Sie sich gleich jetzt an:
+Jetzt anmelden
+EU-Förderungen
+Wir setzen verschiedene Förderprogramme um, die aus europäischen Mitteln finanziert werden.
+Impressum
+Datenschutz
+Barrierefreiheit
+Zum Seitenanfang

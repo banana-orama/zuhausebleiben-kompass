@@ -1,0 +1,298 @@
+{
+  "batch": "region-screen-031226-sachsen-anhalt",
+  "checked_at": "2026-12-03",
+  "evidence_dir": "research/evidence/region-screen-031226/sachsen-anhalt",
+  "notes": "Maschineller Verbatim-Check research/check_quotes_region_screen_031226_th_sa.py (Normalisierung: U+00AD strippen, NBSP/U+202F -> Leerzeichen, De-Hyphenation am Zeilenumbruch mit Grossbuchstaben-Heuristik, Whitespace-Collapse inkl. Formfeed an PDF-Seitenumbruechen). Alle Abrufe live am 03.12.2026 via curl (ib-sachsen-anhalt.de, mid.sachsen-anhalt.de/api/media, presse.sachsen-anhalt.de, halle.de, las.sachsen-anhalt.de, mlu.sachsen-anhalt.de, mk.sachsen-anhalt.de, pflegeberatung-sachsen-anhalt.de, gesetze-im-internet.de). Parallel-Lauf SH/Hamburg im gleichen Repo wird nicht beruehrt (eigene Praefixe).",
+  "sources": [
+    {
+      "id": 1,
+      "label": "Investitionsbank Sachsen-Anhalt — Sachsen-Anhalt MODERN (Programmseite; Weg 2 als Darlehen; STATUS: Antragsstopp ab 01.10.2026)",
+      "url": "https://www.ib-sachsen-anhalt.de/de/unternehmen/wohnen-vermieten/modern",
+      "evidence": "ib-modern.txt",
+      "quotes": [
+        "Sachsen-Anhalt MODERN",
+        "Das IB-Darlehen zur energieeffizienten und altersgerechten Wohnraummodernisierung",
+        "Hinweis: Aufgrund der aktuell sehr hohen Nachfrage können in den Förderprogrammen Sachsen-Anhalt MODERN und IB-Förderdarlehen Wohneigentum ab dem 1. Oktober 2026 bis auf Weiteres keine neuen Förderanträge angenommen werden.",
+        "Wohnraum altersgerecht umbauen, energetische Modernisierungsmaßnahmen umsetzen, Wohnqualität verbessern. Aus Landesmitteln des \"Fonds Wohnraumförderung Sachsen-Anhalt\" bietet die Investitionsbank zinsgünstige Darlehen zur langfristigen Finanzierung von Maßnahmen an selbstgenutzten oder vermieteten Wohngebäuden an.",
+        "Privatpersonen und private Vermieter",
+        "altersgerechtes Umbauen",
+        "Gültig ab: 21. Juli 2025"
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0× auf der MODERN-Programmseite (Nennung nur im Merkblatt, Quelle 2). Zins-Tabelle auf der Seite: Altersgerechtes Umbauen 2,00 % nominal / 2,02 % effektiv (Laufzeiten 10/20/30 Jahre, Zinsbindung 10 Jahre, 1 Jahr tilgungsfrei), als Fragment 'Gültig ab: 21. Juli 2025' gesichert. HTML-Seite nutzt gerade Anführungszeichen (\"Fonds Wohnraumförderung Sachsen-Anhalt\") — wörtlich übernommen."
+    },
+    {
+      "id": 2,
+      "label": "IB — MODERN Merkblatt „Sachsen-Anhalt MODERN – Altengerecht Umbauen“ (PDF, Stand 09.09.2025; Treppenlift namentlich im Förderbereich 3)",
+      "url": "https://www.ib-sachsen-anhalt.de/fileadmin/user_upload/Dokumente/Wohnungsbau/MODERN_Merkblatt_Altengerecht_Umbauen.pdf",
+      "evidence": ["ib-modern-merkblatt-altengerecht.txt", "ib-modern-merkblatt-altengerecht.layout.txt"],
+      "quotes": [
+        "Merkblatt Sachsen-Anhalt MODERN – Altengerecht Umbauen",
+        "Privatpersonen und private Vermieter",
+        "Gefördert werden barrierereduzierende Maßnahmen in bestehenden Wohngebäuden, die als Maßnahmen in den Förderbereichen 1 bis 7 untenstehend beschrieben sind oder die zur Herstellung von Barrierefreiheit gemäß DIN 18040-2 erforderlich sind",
+        "3. Vertikale Erschließung/Überwindung von Niveauunterschieden",
+        "Treppenlifte oder andere ergänzende mechanische Fördersysteme",
+        "Barriere reduzierende Umgestaltung von Treppenanlagen",
+        "Alle Maßnahmen sind durch Fachunternehmen des Bauhandwerks auszuführen. Bei Herstellung von Barrierefreiheit ist die DIN 18040-2 einzuhalten.",
+        "Darlehen bis zur vollen Höhe des Finanzierungsbedarfs (min. 10.000 Euro)",
+        "keine Ablösung bestehender Darlehen bzw. Nachfinanzierungen von bereits abgeschlossenen Maßnahmen",
+        "Die inhaltlichen Angaben entsprechen im Wesentlichen dem KfW-Programm-Merkblatt Nr. 159",
+        "Stand: 09.09.2025"
+      ],
+      "needles_absent": {"Treppenlift": 2},
+      "needles_note": "Count-Needle ueber den Join beider Extrakt-Modi (.txt + .layout, je 1 Fundstelle = 2): 'Treppenlifte' 1× namentlich im Förderbereich 3 ('Vertikale Erschließung/Überwindung von Niveauunterschieden'). Layout-Sic: 'www.ibsachsen-anhalt.de' (De-Hyphenation am Zeilenumbruch hat den Bindestrich von 'ib-sachsen-anhalt' geschluckt) — nicht zitierfähig, nur als Hinweis."
+    },
+    {
+      "id": 3,
+      "label": "IB — MODERN Merkblatt-Anlage „Technische Mindestanforderungen“ (PDF, Stand 09.09.2025; DIN-18040-2-Details)",
+      "url": "https://www.ib-sachsen-anhalt.de/fileadmin/user_upload/Dokumente/Wohnungsbau/MODERN_Merkblatt_Altengerecht_Umbauen_Anlage.pdf",
+      "evidence": ["ib-modern-merkblatt-altengerecht-anlage.txt", "ib-modern-merkblatt-altengerecht-anlage.layout.txt"],
+      "quotes": [
+        "Anlage zum Merkblatt Sachsen-Anhalt MODERN – Altengerecht Umbauen",
+        "Technische Mindestanforderungen und ergänzende Informationen für alle Maßnahmen zum barrierereduzierenden Umbau bestehender Wohngebäude",
+        "Die technischen Mindestanforderungen definieren die technischen Mindeststandards, die für eine Förderung einzuhalten sind."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0× in der Anlage (dort nur Aufzugs-Detailanforderungen, z. B. Kabinentüren 0,90 m). Keine Treppenlift-spezifische Mindestanforderung im Anlagen-Wortlaut gesichert."
+    },
+    {
+      "id": 4,
+      "label": "IB — „Sachsen-Anhalt MODERN“ Vergabegrundsätze (PDF, Stand 15.10.2025; Nachrang-/Lücken-Satz + 3.1 Altersgerecht Umbauen)",
+      "url": "https://www.ib-sachsen-anhalt.de/fileadmin/user_upload/Dokumente/Wohnungsbau/MODERN_Vergabegrundsaetze.pdf",
+      "evidence": ["ib-modern-vergabegrundsaetze.txt", "ib-modern-vergabegrundsaetze.layout.txt"],
+      "quotes": [
+        "„Sachsen-Anhalt MODERN“ Das Förderprogramm zur energieeffizienten und altersgerechten Wohnraummodernisierung",
+        "bietet die Investitionsbank Sachsen-Anhalt aus Landesmitteln des „Fonds Wohnraumförderung Sachsen-Anhalt“, zinsgünstige Darlehen zur langfristigen Finanzierung von Maßnahmen an selbstgenutzten oder vermieteten Wohngebäuden an.",
+        "Das Förderprogramm dient der Schließung von Finanzierungslücken für die Investoren, denen die Hausbank die Vergabe von Darlehen zur Umsetzung vorgenannter Maßnahmen außerhalb von Bonitätsgründen verwehrt.",
+        "Träger von Investitionen an selbstgenutzten und vermieteten Wohngebäuden sowie an bisher nicht wohnwirtschaftlich genutzten Gebäuden, die zu Wohnraum umgenutzt werden.",
+        "Es werden Maßnahmen an Gebäuden in SachsenAnhalt gefördert.",
+        "Ein Rechtsanspruch auf die Gewährung der Darlehen besteht nicht.",
+        "Finanziert werden Maßnahmen zum barrierereduzierenden oder -freien Umbau von Wohnungen und Wohngebäuden, unter Beachtung des jeweils gültigen Merkblattes „Altersgerecht Umbauen“, soweit sich aus diesen Vergabegrundsätzen nichts anderes ergibt.",
+        "Erschließungssysteme, z. B. Rampen und Aufzugssysteme",
+        "Die Baumaßnahmen müssen von Fachunternehmen unter Einhaltung der in der Anlage zum Merkblatt „Altersgerecht Umbauen“ vorgegebenen „Technischen Mindestanforderungen“ ausgeführt werden.",
+        "Sachsen-Anhalt MODERN – Vergabegrundsätze (Stand: 15.10.2025)"
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0× in den Vergabegrundsätzen ('Erschließungssysteme' nur als Rampe/Aufzugssysteme). Zitat 1: Titel-Zeile '-Vergabegrundsätze' klebt im PDF-Extrakt an den Untertitel; Join-Normalisierung erzeugt genau die geführte Form. Layout-Sic 'SachsenAnhalt' (Soft-Hyphen nach 'Sachsen' vom Extraktor geschluckt) als eigenes Zitat wörtlich geführt."
+    },
+    {
+      "id": 5,
+      "label": "IB — IB-Förderdarlehen-Wohneigentumsrichtlinien (Programmseite; STATUS: Antragsstopp ab 01.10.2026, Alternative genannt)",
+      "url": "https://www.ib-sachsen-anhalt.de/de/privatpersonen/immobilien-wohnen/ib-foerderdarlehen-wohneigentumsrichtlinien",
+      "evidence": "ib-foerderdarlehen-wohneigentum.txt",
+      "quotes": [
+        "IB-Förderdarlehen - Wohneigentumsrichtlinien",
+        "Bau, Erwerb, Modernisierung und Erweiterung einer selbstgenutzten Immobilie",
+        "Hinweis: Aufgrund der aktuell sehr hohen Nachfrage können in den Förderprogrammen Sachsen-Anhalt MODERN und IB-Förderdarlehen Wohneigentum ab dem 1. Oktober 2026 bis auf Weiteres keine neuen Förderanträge angenommen werden.",
+        "Eine Bereitstellung zusätzlicher Mittel wird derzeit geprüft. Wir bitten um Ihr Verständnis.",
+        "Alternativ steht Ihnen auch das IB-Wohneigentumsprogramm zur Verfügung."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0×. Status-Satz ('Bereitstellung zusätzlicher Mittel wird derzeit geprüft') ist undatiert — Abrufdatum 03.12.2026 führen."
+    },
+    {
+      "id": 6,
+      "label": "IB — IB-Wohneigentumsprogramm (Programmseite; offen, aber Erwerbs-/Neubauprogramm, kein Bestands-Umbau)",
+      "url": "https://www.ib-sachsen-anhalt.de/de/privatpersonen/immobilien-wohnen/ib-wohneigentumsprogramm",
+      "evidence": "ib-wohneigentumsprogramm.txt",
+      "quotes": [
+        "IB-Wohneigentumsprogramm",
+        "Finanzierung von selbst genutztem Wohneigentum",
+        "Neuschaffung und Ersterwerb von Eigenheimen und Eigentumswohnungen zur Selbstnutzung",
+        "Erwerb (ggf. einschließlich nachfolgender Modernisierung) von Bestandswohnungen zur Selbstnutzung",
+        "Eigenanteil von mindestens 10 %, davon 5 % Barmittel, an den veranschlagten, angemessenen Gesamtkosten",
+        "40 % der Gesamtkosten über Hausbankdarlehen"
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0×. Fördergegenstand = Neuschaffung/Ersterwerb; Bestands-Modernisierung nur 'ggf. einschließlich nachfolgender' beim Erwerb — kein Wohnraumanpassungs-Programm im Sinne des Screens (Verwerfen-Kandidat, Primärbeleg)."
+    },
+    {
+      "id": 7,
+      "label": "IB — Sachsen-Anhalt WOHNRAUM HERRICHTEN (Programmseite; Zuschuss 50 %/max. 10.000 € je WE, aber 3+ Mietwohnungen + Antragsstellung geschlossen)",
+      "url": "https://www.ib-sachsen-anhalt.de/de/oeffentliche-einrichtungen/immobilien/wohnraum-herrichten",
+      "evidence": "ib-wohnraum-herrichten.txt",
+      "quotes": [
+        "Mit dem Ziel der Gewährleistung der sozialen Wohnraumversorgung werden Zuwendungen für die Modernisierung und Instandsetzung von Wohngebäuden mit mindestens drei Mietwohnungen in Sachsen-Anhalt gewährt.",
+        "Eine Antragsstellung in diesem Programm ist nicht mehr möglich.",
+        "Eigentümer von Wohnraum in Sachsen-Anhalt",
+        "Modernisierungs- und Instandsetzungsmaßnahmen im Wohnungsbestand",
+        "Zuschuss in Höhe von 50 % der zuwendungsfähigen Ausgaben je Wohneinheit, maximal jedoch 10.000 Euro",
+        "bei Nachrüstung oder Austausch eines Aufzugs erhöht sich die Förderung auf maximal 20.000 Euro",
+        "Der geförderte Wohnraum unterliegt einer Zweck- und Belegungsbindung, d. h. der Eigentümer / Vermieter darf den Wohnraum über einen Zeitraum von 10 Jahren nur Wohnungssuchenden mit einem Wohnberechtigungsschein zur Verfügung stellen.",
+        "Anträge sind formgebunden an die Investitionsbank Sachsen-Anhalt, Domplatz 12, 39104 Magdeburg, zu richten."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0× auf der Programmseite. Zielgruppe Selbstnutzer-Eigentümer ausgeschlossen ('mindestens drei Mietwohnungen' + WBS-/Mietpreis-Bindung); doppelt gesperrt (Programm-Ende + Mietwohnungs-Scope)."
+    },
+    {
+      "id": 8,
+      "label": "IB — Sachsen-Anhalt Aufzugsprogramm 2024 (Programmseite; STATUS: geschlossen, Zielgruppe nur Vermieter)",
+      "url": "https://www.ib-sachsen-anhalt.de/de/unternehmen/wohnen-vermieten/aufzugsprogramm-2024",
+      "evidence": "ib-aufzugsprogramm-2024.txt",
+      "quotes": [
+        "Sachsen-Anhalt Aufzugsprogramm 2024",
+        "Zur Verbesserung der barrierefreien Zuwegung zu Wohnimmobilien gewährt das Land Sachsen-Anhalt Zuwendungen an private und gewerbliche Vermieter, die eine bestehende Wohnimmobilie mit einem Aufzug im Wege das An- oder Einbaus nachrüsten möchten.",
+        "Eine Antragstellung in diesem Förderprogramm ist nicht mehr möglich.",
+        "Private und gewerbliche Vermieter",
+        "An- und Einbau von Aufzügen in Wohnimmobilien"
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0× (Programmfokus Aufzugs-An-/Einbau). Sic wörtlich: 'mit einem Aufzug im Wege das An- oder Einbaus' (doppelt 'das'). Selbstnutzer ausdrücklich nicht adressiert ('private und gewerbliche Vermieter')."
+    },
+    {
+      "id": 9,
+      "label": "MID — Fördergrundsätze „Aufzugsförderung“ (PDF, Sondervermögen Infrastruktur; Treppenlift-Nennung als NICHT-geförderte Begleitmaßnahme)",
+      "url": "https://mid.sachsen-anhalt.de/api/media/F%C3%B6rdergrunds%C3%A4tze_%E2%80%93_Aufzugsf%C3%B6rderung.pdf?collection=document",
+      "evidence": ["mid-grundsaetze-aufzugsfoerderung.txt", "mid-grundsaetze-aufzugsfoerderung.layout.txt"],
+      "quotes": [
+        "Das Förderprogramm zur Herstellung des barrierearmen Zugangs von Wohneinheiten durch den An- und Einbau von Aufzugsanlagen",
+        "Zuwendungsempfänger sind kommunale Wohnungsgesellschaften mit Sitz oder Tätigkeitsbereich in Sachsen-Anhalt.",
+        "Finanziell gefördert wird die Nachrüstung von Aufzugsanlagen als Anbauten und Einbauten an Wohnungsgebäuden im Bestand.",
+        "führen Treppenanlagen in das Wohngebäude, müssen geeignete barrierereduzierende Maßnahmen - wie zum Beispiel der Einbau von Treppenliften oder anderen vertikalen Personenbeförderungssystemen oder Rampen - durchgeführt werden und",
+        "Die unter Buchstabe a aufgeführten erforderlichen barrierereduzierenden Maßnahmen sind nicht Gegenstand der Förderung.",
+        "Ein Rechtsanspruch auf die Gewährung einer Zuwendung besteht nicht. Die Bewilligung erfolgt im Rahmen der verfügbaren Haushaltsmittel.",
+        "Förderfähig sind nur Investitionsmaßnahmen mit einem Investitionsvolumen von mindestens 50 000 Euro.",
+        "Die Prüfung des Verwendungsnachweises obliegt der Investitionsbank Sachsen-Anhalt."
+      ],
+      "needles_absent": {"Treppenlift": 2},
+      "needles_note": "Count-Needle ueber den Join beider Extrakt-Modi (.txt + .layout, je 1 Fundstelle = 2): 'Treppenliften' 1× — ausdrücklich nur als Begleitmaßnahme zur Aufzugs-Nachrüstung bei kommunalen Wohnungsgesellschaften, 'nicht Gegenstand der Förderung'. Tausendertrenner '50 000 Euro' mit Leerzeichen via Normalisierung neutral."
+    },
+    {
+      "id": 10,
+      "label": "MID — Pressemitteilung Nr. 61/2026 v. 02.05.2026 „Land fördert Einbau von Aufzügen … mit drei Millionen Euro“ (presse.sachsen-anhalt.de, offizieller Wortlaut)",
+      "url": "https://presse.sachsen-anhalt.de/ministerium-fuer-infrastruktur-und-digitales/2026/05/02/land-foerdert-einbau-von-aufzuegen-in-wohngebaeuden-mit-drei-millionen-euro-aus-sondervermoegen-infrastruktur",
+      "evidence": "mid-pm-aufzugsfoerderung-02052026.txt",
+      "quotes": [
+        "Pressemitteilung: 61/2026",
+        "Magdeburg, den 02.05.2026",
+        "Land fördert Einbau von Aufzügen in Wohngebäuden mit drei Millionen Euro aus Sondervermögen „Infrastruktur“",
+        "Das Land Sachsen-Anhalt stellt drei Millionen Euro aus dem Sondervermögen „Infrastruktur“ für die Förderung des An- und Einbaus von Aufzugsanlagen in Gebäuden kommunaler Wohnungsgesellschaften bereit.",
+        "Gefördert wird die Nachrüstung von Aufzugsanlagen als An- oder Einbau an bestehenden Wohngebäuden kommunaler Wohnungsgesellschaften. Die Förderung erfolgt als nicht rückzahlbarer Zuschuss. Gefördert werden bis zu 50 Prozent der förderfähigen Ausgaben, höchstens 10.000 Euro je Wohnung. Pro Aufzugsanlage kann eine Förderung von maximal 120.000 Euro gewährt werden.",
+        "Anträge können ab sofort digital über das Kundenportal der Investitionsbank Sachsen-Anhalt unter www.ib-sachsen-anhalt.de gestellt werden."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0× in der PM. Datierter Kontext: 3 Mio. € Aufzugsförderung für kommunale Wohnungsgesellschaften (02.05.2026); IB-Spiegel der PM zusätzlich in ib-aktuelles-aufzugsfoerderung.txt (nicht im Ledger geführt, identischer Wortlaut)."
+    },
+    {
+      "id": 11,
+      "label": "Stadt Halle (Saale) — Serviceportal „Wohnungsbaufoerderung beantragen“ (Kommunale Leistungs-Darstellung; Treppenlift beim 'Aufzugsprogramm' namentlich)",
+      "url": "https://halle.de/serviceportal/dienstleistungen/leistung/wohnungsbaufoerderung-beantragen/183683",
+      "evidence": "halle-serviceportal-wohnungsbaufoerderung.txt",
+      "quotes": [
+        "Herrichtung leerstehenden Wohnraums",
+        "Für die Modernisierung und Instandsetzung leerstehender und teilweise leerstehender Wohngebäude in Sachsen-Anhalt können Sie als Eigentümer einen Zuschuss erhalten. Dieser beträgt 50% der zuwendungsfähigen Ausgaben, maximal jedoch 10.000 EUR je Wohneinheit.",
+        "Aufzugsprogramm",
+        "Wenn Sie Ihr Wohneigentum barrierefrei umbauen lassen möchten, können Sie einen Zuschuss für bestimmte Maßnahmen erhalten. Der Zuschuss beträgt 50 % der förderfähigen Kosten, maximal jedoch 10.000 EUR pro Wohneinheit. Zu den förderfähigen Maßnahmen gehören beispielsweise",
+        "Nachrüstung oder Verbesserung der Aufzugsanlagen",
+        "Einbau von Treppenliften",
+        "Wenn Sie Träger von Investitionen an Wohngebäuden sind, haben Sie die Möglichkeit, ein zinsgünstiges Darlehen für die Wohnraummodernisierung zu erhalten. Die Wohngebäude sollen dabei unter den Aspekten des altersgerechten Wohnens (Mehrgenerationenwohnen und Barrierefreiheit) und des Klimaschutzes umgebaut werden.",
+        "Investitionsbank Sachsen-Anhalt",
+        "Domplatz 12",
+        "39104 Magdeburg"
+      ],
+      "needles_absent": {"Treppenlift": 1},
+      "needles_note": "Count-Needle: 'Treppenlift' 1× ('Einbau von Treppenliften' im 'Aufzugsprogramm'-Block der städtischen Leistungsbeschreibung). Nichtamtliche Programmdarstellung einer Kommune (Stadt Halle) zum Landesprogramm, undatiert und mit abweichender Schreibweise ('50 %' vs. '50%') — nur als Serviceportal-Kontext führen, nie als Konditionsquelle."
+    },
+    {
+      "id": 12,
+      "label": "Landesamt für Soziales, Jugend und Gesundheit (LAS) — Hilfe für Menschen mit Behinderung (Weg 3: örtliche Sozialämter + Gesamtplansystem ELSA)",
+      "url": "https://las.sachsen-anhalt.de/themen/hilfe-fuer-menschen-mit-behinderung",
+      "evidence": "las-egh.txt",
+      "quotes": [
+        "Diese Leistungen werden auf Antrag gewährt.",
+        "Sprechen Sie dazu bitte mit Ihrem Sozialamt vor Ort",
+        "Dafür arbeiten wir zusammen mit den Sozialämtern der Landkreise und kreisfreien Städte",
+        "Das Instrument zur Ermittlung des Hilfebedarfes ist der Gesamtplan",
+        "Im Land Sachsen-Anhalt heißt das Instrument ELSA.",
+        "Gerne können Sie dafür eine Ergänzende Unabhängige Teilhabeberatung (EUTB) in Anspruch nehmen."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0×. Link-Grenzen im HTML erzeugen Leerzeichen vor Satzzeichen ('Eingliederungshilfe .') — Zitate ohne solche Stellen geführt. Keine Formlosigkeits-/Antragsmonats-Aussage auf dieser Seite (Bürgerservice-Detail = SPA-Shell, s. Offene Fragen)."
+    },
+    {
+      "id": 13,
+      "label": "Sozialagentur Sachsen-Anhalt (mlu.sachsen-anhalt.de) — Behörde (überörtlicher Träger Status)",
+      "url": "https://mlu.sachsen-anhalt.de/behoerde",
+      "evidence": "sozialagentur-behoerde.txt",
+      "quotes": [
+        "Die Sozialagentur Sachsen-Anhalt nimmt die Aufgabe des Landes Sachsen-Anhalt als Träger der Eingliederungshilfe bzw. als überörtlicher Sozialhilfeträger zur Durchführung von Klageverfahren grundsätzlich selbst wahr.",
+        "Eingliederungshilfe (Geschäftsbereich 2)",
+        "Rehapädagogischer Fachdienst (Geschäftsbereich 3)"
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0×. Überörtliche EGH-Zuständigkeit liegt bei der Sozialagentur Sachsen-Anhalt (Geschäftsbereich 2 Eingliederungshilfe)."
+    },
+    {
+      "id": 14,
+      "label": "Sozialagentur (mk.sachsen-anhalt.de) — Leistungen der Eingliederungshilfe (Wohnen-Leistungen)",
+      "url": "https://mk.sachsen-anhalt.de/hilfe-fuer-menschen/hilfe-fuer-menschen-mit-behinderung/leistungen-der-eingliederungshilfe",
+      "evidence": "mk-egh.txt",
+      "quotes": [
+        "Die Eingliederungshilfe nach Teil 2 SGB 9 trägt dazu bei, die eigene Lebensplanung und Lebensführung möglichst selbstbestimmt und eigenverantwortlich wahrnehmen zu können.",
+        "Teilhabeleistungen im Wohnen",
+        "Die Teilhabeleistungen werden unabhängig vom Ort und der Art des Wohnens gewährt",
+        "Über die Voraussetzungen für den Zugang zu einem integrativen Betreuungsplatz informiert Sie Ihr zuständiges Sozialamt vor Ort"
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0×. Wohnen-Absatz nennt Wohnformen (einzelne Wohnungen/WGs/besondere Wohnformen), keine wohnumfeldbezogene Baumaßnahmen-Liste — Wohnraumanpassung-Einzelmaßnahmen auf der Seite nicht benannt."
+    },
+    {
+      "id": 15,
+      "label": "Vernetzte Pflegeberatung Sachsen-Anhalt (pflegeberatung-sachsen-anhalt.de; MSAGS + kommunale Spitzenverbände + Kassen; PSP-Äquivalent)",
+      "url": "https://www.pflegeberatung-sachsen-anhalt.de/",
+      "evidence": "pflegeberatung-lsa.txt",
+      "quotes": [
+        "Die Vernetzte Pflegeberatung wurde 2010 in Sachsen-Anhalt in Kooperation des Ministeriums für Arbeit, Soziales, Gesundheit und Gleichstellung des Landes Sachsen-Anhalt, den kommunalen Spitzenverbänden und den gesetzlichen Kranken- und Pflegekassen in den 11 Landkreisen und 3 kreisfreien Städten aufgebaut.",
+        "Das Ziel ist es, eine flächendeckende, wohnortnahe und vernetzte Beratung und Versorgung der Versicherten und Bürger in den 141 Beratungsstellen der Kassen und Kommunen in Sachsen-Anhalt sicherzustellen.",
+        "Die Pflegekassen stellen in diesem Zusammenhang eine individuelle Pflegeberatung nach § 7a SGB XI für alle pflegebedürftigen Versicherten und ihre Angehörigen sicher.",
+        "Die Kommunen bringen ihre Beratungskompetenz gemäß § 11 SGB XII in die Vernetzte Pflegeberatung ein."
+      ],
+      "needles_absent": {"Treppenlift": 0, "Pflegestützpunkt": 0},
+      "needles_note": "Absenz-Needles: 'Treppenlift' 0× UND 'Pflegestützpunkt' 0× — Sachsen-Anhalt führt das PSP-Modell nicht unter diesem Namen; das Landesmodell heißt 'Vernetzte Pflegeberatung' mit 141 Beratungsstellen in allen 11 Landkreisen + 3 kreisfreien Städten. Für die Region-Seite: PSP-Begriff nicht ohne These übernehmen."
+    },
+    {
+      "id": 16,
+      "label": "§ 40 SGB XI — Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen (gesetze-im-internet, fresh 03.12.2026; Weg 1/4 Bund)",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
+      "evidence": "cl-sgb11-40.txt",
+      "quotes": [
+        "§ 40 Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen",
+        "(4) Die Pflegekassen können subsidiär finanzielle Zuschüsse für Maßnahmen zur Verbesserung des individuellen Wohnumfeldes des Pflegebedürftigen gewähren, beispielsweise für technische Hilfen im Haushalt, wenn dadurch im Einzelfall die häusliche Pflege ermöglicht oder erheblich erleichtert oder eine möglichst selbständige Lebensführung des Pflegebedürftigen wiederhergestellt wird. Die Zuschüsse dürfen einen Betrag in Höhe von 4 180 Euro je Maßnahme nicht übersteigen.",
+        "Der Gesamtbetrag je Maßnahme nach Satz 3 ist auf 16 720 Euro begrenzt und wird bei mehr als vier Anspruchsberechtigten anteilig auf die Versicherungsträger der Anspruchsberechtigten aufgeteilt.",
+        "(7) Die Pflegekasse hat über einen Antrag auf Pflegehilfsmittel oder Zuschüsse zu wohnumfeldverbessernden Maßnahmen zügig, spätestens bis zum Ablauf von drei Wochen nach Antragseingang oder in Fällen, in denen eine Pflegefachperson oder der Medizinische Dienst nach Absatz 1 Satz 2 beteiligt wird, innerhalb von fünf Wochen nach Antragseingang zu entscheiden.",
+        "Erfolgt keine Mitteilung eines hinreichenden Grundes, gilt die Leistung nach Ablauf der Frist als genehmigt."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0×. Identischer Bundesrechts-Stand wie im TH-Ledger (Quelle 7)."
+    },
+    {
+      "id": 17,
+      "label": "§ 113 + § 77 SGB IX — Leistungen zur Sozialen Teilhabe / Leistungen für Wohnraum (gesetze-im-internet, fresh 03.12.2026; Weg 3 Bund)",
+      "url": "https://www.gesetze-im-internet.de/sgb_9_2018/__113.html",
+      "evidence": ["cl-sgb9-113.txt", "cl-sgb9-77.txt"],
+      "quotes": [
+        "§ 113 Leistungen zur Sozialen Teilhabe",
+        "Hierzu gehört, Leistungsberechtigte zu einer möglichst selbstbestimmten und eigenverantwortlichen Lebensführung im eigenen Wohnraum sowie in ihrem Sozialraum zu befähigen oder sie hierbei zu unterstützen.",
+        "Leistungen zur Sozialen Teilhabe sind insbesondere 1. Leistungen für Wohnraum,",
+        "§ 77 Leistungen für Wohnraum",
+        "(1) Leistungen für Wohnraum werden erbracht, um Leistungsberechtigten zu Wohnraum zu verhelfen, der zur Führung eines möglichst selbstbestimmten, eigenverantwortlichen Lebens geeignet ist.",
+        "Die Leistungen umfassen Leistungen für die Beschaffung, den Umbau, die Ausstattung und die Erhaltung von Wohnraum, der den besonderen Bedürfnissen von Menschen mit Behinderungen entspricht."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0× in beiden Einzelnormen."
+    },
+    {
+      "id": 18,
+      "label": "§ 554 BGB — Barrierereduzierung, E-Mobilität, Einbruchsschutz und Steckersolargeräte (gesetze-im-internet, fresh 03.12.2026; Mieter-Route)",
+      "url": "https://www.gesetze-im-internet.de/bgb/__554.html",
+      "evidence": "cl-bgb-554.txt",
+      "quotes": [
+        "§ 554 Barrierereduzierung, E-Mobilität, Einbruchsschutz und Steckersolargeräte",
+        "Der Mieter kann verlangen, dass ihm der Vermieter bauliche Veränderungen der Mietsache erlaubt, die dem Gebrauch durch Menschen mit Behinderungen, dem Laden elektrisch betriebener Fahrzeuge, dem Einbruchsschutz oder der Stromerzeugung durch Steckersolargeräte dienen.",
+        "Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Absenz-Needle: 'Treppenlift' 0×. Mieter-Route in TH/SA läuft rein über § 554 BGB + Pflegekasse (kein Landesprogramm nimmt Mieter ausdrücklich auf)."
+    }
+  ]
+}
