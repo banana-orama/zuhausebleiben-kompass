@@ -130,9 +130,9 @@ const CHECKLISTS = [
       after: 'beschreibt, wie Sie den Bedarf beschreiben und die Förderverfahren vor dem ersten Angebot klären.'
     },
     blocks: [
-      {t: 'ol', sec: 6, title: 'In dieser Reihenfolge: das Budget schützen'},
-      {t: 'table', sec: 2, title: 'Kostenbausteine: was in einem Angebot ausgewiesen sein muss'},
-      {t: 'table', sec: 4, title: 'Eigenanteil rechnen: Beispielwerte durch eigene Zahlen ersetzen'}
+      {t: 'ol', sec: 8, title: 'In dieser Reihenfolge: das Budget schützen'},
+      {t: 'table', sec: 3, title: 'Kostenbausteine: was in einem Angebot ausgewiesen sein muss'},
+      {t: 'table', sec: 6, title: 'Eigenanteil rechnen: Beispielwerte durch eigene Zahlen ersetzen'}
     ]
   },
   {

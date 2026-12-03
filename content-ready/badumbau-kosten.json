@@ -23,9 +23,9 @@
       ]
     },
     {
-      "heading": "Was die veröffentlichten Zahlen sagen (und warum sie auseinanderliegen)",
+      "heading": "Was die veröffentlichten Zahlen sagen — und warum liegen sie auseinander?",
       "paragraphs": [
-        "Die Tabelle fasst die aktuellen Ratgeber-Seiten zusammen. Vergleichen Sie die Werte nicht 1:1: Ein Portal rechnet mit einem 6-m²-Bad, das nächste mit 6–8 m²; mal sind Fliesen enthalten, mal nicht; mal heißt das Thema Badsanierung allgemein, mal barrierefreier Umbau."
+        "Die Tabelle fasst die geprüften Ratgeber-Seiten zusammen. Vergleichen Sie die Werte nicht 1:1: Ein Portal rechnet mit einem 6-m²-Bad, das nächste mit 6–8 m². Mal sind Fliesen enthalten, mal nicht."
       ],
       "table": {
         "headers": [
@@ -37,17 +37,17 @@
           [
             "badumbau-ratgeber.de[6]",
             "15.000 bis 30.000 € (ca. 6 m²)",
-            "Portal mit Anbieter-Fokus; nennt zusätzlich Teilspannen je Maßnahme"
+            "Portal mit Anbieter-Fokus; Teilspannen je Maßnahme"
           ],
           [
             "konstruktionsfuhrer.de[7]",
             "15.000 bis 25.000 € (Standard DIN 18040-2), Teilumbau 8.000 bis 15.000 €",
-            "nennt selbst „Stand Oktober 2026“ und erklärt ausdrücklich, keine Handwerksbetriebe zu vermitteln"
+            "nennt selbst „Stand Oktober 2026“; vermittelt ausdrücklich keine Handwerksbetriebe"
           ],
           [
             "kostenwelt.de[8]",
             "15.000 bis 25.000 € (6–8 m²)",
-            "rechnet eine regionale Abweichung von bis zu ±20 % ein"
+            "rechnet eine regionale Abweichung von bis zu ±20% ein"
           ],
           [
             "bauguru24.de[10]",
@@ -67,12 +67,44 @@
         ]
       },
       "paragraphs_after": [
-        "Als grobe Orientierung aus diesen Werten: einfache Teilumbauten beginnen bei rund 8.000 Euro, komplette Umbauten liegen überwiegend zwischen 13.000 und 30.000 Euro, hochwertige Lösungen deutlich darüber. Auffällig: Kein Portal dokumentiert diese Streuung selbst — und eine institutionelle Gegennummer fehlt ganz. Die Verbraucherzentrale erklärt zwar die Mechanik von Angeboten und Kostenvoranschlägen, veröffentlicht aber keine Badumbau-Zahlen;[5] auch DIN und KfW nennen keine Gesamtkosten für Umbauten. Konkrete Beträge für Ihr Bad bekommen Sie deshalb nur über Angebote. Dieser Ratgeber kann die Richtwerte ordnen, nicht ersetzen."
+        "Als grobe Orientierung aus diesen Werten: 1) Einfache Teilumbauten beginnen bei rund 8.000 Euro. 2) Komplette Umbauten: überwiegend 13.000 bis 30.000 Euro, hochwertige deutlich darüber. Kein Portal dokumentiert die Streuung selbst, eine institutionelle Gegennummer fehlt.[5] DIN und KfW nennen keine Gesamtkosten. Konkrete Beträge für Ihr Bad liefert nur das schriftliche Angebot."
       ]
     },
     {
-      "heading": "Kostenbausteine: Diese Posten stehen in Angeboten",
+      "heading": "Bad barrierefrei umbauen: Was kostet die jeweilige Stufe?",
       "paragraphs": [
+        "Direkt geantwortet: Die am 17.11.2026 geprüften Portalangaben ergeben drei Stufen. 1) Teilumbau: einfache Maßnahmen beginnen bei rund 8.000 Euro. Als Spanne werden 8.000 bis 15.000 Euro genannt.[7] 2) Komplettumbau: veröffentlichte Spannen liegen überwiegend bei 13.000 bis 30.000 Euro. Meist sind Bäder mit 6–8 m² gerechnet.[7][8][10] 3) Hochwertige Lösungen: deutlich darüber. pflege-panorama stuft Komfort auf 18.000 bis 25.000 Euro, Luxus auf über 40.000 Euro.[9] Förderung getrennt: Die Pflegekasse kann im Einzelfall bis 4.180 Euro je Maßnahme dazuzahlen (Ermessensleistung).[1] Der Investitionszuschuss 455-B der KfW ist ausgesetzt: „Diesen Zuschuss können Sie nicht mehr beantragen“ (KfW-Produktseite, zuletzt direkt geprüft am 30.11.2026).[3] Der Eigenanteil rechnet sich als Angebotsbetrag minus bewilligter Zuschüsse. Ein Festpreis für Ihr Bad steht allein im schriftlichen Angebot."
+      ],
+      "table": {
+        "headers": [
+          "Stufe",
+          "Spanne (Abruf 17.11.2026)",
+          "Quelle"
+        ],
+        "rows": [
+          [
+            "1) Teilumbau",
+            "ab rund 8.000 €; Spanne 8.000–15.000 €",
+            "konstruktionsfuhrer.de[7]"
+          ],
+          [
+            "2) Komplettumbau",
+            "überwiegend 13.000–30.000 € (6–8 m²)",
+            "konstruktionsfuhrer[7], bauguru24[10]"
+          ],
+          [
+            "3) Hochwertig",
+            "Komfort 18.000–25.000 €, Luxus über 40.000 €",
+            "pflege-panorama.de[9]"
+          ]
+        ],
+        "note": "Eigene Zusammenfassung der in diesem Ratgeber geprüften Portalangaben; keine Markt- oder Durchschnittspreise, der verbindliche Betrag steht nur im Angebot."
+      }
+    },
+    {
+      "heading": "Kostenbausteine: Welche Posten stehen in Angeboten?",
+      "paragraphs": [
+        "Direkt geantwortet: In Angeboten stehen diese Posten in dieser Größenordnung. 1) Bodengleiche Dusche: mit 3.000 bis 7.000 € publiziert.[7] 2) Wannentausch: 4.000 bis 10.000 €.[6] 3) Sanitär-Rohinstallation: 2.500 bis 5.500 €.[10] 4) Bodenabsenkung im Altbau als Zusatz: 1.000 bis 2.500 €.[8] 5) Haltegriffe inklusive Montage: laut Angaben ab 60 € je Stück.[9]",
         "Die Bandbreiten stammen aus verschiedenen Portalrechnungen und gelten nicht für dasselbe Badezimmer. Sie zeigen vor allem, welche Posten in Angeboten auftauchen und in welcher Größenordnung sie liegen."
       ],
       "table": {
@@ -125,25 +157,30 @@
         ]
       },
       "paragraphs_after": [
-        "Wichtiger als die Bandbreiten ist die Prüfung auf Vollständigkeit: Angebote und Kostenvoranschläge sollen „alle Vor-, Nach- und Nebenarbeiten berücksichtigen“.[5] Und achten Sie auf getrennte Arbeitskosten — sie sind die Grundlage für den Pflegekassen-Antrag und für die Steuerermäßigung.[12] Wie Sie Angebote Position für Position vergleichen und welche Vertragsdetails zählen, behandelt unser Ratgeber Badumbau-Angebote vergleichen."
+        "Wichtiger als die Bandbreiten ist die Vollständigkeit: Angebote und Kostenvoranschläge sollen „alle Vor-, Nach- und Nebenarbeiten berücksichtigen“;[5] getrennte Arbeitskosten sind die Grundlage für Pflegekassen-Antrag und Steuerermäßigung.[12]"
       ]
     },
     {
-      "heading": "Drei Geldquellen: Pflegekasse, Steuerermäßigung, KfW",
+      "heading": "Drei Geldquellen: Was leisten Pflegekasse, Steuer und KfW?",
       "paragraphs": [
-        "Vom Angebotsbetrag bis zum Eigenanteil sind drei Wege relevant — mit sehr unterschiedlichen Regeln."
+        "Vom Angebotsbetrag bis zum Eigenanteil sind drei Wege relevant — mit sehr unterschiedlichen Regeln: Pflegekasse (Ermessensleistung), Steuerermäßigung für Handwerkerleistungen, KfW (Kredit aktiv, Zuschuss ausgesetzt)."
       ],
       "bullets": [
-        "Pflegekasse: Es ist eine Ermessensleistung — die Pflegekassen „können subsidiär“ Zuschüsse gewähren, kein automatischer Anspruch.[1] Höchstbetrag: 4.180 Euro je Maßnahme; leben mehrere Pflegebedürftige in einer gemeinsamen Wohnung, sind bis zu 16.720 Euro je Maßnahme möglich.[1] Die Kasse muss zügig entscheiden, spätestens nach drei Wochen — bei Beteiligung einer Pflegefachperson oder des Medizinischen Dienstes nach fünf Wochen; ohne begründete Mitteilung gilt die Leistung nach Fristablauf als genehmigt.[1] Antrag immer mit Kostenvoranschlag und vor dem Baubeginn — die Antragsstrecke behandelt unser Ratgeber Wohnumfeldverbesserung beantragen.",
-        "Steuerermäßigung: Handwerkerleistungen mindern die Einkommensteuer um 20 Prozent der Aufwendungen, höchstens um 1.200 Euro im Jahr.[2] Der Abzug gilt nur für Arbeitskosten; Voraussetzung sind eine Rechnung und die Zahlung auf das Konto des Betriebs.[2] Wichtig und selten im Web zu lesen: „Dies gilt nicht für öffentlich geförderte Maßnahmen, für die zinsverbilligte Darlehen oder steuerfreie Zuschüsse in Anspruch genommen werden.“[2] Kombinationen mit Pflegekassen- oder KfW-Förderung lassen Sie vorab individuell prüfen — dieser Text kann keine Steuerberatung ersetzen.",
-        "KfW: Der Kredit 159 „Altersgerecht Umbauen“ fördert Maßnahmen gegen Barrieren als Darlehen; die Arbeiten müssen von einem Fachunternehmen kommen, Eigenleistungen sind nicht förderfähig.[4] Der Zuschuss 455-B ist dagegen gestoppt: „Diesen Zuschuss können Sie nicht mehr beantragen.“[3] Offen geschrieben ist nur eine mögliche Wiederbelebung, falls 2027 erneut Bundesmittel bereitgestellt werden.[3] Den Förderstand zu Pflegekasse und KfW pflegen wir im Ratgeber Wohnumfeldverbesserung beantragen."
+        "Pflegekasse: Es ist eine Ermessensleistung — die Pflegekassen „können subsidiär“ Zuschüsse gewähren, kein automatischer Anspruch.[1] Höchstbetrag: 4.180 Euro je Maßnahme; leben mehrere Pflegebedürftige in einer gemeinsamen Wohnung, sind bis zu 16.720 Euro je Maßnahme möglich.[1] Die Kasse muss zügig entscheiden, spätestens nach drei Wochen — bei Beteiligung einer Pflegefachperson oder des Medizinischen Dienstes nach fünf Wochen; ohne begründete Mitteilung gilt die Leistung nach Fristablauf als genehmigt.[1] Antrag immer mit Kostenvoranschlag und vor dem Baubeginn — die Antragsstrecke behandelt unser Ratgeber Wohnumfeldverbesserung beantragen."
       ],
       "paragraphs_after": [
         "Abgrenzung, die sich auszahlt: Hilfsmittel wie Duschhocker, Duschstuhl oder Badewannenlift gehen nicht vom Wohnumfeld-Zuschuss ab — sie laufen separat über die Krankenkasse.[12] Welchen Weg Hilfsmittel nehmen, erklärt der Ratgeber Hilfsmittel-Kostenübernahme."
       ]
     },
     {
-      "heading": "Beispielrechnung: vom Angebotsbetrag zum Eigenanteil (fiktiv)",
+      "heading": "Steuerermäßigung und KfW: Wie ändern sie den Eigenanteil?",
+      "bullets": [
+        "Steuerermäßigung: Handwerkerleistungen mindern die Einkommensteuer um 20 Prozent der Aufwendungen, höchstens um 1.200 Euro im Jahr.[2] Der Abzug gilt nur für Arbeitskosten; Voraussetzung sind eine Rechnung und die Zahlung auf das Konto des Betriebs.[2] Wichtig und selten im Web zu lesen: „Dies gilt nicht für öffentlich geförderte Maßnahmen, für die zinsverbilligte Darlehen oder steuerfreie Zuschüsse in Anspruch genommen werden.“[2] Kombinationen lassen Sie vorab individuell prüfen — dieser Text kann keine Steuerberatung ersetzen.",
+        "KfW: Der Kredit 159 „Altersgerecht Umbauen“ fördert Maßnahmen gegen Barrieren als Darlehen; die Arbeiten müssen von einem Fachunternehmen kommen, Eigenleistungen sind nicht förderfähig.[4] Der Investitionszuschuss 455-B ist ausgesetzt: „Diesen Zuschuss können Sie nicht mehr beantragen“ — so die KfW-Produktseite, Stand 30.11.2026 (unsere letzte direkte Prüfung).[3] Offen geschrieben ist nur eine mögliche Wiederbelebung, falls 2027 erneut Bundesmittel bereitgestellt werden.[3] Den Förderstand zu Pflegekasse und KfW pflegen wir im Ratgeber Wohnumfeldverbesserung beantragen."
+      ]
+    },
+    {
+      "heading": "Beispielrechnung (fiktiv): Wie kommt man vom Angebotsbetrag zum Eigenanteil?",
       "paragraphs": [
         "Die Rechnung ist ein fiktives Beispiel und zeigt nur die Mechanik — keine Markt- oder Durchschnittspreise. Der Angebotsbetrag von 18.000 Euro liegt in der veröffentlichten Komplett-Spanne mehrerer Portale (15.000 bis 25.000 Euro für Bäder mit 6–8 m²).[7][8]"
       ],
@@ -182,7 +219,7 @@
         ]
       },
       "paragraphs_after": [
-        "Zwei Details ändern das Ergebnis in der Praxis. Erstens: Liegt das Angebot unter 4.180 Euro, zahlt die Kasse den tatsächlichen Betrag, nicht den Höchstbetrag.[12] Zweitens: Sobald die Maßnahme öffentlich gefördert ist — etwa mit zinsverbilligtem KfW-Darlehen oder steuerfreien Zuschüssen — entfällt die Steuerermäßigung dafür nach Absatz 3 Satz 2.[2] Ob Ihr konkreter Pflegekassen-Zuschuss als steuerfreier Zuschuss im Sinne des Gesetzes wirkt, muss im Einzelfall geklärt werden; fragen Sie im Zweifel eine Steuerberatung oder eine Lohnsteuerhilfe. Wie Sie Bedarf, Planungsmaße und Förderverfahren vor dem ersten Angebot klären, zeigt der Ratgeber [barrierefreies Bad umbauen](/bad-umbau-barrierefrei.html)."
+        "Zwei Details ändern das Ergebnis in der Praxis. Erstens: Liegt das Angebot unter 4.180 Euro, zahlt die Kasse den tatsächlichen Betrag, nicht den Höchstbetrag.[12] Zweitens: Bei öffentlich geförderter Maßnahme — etwa zinsverbilligtem KfW-Darlehen oder steuerfreien Zuschüssen — entfällt die Steuerermäßigung dafür nach Absatz 3 Satz 2.[2] Ob Ihr konkreter Pflegekassen-Zuschuss als steuerfreier Zuschuss im Sinne des Gesetzes wirkt, muss im Einzelfall geklärt werden — im Zweifel per Steuerberatung oder Lohnsteuerhilfe. Wie Sie Bedarf, Planungsmaße und Förderverfahren vor dem ersten Angebot klären, zeigt der Ratgeber [barrierefreies Bad umbauen](/bad-umbau-barrierefrei.html)."
       ]
     },
     {
@@ -227,7 +264,7 @@
   "faqs": [
     {
       "question": "Was kostet ein Badumbau ohne Pflegegrad?",
-      "answer": "Die Umbaukosten selbst ändern sich nicht — Sie tragen sie nur ohne Pflegekassen-Zuschuss ganz allein. Förderbar bleibt der KfW-Kredit 159 für Barrieren-Abbau, mit Fachunternehmen und ohne Eigenleistungen.[4] Der Zuschuss 455-B ist derzeit gestoppt.[3] Ob weitere Träger wie Sozialamt oder Eingliederungshilfe in Ihrem Fall einspringen, hängt von deren eigenen Voraussetzungen ab; klären Sie das, bevor Sie Aufträge oder Bauzeiten festlegen."
+      "answer": "Die Umbaukosten selbst ändern sich nicht — Sie tragen sie nur ohne Pflegekassen-Zuschuss ganz allein. Förderbar bleibt der KfW-Kredit 159 für Barrieren-Abbau, mit Fachunternehmen und ohne Eigenleistungen.[4] Der Investitionszuschuss 455-B ist ausgesetzt — „Diesen Zuschuss können Sie nicht mehr beantragen“ (KfW-Produktseite, geprüft am 30.11.2026).[3] Ob weitere Träger wie Sozialamt oder Eingliederungshilfe in Ihrem Fall einspringen, hängt von deren eigenen Voraussetzungen ab; klären Sie das, bevor Sie Aufträge oder Bauzeiten festlegen."
     },
     {
       "question": "Stimmt es, dass die Pflegekasse den Badumbau mit 4.180 Euro bezahlt?",
