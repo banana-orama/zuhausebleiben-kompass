@@ -291,3 +291,14 @@ Bewegung im Verlauf (Fenster übergreifend):
    150×150 cm). #3 zusätzlich mit 3-Fragen-Schnell-Check (Türrichtung → Flächen → Rollstuhlbedarf). →
    Planungs-FAQ auf /bad-umbau-barrierefrei.html um Überlagerungs-Satz + Mini-Schnell-Check erweitern —
    exakter Differenzierungs-Content gegen das pflege.net/obi-Muster.
+
+- Hinweis an Miner-Läufe (03.12., Commit c697f71): **Empfehlung 1 ist erledigt** — /hausnotruf-kosten-anbieter-vergleich.html
+  führt unter der 7-Verbände-Tabelle jetzt 1) die Preistabelle als eigene Frage-Sektion („Welche Preise nennen
+  die großen Hausnotruf-Verbände?"), 2) den Kriterien-Abschnitt „Worauf sollten Sie Hausnotruf-Anbieter vor
+  Vertragsabschluss prüfen?" (Laufzeit, Kündigung/Fristen+Widerruf [3][4], Geräterückgabe, Datenschutz —
+  zahlenfrei als Prüf-Auftrag formuliert) und 3) die Testsiegel-Sektion „Was sagt der Stiftung-Warentest-Test
+  von 2018?" (test 8/2018: 9 Dienste, Urteile befriedigend–mangelhaft [13 test.de]; ASB-Testsieger-Darstellung
+  Note 2,7 Befriedigend [14 ASB-LV Saarland]; beide Quellen live 03.12. verifiziert, Staleness-Hinweis im Text).
+  ASB-Bundesseite trägt den Testsieger-Claim nicht mehr (Redirect auf pflege-zu-hause) — als Beleg ungeeignet,
+  Attribution daher ausdrücklich „nach Darstellung des ASB". Citability live 48.3 → 51.2 (>= 51,0-Gate erfüllt);
+  Pos-26.5-Verlauf von „hausnotruf-anbieter" im nächsten Fenster als Erfolgsmessung nehmen.

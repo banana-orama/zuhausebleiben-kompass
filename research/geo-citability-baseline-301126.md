@@ -40,3 +40,16 @@ Alle drei Seiten über dem +10-Gate. Verbleibende D/F-Blöcke sind unveränderli
 Anlass: GSC-Empfehlungen 2+5 (DIN-18040-Maße-Sektion mit exakter GSC-Frageform als H2, Anchor-Text-Links
 aus Türbreiten-/Wohnumfeld-Seite). Keine Regression; 7 Blöcke optimaler Länge (vorher 4 im 40.3-Baseline).
 Messungen: research/evidence/bad-umbau-gsc-011226/scorer_live_before.json, scorer_local_after.json.
+
+## hausnotruf-vergleich Kriterien+Testsiegel Batch (03.12.2026, Commit c697f71, CI 47052628521, LIVE gemessen)
+
+Anlass: GSC „hausnotruf-anbieter" 39.3→26.5 (Page-2-Debüt); SERP-Sieger #1 Kriterienkatalog, #2
+Stiftung-Warentest-Framing. Preistabelle in eigene Frage-Sektion gesplittet, Kriterien-Block (137w, 69/B,
+stärkster Block der Seite) + Testsiegel-Sektion (65w, 59/C) unter der Tabelle.
+
+| Seite | vorher (live) | nachher (live) | Blöcke | Noten nachher |
+|---|---|---|---|---|
+| hausnotruf-kosten-anbieter-vergleich | 48.3 | **51.2** | 15 (10x 134–167w) | 1B/8C/5D/1F |
+
+Messungen: research/evidence/hausnotruf-vergleich-031226/scorer_{live_before,local_after,live_after}.json.
+Detailbericht: research/hausnotruf-vergleich-031226-batch.md.
