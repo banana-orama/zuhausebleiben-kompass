@@ -1,0 +1,93 @@
+{
+  "file": "dist/badumbau-kosten.html",
+  "total_blocks_analyzed": 13,
+  "average_citability_score": 37.4,
+  "optimal_length_passages": 4,
+  "grade_distribution": {
+    "A": 0,
+    "B": 0,
+    "C": 3,
+    "D": 3,
+    "F": 7
+  },
+  "blocks": [
+    {
+      "heading": "Warum es keinen Festpreis für den Badumbau gibt",
+      "score": 53,
+      "words": 160,
+      "grade": "C"
+    },
+    {
+      "heading": "Kosten senken, ohne an der Sicherheit zu sparen",
+      "score": 53,
+      "words": 152,
+      "grade": "C"
+    },
+    {
+      "heading": "Checkliste: So schützen Sie Ihr Badumbau-Budget",
+      "score": 52,
+      "words": 139,
+      "grade": "C"
+    },
+    {
+      "heading": "Badumbau-Kosten: vom Portal-Richtwert zum Eigenanteil",
+      "score": 40,
+      "words": 136,
+      "grade": "D"
+    },
+    {
+      "heading": "Quellen und Anbieterangaben",
+      "score": 36,
+      "words": 126,
+      "grade": "D"
+    },
+    {
+      "heading": "Beispielrechnung: vom Angebotsbetrag zum Eigenanteil (fiktiv)",
+      "score": 35,
+      "words": 169,
+      "grade": "D"
+    },
+    {
+      "heading": "Häufige Fragen",
+      "score": 33,
+      "words": 286,
+      "grade": "F"
+    },
+    {
+      "heading": "Passend dazu",
+      "score": 33,
+      "words": 20,
+      "grade": "F"
+    },
+    {
+      "heading": "Drei Geldquellen: Pflegekasse, Steuerermäßigung, KfW",
+      "score": 32,
+      "words": 251,
+      "grade": "F"
+    },
+    {
+      "heading": "Erst informieren.Dann in Ruhe entscheiden.",
+      "score": 32,
+      "words": 41,
+      "grade": "F"
+    },
+    {
+      "heading": "Grenzen dieses Ratgebers",
+      "score": 31,
+      "words": 66,
+      "grade": "F"
+    },
+    {
+      "heading": "Kostenbausteine: Diese Posten stehen in Angeboten",
+      "score": 29,
+      "words": 127,
+      "grade": "F"
+    },
+    {
+      "heading": "Was die veröffentlichten Zahlen sagen (und warum sie auseinanderliegen)",
+      "score": 27,
+      "words": 211,
+      "grade": "F"
+    }
+  ]
+}

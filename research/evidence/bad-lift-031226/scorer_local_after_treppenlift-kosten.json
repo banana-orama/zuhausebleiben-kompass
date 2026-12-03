@@ -1,0 +1,105 @@
+{
+  "file": "dist/treppenlift-kosten.html",
+  "total_blocks_analyzed": 15,
+  "average_citability_score": 52.2,
+  "optimal_length_passages": 8,
+  "grade_distribution": {
+    "A": 0,
+    "B": 0,
+    "C": 11,
+    "D": 2,
+    "F": 2
+  },
+  "blocks": [
+    {
+      "heading": "Ein echtes Herstellerpreisbeispiel – keine Marktpreisspanne",
+      "score": 61,
+      "words": 148,
+      "grade": "C"
+    },
+    {
+      "heading": "Transparenz und Grenzen",
+      "score": 61,
+      "words": 134,
+      "grade": "C"
+    },
+    {
+      "heading": "Warum eine allgemeine Preisliste Ihre Treppe nicht abbildet",
+      "score": 60,
+      "words": 134,
+      "grade": "C"
+    },
+    {
+      "heading": "Diese Bestandteile gehören in Ihre Kostenaufstellung",
+      "score": 60,
+      "words": 157,
+      "grade": "C"
+    },
+    {
+      "heading": "Treppenlift-Kostenrechner: Was bleibt vom Ab-Preis nach dem Pflegekassen-Zuschuss?",
+      "score": 60,
+      "words": 140,
+      "grade": "C"
+    },
+    {
+      "heading": "Was die Rechnung zeigt – und was nicht",
+      "score": 59,
+      "words": 147,
+      "grade": "C"
+    },
+    {
+      "heading": "Fragenliste zum Ausdrucken",
+      "score": 59,
+      "words": 161,
+      "grade": "C"
+    },
+    {
+      "heading": "Modellrechnung: Zwei Angebote für dieselbe Planung",
+      "score": 57,
+      "words": 142,
+      "grade": "C"
+    },
+    {
+      "heading": "So kommen Sie zu einer belastbaren Budgetentscheidung",
+      "score": 57,
+      "words": 131,
+      "grade": "C"
+    },
+    {
+      "heading": "Zuschuss und Eigenanteil getrennt planen",
+      "score": 56,
+      "words": 132,
+      "grade": "C"
+    },
+    {
+      "heading": "Treppenlift-Kosten: So planen Sie Anschaffung und laufende Ausgaben",
+      "score": 55,
+      "words": 132,
+      "grade": "C"
+    },
+    {
+      "heading": "Passend dazu",
+      "score": 38,
+      "words": 21,
+      "grade": "D"
+    },
+    {
+      "heading": "Quellen und Anbieterangaben",
+      "score": 37,
+      "words": 35,
+      "grade": "D"
+    },
+    {
+      "heading": "Erst informieren.Dann in Ruhe entscheiden.",
+      "score": 32,
+      "words": 41,
+      "grade": "F"
+    },
+    {
+      "heading": "Häufige Fragen",
+      "score": 31,
+      "words": 132,
+      "grade": "F"
+    }
+  ]
+}

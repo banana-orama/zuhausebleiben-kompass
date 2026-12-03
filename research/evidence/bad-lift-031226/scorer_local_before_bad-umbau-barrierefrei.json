@@ -1,0 +1,99 @@
+{
+  "file": "dist/bad-umbau-barrierefrei.html",
+  "total_blocks_analyzed": 14,
+  "average_citability_score": 50.5,
+  "optimal_length_passages": 7,
+  "grade_distribution": {
+    "A": 0,
+    "B": 0,
+    "C": 9,
+    "D": 4,
+    "F": 1
+  },
+  "blocks": [
+    {
+      "heading": "Kosten vergleichen, ohne einen Durchschnittspreis zu erfinden",
+      "score": 62,
+      "words": 160,
+      "grade": "C"
+    },
+    {
+      "heading": "KfW: Zuschussstatus und Kredit auseinanderhalten",
+      "score": 62,
+      "words": 163,
+      "grade": "C"
+    },
+    {
+      "heading": "Entscheidungsmatrix: Teilumbau oder gesamte Badplanung?",
+      "score": 60,
+      "words": 153,
+      "grade": "C"
+    },
+    {
+      "heading": "Barrierefreiheit als konkreten Leistungsumfang festhalten",
+      "score": 59,
+      "words": 169,
+      "grade": "C"
+    },
+    {
+      "heading": "Pflegekasse: Der Pflegegrad allein reicht nicht",
+      "score": 57,
+      "words": 159,
+      "grade": "C"
+    },
+    {
+      "heading": "Abnahme: Das Ergebnis am vereinbarten Alltag messen",
+      "score": 57,
+      "words": 144,
+      "grade": "C"
+    },
+    {
+      "heading": "Zuerst den Alltag beschreiben, dann Ausstattung auswählen",
+      "score": 56,
+      "words": 159,
+      "grade": "C"
+    },
+    {
+      "heading": "Mietwohnung und Bauphase rechtzeitig klären",
+      "score": 56,
+      "words": 135,
+      "grade": "C"
+    },
+    {
+      "heading": "Wie plane ich ein barrierefreies Badezimmer?",
+      "score": 54,
+      "words": 288,
+      "grade": "C"
+    },
+    {
+      "heading": "Häufige Fragen",
+      "score": 41,
+      "words": 243,
+      "grade": "D"
+    },
+    {
+      "heading": "Badezimmer barrierefrei umbauen: Kosten und Zuschüsse im Überblick",
+      "score": 39,
+      "words": 258,
+      "grade": "D"
+    },
+    {
+      "heading": "Barrierefreies Bad umbauen: Was Sie vor dem Auftrag klären sollten",
+      "score": 37,
+      "words": 184,
+      "grade": "D"
+    },
+    {
+      "heading": "Quellen und Anbieterangaben",
+      "score": 35,
+      "words": 92,
+      "grade": "D"
+    },
+    {
+      "heading": "Erst informieren.Dann in Ruhe entscheiden.",
+      "score": 32,
+      "words": 41,
+      "grade": "F"
+    }
+  ]
+}

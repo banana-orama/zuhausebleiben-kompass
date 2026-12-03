@@ -1,0 +1,45 @@
+{
+  "measured_at": "2026-12-03",
+  "scorer": "research/geo_citability_scorer.py (URL-Modus, LIVE)",
+  "pages": {
+    "bad-umbau-barrierefrei": {
+      "url": "https://zuhausebleiben-kompass.de/bad-umbau-barrierefrei.html",
+      "total_blocks_analyzed": 14,
+      "average_citability_score": 50.5,
+      "optimal_length_passages": 7,
+      "grade_distribution": {
+        "A": 0,
+        "B": 0,
+        "C": 9,
+        "D": 4,
+        "F": 1
+      }
+    },
+    "badumbau-kosten": {
+      "url": "https://zuhausebleiben-kompass.de/badumbau-kosten.html",
+      "total_blocks_analyzed": 13,
+      "average_citability_score": 37.4,
+      "optimal_length_passages": 4,
+      "grade_distribution": {
+        "A": 0,
+        "B": 0,
+        "C": 3,
+        "D": 3,
+        "F": 7
+      }
+    },
+    "treppenlift-kosten": {
+      "url": "https://zuhausebleiben-kompass.de/treppenlift-kosten.html",
+      "total_blocks_analyzed": 15,
+      "average_citability_score": 52.2,
+      "optimal_length_passages": 8,
+      "grade_distribution": {
+        "A": 0,
+        "B": 0,
+        "C": 11,
+        "D": 2,
+        "F": 2
+      }
+    }
+  }
+}
