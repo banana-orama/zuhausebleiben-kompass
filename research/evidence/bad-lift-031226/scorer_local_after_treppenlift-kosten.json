@@ -1,8 +1,8 @@
 {
   "file": "dist/treppenlift-kosten.html",
   "total_blocks_analyzed": 15,
-  "average_citability_score": 52.2,
-  "optimal_length_passages": 8,
+  "average_citability_score": 52.4,
+  "optimal_length_passages": 9,
   "grade_distribution": {
     "A": 0,
     "B": 0,
@@ -38,7 +38,7 @@
     {
       "heading": "Treppenlift-Kostenrechner: Was bleibt vom Ab-Preis nach dem Pflegekassen-Zuschuss?",
       "score": 60,
-      "words": 140,
+      "words": 163,
       "grade": "C"
     },
     {
@@ -90,15 +90,15 @@
       "grade": "D"
     },
     {
-      "heading": "Erst informieren.Dann in Ruhe entscheiden.",
-      "score": 32,
-      "words": 41,
+      "heading": "Häufige Fragen",
+      "score": 34,
+      "words": 143,
       "grade": "F"
     },
     {
-      "heading": "Häufige Fragen",
-      "score": 31,
-      "words": 132,
+      "heading": "Erst informieren.Dann in Ruhe entscheiden.",
+      "score": 32,
+      "words": 41,
       "grade": "F"
     }
   ]

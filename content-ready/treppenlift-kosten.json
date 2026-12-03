@@ -141,7 +141,7 @@
     {
       "heading": "Treppenlift-Kostenrechner: Was bleibt vom Ab-Preis nach dem Pflegekassen-Zuschuss?",
       "paragraphs": [
-        "Dieser statische Kostenrechner zeigt an zwei Beispielrechnungen, wie weit der Pflegekassen-Zuschuss den beworbenen Ab-Preis senken kann. Es bleibt ein Beispielmodell: kein Angebot, kein Aufmaß und keine Förderzusage. Die Zahlen stammen aus diesem Ratgeber. TK Home Solutions bewirbt den S100 für gerade Treppen ab 5300 EUR und den S200 für kurvige Treppen ab 10000 EUR (Abruf 2026).[3]"
+        "Direkt geantwortet: Es bleiben im Beispielmodell 1120 EUR (S100, gerade Treppe) beziehungsweise 5820 EUR (S200, kurvige Treppe) Eigenanteil.[2][3] Dieser statische Kostenrechner zeigt an zwei Beispielrechnungen, wie weit der Pflegekassen-Zuschuss den beworbenen Ab-Preis senken kann. Es bleibt ein Beispielmodell: kein Angebot, kein Aufmaß und keine Förderzusage. Die Zahlen stammen aus diesem Ratgeber. TK Home Solutions bewirbt den S100 für gerade Treppen ab 5300 EUR und den S200 für kurvige Treppen ab 10000 EUR (Abruf 2026).[3] Wartung, Verbrauch und Zusatzarbeiten sind nicht eingerechnet."
       ],
       "table": {
         "headers": [
@@ -214,19 +214,19 @@
   "faqs": [
     {
       "question": "Wie viel kostet ein Treppenlift inklusive Einbau?",
-      "answer": "Eine belastbare Summe für Ihre Treppe liefert erst ein vollständiges Angebot nach Planung und Aufmaß. Hersteller-Ab-Preise beziehen sich auf bestimmte Modellkonfigurationen und sind nicht automatisch Ihr Endpreis.[3] Vergleichen Sie Gerät, Schiene, Lieferung, Montage und notwendige Zusatzarbeiten."
+      "answer": "Eine belastbare Summe für Ihre Treppe liefert erst ein vollständiges Angebot nach Planung und Aufmaß. Hersteller-Ab-Preise gelten für bestimmte Modellkonfigurationen, sind also nicht Ihr Endpreis.[3] Vergleichen Sie Gerät, Schiene, Lieferung, Montage und Zusatzarbeiten."
     },
     {
       "question": "Sind Wartung und Reparaturen im Kaufpreis enthalten?",
-      "answer": "Das sollten Sie nicht voraussetzen. Die Verbraucherzentrale weist auf laufende Wartungs- und Servicekosten sowie mögliche Reparaturen hin.[1] Lassen Sie sich Umfang, Abrechnung und etwaige enthaltene Wartungen schriftlich nennen."
+      "answer": "Das sollten Sie nicht voraussetzen. Die Verbraucherzentrale weist auf laufende Wartungs- und Servicekosten sowie mögliche Reparaturen hin.[1] Lassen Sie sich Umfang, Abrechnung und enthaltene Wartungen schriftlich nennen. Zur Einordnung: Die fiktive Modellrechnung dieses Ratgebers nimmt je Jahr 260 Euro (A) beziehungsweise 180 Euro (B) an. Reale Intervalle und Preise stehen in Ihrem Angebot."
     },
     {
       "question": "Kann ich sicher mit 4.180 Euro Zuschuss rechnen?",
-      "answer": "Nein. 4.180 Euro ist der gesetzliche Höchstbetrag je Maßnahme nach § 40 Absatz 4 SGB XI, nicht Ihre persönliche Zusage.[2] Maßgeblich ist die Entscheidung Ihrer Pflegekasse für Ihren Antrag."
+      "answer": "Nein. 4.180 Euro ist der gesetzliche Höchstbetrag je Maßnahme (§ 40 Absatz 4 SGB XI), nicht Ihre persönliche Zusage.[2] Maßgeblich ist die Entscheidung Ihrer Pflegekasse."
     },
     {
       "question": "Warum gewinnt im Rechenbeispiel nicht das günstigste Kaufangebot?",
-      "answer": "Weil die angenommenen Wartungen bei B weniger kosten. A hat 8.000 Euro Anschaffung plus 1.300 Euro für fünf Wartungen, B 8.300 plus 900 Euro. Die Differenz beträgt 100 Euro zugunsten von B. Weitere offene Kosten sind nicht eingerechnet; daraus folgt keine Anbieterempfehlung."
+      "answer": "Weil die angenommenen Wartungen bei B weniger kosten: A 8.000 Euro Anschaffung plus 1.300 Euro für fünf Wartungen, B 8.300 plus 900 Euro. Die Differenz beträgt 100 Euro zugunsten von B. Daraus folgt keine Anbieterempfehlung."
     }
   ],
   "sources": [
