@@ -1,0 +1,193 @@
+{
+  "slug": "hamburg",
+  "name": "Hamburg",
+  "teaser": "Achte ausführlich recherchierte Region: IFB-Zuschuss „Barrierefreier Umbau von selbstgenutzten Eigenheimen“ mit Treppenlift-Bausteinen in der amtlichen Richtlinientabelle (6.230 €/16.480 €), Einkommensstufen nach § 8 HmbWoFG, Eingliederungshilfe der Sozialbehörde, Pflegestützpunkte und der KfW-Stand.",
+  "title": "Förderung in Hamburg",
+  "description": "Vier Förderwege in Hamburg: IFB-Zuschuss für den barrierefreien Umbau mit Treppenlift-Bausteinen, Eingliederungshilfe, Pflegekasse und der KfW-Stand.",
+  "h1": "Umbau und Förderung in Hamburg",
+  "leads": [
+    "Wenn in Hamburg ein Treppenlift, ein Aufzug oder ein barrierefreies Bad den Alltag erschwert, laufen mehrere Förderwege parallel: die Pflegekasse, das IFB-Programm „Barrierefreier Umbau von selbstgenutzten Eigenheimen“ — ein reines Landes-Zuschussprogramm mit Treppenlift-Bausteinen in der amtlichen Richtlinientabelle —, die Eingliederungshilfe der Sozialbehörde und die KfW, deren Zuschuss für Barrierereduzierung 2026 ausgeschöpft ist. Diese Seite ordnet die vier Wege für Hamburg — ohne Garantien und ohne Vermittlungsinteresse.",
+    "Alle Angaben wurden am 03.12.2026 aus den verlinkten offiziellen Seiten geprüft (Hamburgische Investitions- und Förderbank IFB mit Produktseite, Förderrichtlinie, Flyer, Antragsformular und Einkommens-Information, hamburg.de mit Eingliederungshilfe- und Pflegestützpunkt-Seiten, KfW, Gesetze im Internet). Förderbedingungen ändern sich häufig, und im Einzelfall entscheidet die zuständige Stelle. Diese Seite wurde mit KI-Unterstützung erstellt und redaktionell gegen die Quellen geprüft."
+  ],
+  "sections": [
+    {
+      "h2": "Die vier Förderwege im Überblick",
+      "p": [
+        "Nicht jeder Weg passt zu jedem Haushalt. Die Tabelle zeigt, wer jeweils entscheidet und was Sie vorher klären sollten. Die ausführlichen Antragsstrecken behandeln unsere Ratgeber; die Links dazu finden Sie auf dieser Seite."
+      ],
+      "table": {
+        "head": ["Weg", "Zuständig", "Was infrage kommt", "Vorher klären"],
+        "rows": [
+          ["1. Wohnumfeld-Zuschuss", "Ihre Pflegekasse", "Zuschuss zu wohnumfeldverbessernden Maßnahmen (Ermessensleistung)", "Antrag vor der Beauftragung; Bescheid abwarten"],
+          ["2. IFB „Barrierefreier Umbau von selbstgenutzten Eigenheimen“", "Hamburgische Investitions- und Förderbank (IFB Hamburg)", "Landes-Zuschuss je Maßnahmenbaustein inkl. Treppenlift-Bausteinen (Antrag streng vor Baubeginn)", "Einkommensstufen nach § 8 HmbWoFG beachten; Mieter sind ausgeschlossen"],
+          ["3. Eingliederungshilfe", "Sozialbehörde (Zentrum für Teilhabe) für Erwachsene", "Leistungen für Wohnraum nach SGB IX im Einzelfall", "Zuständige Stelle vorab klären; keine Antragsfrist"],
+          ["4. KfW-Programme", "KfW (bundesweit)", "Kredit „Altersgerecht Umbauen“ (159); der Zuschuss 455-B ist derzeit gestoppt", "Aktuellen Programmstand direkt bei der KfW prüfen"]
+        ]
+      }
+    },
+    {
+      "h2": "Weg 1: Pflegekasse — bundesweit, zuerst prüfen",
+      "p": [
+        "Der Wohnumfeld-Zuschuss ist eine bundesweite Leistung: Bei Pflegebedürftigkeit kann die Pflegekasse Maßnahmen zur Verbesserung des Wohnumfeldes subsidiär fördern — als Ermessensleistung, nicht als automatischen Anspruch. In Hamburg gelten dafür keine abweichenden Regeln.",
+        "Entscheidend ist die Reihenfolge: Der Antrag gehört vor der Beauftragung, und der Bescheid sollte abgewartet werden. Beträge, Fristen und die Genehmigungsfiktion behandeln unsere Ratgeber — dort finden Sie auch den Verweis auf das Gesetz im Original. Wichtig beim IFB-Programm (Weg 2): Die Förderrichtlinie rechnet Leistungen Dritter ausdrücklich auf das Eigenkapital-Äquivalent an: „Zusätzlich zur Förderung nach diesen Grundsätzen kann eine Kostenerstattung Dritter, z. B. der Pflegekasse, in Anspruch genommen werden.“ Der Erstattungsbetrag der Pflegekasse mindert demnach die nachzuweisenden Kosten — Landeszuschuss und Pflegekasse ergänzen sich also, sie stapeln sich nicht beliebig."
+      ],
+      "cta": {"label": "Wohnumfeld-Zuschuss richtig beantragen: Beträge, Fristen, Form", "slug": "wohnumfeldverbesserung-beantragen"}
+    },
+    {
+      "h2": "Weg 2: IFB-Zuschuss „Barrierefreier Umbau von selbstgenutzten Eigenheimen“",
+      "p": [
+        "Das Umbau-Programm der Hamburgischen Investitions- und Förderbank (IFB Hamburg) ist ein reines Zuschussprogramm des Landes: Die Produktseite wirbt mit „Zuschüsse für verschiedene Einzel-Maßnahmen zwischen 3.000 € und 20.000 €“, und die Förderrichtlinie trägt die Fußzeile „Gültig ab 1. Januar 2026“. Anders als Pauschalprozente in anderen Bundesländern ordnet Hamburgs Richtlinie jedem Maßnahmenbaustein einen eigenen Betrag zu — die Treppenlift-Bausteine stehen namentlich in der Tabelle (eigener Abschnitt unten).",
+        "Die harte Falle ist der Zeitpunkt: „Förderanträge sind vor Baubeginn einzureichen. Eine Förderung ist ausgeschlossen, wenn vor einer schriftlichen Zustimmung der IFB Hamburg mit Baumaßnahmen begonnen worden ist.“ Planen und Angebote einholen ist erlaubt; verbindliche Aufträge vor dem Bescheid sind der Ausschluss-Fall. Ausgezahlt wird nach Abschluss: „Der Zuschuss wird ausgezahlt, wenn die Maßnahme abgeschlossen ist und die oder der Antragstellende die zur Erreichung des Förderzwecks erforderliche Investition gegenüber der IFB Hamburg nachgewiesen hat.“ Die Rechnungen müssen von Fachunternehmen stammen — auch das passt zur Vorbereitung mit mehreren Angeboten.",
+        "Zwei Entlastungen gegenüber anderen Landesprogrammen: Die Richtlinie stellt klar: „Bei diesem Förderprogramm wird keine Verwaltungsgebühr für die Bewilligung und Amtshandlungen im Rahmen der Verwaltung der Fördermittel gemäß der Gebührenordnung für die Hamburgische Investitions- und Förderbank erhoben“ — es gibt also keine Bewilligungsgebühr wie in Mecklenburg-Vorpommern oder Niedersachsen. Und die Absicherung nach unten fällt ehrlich aus: „Es gibt keinen Rechtsanspruch auf Gewährung von Fördermitteln.“ Einen amtlichen Auslastungs- oder Wartezeit-Stand publiziert die IFB Hamburg zum Prüfstand am 03.12.2026 nicht — fragen Sie vor dem Antrag nach der aktuellen Mittel- und Bearbeitungslage."
+      ],
+      "table": {
+        "head": ["Kondition", "Angabe (Stand 03.12.2026)"],
+        "rows": [
+          ["Rahmen", "Zuschüsse je Einzelmaßnahme „zwischen 3.000 € und 20.000 €“ (Produktseite)"],
+          ["Programmtyp", "reiner Zuschuss des Landes, keine Rückzahlung; Richtlinie „Gültig ab 1. Januar 2026“"],
+          ["Antragsberechtigte", "„Anträge können vom Eigentümer oder Erbbauberechtigten gestellt werden.“ (Richtlinie) — Mieter sind ausgeschlossen"],
+          ["Einkommensstufen", "Einkommensgrenzen nach § 8 HmbWoFG; Überschreiten um bis zu 70 % (1. Stufe) oder bis zu 100 % (2. Stufe); in der 2. Stufe „Förderhöhe maximal 70 % der Förderhöhen für die 1. Stufe“"],
+          ["Antragszeitpunkt", "„Förderanträge sind vor Baubeginn einzureichen“ — Förderung ausgeschlossen bei Beginn vor schriftlicher Zustimmung"],
+          ["Pflegekasse", "Erstattungen Dritter (z. B. Pflegekasse) mindern die nachzuweisenden Kosten (Richtlinie)"],
+          ["Verwaltungsgebühr", "keine für Bewilligung und Amtshandlungen (Richtlinie, Gebührenordnung Nr. 1)"],
+          ["Auszahlung", "nach Abschluss der Maßnahme und Investitionsnachweis; Rechnungen von Fachunternehmen"],
+          ["Rechtsanspruch", "nein — „Es gibt keinen Rechtsanspruch auf Gewährung von Fördermitteln.“"]
+        ],
+        "note": "Wörtliche Angaben der IFB-Förderrichtlinie „Barrierefreier Umbau von selbstgenutztem Wohneigentum“ (gültig ab 1. Januar 2026) und der IFB-Produktseite, abgerufen am 03.12.2026. Kein Rechtsanspruch; die Bewilligung entscheidet die IFB Hamburg. Welcher Baustein für Ihr konkretes Vorhaben zählt, klärt die Förderstelle vor dem Antrag."
+      }
+    },
+    {
+      "h2": "Treppenlift im IFB-Programm: namentlich in der Richtlinien-Tabelle",
+      "p": [
+        "Hamburg weist als erstes bislang recherchiertes Bundesland Treppenlift-Bausteine mit eigenen Beträgen in der amtlichen Richtlinien-Tabelle aus. Die Maßnahmenliste „Zugang zur Wohnung“ führt für Treppenlifte mit Sitz vier Bausteine: „für ein Geschoss mit Sitz für eine gerade Treppe im Innenbereich des Gebäudes“ mit 6.230 €, „für ein Geschoss mit Sitz für eine gewendelte Treppe im Innenbereich des Gebäudes“ mit 16.480 €, „für jedes weitere Geschoss bei gerader Treppe“ mit 3.100 € und „für jedes weitere Geschoss bei gewendelter Treppe“ mit 6.110 €. Im Bereich „Außenanlagen“ steht der „Treppenlift mit Plattform“ mit 12.360 €.",
+        "Zwei ehrliche Feinheiten: Erstens sind die Tabellenbeträge Bausteine der Richtlinie, keine automatische Auszahlung — Reihenfolge und Bausteinzuordnung Ihres Vorhabens bestätigt die IFB vor dem Antrag; das Antragsformular listet die Bausteine zur Auswahl auf. Zweitens nennt die Produktseite Treppenlift ebenfalls (geprüft am 03.12.2026), die verbindliche Betragsbasis ist aber die Richtlinien-Tabelle. Ein vollständiger Aufzug — „Erstmalige barrierefreie Erschließung einer Eigentumswohnung durch eine Aufzugsanlage, die vollständig oder teilweise neu errichtet, erweitert oder modernisiert wird“ — ist mit 8.750 € je Wohneinheit separat in der Tabelle. Für die Budgetplanung heißt das: In Hamburg ist ein Treppenlift-Einbau eine planbare Landesförderung mit veröffentlichten Baustein-Beträgen — beantragt streng vor Baubeginn und einkommensabhängig gestaffelt."
+      ],
+      "table": {
+        "head": ["Baustein (Richtlinien-Tabelle)", "Betrag"],
+        "rows": [
+          ["Treppenlift mit Sitz, gerade Treppe, ein Geschoss, Innenbereich", "6.230 €"],
+          ["Treppenlift mit Sitz, gewendelte Treppe, ein Geschoss, Innenbereich", "16.480 €"],
+          ["jedes weitere Geschoss bei gerader Treppe", "3.100 €"],
+          ["jedes weitere Geschoss bei gewendelter Treppe", "6.110 €"],
+          ["Treppenlift mit Plattform (Außenanlagen)", "12.360 €"],
+          ["Aufzug: erstmalige barrierefreie Erschließung einer Eigentumswohnung", "8.750 € je Wohneinheit"]
+        ],
+        "note": "Beträge der Förderrichtlinien-Tabelle „Barrierefreier Umbau von selbstgenutztem Wohneigentum“ (gültig ab 1. Januar 2026), abgerufen am 03.12.2026. Die Tabellenbeträge sind keine Auszahlungszusage: Reihenfolge, Bausteinzuordnung und Förderhöhe (inkl. Einkommensstufe) bestätigt die IFB Hamburg im Bewilligungsbescheid."
+      }
+    },
+    {
+      "h2": "Einkommensstufen nach § 8 HmbWoFG",
+      "p": [
+        "Das IFB-Programm ist anders als die Programme in Mecklenburg-Vorpommern oder Hessen einkommensgekoppelt. Die Richtlinie formuliert die zwei Stufen so: „Für die Gewährung von Fördermitteln für den barrierefreien Umbau sind die Einkommensgrenzen gem. Hamburgischem Wohnraumförderungsgesetz (HmbWoFG) zu beachten. Das Gesamteinkommen des Haushalts darf die Einkommensgrenze nach § 8 HmbWoFG um bis zu 70 % (1. Förderstufe) oder bis zu 100 % (2. Förderstufe) überschreiten.“ Und für die zweite Stufe: „Für Haushalte, die die Einkommensgrenze nach § 8 HmbWoFG um mehr als 70 % und nicht mehr als 100 % überschreiten (2. Förderstufe), beträgt die Förderhöhe maximal 70 % der Förderhöhen für die 1. Stufe.“",
+        "Die konkreten Grenzbeträge je Haushaltsgröße listet die IFB in einer eigenen Einkommens-Information zu den Einkommensgrenzen gemäß HmbWoFG: Basiswert für einen Ein-Personen-Haushalt 12.000 €, skaliert über Familienfaktoren (Spalten „zzgl. 20 %“ bis „zzgl. 100 %“, z. B. 20.400 € in der 70-%-Spalte). Zusätzlich wird laut Übersicht für jede zum Haushalt gehörende Person ein Freibetrag von 4.000 Euro abgesetzt — behinderte oder pflegebedürftige Haushaltsmitglieder verschieben die Grenze also nach oben. Ihre individuelle Einstufung klären Sie mit den Einkommensunterlagen vor dem Antrag; die IFB verlangt Unterlagen für alle Haushaltsmitglieder (u. a. Rentenbescheid, Einkommensteuerbescheid oder Gehaltsnachweise)."
+      ]
+    },
+    {
+      "h2": "Mieter in Hamburg: im IFB-Programm ausgeschlossen — drei Wege bleiben",
+      "p": [
+        "Klarstellung vorab, damit niemand Zeit verliert: Der IFB-Zuschuss für selbstgenutzte Eigenheime richtet sich an Eigentümer und Erbbauberechtigte. Der IFB-Flyer sagt es wörtlich: „Mieter können den Zuschuss nicht beantragen.“ Mietwohnungen sind in Hamburg also nicht der Fall, in dem ein Landes-Zuschuss direkt an Sie als Mieter fließt — anders als in Mecklenburg-Vorpommern, wo Mieter ausdrücklich antragsberechtigt sind.",
+        "Für Vermieter existiert ein eigenes IFB-Programm „Barrierefreier Umbau von Mietwohnungen“ — dessen Maßnahmenliste führt den „Einbau eines Treppenliftes“ ausdrücklich auf. Die Konditionen sind bindungsgekoppelt: „Mietpreis- und Belegungsbindung bei voller Zuschusshöhe oder Mietpreisbindung bei halbierter Zuschusshöhe. Die Laufzeit der Bindung/en beträgt in beiden Fällen 10 Jahre.“ Als Mieterin oder Mieter können Sie Ihren Vermieter also auf dieses Programm hinweisen und den Umbau gemeinsam anstoßen.",
+        "Unabhängig davon bleibt die bürgerlich-rechtliche Route § 554 BGB („Barrierereduzierung, E-Mobilität, Einbruchsschutz und Steckersolargeräte“): Der Mieter kann bauliche Veränderungen verlangen, die dem Gebrauch durch Menschen mit Behinderungen dienen. Der Anspruch besteht nicht, wenn die bauliche Veränderung dem Vermieter auch unter Würdigung der Interessen des Mieters „nicht zugemutet werden kann“. § 554 Abs. 2: „Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.“ Wie Sie diese Route strukturieren, behandelt unser Ratgeber zum Treppenlift in der Mietwohnung. Und die Pflegekasse (Weg 1) sowie die Eingliederungshilfe (Weg 3) sind an Eigentum nicht gebunden."
+      ],
+      "cta": {"label": "Treppenlift in der Mietwohnung: Zustimmung, Kosten, Förderung", "slug": "treppenlift-mietwohnung"}
+    },
+    {
+      "h2": "Weg 3: Eingliederungshilfe — Leistungen für Wohnraum über die Sozialbehörde",
+      "p": [
+        "Bundesrechtliche Grundlage ist das SGB IX: Zu den Leistungen zur sozialen Teilhabe gehören ausdrücklich „Leistungen für Wohnraum“ (§ 113 Abs. 2 Nr. 1). § 77 SGB IX beschreibt sie so: „Die Leistungen umfassen Leistungen für die Beschaffung, den Umbau, die Ausstattung und die Erhaltung von Wohnraum, der den besonderen Bedürfnissen von Menschen mit Behinderungen entspricht.“",
+        "Hamburg hat die Zuständigkeiten zentral gebündelt: „Für die Gewährung von Leistungen der Eingliederungshilfe sind in Hamburg unterschiedliche Stellen zuständig“ — für Erwachsene läuft der Antrag der Leistungsseite zufolge über die Sozialbehörde, das „Zentrum für Teilhabe“ (ZfT). Eine Antragsfrist gibt es dort nicht: „Antragsfrist: Keine.“ Praktisch heißt das: Kontaktieren Sie das Zentrum für Teilhabe, bevor Umbau-Rechnungen entstehen, und lassen Sie sich die Vorrangprüfung (Pflegekasse, IFB-Programm) sowie eine mögliche Eigenbeteiligung konkret für Ihren Fall nennen.",
+        "Vorsicht bei der Erwartung: Die Eingliederungshilfe ersetzt keinen Landes-Zuschuss — sie ist eine Einzelfall-Leistung nach Bedarf, Vorrang- und Eigenbeteiligungsprüfung. Für Haushalte, die über die §-8-HmbWoFG-Grenzen des IFB-Programms hinausliegen, ist sie aber die zweite Landes-Route, die einen Wohnraum-Umbau tragen kann."
+      ],
+      "cta": {"label": "Förderung ohne Pflegegrad: welche Wege real offen sind", "slug": "treppenlift-foerderung-ohne-pflegegrad"}
+    },
+    {
+      "h2": "Weg 4: KfW — Zuschuss gestoppt, Kredit verfügbar (Stand 03.12.2026)",
+      "p": [
+        "Der KfW-Zuschuss „Barrierereduzierung – Investitionszuschuss“ (455-B) aus dem Programm „Altersgerecht Umbauen“ kann derzeit nicht beantragt werden. Die KfW schreibt auf der Produktseite: „Diesen Zuschuss können Sie nicht mehr beantragen.“ Für eine Wiederaufnahme gilt die Bedingung: „Sollten im Jahr 2027 erneut Bundesmittel für barrierereduzierende Maßnahmen bereitgestellt werden, wird eine Antragstellung wieder möglich sein.“",
+        "Verfügbar ist nach KfW-Angabe der zinsverbilligte Kredit „Altersgerecht Umbauen“ (159) — ein Darlehen „bis zu 50.000 Euro je Wohneinheit“, das zurückgezahlt werden muss. Der Maßnahmenkatalog nennt „Treppenlifte, Senkrecht-, Hebe- oder Plattformlifte installieren“ ausdrücklich. Der Antrag gehört auch hier vor Vertragsabschluss: „vor dem Abschluss von Lieferungs- oder Leistungsverträgen“. Zur Kombination mit der Pflegekasse hält die KfW selbst fest: „Ausnahme: Wird eine Maßnahme (z. B. Badumbau) mit dem Zuschuss der Pflegeversicherung gefördert, können andere Maßnahmen (z. B. Treppenlift) mit dem Kredit der KfW gefördert werden.“",
+        "Zinssätze listen wir bewusst nicht auf dieser Seite: Sie schwanken im Wochenrhythmus und werden bei Zusage durch die KfW festgelegt. Den aktuellen Stand lesen Sie vor jeder Planung im KfW-Konditionen-Anzeiger und auf der Produktseite."
+      ]
+    },
+    {
+      "h2": "Beratung vor dem Antrag: Pflegestützpunkte und IFB",
+      "p": [
+        "Für die Pflegethemen rund um den Umbau gibt es in Hamburg ein städtisches Beratungsnetz: „Die Pflegestützpunkte sind die zentralen Beratungsstellen rund um das Thema Pflege. Sie informieren pflegebedürftige Menschen und ihre Angehörigen.“ (hamburg.de). Ein Stützpunkt berät zu Pflegegrad, Pflegekassen-Leistungen und zur Kombination der Wege — er ist keine Vertriebsstelle.",
+        "Die erste Adresse für den IFB-Zuschuss ist die Hamburgische Investitions- und Förderbank selbst: Produktseite, Förderrichtlinie, Flyer, Antragsformular und die Einkommens-Information sind dort verlinkt. Lassen Sie sich dort vor dem Antrag bestätigen, welche Bausteine für Ihr Vorhaben zählen, in welcher Einkommensstufe Ihr Haushalt eingestuft wird und wie die aktuelle Mittel- und Bearbeitungslage ist — ein amtlicher Auslastungs-Stand ist nicht veröffentlicht (geprüft am 03.12.2026). Ob Ihr Bezirk oder Ihre Gemeinde zusätzlich eigene Ergänzungsprogramme anbietet, ist amtlich nicht dokumentiert — fragen Sie direkt nach, statt sich auf Anbieter-Angaben zu verlassen."
+      ]
+    },
+    {
+      "h2": "Reihenfolge für Ihren Antrag in Hamburg",
+      "p": [
+        "Diese Reihenfolge vermeidet die häufigsten Umwege: abgelehnte IFB-Anträge wegen vorzeitigem Baubeginn, verpasster Pflegekassen-Anträge und Einkommens-Überraschungen, die erst nach dem Antrag auftauchen."
+      ],
+      "bullets": [
+        "Pflegegrad bzw. Grad der Behinderung klären — der Bescheid ist die Grundlage für den Pflegekassen-Weg und meist auch für die Eingliederungshilfe; der Wohnumfeld-Antrag gehört vor jeder Beauftragung.",
+        "Einkommensstufe grob vorprüfen: Grenzen nach § 8 HmbWoFG mit der IFB-Übersicht gegen Ihren Haushalt stellen (Freibetrag 4.000 € je Haushaltsangehörigem einrechnen) — in der 2. Stufe sinkt die Förderhöhe auf maximal 70 %.",
+        "Vorhaben umreißen und von der IFB einordnen lassen: welche Treppenlift-Bausteine (6.230/16.480/3.100/6.110 €) bzw. welcher Außen- oder Aufzugs-Baustein für Ihr Vorhaben zählt — Angebote einholen ist erlaubt, verbindliche Aufträge sind es nicht.",
+        "Antrag stellen, bevor irgendetwas verbindlich wird: „Eine Förderung ist ausgeschlossen, wenn vor einer schriftlichen Zustimmung der IFB Hamburg mit Baumaßnahmen begonnen worden ist.“",
+        "Parallel prüfen: Zentrum für Teilhabe (keine Antragsfrist), Pflegekassen-Wohnumfeld-Antrag (Erstattung mindert die nachzuweisenden Kosten) und den KfW-Kredit 159 für Teile des Vorhabens, solange der 455-B-Zuschuss gestoppt ist."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Gibt es in Hamburg einen Zuschuss für den Treppenlift?",
+      "a": "Ja — das IFB-Programm „Barrierefreier Umbau von selbstgenutzten Eigenheimen“ ist ein reiner Landes-Zuschuss, und die Förderrichtlinien-Tabelle weist Treppenlift-Bausteine mit eigenen Beträgen aus: 6.230 € (gerade Treppe, ein Geschoss), 16.480 € (gewendelte Treppe), 3.100 €/6.110 € je weiteres Geschoss und 12.360 € für den Treppenlift mit Plattform im Außenbereich. Grenzen: Antrag streng vor Baubeginn, Einkommensstufen nach § 8 HmbWoFG, Mieter sind ausgeschlossen."
+    },
+    {
+      "q": "Wie viel Landesförderung ist in Hamburg möglich?",
+      "a": "Die Produktseite nennt „Zuschüsse für verschiedene Einzel-Maßnahmen zwischen 3.000 € und 20.000 €“; die Richtlinien-Tabelle ordnet jedem Maßnahmenbaustein einen festen Betrag zu (Treppenlift-Bausteine oben). Die konkrete Förderhöhe hängt von Ihrer Einkommensstufe ab: Bei Überschreiten der §-8-HmbWoFG-Grenze um mehr als 70 % und bis zu 100 % beträgt die Förderhöhe maximal 70 % der 1. Stufe. Welche Bausteine für Ihr Vorhaben zählen, bestätigt die IFB vor dem Antrag."
+    },
+    {
+      "q": "Kann ich als Mieterin oder Mieter den IFB-Zuschuss beantragen?",
+      "a": "Nein. Der IFB-Flyer sagt wörtlich: „Mieter können den Zuschuss nicht beantragen.“ Für Vermieter gibt es das separate IFB-Programm „Barrierefreier Umbau von Mietwohnungen“ (inkl. „Einbau eines Treppenliftes“) — mit Mietpreis- und Belegungsbindung von 10 Jahren bei voller Zuschusshöhe. Als Mieter können Sie Ihren Vermieter auf dieses Programm hinweisen, die §-554-BGB-Route nutzen und Pflegekasse bzw. Eingliederungshilfe prüfen — diese sind an Eigentum nicht gebunden."
+    },
+    {
+      "q": "Wann darf ich Aufträge erteilen?",
+      "a": "Erst nach der schriftlichen Zustimmung der IFB Hamburg. Die Richtlinie: „Förderanträge sind vor Baubeginn einzureichen. Eine Förderung ist ausgeschlossen, wenn vor einer schriftlichen Zustimmung der IFB Hamburg mit Baumaßnahmen begonnen worden ist.“ Planen und Angebote einholen ist erlaubt; der Abschluss von Liefer- oder Leistungsverträgen vor dem Bescheid ist der Ausschluss-Fall. Ausgezahlt wird nach Abschluss der Maßnahme gegen Rechnungen von Fachunternehmen."
+    },
+    {
+      "q": "Wie hoch sind die Einkommensgrenzen in Hamburg?",
+      "a": "Die Grenzen richten sich nach § 8 HmbWoFG. Die IFB-Übersicht listet Basiswerte je Haushaltsgröße — für einen Ein-Personen-Haushalt 12.000 €, gestaffelt über Spalten von „zzgl. 20 %“ bis „zzgl. 100 %“ (70-%-Spalte: 20.400 €). Für jede zum Haushalt gehörende Person wird ein Freibetrag von 4.000 € abgesetzt. Das Gesamteinkommen darf die Grenze um bis zu 100 % überschreiten; in der 2. Förderstufe sinkt die Förderhöhe auf maximal 70 %."
+    },
+    {
+      "q": "Lohnt sich der KfW-Kredit neben dem IFB-Zuschuss?",
+      "a": "Er ist die Ergänzung, solange der KfW-Zuschuss 455-B gestoppt ist: Der Kredit „Altersgerecht Umbauen“ (159) stellt „bis zu 50.000 Euro je Wohneinheit“ zur Verfügung, nennt Treppenlifte ausdrücklich im Maßnahmenkatalog und lässt laut KfW die Kombination zu: Pflegekassenzuschuss für eine Maßnahme, KfW-Kredit für andere. Er muss zurückgezahlt werden — er ist kein Zuschuss. Ob sich die Finanzierung neben dem IFB-Zuschuss rechnet, hängt von Ihrem Gesamtvorhaben ab; rechnen Sie beide Wege erst durch, bevor Sie irgendetwas beauftragen."
+    }
+  ],
+  "ctaEarly": {
+    "label": "Landes-Zuschuss im Kontext: der Treppenlift-Förderüberblick",
+    "slug": "treppenlift-zuschuss"
+  },
+  "standLine": "Alle Angaben am 03.12.2026 aus den verlinkten offiziellen Seiten geprüft (Hamburgische Investitions- und Förderbank IFB mit Produktseite, Förderrichtlinie, Flyer, Antragsformular und Einkommens-Information, hamburg.de mit Eingliederungshilfe- und Pflegestützpunkt-Seiten, KfW, Gesetze im Internet). Förderbedingungen ändern sich häufig; prüfen Sie vor jedem Antrag den aktuellen Stand bei der zuständigen Stelle.",
+  "sources": [
+    {"label": "Hamburgische Investitions- und Förderbank (IFB) — Produktseite „Barrierefreier Umbau von selbstgenutzten Eigenheimen“ (Zuschüsse für verschiedene Einzel-Maßnahmen zwischen 3.000 € und 20.000 €, Treppenlift-Nennung)", "url": "https://www.ifbhh.de/foerderprogramm/barrierefreier-umbau-von-selbstgenutzten-eigenheimen", "checked_at": "2026-12-03"},
+    {"label": "IFB — Förderrichtlinie „Barrierefreier Umbau von selbstgenutztem Wohneigentum“ (PDF, gültig ab 1. Januar 2026): Treppenlift-Bausteine 6.230/16.480/3.100/6.110 €, Treppenlift mit Plattform 12.360 €, Aufzug 8.750 €, Antrag vor Baubeginn, Einkommensstufen § 8 HmbWoFG, keine Verwaltungsgebühr, kein Rechtsanspruch, Auszahlung nach Abschluss", "url": "https://www.ifbhh.de/resource/blob/1998/a85bcbcbca067de9d4e6be779f2d774e/foerderrichtlinie-barrierefreier-umbau-von-selbstgenutztem-wohneigentum-data.pdf", "checked_at": "2026-12-03"},
+    {"label": "IFB — Flyer „Barrierefrei umbauen — privat“ (PDF): „Mieter können den Zuschuss nicht beantragen.“", "url": "https://www.ifbhh.de/resource/blob/2108/4d4a260276b4ec884e9a1aeb8068c0dd/flyer-barrierefreier-umbau-data.pdf", "checked_at": "2026-12-03"},
+    {"label": "IFB — Antragsformular „Barrierefreien Umbau im Wohnungsbestand“ für Antragsteller von Wohneigentum (PDF; Baustein-Auswahl inkl. Treppenlift-Positionen)", "url": "https://www.ifbhh.de/resource/blob/2536/fd5e7ad5f1e54cd4684471bc929aecd7/antragsformular-fuer-barrierefreien-umbau-im-wohnungsbestand-fuer-antragsteller-von-wohneigentum-data.pdf", "checked_at": "2026-12-03"},
+    {"label": "IFB — Information zu den Einkommensgrenzen gemäß HmbWoFG (PDF; § 8-Abs.-2-Tabelle mit Basiswerten, Spalten zzgl. 20 %–100 %, Freibetrag 4.000 €, Einkommensunterlagen je Haushaltsmitglied)", "url": "https://www.ifbhh.de/resource/blob/2280/c37d7977a80595572d731c849be7b942/einkommensvoraussetzungen-bei-einkommensabhaengiger-foerderung-data.pdf", "checked_at": "2026-12-03"},
+    {"label": "IFB — Programm „Barrierefreier Umbau von Mietwohnungen“ (Vermieter-Pendant; Maßnahmenliste mit „Einbau eines Treppenliftes“; Mietpreis- und Belegungsbindung 10 Jahre bei voller Zuschusshöhe)", "url": "https://www.ifbhh.de/foerderprogramm/barrierefreier-umbau-von-mietwohnungen", "checked_at": "2026-12-03"},
+    {"label": "hamburg.de — Service „Eingliederungshilfe für Erwachsene beantragen“ (Sozialbehörde, Zentrum für Teilhabe; „Antragsfrist: Keine“)", "url": "https://www.hamburg.de/service/info/111255493", "checked_at": "2026-12-03"},
+    {"label": "hamburg.de — Service „Eingliederungshilfe“ („Für die Gewährung von Leistungen der Eingliederungshilfe sind in Hamburg unterschiedliche Stellen zuständig“)", "url": "https://www.hamburg.de/service/info/111099593", "checked_at": "2026-12-03"},
+    {"label": "hamburg.de — Pflegestützpunkte („Die Pflegestützpunkte sind die zentralen Beratungsstellen rund um das Thema Pflege“)", "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/themen/pflege/beratung/pflegestuetzpunkte/", "checked_at": "2026-12-03"},
+    {"label": "Gesetze im Internet — § 113 SGB IX (Leistungen zur sozialen Teilhabe, Nr. 1 „Leistungen für Wohnraum“)", "url": "https://www.gesetze-im-internet.de/sgb_9_2018/__113.html", "checked_at": "2026-12-03"},
+    {"label": "Gesetze im Internet — § 77 SGB IX (Leistungen für Wohnraum: Beschaffung, Umbau, Ausstattung, Erhaltung)", "url": "https://www.gesetze-im-internet.de/sgb_9_2018/__77.html", "checked_at": "2026-12-03"},
+    {"label": "Gesetze im Internet — § 554 BGB „Barrierereduzierung, E-Mobilität, Einbruchsschutz und Steckersolargeräte“ (Mieter-Verlangensroute, Zumutbarkeitsgrenze, abweichende Vereinbarungen unwirksam)", "url": "https://www.gesetze-im-internet.de/bgb/__554.html", "checked_at": "2026-12-03"},
+    {"label": "KfW — Produktseite 455-B „Barrierereduzierung – Investitionszuschuss (455-B)“ (Stopp-Wortlaut, 2027-Bedingung für Wiederaufnahme)", "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/F%C3%B6rderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/", "checked_at": "2026-12-03"},
+    {"label": "KfW — Produktseite 159 „Altersgerecht Umbauen – Kredit (159)“ (bis 50.000 Euro je Wohneinheit, Treppenlifte im Maßnahmenkatalog, Antrag vor Vertragsabschluss, Kombinationsausnahme mit Pflegekassenzuschuss)", "url": "https://www.kfw.de/159", "checked_at": "2026-12-03"}
+  ],
+  "related": [
+    {
+      "label": "Treppenlift in der Mietwohnung — Vermieter-Zustimmung und Kosten",
+      "slug": "treppenlift-mietwohnung"
+    },
+    {
+      "label": "Wohnumfeld-Zuschuss beantragen — Ablauf und Fristen",
+      "slug": "wohnumfeldverbesserung-beantragen"
+    },
+    {
+      "label": "Treppenlift-Kosten: was wirklich zu zahlen ist",
+      "slug": "treppenlift-kosten"
+    }
+  ]
+}
