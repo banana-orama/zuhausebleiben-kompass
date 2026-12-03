@@ -25,7 +25,7 @@
     {
       "heading": "Wie plane ich ein barrierefreies Badezimmer?",
       "paragraphs": [
-        "Die bekanntesten Planungsmaße stammen aus DIN 18040-2 (Barrierefreies Bauen, Teil 2: Wohnungen). Danach sieht ein barrierefreies Bad vor WC, Waschtisch, Dusche und Wanne je eine Bewegungsfläche von 120 × 120 Zentimetern vor, in der rollstuhlgerechten Planung 150 × 150 Zentimeter; die Bewegungsflächen dürfen sich überlagern, was bei kleinen Grundrissen der entscheidende Planungshebel ist.[7][8] Für die Badezimmertür gilt eine lichte Durchgangsbreite von mindestens 80 Zentimeter, rollstuhlgerecht mindestens 90 Zentimeter; der Duschplatz wird bodengleich geplant, eine Absenkung von höchstens 2 Zentimeter mit abgeschrägtem Übergang ist üblich.[7][9]",
+        "Die bekanntesten Planungsmaße stammen aus DIN 18040-2 (Barrierefreies Bauen, Teil 2: Wohnungen). Danach sieht ein barrierefreies Bad vor WC, Waschtisch, Dusche und Wanne je eine Bewegungsfläche von 120 × 120 Zentimetern vor, in der rollstuhlgerechten Planung 150 × 150 Zentimeter; die Bewegungsflächen dürfen sich überlagern, was bei kleinen Grundrissen der entscheidende Planungshebel ist.[7][8][12] Für die Badezimmertür gilt eine lichte Durchgangsbreite von mindestens 80 Zentimeter, rollstuhlgerecht mindestens 90 Zentimeter; der Duschplatz wird bodengleich geplant, eine Absenkung von höchstens 2 Zentimeter mit abgeschrägtem Übergang ist üblich.[7][9]",
         "Diese Werte sind keine Rechtsvorschrift für Ihr privates Bad. In Planungshilfen wird die Norm für private Umbauten meist als Orientierung beschrieben; verbindlich bleibt die individuelle Prüfung durch den Fachbetrieb mit Aufmaß vor Ort.[7] Für den Zuschuss nach § 40 Absatz 4 SGB XI kommt es auf den Nutzungszweck der Maßnahme an: ob sie häusliche Pflege ermöglicht oder erheblich erleichtert oder eine möglichst selbständige Lebensführung wiederherstellt. Das Gesetz nennt keine Normmaße als Anspruchsvoraussetzung.[1]",
         "Zur Norm selbst gehört die Einordnung: DIN hat im Februar 2023 Entwürfe einer Überarbeitung der Reihe DIN 18040 veröffentlicht; die Einspruchsfrist für den Entwurf von Teil 2 endete im März 2023.[6] Welche Fassung für Ihr Vorhaben maßgeblich ist, etwa bei einem Bauantrag, klären Sie mit dem Fachbetrieb."
       ],
@@ -57,9 +57,10 @@
             "85 cm über Fertigfußboden"
           ]
         ],
-        "note": "Zusammenfassung aus öffentlich zugänglichen Planungshilfen zu DIN 18040-2 (Quellen 7 bis 9). Die kostenpflichtige Originalnorm haben wir nicht vollständig geprüft; für private Umbauten dient sie meist als Planungshilfe, nicht als Rechtsstandard."
+        "note": "Zusammenfassung aus öffentlich zugänglichen Planungshilfen zu DIN 18040-2 (Quellen 7 bis 9). Bewegungsflächenmaße und die Überlagerungsregel entsprechen dem Normtext der Fassung 2011-09, wie er in den Planungsgrundlagen des Bayerischen Staatsministeriums (Liste der Technischen Baubestimmungen) veröffentlicht ist (Quelle 12). Die kostenpflichtige DIN-Originalausgabe und mögliche Folgeausgaben haben wir nicht erworben; für private Umbauten dient die Norm meist als Planungshilfe, nicht als Rechtsstandard."
       },
       "paragraphs_after": [
+        "Drei Details helfen bei kleinem Grundriss weiter: Drehflügeltüren dürfen nicht ins Bad hinein schlagen, weil die Tür sonst blockiert werden kann, und sie muss sich im Notfall von außen entriegeln lassen.[11] Eine bodengleiche Dusche mit höchstens 2 Prozent Gefälle kann zugleich als Bewegungsfläche für das WC mitzählen und spart dadurch Fläche.[10] Die Überlagerungsregel steht ausdrücklich im Normtext: Bewegungsflächen dürfen sich überlagern (Abschnitt 5.5.2 der Fassung 2011-09).[12]",
         "Ob Ihr vorhandenes Bad diese Flächen tatsächlich hergibt, beantwortet kein Online-Rechner: Türanschlag, Fenster, Heizkörper und Rohrlagen entscheiden mit. Lassen Sie den Betrieb im Grundriss zeigen, wo die Bewegungsflächen liegen und welche Nutzung dann möglich ist. Genau dieses Ergebnis gehört in das Angebot; wie Sie Angebote auf denselben Umfang bringen und den Eigenanteil rechnen, zeigt unser Ratgeber [Badumbau-Kosten](/badumbau-kosten.html)."
       ]
     },
@@ -262,7 +263,7 @@
     },
     {
       "question": "Wie plane ich ein barrierefreies Badezimmer?",
-      "answer": "Gehen Sie in zwei Schritten vor: Erst beschreiben Sie die Alltagshürden, dann prüfen Sie die Platzverhältnisse gegen Planungsmaße. Nach DIN 18040-2 planen Fachbetriebe vor WC, Waschtisch, Dusche und Wanne Bewegungsflächen von 120 × 120 Zentimetern, rollstuhlgerecht 150 × 150 Zentimeter, und eine Türbreite von mindestens 80 Zentimeter.[7][8] Diese Werte sind eine Planungshilfe, keine Rechtsvorschrift; die Bewegungsflächen dürfen sich überlagern. Ob Ihr Bad sie umsetzen kann, zeigt der Fachbetrieb im Grundriss und mit Aufmaß vor Ort.[7]"
+      "answer": "Prüfen Sie drei Fragen, bevor Sie ein Angebot anfordern. Erstens die Türrichtung: Drehflügeltüren dürfen nicht ins Bad hinein schlagen, weil die Tür sonst blockiert werden kann, und sie muss sich im Notfall von außen entriegeln lassen.[11] Zweitens die Flächen: Vor WC, Waschtisch, Dusche und Wanne sind je 120 × 120 Zentimeter Bewegungsfläche geplant, rollstuhlgerecht 150 × 150 Zentimeter; die Bewegungsflächen dürfen sich überlagern, und eine bodengleiche Dusche mit höchstens 2 Prozent Gefälle kann zugleich als Bewegungsfläche für das WC zählen.[7][10][12] Drittens die Nutzung: Welches Hilfsmittel oder welcher Rollstuhl gehört dazu, von welcher Seite setzt die Person um und braucht sie eine helfende Person daneben?[10] Dazu kommt die Türbreite von mindestens 80 Zentimeter, rollstuhlgerecht 90.[7][8] Diese Werte sind eine Planungshilfe, keine Rechtsvorschrift; ob Ihr Bad sie umsetzen kann, zeigt der Fachbetrieb im Grundriss und mit Aufmaß vor Ort.[7]"
     }
   ],
   "sources": [
@@ -310,6 +311,21 @@
       "title": "[9] SeniorBad GmbH – Barrierefreie Dusche: Maße nach DIN 18040-2 (Anbieter-Planungstabelle)",
       "url": "https://www.seniorbad.de/barrierefreie-dusche-masse",
       "checked_at": "2026-12-01"
+    },
+    {
+      "title": "[10] Barrierefreie-Immobilie.de – Barrierefreie Badplanung nach DIN 18040-2 (Tür, 2-%-Gefälle, Umsetzseite)",
+      "url": "https://www.barrierefreie-immobilie.de/barrierefreies-wohnen/innenraeume/bad/barrierefreie-badplanung/",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "title": "[11] nullbarriere.de – DIN 18040-2: Bad, WC (Drehtüren, Notfall-Entriegelung)",
+      "url": "https://nullbarriere.de/din18040-2-bad.htm",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "title": "[12] Bayerisches Staatsministerium der Finanzen und für Heimat – Planungsgrundlagen DIN 18040-1/-2 (mit Normtext DIN 18040-2:2011-09, Abschn. 5.5.2)",
+      "url": "https://stmb.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf",
+      "checked_at": "2026-12-03"
     }
   ],
   "image": {

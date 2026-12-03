@@ -302,3 +302,14 @@ Bewegung im Verlauf (Fenster übergreifend):
   ASB-Bundesseite trägt den Testsieger-Claim nicht mehr (Redirect auf pflege-zu-hause) — als Beleg ungeeignet,
   Attribution daher ausdrücklich „nach Darstellung des ASB". Citability live 48.3 → 51.2 (>= 51,0-Gate erfüllt);
   Pos-26.5-Verlauf von „hausnotruf-anbieter" im nächsten Fenster als Erfolgsmessung nehmen.
+
+- Hinweis an Miner-Läufe (03.12., Commit siehe git log): **Empfehlung 5 ist erledigt** — /bad-umbau-barrierefrei.html
+  ergänzt den 3-Fragen-Schnell-Check als FAQ-Antwort (Türrichtung → Flächen → Nutzung/Umsetzseite) und im
+  Planungs-Abschnitt die Türrichtung (Drehflügeltüren nicht ins Bad schlagen, Notfall-Entriegelung von außen [11]),
+  die 2-%-Gefälle-Dusche als WC-Bewegungsfläche [10] und die Offizialisierung der Überlagerungsregel: Maße +
+  Überlagerung jetzt am Normtext DIN 18040-2:2011-09 Abschn. 5.5.2 belegt, wie er in den Planungsgrundlagen des
+  Bayerischen Staatsministeriums (ltTB) veröffentlicht ist [12] — die Kerntabelle hängt nicht mehr nur an
+  Planungsportalen. Neue Quellen [10][11][12], alle 03.12. verbatim verifiziert (13/13,
+  research/evidence/bad-umbau-planung-031226/). Citability lokal 52.5 -> 52.7; Pos-5.3-Verlauf der Query im
+  nächsten Fenster als Erfolgsmessung nehmen. Gleichzeitig Test-Fix: checklists.spec.mjs Spiegel-Map
+  badumbau-kosten 6/2/4 -> 8/3/6 (seit 1a4af1f deterministisch rot an HEAD).

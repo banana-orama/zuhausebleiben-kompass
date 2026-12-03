@@ -1,0 +1,15 @@
+{
+ "bfi_overlap": true,
+ "bfi_door_outside": true,
+ "bfi_door_enriegel": true,
+ "bfi_2pct": true,
+ "bfi_120": true,
+ "bfi_150": true,
+ "nb_door_block": true,
+ "nb_door_enriegel": true,
+ "nb_overlap": true,
+ "stmb_overlap": true,
+ "stmb_150_objekte": true,
+ "stmb_120": true,
+ "stmb_bad_wanne": true
+}
