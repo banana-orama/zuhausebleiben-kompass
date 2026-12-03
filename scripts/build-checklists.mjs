@@ -57,8 +57,8 @@ const CHECKLISTS = [
     intro: 'Monatliche Gebühr, Basistarif, Zusatzleistungen und Vertrag: Mit dieser Vergleichscheckliste stellen Sie Hausnotruf-Anbieter Nebeneinander und erkennen, was wirklich enthalten ist.',
     howto: 'Tragen Sie die Antworten je Anbieter in die gleiche Zeile ein. Erst wenn zwei Anbieter alle Punkte schriftlich beantwortet haben, lohnt der Preisvergleich.',
     blocks: [
-      {t: 'ul', sec: 5, title: 'Anbieter-Vergleichspunkte zum Abhaken'},
-      {t: 'table', sec: 2, title: 'Zusatzleistungen klar vom Basistarif trennen'}
+      {t: 'ul', sec: 8, title: 'Anbieter-Vergleichspunkte zum Abhaken'},
+      {t: 'table', sec: 5, title: 'Zusatzleistungen klar vom Basistarif trennen'}
     ]
   },
   {

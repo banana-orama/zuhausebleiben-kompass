@@ -13,7 +13,7 @@ const BASE = 'https://zuhausebleiben-kompass.de';
 const CHECKLISTS = {
   'pflegegrad-antrag-ablauf-fristen': [['ol', 1], ['table', 2], ['ol', 3]],
   'hilfsmittel-pflegekasse-uebernahme': [['ol', 5], ['table', 2], ['table', 3]],
-  'hausnotruf-kosten-anbieter-vergleich': [['ul', 5], ['table', 2]],
+  'hausnotruf-kosten-anbieter-vergleich': [['ul', 8], ['table', 5]],
   'treppenlift-firmen-vergleich': [['table', 6], ['ol', 7], ['ul', 4]],
   'tuerbreiten-schwellen-schnellcheck': [['ul', 0], ['table', 2], ['ul', 6]],
   'badumbau-angebote-vergleichen': [['table', 2], ['ol', 7], ['ul', 0]],

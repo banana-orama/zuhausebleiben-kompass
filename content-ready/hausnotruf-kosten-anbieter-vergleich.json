@@ -18,6 +18,12 @@
         "Drei große Anbieter nennen auf ihren Bundesseiten einen Einstiegspreis: Malteser (Grundsicherheit 27,00 €), Johanniter (Basispaket „ab 27,00 €“) und das DRK („> 27 Euro monatlich“).[5][6][7] ASB, Caritas, Diakonie und AWO veröffentlichen bundesweit keine Preise, weil örtliche Gliederungen und Kreisverbände ihre Tarife selbst festlegen – die Beispiele aus zwei Regionen zeigen, wie stark das nach oben abweichen kann.[9][10][11][12]",
         "Alle Angaben sind Hersteller- bzw. Verbandsangaben, geprüft am 02.12.2026 – kein Preisvergleich mit Testurteil und keine Empfehlung. Verbindlich ist allein das schriftliche Angebot des regionalen Anbieters; bitten Sie genau um diesen Preis."
       ],
+      "paragraphs_after": [
+        "Fragen Sie jeden Anbieter konkret, was die monatliche Gebühr enthält und was extra kostet; erst zwei schriftlich beantwortete Angebote ergeben einen echten Vergleich."
+      ]
+    },
+    {
+      "heading": "Welche Preise nennen die großen Hausnotruf-Verbände?",
       "table": {
         "headers": [
           "Anbieter bzw. Verband",
@@ -76,9 +82,19 @@
           ]
         ],
         "note": "Alle Preise sind Hersteller- bzw. Verbandsangaben, kein Produkttest und kein Preisvergleich mit Testurteil. DRK-Regionalpreis und Diakonia-Preisliste zeigen exemplarisch, wie stark Tarife regional abweichen; die Verbraucherzentrale-Spanne wurde am 02.12.2026 auf der Quellenseite geprüft."
-      },
-      "paragraphs_after": [
-        "Fragen Sie jeden Anbieter konkret, was die monatliche Gebühr enthält und was extra kostet; erst zwei schriftlich beantwortete Angebote ergeben einen echten Vergleich."
+      }
+    },
+    {
+      "heading": "Worauf sollten Sie Hausnotruf-Anbieter vor Vertragsabschluss prüfen?",
+      "paragraphs": [
+        "Vier Kriterien entscheiden, was ein Hausnotruf-Vertrag enthalten muss, und alle vier prüfen Sie schriftlich, bevor Sie unterschreiben. 1) Laufzeit: Ob der Vertrag ohne Mindestlaufzeit auskommt, steht im Angebot; der Malteser wirbt mit monatlicher Kündbarkeit zum Monatsende.[3] 2) Kündigung: Fristen und Form stehen in den Vertragsbedingungen des Anbieters; kündigen Sie schriftlich und lassen Sie den Eingang bestätigen. Bei Abschluss online oder am Telefon gilt das gesetzliche Widerrufsrecht.[4] 3) Geräterückgabe: Klären Sie vor Vertragsabschluss, was bei Vertragsende mit Basisstation, Notrufknopf und hinterlegten Schlüsseln geschieht, und lassen Sie sich die Antwort schriftlich geben. 4) Datenschutz: Fragen Sie, welche Gesundheitsdaten die Zentrale speichert, wer sie einsehen darf und wann sie gelöscht werden; solche Antworten holen Sie per E-Mail ein, damit sie belegbar bleiben.",
+        "Halten Sie die Antworten je Anbieter nebeneinander, dann sehen Sie Unterschiede bei Laufzeit, Kündigung, Rückgabe und Datenschutz auf einen Blick."
+      ]
+    },
+    {
+      "heading": "Was sagt der Stiftung-Warentest-Test von 2018?",
+      "paragraphs": [
+        "Was 2018 geprüft wurde: Stiftung Warentest testete neun Hausnotrufdienste (Ausgabe 8/2018), die Gesamturteile reichten von befriedigend bis mangelhaft, kein Anbieter war uneingeschränkt zu empfehlen.[13] Nach Darstellung des ASB ging der ASB-Hausnotruf als Testsieger hervor, als einziger der neun Dienste mit der Note 2,7 (Befriedigend).[14] Der Test stammt von 2018; Tarife, Verträge und Services können sich seitdem geändert haben, prüfen Sie die aktuellen Anbieterangaben vor einer Entscheidung selbst."
       ]
     },
     {
@@ -310,6 +326,16 @@
       "title": "AWO Duisburg: Hausnotruf – Paketpreise (Regionalbeispiel)",
       "url": "https://www.awo-duisburg.de/senioren-wohnen-pflege/hausnotruf/",
       "checked_at": "2026-12-02"
+    },
+    {
+      "title": "Stiftung Warentest: Hausnotruf – Wer Oma hilft, wenn sie stürzt (test 8/2018, 9 Hausnotrufdienste)",
+      "url": "https://www.test.de/Hausnotrufe-im-Test-4270637-0/",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "title": "ASB Landesverband Saarland: ASB-Hausnotruf Testsieger bei Stiftung Warentest (ASB-Darstellung, 14.11.2018)",
+      "url": "https://www.asb-saarland.de/news/archiv/testsieger-hausnotruf",
+      "checked_at": "2026-12-03"
     }
   ],
   "image": {

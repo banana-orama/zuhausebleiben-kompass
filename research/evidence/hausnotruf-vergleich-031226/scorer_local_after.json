@@ -1,0 +1,394 @@
+{
+  "url": "http://127.0.0.1:8647/hausnotruf-kosten-anbieter-vergleich.html",
+  "total_blocks_analyzed": 15,
+  "average_citability_score": 51.2,
+  "optimal_length_passages": 10,
+  "grade_distribution": {
+    "A": 0,
+    "B": 1,
+    "C": 8,
+    "D": 5,
+    "F": 1
+  },
+  "top_5_citable": [
+    {
+      "heading": "Worauf sollten Sie Hausnotruf-Anbieter vor Vertragsabschluss pr\u00c3\u00bcfen?",
+      "word_count": 137,
+      "total_score": 69,
+      "grade": "B",
+      "label": "Good Citability",
+      "breakdown": {
+        "answer_block_quality": 30,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Vier Kriterien entscheiden, was ein Hausnotruf-Vertrag enthalten muss, und alle vier pr\u00c3\u00bcfen Sie schriftlich, bevor Sie unterschreiben. 1) Laufzeit: Ob der Vertrag ohne Mindestlaufzeit auskommt, steht im Angebot; der Malteser..."
+    },
+    {
+      "heading": "Zusatzleistungen sauber vom Basistarif trennen",
+      "word_count": 166,
+      "total_score": 61,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 25,
+        "structural_readability": 9,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Verbraucherzentrale nennt typische Zusatzleistungen (November 2026): 1) Schl\u00c3\u00bcsselhinterlegung, 2) regelm\u00c3\u00a4\u00c3\u009fige Kontrollanrufe, 3) Falldetektoren und 4) mobile Notrufsysteme f\u00c3\u00bcr unterwegs; der m\u00c3\u00b6gliche Aufwand liegt bei 30 bis 80 Euro zus\u00c3\u00a4tzlich..."
+    },
+    {
+      "heading": "Wann ein Hausnotruf sinnvoll ist \u00e2\u0080\u0093 und wann eher nicht",
+      "word_count": 136,
+      "total_score": 61,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 22,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 0,
+        "uniqueness_signals": 2
+      },
+      "preview": "Ob ein Hausnotruf zu Ihrer Situation passt, h\u00c3\u00a4ngt davon ab, was im Notfall passieren soll. Ein Hausnotruf verbindet den Notfallknopf mit einer besetzten Zentrale, die im Ernstfall erste Schritte einleitet;..."
+    },
+    {
+      "heading": "Transparenz und Grenzen",
+      "word_count": 144,
+      "total_score": 61,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 22,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Zur Transparenz geh\u00c3\u00b6rt auch, was dieses Portal nicht tut: Betreiber ist Tobias Batke; der Ratgeber wurde mit KI-Unterst\u00c3\u00bctzung aus \u00c3\u00b6ffentlich zug\u00c3\u00a4nglichen Quellen erarbeitet. Wir betreiben keine Hausnotrufzentrale, vermitteln keine Vertr\u00c3\u00a4ge..."
+    },
+    {
+      "heading": "Wof\u00c3\u00bcr die monatliche Geb\u00c3\u00bchr da ist \u00e2\u0080\u0093 und was dazugeh\u00c3\u00b6ren sollte",
+      "word_count": 134,
+      "total_score": 60,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 21,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die monatliche Geb\u00c3\u00bchr zahlt vor allem die 24-Stunden-Erreichbarkeit der Notrufzentrale. Nach Darstellung der Verbraucherzentrale enth\u00c3\u00a4lt ein Basistarif vier Bausteine: 1) die Bereitstellung des Ger\u00c3\u00a4ts, 2) einen Funksender als Armband oder..."
+    }
+  ],
+  "bottom_5_citable": [
+    {
+      "heading": "Erst informieren.Dann in Ruhe entscheiden.",
+      "word_count": 41,
+      "total_score": 32,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 17,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "ZuhauseBleiben Kompass nimmt bewusst keine Kontaktdaten oder Angaben zur Pflegebed\u00c3\u00bcrftigkeit entgegen. Gekennzeichnete Partnerplatzierungen (Anzeige, rel-sponsored) verweisen auf Partnerprogramme \u00e2\u0080\u0094 die Kontakt- und Angebots\u00c3\u00bcbergabe erfolgt vollst\u00c3\u00a4ndig auf deren Seiten. Nutzen Sie..."
+    },
+    {
+      "heading": "Quellen und Anbieterangaben",
+      "word_count": 136,
+      "total_score": 35,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 1,
+        "self_containment": 25,
+        "structural_readability": 5,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Herstellerquellen beschreiben deren eigene Angebote; sie sind kein unabh\u00c3\u00a4ngiger Produkttest. Verbraucherzentrale: Hausnotrufsysteme erkl\u00c3\u00a4rt \u00e2\u0080\u0093 Funktionen, Vorteile, Kosten\u00e2\u0080\u0094 gepr\u00c3\u00bcft 2026-12-02Bundesgesundheitsministerium: Pflegehilfsmittel\u00e2\u0080\u0094 gepr\u00c3\u00bcft 2026-11-04Malteser: Hausnotruf \u00e2\u0080\u0093 Anbieterangaben zu Tarifstruktur und K\u00c3\u00bcndigung\u00e2\u0080\u0094 gepr\u00c3\u00bcft..."
+    },
+    {
+      "heading": "Anbieterlandschaft: Wohlfahrtsverb\u00c3\u00a4nde, private Firmen und regionale Tr\u00c3\u00a4ger",
+      "word_count": 111,
+      "total_score": 37,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 5,
+        "self_containment": 22,
+        "structural_readability": 8,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Drei gro\u00c3\u009fe Anbieter nennen auf ihren Bundesseiten einen Einstiegspreis: Malteser (Grundsicherheit 27,00 \u00e2\u0082\u00ac), Johanniter (Basispaket \u00e2\u0080\u009eab 27,00 \u00e2\u0082\u00ac\u00e2\u0080\u009c) und das DRK (\u00e2\u0080\u009e> 27 Euro monatlich\u00e2\u0080\u009c).[5][6][7]ASB, Caritas, Diakonie und AWO ver\u00c3\u00b6ffentlichen..."
+    },
+    {
+      "heading": "H\u00c3\u00a4ufige Fragen",
+      "word_count": 413,
+      "total_score": 39,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 8,
+        "self_containment": 15,
+        "structural_readability": 12,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Verbraucherzentrale nennt f\u00c3\u00bcr den Basistarif meist 27 bis 40 Euro monatlich, abh\u00c3\u00a4ngig von Leistung und Region.[1]Zusatzleistungen k\u00c3\u00b6nnen laut Verbraucherzentrale 30 bis 80 Euro monatlich dazukosten.[1]Vergleichen Sie den Gesamtumfang, nicht..."
+    },
+    {
+      "heading": "Hausnotruf: Kosten, Anbieter und was Vertr\u00c3\u00a4ge wirklich enthalten",
+      "word_count": 129,
+      "total_score": 41,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 22,
+        "structural_readability": 8,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Herausgeber:Tobias Batke\u00c2\u00b7 Mit KI-Unterst\u00c3\u00bctzung erstellt \u00c2\u00b7 Quellenstand: 2026-12-02 Meist 27 bis 40 Euro monatlich kostet ein Hausnotruf-Basistarif (Verbraucherzentrale-Angabe) \u00e2\u0080\u0094 bei Pflegegrad 2 oder h\u00c3\u00b6her \u00c3\u00bcbernimmt die Pflegekasse davon bis zu..."
+    }
+  ],
+  "all_blocks": [
+    {
+      "heading": "Hausnotruf: Kosten, Anbieter und was Vertr\u00c3\u00a4ge wirklich enthalten",
+      "word_count": 129,
+      "total_score": 41,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 22,
+        "structural_readability": 8,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Herausgeber:Tobias Batke\u00c2\u00b7 Mit KI-Unterst\u00c3\u00bctzung erstellt \u00c2\u00b7 Quellenstand: 2026-12-02 Meist 27 bis 40 Euro monatlich kostet ein Hausnotruf-Basistarif (Verbraucherzentrale-Angabe) \u00e2\u0080\u0094 bei Pflegegrad 2 oder h\u00c3\u00b6her \u00c3\u00bcbernimmt die Pflegekasse davon bis zu..."
+    },
+    {
+      "heading": "Wof\u00c3\u00bcr die monatliche Geb\u00c3\u00bchr da ist \u00e2\u0080\u0093 und was dazugeh\u00c3\u00b6ren sollte",
+      "word_count": 134,
+      "total_score": 60,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 21,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die monatliche Geb\u00c3\u00bchr zahlt vor allem die 24-Stunden-Erreichbarkeit der Notrufzentrale. Nach Darstellung der Verbraucherzentrale enth\u00c3\u00a4lt ein Basistarif vier Bausteine: 1) die Bereitstellung des Ger\u00c3\u00a4ts, 2) einen Funksender als Armband oder..."
+    },
+    {
+      "heading": "Anbieterlandschaft: Wohlfahrtsverb\u00c3\u00a4nde, private Firmen und regionale Tr\u00c3\u00a4ger",
+      "word_count": 111,
+      "total_score": 37,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 5,
+        "self_containment": 22,
+        "structural_readability": 8,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Drei gro\u00c3\u009fe Anbieter nennen auf ihren Bundesseiten einen Einstiegspreis: Malteser (Grundsicherheit 27,00 \u00e2\u0082\u00ac), Johanniter (Basispaket \u00e2\u0080\u009eab 27,00 \u00e2\u0082\u00ac\u00e2\u0080\u009c) und das DRK (\u00e2\u0080\u009e> 27 Euro monatlich\u00e2\u0080\u009c).[5][6][7]ASB, Caritas, Diakonie und AWO ver\u00c3\u00b6ffentlichen..."
+    },
+    {
+      "heading": "Welche Preise nennen die gro\u00c3\u009fen Hausnotruf-Verb\u00c3\u00a4nde?",
+      "word_count": 144,
+      "total_score": 44,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 13,
+        "self_containment": 25,
+        "structural_readability": 2,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Anbieter bzw. VerbandBasis-/Einstiegspreis (monatlich)Art der AngabeQuelle & AbrufdatumMalteserGrundsicherheit 27,00 \u00e2\u0082\u00ac; Ausbaustufen Komplettsicherheit 60,40 \u00e2\u0082\u00ac und Komplettsicherheit Plus 64,90 \u00e2\u0082\u00acBundesseite (Preis\u00c3\u00bcbersicht)Herstellerangabe, 02.12.2026.[5]JohanniterBasispaket \u00e2\u0080\u009eab 27,00 \u00e2\u0082\u00ac\u00e2\u0080\u009c (ohne Pflegegrad); laut Seite k\u00c3\u00b6nnen Preise..."
+    },
+    {
+      "heading": "Worauf sollten Sie Hausnotruf-Anbieter vor Vertragsabschluss pr\u00c3\u00bcfen?",
+      "word_count": 137,
+      "total_score": 69,
+      "grade": "B",
+      "label": "Good Citability",
+      "breakdown": {
+        "answer_block_quality": 30,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Vier Kriterien entscheiden, was ein Hausnotruf-Vertrag enthalten muss, und alle vier pr\u00c3\u00bcfen Sie schriftlich, bevor Sie unterschreiben. 1) Laufzeit: Ob der Vertrag ohne Mindestlaufzeit auskommt, steht im Angebot; der Malteser..."
+    },
+    {
+      "heading": "Was sagt der Stiftung-Warentest-Test von 2018?",
+      "word_count": 65,
+      "total_score": 59,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 30,
+        "self_containment": 17,
+        "structural_readability": 8,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was 2018 gepr\u00c3\u00bcft wurde: Stiftung Warentest testete neun Hausnotrufdienste (Ausgabe 8/2018), die Gesamturteile reichten von befriedigend bis mangelhaft, kein Anbieter war uneingeschr\u00c3\u00a4nkt zu empfehlen.[13]Nach Darstellung des ASB ging der ASB-Hausnotruf..."
+    },
+    {
+      "heading": "Zusatzleistungen sauber vom Basistarif trennen",
+      "word_count": 166,
+      "total_score": 61,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 25,
+        "structural_readability": 9,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Verbraucherzentrale nennt typische Zusatzleistungen (November 2026): 1) Schl\u00c3\u00bcsselhinterlegung, 2) regelm\u00c3\u00a4\u00c3\u009fige Kontrollanrufe, 3) Falldetektoren und 4) mobile Notrufsysteme f\u00c3\u00bcr unterwegs; der m\u00c3\u00b6gliche Aufwand liegt bei 30 bis 80 Euro zus\u00c3\u00a4tzlich..."
+    },
+    {
+      "heading": "Pflegekasse: 27 Euro monatlich, aber nur unter Voraussetzungen",
+      "word_count": 137,
+      "total_score": 57,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 19,
+        "self_containment": 25,
+        "structural_readability": 9,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was die Pflegekasse zum Hausnotruf beitr\u00c3\u00a4gt, ist im Basistarif gedeckelt: bis zu 27 Euro monatlich netto (April 2026) nach Angaben der Verbraucherzentrale.[1]Pflegegrad, weitgehendes Alleinsein und die Notfallkriterien pr\u00c3\u00bcft der Medizinische..."
+    },
+    {
+      "heading": "Vertrag, Laufzeit und Widerruf ohne Rechtsberatung verstehen",
+      "word_count": 151,
+      "total_score": 59,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 20,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Hausnotrufvertr\u00c3\u00a4ge laufen monatlich weiter; Laufzeit und K\u00c3\u00bcndigungsfrist stehen im Angebot. F\u00c3\u00bcr \u00c3\u00bcbliche Muster lohnt ein Blick in die Vertragsbedingungen der Anbieter vor Ort: Der Malteser wirbt mit monatlicher K\u00c3\u00bcndbarkeit zum..."
+    },
+    {
+      "heading": "Anbieter-Vergleichscheckliste zum Ausdrucken",
+      "word_count": 149,
+      "total_score": 53,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 25,
+        "structural_readability": 5,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Nehmen Sie die Liste zum Beratungsgespr\u00c3\u00a4ch mit oder nutzen Sie sie am Telefon. Notieren Sie Antworten mit Datum und Ansprechpartner; lassen Sie sich Zusagen schriftlich geben. Sie m\u00c3\u00bcssen am ersten..."
+    },
+    {
+      "heading": "Wann ein Hausnotruf sinnvoll ist \u00e2\u0080\u0093 und wann eher nicht",
+      "word_count": 136,
+      "total_score": 61,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 22,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 0,
+        "uniqueness_signals": 2
+      },
+      "preview": "Ob ein Hausnotruf zu Ihrer Situation passt, h\u00c3\u00a4ngt davon ab, was im Notfall passieren soll. Ein Hausnotruf verbindet den Notfallknopf mit einer besetzten Zentrale, die im Ernstfall erste Schritte einleitet;..."
+    },
+    {
+      "heading": "Transparenz und Grenzen",
+      "word_count": 144,
+      "total_score": 61,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 22,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Zur Transparenz geh\u00c3\u00b6rt auch, was dieses Portal nicht tut: Betreiber ist Tobias Batke; der Ratgeber wurde mit KI-Unterst\u00c3\u00bctzung aus \u00c3\u00b6ffentlich zug\u00c3\u00a4nglichen Quellen erarbeitet. Wir betreiben keine Hausnotrufzentrale, vermitteln keine Vertr\u00c3\u00a4ge..."
+    },
+    {
+      "heading": "H\u00c3\u00a4ufige Fragen",
+      "word_count": 413,
+      "total_score": 39,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 8,
+        "self_containment": 15,
+        "structural_readability": 12,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Verbraucherzentrale nennt f\u00c3\u00bcr den Basistarif meist 27 bis 40 Euro monatlich, abh\u00c3\u00a4ngig von Leistung und Region.[1]Zusatzleistungen k\u00c3\u00b6nnen laut Verbraucherzentrale 30 bis 80 Euro monatlich dazukosten.[1]Vergleichen Sie den Gesamtumfang, nicht..."
+    },
+    {
+      "heading": "Quellen und Anbieterangaben",
+      "word_count": 136,
+      "total_score": 35,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 1,
+        "self_containment": 25,
+        "structural_readability": 5,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Herstellerquellen beschreiben deren eigene Angebote; sie sind kein unabh\u00c3\u00a4ngiger Produkttest. Verbraucherzentrale: Hausnotrufsysteme erkl\u00c3\u00a4rt \u00e2\u0080\u0093 Funktionen, Vorteile, Kosten\u00e2\u0080\u0094 gepr\u00c3\u00bcft 2026-12-02Bundesgesundheitsministerium: Pflegehilfsmittel\u00e2\u0080\u0094 gepr\u00c3\u00bcft 2026-11-04Malteser: Hausnotruf \u00e2\u0080\u0093 Anbieterangaben zu Tarifstruktur und K\u00c3\u00bcndigung\u00e2\u0080\u0094 gepr\u00c3\u00bcft..."
+    },
+    {
+      "heading": "Erst informieren.Dann in Ruhe entscheiden.",
+      "word_count": 41,
+      "total_score": 32,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 17,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "ZuhauseBleiben Kompass nimmt bewusst keine Kontaktdaten oder Angaben zur Pflegebed\u00c3\u00bcrftigkeit entgegen. Gekennzeichnete Partnerplatzierungen (Anzeige, rel-sponsored) verweisen auf Partnerprogramme \u00e2\u0080\u0094 die Kontakt- und Angebots\u00c3\u00bcbergabe erfolgt vollst\u00c3\u00a4ndig auf deren Seiten. Nutzen Sie..."
+    }
+  ]
+}
