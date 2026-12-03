@@ -1,0 +1,394 @@
+{
+  "url": "https://zuhausebleiben-kompass.de/badumbau-kosten.html",
+  "total_blocks_analyzed": 15,
+  "average_citability_score": 44.1,
+  "optimal_length_passages": 9,
+  "grade_distribution": {
+    "A": 0,
+    "B": 0,
+    "C": 6,
+    "D": 5,
+    "F": 4
+  },
+  "top_5_citable": [
+    {
+      "heading": "Warum es keinen Festpreis f\u00fcr den Badumbau gibt",
+      "word_count": 160,
+      "total_score": 53,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 20,
+        "self_containment": 25,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Kosten h\u00e4ngen von f\u00fcnf Dingen ab: vom Umfang (einzelne Ma\u00dfnahme, Teilumbau oder Komplettumbau), vom Ausstattungsniveau, vom Zustand des Bestands (Leitungen, Estrich, n\u00f6tige Bodenabsenkung), von der Region und davon, was..."
+    },
+    {
+      "heading": "Kosten senken, ohne an der Sicherheit zu sparen",
+      "word_count": 152,
+      "total_score": 53,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 20,
+        "self_containment": 25,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Sparschraube sitzt nicht am Haltegriff, sondern an Umfang, Ausstattung und Reihenfolge. Drei bew\u00e4hrte Hebel aus den gepr\u00fcften Quellen: Vom Bedarf planen, nicht vom Wunschbad: \u201eManchmal reichen Haltegriffe und ein..."
+    },
+    {
+      "heading": "Steuererm\u00e4\u00dfigung und KfW: Wie \u00e4ndern sie den Eigenanteil?",
+      "word_count": 135,
+      "total_score": 52,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 17,
+        "self_containment": 25,
+        "structural_readability": 8,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Steuererm\u00e4\u00dfigung: Handwerkerleistungen mindern die Einkommensteuer um 20 Prozent der Aufwendungen, h\u00f6chstens um 1.200 Euro im Jahr.[2]Der Abzug gilt nur f\u00fcr Arbeitskosten; Voraussetzung sind eine Rechnung und die Zahlung auf das..."
+    },
+    {
+      "heading": "Checkliste: So sch\u00fctzen Sie Ihr Badumbau-Budget",
+      "word_count": 139,
+      "total_score": 52,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 22,
+        "self_containment": 25,
+        "structural_readability": 5,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Reihenfolge ist gerade bei F\u00f6rderung entscheidend: \u201eErst den Antrag bei der Pflegekasse stellen, mit Kostenvoranschlag, dann die Zusage abwarten, und erst danach den Auftrag unterschreiben. Wer vorher beauftragt, riskiert..."
+    },
+    {
+      "heading": "Beispielrechnung (fiktiv): Wie kommt man vom Angebotsbetrag zum Eigenanteil?",
+      "word_count": 164,
+      "total_score": 51,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 17,
+        "self_containment": 25,
+        "structural_readability": 5,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Rechnung ist ein fiktives Beispiel und zeigt nur die Mechanik \u2014 keine Markt- oder Durchschnittspreise. Der Angebotsbetrag von 18.000 Euro liegt in der ver\u00f6ffentlichten Komplett-Spanne mehrerer Portale (15.000 bis..."
+    }
+  ],
+  "bottom_5_citable": [
+    {
+      "heading": "Grenzen dieses Ratgebers",
+      "word_count": 66,
+      "total_score": 31,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 17,
+        "structural_readability": 5,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die genannten Bandbreiten sind Portal-Richtwerte mit teils anderen Stichtagen \u2014 kein Marktvergleich und keine Kostensch\u00e4tzung f\u00fcr Ihr Bad. Ob die Pflegekasse in Ihrem Fall einen Zuschuss bewilligt, entscheidet sie nach..."
+    },
+    {
+      "heading": "Erst informieren.Dann in Ruhe entscheiden.",
+      "word_count": 41,
+      "total_score": 32,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 17,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "ZuhauseBleiben Kompass nimmt bewusst keine Kontaktdaten oder Angaben zur Pflegebed\u00fcrftigkeit entgegen. Gekennzeichnete Partnerplatzierungen (Anzeige, rel-sponsored) verweisen auf Partnerprogramme \u2014 die Kontakt- und Angebots\u00fcbergabe erfolgt vollst\u00e4ndig auf deren Seiten. Nutzen Sie..."
+    },
+    {
+      "heading": "Passend dazu",
+      "word_count": 20,
+      "total_score": 33,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 10,
+        "self_containment": 15,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Badumbau-Angebote vergleichen: So werden Angebote wirklich vergleichbarZuschuss f\u00fcr wohnumfeldverbessernde Ma\u00dfnahmen beantragenWanne zur Dusche umbauen: So pr\u00fcfen Sie L\u00f6sung und Angebot"
+    },
+    {
+      "heading": "H\u00e4ufige Fragen",
+      "word_count": 297,
+      "total_score": 34,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 17,
+        "structural_readability": 8,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Umbaukosten selbst \u00e4ndern sich nicht \u2014 Sie tragen sie nur ohne Pflegekassen-Zuschuss ganz allein. F\u00f6rderbar bleibt der KfW-Kredit 159 f\u00fcr Barrieren-Abbau, mit Fachunternehmen und ohne Eigenleistungen.[4]Der Investitionszuschuss 455-B ist..."
+    },
+    {
+      "heading": "Quellen und Anbieterangaben",
+      "word_count": 126,
+      "total_score": 36,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 22,
+        "structural_readability": 5,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Herstellerquellen beschreiben deren eigene Angebote; sie sind kein unabh\u00e4ngiger Produkttest. \u00a7 40 SGB XI \u2013 Wohnraumanpassung und Pflegehilfsmittel (Abs. 4 und 7)\u2014 gepr\u00fcft 2026-11-30\u00a7 35a EStG \u2013 Steuererm\u00e4\u00dfigung bei Handwerkerleistungen..."
+    }
+  ],
+  "all_blocks": [
+    {
+      "heading": "Badumbau-Kosten: vom Portal-Richtwert zum Eigenanteil",
+      "word_count": 136,
+      "total_score": 40,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 6,
+        "self_containment": 25,
+        "structural_readability": 5,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Herausgeber:Tobias Batke\u00b7 Mit KI-Unterst\u00fctzung erstellt \u00b7 Quellenstand: 2026-11-30 Ein Badumbau hat keinen Festpreis. Die Ratgeber im Web nennen je nach Umfang zwischen rund 8.000 Euro f\u00fcr einen Teilumbau und \u00fcber..."
+    },
+    {
+      "heading": "Warum es keinen Festpreis f\u00fcr den Badumbau gibt",
+      "word_count": 160,
+      "total_score": 53,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 20,
+        "self_containment": 25,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Kosten h\u00e4ngen von f\u00fcnf Dingen ab: vom Umfang (einzelne Ma\u00dfnahme, Teilumbau oder Komplettumbau), vom Ausstattungsniveau, vom Zustand des Bestands (Leitungen, Estrich, n\u00f6tige Bodenabsenkung), von der Region und davon, was..."
+    },
+    {
+      "heading": "Was die ver\u00f6ffentlichten Zahlen sagen \u2014 und warum liegen sie auseinander?",
+      "word_count": 165,
+      "total_score": 50,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 14,
+        "self_containment": 25,
+        "structural_readability": 6,
+        "statistical_density": 5,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Tabelle fasst die gepr\u00fcften Ratgeber-Seiten zusammen. Vergleichen Sie die Werte nicht 1:1: Ein Portal rechnet mit einem 6-m\u00b2-Bad, das n\u00e4chste mit 6\u20138 m\u00b2. Mal sind Fliesen enthalten, mal nicht...."
+    },
+    {
+      "heading": "Bad barrierefrei umbauen: Was kostet die jeweilige Stufe?",
+      "word_count": 134,
+      "total_score": 49,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 14,
+        "self_containment": 25,
+        "structural_readability": 6,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Direkt geantwortet: Die am 17.11.2026 gepr\u00fcften Portalangaben ergeben drei Stufen. 1) Teilumbau: einfache Ma\u00dfnahmen beginnen bei rund 8.000 Euro. Als Spanne werden 8.000 bis 15.000 Euro genannt.[7]2) Komplettumbau: ver\u00f6ffentlichte Spannen..."
+    },
+    {
+      "heading": "Kostenbausteine: Welche Posten stehen in Angeboten?",
+      "word_count": 149,
+      "total_score": 46,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 11,
+        "self_containment": 25,
+        "structural_readability": 6,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Direkt geantwortet: In Angeboten stehen diese Posten in dieser Gr\u00f6\u00dfenordnung. 1) Bodengleiche Dusche: mit 3.000 bis 7.000 \u20ac publiziert.[7]2) Wannentausch: 4.000 bis 10.000 \u20ac.[6]3) Sanit\u00e4r-Rohinstallation: 2.500 bis 5.500 \u20ac.[10]4) Bodenabsenkung..."
+    },
+    {
+      "heading": "Drei Geldquellen: Was leisten Pflegekasse, Steuer und KfW?",
+      "word_count": 132,
+      "total_score": 49,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 17,
+        "self_containment": 22,
+        "structural_readability": 8,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Vom Angebotsbetrag bis zum Eigenanteil sind drei Wege relevant \u2014 mit sehr unterschiedlichen Regeln: Pflegekasse (Ermessensleistung), Steuererm\u00e4\u00dfigung f\u00fcr Handwerkerleistungen, KfW (Kredit aktiv, Zuschuss ausgesetzt). Pflegekasse: Es ist eine Ermessensleistung \u2014..."
+    },
+    {
+      "heading": "Steuererm\u00e4\u00dfigung und KfW: Wie \u00e4ndern sie den Eigenanteil?",
+      "word_count": 135,
+      "total_score": 52,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 17,
+        "self_containment": 25,
+        "structural_readability": 8,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Steuererm\u00e4\u00dfigung: Handwerkerleistungen mindern die Einkommensteuer um 20 Prozent der Aufwendungen, h\u00f6chstens um 1.200 Euro im Jahr.[2]Der Abzug gilt nur f\u00fcr Arbeitskosten; Voraussetzung sind eine Rechnung und die Zahlung auf das..."
+    },
+    {
+      "heading": "Beispielrechnung (fiktiv): Wie kommt man vom Angebotsbetrag zum Eigenanteil?",
+      "word_count": 164,
+      "total_score": 51,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 17,
+        "self_containment": 25,
+        "structural_readability": 5,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Rechnung ist ein fiktives Beispiel und zeigt nur die Mechanik \u2014 keine Markt- oder Durchschnittspreise. Der Angebotsbetrag von 18.000 Euro liegt in der ver\u00f6ffentlichten Komplett-Spanne mehrerer Portale (15.000 bis..."
+    },
+    {
+      "heading": "Kosten senken, ohne an der Sicherheit zu sparen",
+      "word_count": 152,
+      "total_score": 53,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 20,
+        "self_containment": 25,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Sparschraube sitzt nicht am Haltegriff, sondern an Umfang, Ausstattung und Reihenfolge. Drei bew\u00e4hrte Hebel aus den gepr\u00fcften Quellen: Vom Bedarf planen, nicht vom Wunschbad: \u201eManchmal reichen Haltegriffe und ein..."
+    },
+    {
+      "heading": "Checkliste: So sch\u00fctzen Sie Ihr Badumbau-Budget",
+      "word_count": 139,
+      "total_score": 52,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 22,
+        "self_containment": 25,
+        "structural_readability": 5,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Reihenfolge ist gerade bei F\u00f6rderung entscheidend: \u201eErst den Antrag bei der Pflegekasse stellen, mit Kostenvoranschlag, dann die Zusage abwarten, und erst danach den Auftrag unterschreiben. Wer vorher beauftragt, riskiert..."
+    },
+    {
+      "heading": "Grenzen dieses Ratgebers",
+      "word_count": 66,
+      "total_score": 31,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 17,
+        "structural_readability": 5,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die genannten Bandbreiten sind Portal-Richtwerte mit teils anderen Stichtagen \u2014 kein Marktvergleich und keine Kostensch\u00e4tzung f\u00fcr Ihr Bad. Ob die Pflegekasse in Ihrem Fall einen Zuschuss bewilligt, entscheidet sie nach..."
+    },
+    {
+      "heading": "H\u00e4ufige Fragen",
+      "word_count": 297,
+      "total_score": 34,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 17,
+        "structural_readability": 8,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Umbaukosten selbst \u00e4ndern sich nicht \u2014 Sie tragen sie nur ohne Pflegekassen-Zuschuss ganz allein. F\u00f6rderbar bleibt der KfW-Kredit 159 f\u00fcr Barrieren-Abbau, mit Fachunternehmen und ohne Eigenleistungen.[4]Der Investitionszuschuss 455-B ist..."
+    },
+    {
+      "heading": "Quellen und Anbieterangaben",
+      "word_count": 126,
+      "total_score": 36,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 22,
+        "structural_readability": 5,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Herstellerquellen beschreiben deren eigene Angebote; sie sind kein unabh\u00e4ngiger Produkttest. \u00a7 40 SGB XI \u2013 Wohnraumanpassung und Pflegehilfsmittel (Abs. 4 und 7)\u2014 gepr\u00fcft 2026-11-30\u00a7 35a EStG \u2013 Steuererm\u00e4\u00dfigung bei Handwerkerleistungen..."
+    },
+    {
+      "heading": "Passend dazu",
+      "word_count": 20,
+      "total_score": 33,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 10,
+        "self_containment": 15,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Badumbau-Angebote vergleichen: So werden Angebote wirklich vergleichbarZuschuss f\u00fcr wohnumfeldverbessernde Ma\u00dfnahmen beantragenWanne zur Dusche umbauen: So pr\u00fcfen Sie L\u00f6sung und Angebot"
+    },
+    {
+      "heading": "Erst informieren.Dann in Ruhe entscheiden.",
+      "word_count": 41,
+      "total_score": 32,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 17,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "ZuhauseBleiben Kompass nimmt bewusst keine Kontaktdaten oder Angaben zur Pflegebed\u00fcrftigkeit entgegen. Gekennzeichnete Partnerplatzierungen (Anzeige, rel-sponsored) verweisen auf Partnerprogramme \u2014 die Kontakt- und Angebots\u00fcbergabe erfolgt vollst\u00e4ndig auf deren Seiten. Nutzen Sie..."
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "url": "https://zuhausebleiben-kompass.de/treppenlift-kosten.html",
+  "total_blocks_analyzed": 15,
+  "average_citability_score": 52.4,
+  "optimal_length_passages": 9,
+  "grade_distribution": {
+    "A": 0,
+    "B": 0,
+    "C": 11,
+    "D": 2,
+    "F": 2
+  },
+  "top_5_citable": [
+    {
+      "heading": "Ein echtes Herstellerpreisbeispiel \u2013 keine Marktpreisspanne",
+      "word_count": 148,
+      "total_score": 61,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 20,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Konkrete Zahlen liefert ein Herstellerpreisbeispiel statt einer Marktpreisspanne, denn was Ihre Treppe am Ende kostet, entscheidet sich am konkreten Modell: TK Home Solutions bewirbt auf seiner Startseite den S100 f\u00fcr..."
+    },
+    {
+      "heading": "Transparenz und Grenzen",
+      "word_count": 134,
+      "total_score": 61,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 22,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Zur Transparenz geh\u00f6rt auch, was dieses Portal nicht tut: Betreiber ist Tobias Batke; der Ratgeber wurde mit KI-Unterst\u00fctzung aus \u00f6ffentlich zug\u00e4nglichen Quellen erarbeitet. Wir haben keine Treppenlifte eingebaut, keine physischen..."
+    },
+    {
+      "heading": "Warum eine allgemeine Preisliste Ihre Treppe nicht abbildet",
+      "word_count": 134,
+      "total_score": 60,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Eine allgemeine Preisliste nennt selten den Betrag, den Ihre Treppe am Ende haben wird, denn Treppenverlauf, Treppenl\u00e4nge und die gew\u00e4hlte Technik bestimmen den Preis. Dasselbe Modell kann je nach Ausf\u00fchrung..."
+    },
+    {
+      "heading": "Diese Bestandteile geh\u00f6ren in Ihre Kostenaufstellung",
+      "word_count": 157,
+      "total_score": 60,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Verbraucherzentrale r\u00e4t zum Einzelnachweis der Leistungen, zu einem m\u00f6glichst vereinbarten Festpreis f\u00fcr den Einbau und zu klaren Wartungsregelungen.[1]Was in Ihrer Kostenaufstellung stehen sollte, l\u00e4sst sich in vier Bausteine gliedern:..."
+    },
+    {
+      "heading": "Treppenlift-Kostenrechner: Was bleibt vom Ab-Preis nach dem Pflegekassen-Zuschuss?",
+      "word_count": 163,
+      "total_score": 60,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 19,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Direkt geantwortet: Es bleiben im Beispielmodell 1120 EUR (S100, gerade Treppe) beziehungsweise 5820 EUR (S200, kurvige Treppe) Eigenanteil.[2][3]Dieser statische Kostenrechner zeigt an zwei Beispielrechnungen, wie weit der Pflegekassen-Zuschuss den beworbenen..."
+    }
+  ],
+  "bottom_5_citable": [
+    {
+      "heading": "Erst informieren.Dann in Ruhe entscheiden.",
+      "word_count": 41,
+      "total_score": 32,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 17,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "ZuhauseBleiben Kompass nimmt bewusst keine Kontaktdaten oder Angaben zur Pflegebed\u00fcrftigkeit entgegen. Gekennzeichnete Partnerplatzierungen (Anzeige, rel-sponsored) verweisen auf Partnerprogramme \u2014 die Kontakt- und Angebots\u00fcbergabe erfolgt vollst\u00e4ndig auf deren Seiten. Nutzen Sie..."
+    },
+    {
+      "heading": "H\u00e4ufige Fragen",
+      "word_count": 143,
+      "total_score": 34,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 25,
+        "structural_readability": 2,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Eine belastbare Summe f\u00fcr Ihre Treppe liefert erst ein vollst\u00e4ndiges Angebot nach Planung und Aufma\u00df. Hersteller-Ab-Preise gelten f\u00fcr bestimmte Modellkonfigurationen, sind also nicht Ihr Endpreis.[3]Vergleichen Sie Ger\u00e4t, Schiene, Lieferung, Montage..."
+    },
+    {
+      "heading": "Quellen und Anbieterangaben",
+      "word_count": 35,
+      "total_score": 37,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 10,
+        "self_containment": 17,
+        "structural_readability": 8,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Herstellerquellen beschreiben deren eigene Angebote; sie sind kein unabh\u00e4ngiger Produkttest. Verbraucherzentrale: Treppenlifte \u2013 Planung und Umsetzung\u2014 gepr\u00fcft 2026-10-14\u00a7 40 SGB XI: Pflegehilfsmittel und wohnumfeldverbessernde Ma\u00dfnahmen\u2014 gepr\u00fcft 2026-11-30TK Home Solutions: Treppenlift-Modelle..."
+    },
+    {
+      "heading": "Passend dazu",
+      "word_count": 21,
+      "total_score": 38,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 21,
+        "self_containment": 15,
+        "structural_readability": 2,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Treppenlift Maximalgewicht: welche Tragkraft tr\u00e4gt Sie sicher?Treppenlift mieten oder kaufen? Die Entscheidung mit ZahlenTreppenlift-Angebote vergleichen: So erkennen Sie, was wirklich drinsteckt"
+    },
+    {
+      "heading": "Treppenlift-Kosten: So planen Sie Anschaffung und laufende Ausgaben",
+      "word_count": 132,
+      "total_score": 55,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 22,
+        "structural_readability": 8,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Herausgeber:Tobias Batke\u00b7 Mit KI-Unterst\u00fctzung erstellt \u00b7 Quellenstand: 2026-10-14 Was ein Treppenlift konkret kostet, zeigt am besten ein Herstellerpreisbeispiel: TK Home Solutions nennt f\u00fcr den S100 (gerade Treppe) \u201eAb 5.300 EUR\u201c..."
+    }
+  ],
+  "all_blocks": [
+    {
+      "heading": "Treppenlift-Kosten: So planen Sie Anschaffung und laufende Ausgaben",
+      "word_count": 132,
+      "total_score": 55,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 22,
+        "structural_readability": 8,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Herausgeber:Tobias Batke\u00b7 Mit KI-Unterst\u00fctzung erstellt \u00b7 Quellenstand: 2026-10-14 Was ein Treppenlift konkret kostet, zeigt am besten ein Herstellerpreisbeispiel: TK Home Solutions nennt f\u00fcr den S100 (gerade Treppe) \u201eAb 5.300 EUR\u201c..."
+    },
+    {
+      "heading": "Warum eine allgemeine Preisliste Ihre Treppe nicht abbildet",
+      "word_count": 134,
+      "total_score": 60,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Eine allgemeine Preisliste nennt selten den Betrag, den Ihre Treppe am Ende haben wird, denn Treppenverlauf, Treppenl\u00e4nge und die gew\u00e4hlte Technik bestimmen den Preis. Dasselbe Modell kann je nach Ausf\u00fchrung..."
+    },
+    {
+      "heading": "Ein echtes Herstellerpreisbeispiel \u2013 keine Marktpreisspanne",
+      "word_count": 148,
+      "total_score": 61,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 20,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Konkrete Zahlen liefert ein Herstellerpreisbeispiel statt einer Marktpreisspanne, denn was Ihre Treppe am Ende kostet, entscheidet sich am konkreten Modell: TK Home Solutions bewirbt auf seiner Startseite den S100 f\u00fcr..."
+    },
+    {
+      "heading": "Diese Bestandteile geh\u00f6ren in Ihre Kostenaufstellung",
+      "word_count": 157,
+      "total_score": 60,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Verbraucherzentrale r\u00e4t zum Einzelnachweis der Leistungen, zu einem m\u00f6glichst vereinbarten Festpreis f\u00fcr den Einbau und zu klaren Wartungsregelungen.[1]Was in Ihrer Kostenaufstellung stehen sollte, l\u00e4sst sich in vier Bausteine gliedern:..."
+    },
+    {
+      "heading": "Modellrechnung: Zwei Angebote f\u00fcr dieselbe Planung",
+      "word_count": 142,
+      "total_score": 57,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 24,
+        "self_containment": 25,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was zwei Angebote f\u00fcr dieselbe Planung unterscheiden k\u00f6nnen, zeigt diese Modellrechnung. Alle Betr\u00e4ge darin sind frei gew\u00e4hlte Annahmen, also keine Herstellerangebote, keine Marktmittelwerte und keine Preisprognose. Verglichen wird dieselbe geplante..."
+    },
+    {
+      "heading": "Was die Rechnung zeigt \u2013 und was nicht",
+      "word_count": 147,
+      "total_score": 59,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 22,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Die Rechnung zeigt, was Position f\u00fcr Position sichtbar wird: A kostet in der Anschaffung 300 Euro weniger, nach f\u00fcnf bezahlten Wartungen liegt B mit 9200 gegen 9300 Euro um 100..."
+    },
+    {
+      "heading": "Zuschuss und Eigenanteil getrennt planen",
+      "word_count": 132,
+      "total_score": 56,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 22,
+        "self_containment": 22,
+        "structural_readability": 12,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Was der Pflegekassen-Zuschuss leistet, regelt \u00a7 40 Absatz 4 SGB XI: Unter den dort genannten Voraussetzungen gibt es Zusch\u00fcsse zur Verbesserung des individuellen Wohnumfeldes. Der Betrag darf4180 Euro je Ma\u00dfnahmenicht..."
+    },
+    {
+      "heading": "Treppenlift-Kostenrechner: Was bleibt vom Ab-Preis nach dem Pflegekassen-Zuschuss?",
+      "word_count": 163,
+      "total_score": 60,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 19,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 4,
+        "uniqueness_signals": 0
+      },
+      "preview": "Direkt geantwortet: Es bleiben im Beispielmodell 1120 EUR (S100, gerade Treppe) beziehungsweise 5820 EUR (S200, kurvige Treppe) Eigenanteil.[2][3]Dieser statische Kostenrechner zeigt an zwei Beispielrechnungen, wie weit der Pflegekassen-Zuschuss den beworbenen..."
+    },
+    {
+      "heading": "Fragenliste zum Ausdrucken",
+      "word_count": 161,
+      "total_score": 59,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 25,
+        "structural_readability": 9,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Nehmen Sie die Liste zu Ihrem Termin mit und notieren Sie, was der Betrieb zu jedem Punkt antwortet, mit Angebotsseite oder Versionsnummer; fehlende Antworten lassen Sie schriftlich erg\u00e4nzen. Die Herstellerab-Preise..."
+    },
+    {
+      "heading": "So kommen Sie zu einer belastbaren Budgetentscheidung",
+      "word_count": 131,
+      "total_score": 57,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 23,
+        "self_containment": 22,
+        "structural_readability": 8,
+        "statistical_density": 2,
+        "uniqueness_signals": 2
+      },
+      "preview": "Eine belastbare Budgetentscheidung entsteht, wenn mehrere Betriebe dieselbe Ausgangssituation kalkulieren und f\u00fcr Sie klar ist, was enthalten, zus\u00e4tzlich berechnet oder ungekl\u00e4rt ist. Markieren Sie diese drei Zust\u00e4nde in jedem Angebot,..."
+    },
+    {
+      "heading": "Transparenz und Grenzen",
+      "word_count": 134,
+      "total_score": 61,
+      "grade": "C",
+      "label": "Moderate Citability",
+      "breakdown": {
+        "answer_block_quality": 22,
+        "self_containment": 25,
+        "structural_readability": 12,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Zur Transparenz geh\u00f6rt auch, was dieses Portal nicht tut: Betreiber ist Tobias Batke; der Ratgeber wurde mit KI-Unterst\u00fctzung aus \u00f6ffentlich zug\u00e4nglichen Quellen erarbeitet. Wir haben keine Treppenlifte eingebaut, keine physischen..."
+    },
+    {
+      "heading": "H\u00e4ufige Fragen",
+      "word_count": 143,
+      "total_score": 34,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 25,
+        "structural_readability": 2,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Eine belastbare Summe f\u00fcr Ihre Treppe liefert erst ein vollst\u00e4ndiges Angebot nach Planung und Aufma\u00df. Hersteller-Ab-Preise gelten f\u00fcr bestimmte Modellkonfigurationen, sind also nicht Ihr Endpreis.[3]Vergleichen Sie Ger\u00e4t, Schiene, Lieferung, Montage..."
+    },
+    {
+      "heading": "Quellen und Anbieterangaben",
+      "word_count": 35,
+      "total_score": 37,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 10,
+        "self_containment": 17,
+        "structural_readability": 8,
+        "statistical_density": 2,
+        "uniqueness_signals": 0
+      },
+      "preview": "Herstellerquellen beschreiben deren eigene Angebote; sie sind kein unabh\u00e4ngiger Produkttest. Verbraucherzentrale: Treppenlifte \u2013 Planung und Umsetzung\u2014 gepr\u00fcft 2026-10-14\u00a7 40 SGB XI: Pflegehilfsmittel und wohnumfeldverbessernde Ma\u00dfnahmen\u2014 gepr\u00fcft 2026-11-30TK Home Solutions: Treppenlift-Modelle..."
+    },
+    {
+      "heading": "Passend dazu",
+      "word_count": 21,
+      "total_score": 38,
+      "grade": "D",
+      "label": "Low Citability",
+      "breakdown": {
+        "answer_block_quality": 21,
+        "self_containment": 15,
+        "structural_readability": 2,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "Treppenlift Maximalgewicht: welche Tragkraft tr\u00e4gt Sie sicher?Treppenlift mieten oder kaufen? Die Entscheidung mit ZahlenTreppenlift-Angebote vergleichen: So erkennen Sie, was wirklich drinsteckt"
+    },
+    {
+      "heading": "Erst informieren.Dann in Ruhe entscheiden.",
+      "word_count": 41,
+      "total_score": 32,
+      "grade": "F",
+      "label": "Poor Citability",
+      "breakdown": {
+        "answer_block_quality": 7,
+        "self_containment": 17,
+        "structural_readability": 8,
+        "statistical_density": 0,
+        "uniqueness_signals": 0
+      },
+      "preview": "ZuhauseBleiben Kompass nimmt bewusst keine Kontaktdaten oder Angaben zur Pflegebed\u00fcrftigkeit entgegen. Gekennzeichnete Partnerplatzierungen (Anzeige, rel-sponsored) verweisen auf Partnerprogramme \u2014 die Kontakt- und Angebots\u00fcbergabe erfolgt vollst\u00e4ndig auf deren Seiten. Nutzen Sie..."
+    }
+  ]
+}

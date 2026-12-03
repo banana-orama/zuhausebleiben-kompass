@@ -53,3 +53,20 @@ stärkster Block der Seite) + Testsiegel-Sektion (65w, 59/C) unter der Tabelle.
 
 Messungen: research/evidence/hausnotruf-vergleich-031226/scorer_{live_before,local_after,live_after}.json.
 Detailbericht: research/hausnotruf-vergleich-031226-batch.md.
+
+## Bad/Lift-Cluster-Dreier-Pack (03.12.2026, CC cc3a0dc / 1a4af1f / c92c758, CI 47052812838 + 47053177713 + 47053652508 je grün, LIVE gemessen 03.12.)
+
+| Seite | vorher (live) | nachher (live) | Δ | Noten nachher |
+|---|---|---|---|---|
+| bad-umbau-barrierefrei | 50.5 | 52.5 | +2.0 | 1B/9C/4D/1F |
+| badumbau-kosten | 37.4 | 44.1 | +6.7 | 6C/5D/4F |
+| treppenlift-kosten | 52.2 | 52.4 | +0.2 | 11C/2D/2F |
+
+Neu: File-Scorer research/score_local_file.py (repliziert den URL-Scorer 1:1 auf dist, Sandbox ohne lokalen Listener).
+bad-umbau: Kostenmodul-Tabelle 3->2 Spalten (Beratungspunkte stehen in den Body-Sektionen) + neue Antwortsektion mit
+exakter GSC-Wortform "Barrierefreies Bad umbauen: Was kostet es, wie läuft der Ablauf?" (erster B-Block, 71).
+badumbau-kosten: Drei-Stufen-Antwortsektion + Kostenbausteine-Antwortblock NUR aus eigenen geprüften Portalzahlen;
+KfW-455-B präzise zitiert ("Diesen Zuschuss können Sie nicht mehr beantragen", Stand 30.11.2026); Checklisten-Indizes 6/2/4->8/3/6 nachgezogen.
+treppenlift-kosten: Rechner-Sektion antwortet zuerst mit den live belegten Eigenanteilen (1120/5820 EUR); Wartung ausschließlich
+über die belegte fiktive Modellrechnung (260/180 EUR je Jahr) — keine SERP-Marktzahlen übernommen.
+Messungen: research/evidence/bad-lift-031226/ (live_before/after + local_after je Seite).
