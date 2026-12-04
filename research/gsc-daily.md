@@ -433,3 +433,10 @@ Bewegung im Verlauf (Fenster übergreifend):
   (zuletzt Pos 65/rausgefallen) in die Top-60 in den nächsten Fenstern. Scorer-Delta −1.1 (51.2 → 50.1)
   als Regex-Artefakt dokumentiert (englisch-basierte ABQ-Regex matchte das deutsche „Was" am Satzanfang;
   Klarheit/Self-Containment unverändert), Beleg research/evidence/kostenuebernahme-kalibrierung-041226/.
+
+## 04.12. Nachtrag: Wochenpull 28.11.–04.12. (Wochenbericht-Basis, `research/gsc_weekly_041226.py`, ADC live)
+
+- Woche (28.11.–04.12.): **27 Impressionen, 0 Clicks, Ø-Pos 58.1**. 30 Tage (05.11.–04.12.): **126 Impressionen, 0 Clicks, Ø-Pos 61.1**.
+- **Neues Signal: „badumbau barrierefrei" erstmals gelistet auf Pos 14** (1 Imp, Datenfenster mit frischem 03./04.12-Anteil) — erste Bad-Query in Clicknähe neben der Pos-5-Planungsfrage. Weiter beobachten; falls stabil, ist bad-umbau-barrierefrei die Kalibrierungsseite (Titel/H1-Wortform „badumbau barrierefrei" im Heading-Initial), nicht badumbau-kosten.
+- Top-Seiten Woche: /bad-umbau-barrierefrei.html 16 Imp (Ø 50.9), /hausnotruf-kosten-anbieter-vergleich.html 11 Imp (Ø 68.5). Regionen/Treppenlift im Wochenfenster nicht in den Top-Zeilen.
+- 0 Clicks bleibt der Stand (kein Klick-Beleg bis 04.12.); Datenfenster des laufenden Daily-Mining endet 02.12, der Wochenpull enthält teilweise freshere Zeilen.
