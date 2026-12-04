@@ -16,6 +16,8 @@ Aktualisiert: 2026-12-04 (Cron 16:47 — **Liftstar-Qualifizierungsrunde resolve
 
 **Website live:** Home/Sitemap/robots je HTTP 200 (curl 16:47). Git auf origin/main (0 ahead), Arbeitsbaum trägt Preview-dist-Churn + fremdes fix_orphan_links.py-Diff (nicht angetastet, nicht committed).
 
+**Deploy verifiziert:** Ops-Commit `05871ef` (volle SHA 05871ef5333cc3d348a7ab2b4822cd2f0114ed88), Push 6c3b6b2..05871ef fast-forward, **CI build+deploy success auf voller SHA** (`research/wait_ci_wochenbericht_041226.py` mit SHA-Assertion; Inhalt = ops-Doku/Report/Evidenz, Site-Content unverändert).
+
 **Nächste Einheiten:** (1) Jelezov-Terminvorschläge → Tobias melden (Headline-Ask). (2) Vor dem Januar-Telefonat: verifizierte Zahlen als One-Pager (GSC-Wochenpull + GA4-Readback). (3) 9. Region: Screen BB/Saarland (Kandidaten-Rest) oder SH als Nachbar-Kombi; MV-RL-Refresh 01.01.2027 steht. (4) ADCELL-GO bleibt Betreiber-Akt.
 
 ## 2026-12-04 (Cron 14:23): Kostenübernahme-Kalibrierung hausnotruf-vergleich live — GSC-Empf. 4 mit Discovery-Abweichung umgesetzt
