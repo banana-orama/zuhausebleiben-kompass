@@ -71,10 +71,14 @@ def main():
             rel = d.get("related") or []
             if any(orphan in str(r.get("slug", "")) for r in rel):
                 continue
+            orphan_d = {}
+            of = CRD / (orphan + ".json")
+            if of.exists():
+                orphan_d = json.loads(of.read_text(encoding="utf-8"))
+            oh1 = orphan_d.get("h1") or label
             if not dry:
-                rel.append({"slug": orphan, "label": label})
-                # auf max 4 kuerzen: letzte entfernen, falls ueberlaufen
-                d["related"] = rel[-4:]
+                rel.insert(min(1, len(rel)), {"slug": orphan, "h1": oh1})
+                d["related"] = rel[:3]
                 f.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
             changed += 1
             print(("DRY " if dry else "") + f"{host} -> {orphan} ({label})")
