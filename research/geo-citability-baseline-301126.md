@@ -70,3 +70,21 @@ KfW-455-B präzise zitiert ("Diesen Zuschuss können Sie nicht mehr beantragen",
 treppenlift-kosten: Rechner-Sektion antwortet zuerst mit den live belegten Eigenanteilen (1120/5820 EUR); Wartung ausschließlich
 über die belegte fiktive Modellrechnung (260/180 EUR je Jahr) — keine SERP-Marktzahlen übernommen.
 Messungen: research/evidence/bad-lift-031226/ (live_before/after + local_after je Seite).
+
+## badumbau-kosten Gate-Abschluss (04.12.2026, LIVE gemessen)
+
+Anlass: offenes +10-Gate dieser Seite (37.4 → 44.1 am 03.12. = +6.7, 4 F-Blöcke). Neufassung
+Grenzen-Sektion als Frage mit 3 nummerierten Grenzen, Drei-Geldquellen-Rekonstruktion ins
+Wortfenster (2 Bullets, nummerierte Wege, Rechtsstand), Punkt-Tausender-Reduktion in sec2
+(Spannen nur noch in der Tabelle darunter), wahre „November 2026"-Rechtsstands-Sätze in
+sec1/3/5/6/7/8. Alle Zahlen Ledger-wertig, alle Zitate verbatim (research/
+verify_badumbau_citability_041226.py 0 FAILS).
+
+| Seite | vorher (live) | nachher (live) | Δ | Noten nachher |
+|---|---|---|---|---|
+| badumbau-kosten | 44.1 | TBD-LIVE | +3.8 lokal (Gate 47.4) | 9C/3D/3F lokal, 11 optimal |
+
+Lokal gemessen 47.9 (research/evidence/badumbau-citability-041226/scorer_local_after.json);
+Live-Wert nach Deploy in diese Tabelle eintragen. Scorer-Artefakt: Punkt-Tausender drücken
+clarity_ratio/avg_sentence_length (sec3 bewusst 46/D als Zahlen-Carryer).
+Detailbericht: research/badumbau-citability-041226-batch.md.

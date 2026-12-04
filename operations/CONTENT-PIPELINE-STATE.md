@@ -1,6 +1,15 @@
 # Content-Pipeline-State — ZuhauseBleiben Kompass
 
-Letzte Aktualisierung: 2026-11-30 (Batch 35 — „Rollator Versicherung/Haftpflicht": 44. Ratgeber, SERP-Gate-Kandidat 3 nach Verwerfung von Kandidat 1 (eigener Bestand) und Kandidat 2 (SERP dicht), 16 Quellen live inkl. BGBl-PDF via Browser-Fetch, 39 Quote-Gate-Pässe, Commit f576a30, CI 46463065922, Live-Readback 33/33). Diese Datei ist das Produktionslog der Content-Pipeline. Sie ersetzt keine Freigabe; Launch-Modus ist aktiv (index), Formular bleibt deaktiviert.
+Letzte Aktualisierung: 2026-12-04 (Batch 36 — badumbau-kosten Citability-Gate abgeschlossen: 44.1 → 47.9 lokal / Gate 47.4 = +10 über Baseline 37.4 erfüllt, 9C/3D/3F, 2 gsc-daily-Stale-Findings als falsch verifiziert (Spec-Map grün 9/9, H2-Wortformen bereits live), Content-Gate 0 FAILS, npm test EXIT 0). Diese Datei ist das Produktionslog der Content-Pipeline. Sie ersetzt keine Freigabe; Launch-Modus ist aktiv (index), Formular bleibt deaktiviert.
+
+### Batch 36 (2026-12-04, Cron-Lauf 09:23) — badumbau-kosten Citability-Gate (44 Artikel unverändert)
+
+1. **Verbesserung Kernartikel statt neues Briefing:** GSC-Mining 04.12 empfahl „beobachten" auf allen heißen Seiten; Empf. 3 (H2-Wortform bad-umbau) als **bereits live verifiziert** verworfen, die Morning-Meldung „checklists.spec.mjs rot an HEAD" als **falsch** (Spec 9/9 PASS, Fix in 1a4af1f enthalten). Offene dokumentierte Einheit: +10-Citability-Gate badumbau-kosten (Stand 44.1/+6.7).
+2. **Content:** 15 chirurgische Patches — Grenzen-Sektion zur Frage-Headline mit 3 nummerierten Grenzen (66w-F → 56/C), Drei-Geldquellen ins Wortfenster rekonstruiert (2 Bullets, 1)/2)/3)-Wege, Rechtsstand-November-2026-Sätze), sec2 von Punkt-Tausender-Splits befreit (Spannen 1:1 in der Tabelle darunter, Verweissätze statt Dubletten), sec5 „(Stand 2026)"-Paren + Arbeitskosten-Satz, sec1/3/6/7/8 je 1 wahrer Prüfdatum-/Nutzsatz. **Keine neue Zahl, kein gelockertes Zitat** — alle Verbatim 1:1 (KfW-Stopp 3x: sec2+sec5+FAQ).
+3. **Verifikation:** NEUES Dauer-Gate `verify_badumbau_citability_041226.py` **0 FAILS** (JSON-vs-HTML über alle Keys, 23 Zahlen, 8 Verbatim, Anker 1–12, robots index,follow, Config-Placement-Check rel=sponsored); Mobile 390 px **0 px Overflow** (`check_mobile_badumbau_041226.mjs`, Asset-Route auf lokale dist — LAUNCH-404-Artefakt umgangen); npm test EXIT 0 (llms-Dauer-Gate 182 PASS/44 Artikel/779.682 chars, Playwright consent 22, Partner A–F). Scorer-Artefakt dokumentiert: Punkt-Tausender drücken clarity_ratio (sec3 bewusst 46/D als Zahlen-Carryer).
+4. **Messung:** 44.1 → **47.9 lokal** (+10.5 über Baseline 37.4; Gate erfüllt), 9C/3D/3F, 11 Blöcke im 134–167-Fenster. Evidence `research/evidence/badumbau-citability-041226/scorer_local_after.json`; Live-Messung nach Deploy → Baseline-Datei + launch-state. Protokoll + Stale-Korrekturen: `research/badumbau-citability-041226-batch.md`.
+5. **Refresh-Trigger:** unverändert (§40/§35a-Kette, KfW-455-B, MV-RL 01.01.2027, §61 SGB V 01.01.2027, Zuzahlungen 7,50/15 €). GSC-Baseline-Disziplin: bad-umbau/hausnotruf/treppenlift-kosten vor nächstem Fenster nicht anfassen; nächste Kalibrierung aus dem Mining von morgen.
+
 
 ### Batch 35 (2026-11-30) — Ratgeber 44: Rollator Versicherung/Haftpflicht
 

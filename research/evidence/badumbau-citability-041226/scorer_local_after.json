@@ -1,0 +1,105 @@
+{
+  "file": "dist/badumbau-kosten.html",
+  "total_blocks_analyzed": 15,
+  "average_citability_score": 47.9,
+  "optimal_length_passages": 11,
+  "grade_distribution": {
+    "A": 0,
+    "B": 0,
+    "C": 9,
+    "D": 3,
+    "F": 3
+  },
+  "blocks": [
+    {
+      "heading": "Drei Geldquellen: Was leisten Pflegekasse, Steuer und KfW?",
+      "score": 59,
+      "words": 162,
+      "grade": "C"
+    },
+    {
+      "heading": "Steuerermäßigung und KfW: Wie ändern sie den Eigenanteil?",
+      "score": 58,
+      "words": 150,
+      "grade": "C"
+    },
+    {
+      "heading": "Checkliste: So schützen Sie Ihr Badumbau-Budget",
+      "score": 58,
+      "words": 160,
+      "grade": "C"
+    },
+    {
+      "heading": "Beispielrechnung (fiktiv): Wie kommt man vom Angebotsbetrag zum Eigenanteil?",
+      "score": 57,
+      "words": 165,
+      "grade": "C"
+    },
+    {
+      "heading": "Kosten senken, ohne an der Sicherheit zu sparen",
+      "score": 56,
+      "words": 165,
+      "grade": "C"
+    },
+    {
+      "heading": "Welche Grenzen hat dieser Ratgeber?",
+      "score": 56,
+      "words": 161,
+      "grade": "C"
+    },
+    {
+      "heading": "Warum es keinen Festpreis für den Badumbau gibt",
+      "score": 53,
+      "words": 160,
+      "grade": "C"
+    },
+    {
+      "heading": "Was die veröffentlichten Zahlen sagen — und warum liegen sie auseinander?",
+      "score": 50,
+      "words": 165,
+      "grade": "C"
+    },
+    {
+      "heading": "Bad barrierefrei umbauen: Was kostet die jeweilige Stufe?",
+      "score": 50,
+      "words": 164,
+      "grade": "C"
+    },
+    {
+      "heading": "Kostenbausteine: Welche Posten stehen in Angeboten?",
+      "score": 46,
+      "words": 164,
+      "grade": "D"
+    },
+    {
+      "heading": "Badumbau-Kosten: vom Portal-Richtwert zum Eigenanteil",
+      "score": 40,
+      "words": 136,
+      "grade": "D"
+    },
+    {
+      "heading": "Quellen und Anbieterangaben",
+      "score": 36,
+      "words": 126,
+      "grade": "D"
+    },
+    {
+      "heading": "Häufige Fragen",
+      "score": 34,
+      "words": 297,
+      "grade": "F"
+    },
+    {
+      "heading": "Passend dazu",
+      "score": 33,
+      "words": 20,
+      "grade": "F"
+    },
+    {
+      "heading": "Erst informieren.Dann in Ruhe entscheiden.",
+      "score": 32,
+      "words": 41,
+      "grade": "F"
+    }
+  ]
+}
