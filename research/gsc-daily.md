@@ -416,8 +416,20 @@ Bewegung im Verlauf (Fenster übergreifend):
    → Keine Änderung; Messpunkt setzen. Bei weiterer Verbesserung Richtung Page 2 denselben
    FAQ-Baustein auf die Schwester „hausnotruf kostenübernahme" (zuletzt Pos 65, am 03.12
    rausgefallen) ausweiten — gleiche Antwortstruktur (Zuschuss pflegegrad-unabhängig, § 40 SGB XI).
-5. **„wie plane ich ein barrierefreies badezimmer?" (3 Imp, Pos 5.3 konstant)**: Nach der
+5. **„wie plane ich ein barrierefreies badezimmer?“ (3 Imp, Pos 5.3 konstant)**: Nach der
    Überlagerungs-/Schnell-Check-Erweiterung (03.12) stabil; in der Bing-Top-10 der Schwester-Query
    (siehe Empf. 3) ist Planungs-Content komplett abwesend — die DIN-18040-2-Abschn.-5.5.2-Offizialisierung
    bleibt der differentielle Türöffner Richtung Position 1–3. → Nur beobachten (Erfolgsmessung des
    03.12-Commits im nächsten Fenster); Änderung erst bei Positionsverfall.
+
+- Hinweis an Miner-Läufe (04.12., Commit siehe git log): **Empfehlung 4 ist umgesetzt — mit Discovery-Abweichung**:
+  eine dedizierte Schwester „hausnotruf-kostenuebernahme“ existiert NICHT (9 hausnotruf-*.json im Bestand,
+  keine mit diesem Slug); die Query rankte auf der Vergleichsseite selbst. Statt einem neuen Thin-Artikel
+  (Kannibalisierung der eigenen Antwortstruktur) wurde die Ranking-Seite kalibriert:
+  /hausnotruf-kosten-anbieter-vergleich.html trägt jetzt das H2 **„Hausnotruf-Kostenübernahme durch die
+  Pflegekasse: 27 Euro, aber nur unter Voraussetzungen"** (exakte Query-Wortform, vorher „Pflegekasse:
+  27 Euro monatlich, aber nur unter Voraussetzungen") + Direktantwort-Erstsatz in Query-Form — nur bereits
+  im Artikel geführte Zahlen ([1] VZ, live 04.12. re-verifiziert, 5/5). Erfolgsmessung: Rückkehr der Query
+  (zuletzt Pos 65/rausgefallen) in die Top-60 in den nächsten Fenstern. Scorer-Delta −1.1 (51.2 → 50.1)
+  als Regex-Artefakt dokumentiert (englisch-basierte ABQ-Regex matchte das deutsche „Was" am Satzanfang;
+  Klarheit/Self-Containment unverändert), Beleg research/evidence/kostenuebernahme-kalibrierung-041226/.
