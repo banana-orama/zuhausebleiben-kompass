@@ -313,3 +313,111 @@ Bewegung im Verlauf (Fenster übergreifend):
   research/evidence/bad-umbau-planung-031226/). Citability lokal 52.5 -> 52.7; Pos-5.3-Verlauf der Query im
   nächsten Fenster als Erfolgsmessung nehmen. Gleichzeitig Test-Fix: checklists.spec.mjs Spiegel-Map
   badumbau-kosten 6/2/4 -> 8/3/6 (seit 1a4af1f deterministisch rot an HEAD).
+
+## 2026-12-04 — Fenster 2026-11-24 bis 2026-12-02
+
+API-Antwort: 21 Query-Zeilen (rowLimit 25), 3 Seiten-Zeilen (rowLimit 15). Summe Query-Impressionen: 39, Clicks: 0. Summe Seiten-Impressionen: 45, Clicks: 0. Differenz 6 wie am 01./03.12 (ergänzende/anonyme Queries unterhalb Top-25).
+
+**Hinweis: 0 Clicks im vierten Fenster in Folge.**
+
+### SERP-Provenanz heute (für die Empfehlungen wichtig)
+
+Google lieferte auf alle 4 Check-Queries die /sorry/-Botwall (Datacenter-IP, im Browser wie via curl), DuckDuckGo eine 202-Anomalie-Seite, Startpage „Access Denied", Ecosia 403, Bing-via-curl nur Challenge-Shell; Ahrefs- und DataForSEO-MCP sind nicht verbunden (fail closed). → Live-SERP-Basis heute: **Bing DE im echten Browser** (Positionsbild weicht von Google ab — als Kompositions-Proxy lesen, nicht als Google-Rang) plus **direkte Seiten-Fetches** der Bing-Gewinner-URLs. Empfehlungen entsprechend vorsichtig formuliert.
+
+### Top-Queries (Impressionen, Position, Clicks)
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| altersgerechter badumbau | 1 | 85.0 | 0 |
+| asb hausnotruf kosten | 1 | 69.0 | 0 |
+| bad barrierefrei umbauen kosten | 1 | 61.0 | 0 |
+| badezimmer altersgerecht umbauen | 1 | 79.0 | 0 |
+| badezimmer barrierefrei umbauen | 1 | 98.0 | 0 |
+| barrierefreier badumbau | 1 | 49.0 | 0 |
+| barrierefreier umbau | 1 | 95.0 | 0 |
+| barrierefreies bad umbau | 11 | 67.2 | 0 |
+| behindertengerechter umbau bad | 1 | 70.0 | 0 |
+| caritas hausnotruf kosten | 1 | 39.0 | 0 |
+| hausnotruf anbieter | 5 | 62.4 | 0 |
+| hausnotruf kosten pflegegrad 2 | 2 | 37.5 | 0 |
+| hausnotruf-anbieter | 2 | 26.5 | 0 |
+| kosten für hausnotruf drk | 1 | 69.0 | 0 |
+| malteser hausnotruf kosten | 1 | 91.0 | 0 |
+| malteser hausnotruf kosten pflegegrad 2 | 1 | 89.0 | 0 |
+| malteser hausnotruf preise | 1 | 100.0 | 0 |
+| malteser notrufknopf kosten | 1 | 93.0 | 0 |
+| treppenlift kostenrechner | 1 | 18.0 | 0 |
+| was kostet der malteser hausnotruf | 1 | 87.0 | 0 |
+| wie plane ich ein barrierefreies badezimmer? | 3 | 5.3 | 0 |
+
+### Top-Seiten
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| /bad-umbau-barrierefrei.html | 24 | 58.5 | 0 |
+| /hausnotruf-kosten-anbieter-vergleich.html | 20 | 63.6 | 0 |
+| /treppenlift-kosten.html | 1 | 18.0 | 0 |
+
+### NEUE Queries (nicht in vorherigen Einträgen dieser Datei)
+
+**Keine neuen Queries** — alle 21 Queries sind die exakte Menge des 03.12-Fensters (skriptverifiziert: 0 neu, 0 rausgefallen). Nur Positions-/Impression-Verschiebungen.
+
+Bewegung im Verlauf (Fenster übergreifend):
+
+- **„badezimmer barrierefrei umbauen" 69.5 → 98.0 (2→1 Imp)** — zweiter Abwärtschritt in Folge (41.0 am 01./02.12). Variante kollabiert, obwohl das Kostenmodul auf der Zielseite live ist (02.12).
+- **„hausnotruf kosten pflegegrad 2" 45.8 → 37.5 (4→2 Imp)** — bester Wert seit Messbeginn (39.7/39.7/45.8/37.5). Eingriffe auf der Zielseite: Preistabelle (02.12), Kriterien/Testsiegel (03.12); Kausalität offen, weiter messen.
+- „hausnotruf-anbieter" unverändert 26.5 (2 Imp) — Kriterien-/Testsiegel-Block live erst 03.12 (c697f71), Fenster endet 02.12 → Wirkung kann hier noch nicht sichtbar sein.
+- „wie plane ich ein barrierefreies badezimmer?" unverändert 5.3 (3 Imp) — nach Schnell-Check-Erweiterung (03.12) stabil.
+- „barrierefreies bad umbau" unverändert 11 Imp / 67.2; „treppenlift kostenrechner" unverändert 18.0 (4. Messung; Rechner-Block live seit 30.11. zeigt im GSC-Fenster noch keinen Ausschlag — Fenster endet 02.12).
+- Seiten: /bad-umbau 25 → 24 Imp (57.8 → 58.5), /hausnotruf-vergleich 23 → 20 Imp (64.3 → 63.6), /treppenlift-kosten unverändert 1/18.0.
+
+### Page-2-Chancen (Impressionen > 5 UND Position 11-30)
+
+**Keine Zeile erfüllt den Filter** (Imp>5 ∧ Pos 11-30) — unverändert zum Vortag.
+
+- Grenzfall (Pos im Zielband, Imps ≤ 5): „hausnotruf-anbieter" — 2 Imp, Pos 26.5
+- Grenzfall: „treppenlift kostenrechner" — 1 Imp, Pos 18.0
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-04 — Basis Bing live + Direkt-Fetch, siehe Provenanz)
+
+1. **„treppenlift kostenrechner" (1 Imp, Pos 18.0 — 4. Messung unverändert, /treppenlift-kosten.html)**:
+   Bing-Top-10 (live): adac.de #1, pflege.de #2, verbraucherzentrale.de #3, test.de #5, lifta.de #9,
+   hiro.de #10 — Markentrust dominiert. Direkt-Fetches heute: **ts-treppenlifte.de ohne „Eigenanteil"**
+   (0 Treffer; nur JSON-LD priceRange „3.500 € – 25.000 €" + Preisblöcke „Hublift ab: 8.000 € inkl.
+   Einbau", Wartung nur als Service-Copy ohne Zahl) und **siemer-treppenlifte.de (#7 Bing) rechnerlos**
+   über Typ-Segmente (Gerade/Kurven/Außen/Plattform) mit Einzelpreisen (u. a. 500 €, 975 €, 13.000 €)
+   und Wartungs-Copy ohne Euro-Betrag — „Eigenanteil" dort ebenfalls 0 Treffer. Der 03.12-Befund
+   „Eigenanteil-Spalte bei ts" ist auf der heutigen Live-Seite nicht (mehr) sichtbar.
+   → Die offene Ausbaustufe (Eigenanteil-Spalte je Lifttyp nach §40-Abs.-4-Abzug 4.180/16.720 € +
+   Wartungspauschale 150–300 €/Jahr) ist damit als White-Space bestätigt: keiner der heute geprüften
+   Konkurrenten trägt sie. GSC-Wirkung des Rechner-Blocks bleibt ausstehend — Position als Baseline
+   behalten, keine weitere Änderung vor der nächsten Messung.
+2. **„hausnotruf-anbieter" (2 Imp, Pos 26.5 stabil, /hausnotruf-kosten-anbieter-vergleich.html)**:
+   Kriterien-/Testsiegel-Block live seit 03.12 — erst das NÄCHSTE Fenster kann Wirkung zeigen.
+   Bing-Top-10 heute: Vergleichsportal notrufsysteme.de #1 (heute direkt verifiziert: /hausnotruf-anbieter
+   OHNE Slash liefert 301 auf die tote Doppel-www-URL www.www.notrufsysteme.de (HTTP 000), nur die
+   Variante MIT Slash liefert 200 — fehlerhafte Redirect-Kette beim SERP-#1), dahinter Verbands-Dichte
+   (drk.de, drk-hessen.de, hausnotruf-ratgeber.de, pflege.net). → NICHT nachjustieren; Pos-26.5 im
+   nächsten Fenster als Erfolgsmessung nehmen. Falls weiterhin ~26: vor zusätzlichem Content eine
+   Crawl-/Index-Diagnose der Vergleichsseite (GSC-Abdeckung, letzte Crawls), nicht blind weiterbauen.
+3. **„badezimmer barrierefrei umbauen" (1 Imp, 41.0 → 69.5 → 98.0 — zweiter Abstieg)**:
+   Bing-Top-10 (live) heute DURCHWEG Inspiration/Shop (schoener-wohnen.de, obi.de, ikea.de ×2,
+   badshop.de, houzz.de, hornbach.de, hansgrohe.de, geberit.de, westwing.de) — kein Umbau-Ratgeber,
+   keine Förderseite. Das Google-Bild vom 02.12 (intent-gemischt, 2/7 Förderseiten) hat sich als
+   Bing-Komposition nicht bestätigt; die Variante ist für einen Ratgeber ein verlorenes Feld.
+   → Keine Einzelmaßnahmen gegen diese Query. Stattdessen die offene Empfehlung vom 03.12 priorisieren:
+   H2-Wortform „Barrierefreies Bad umbauen …" auf /bad-umbau-barrierefrei.html ergänzen und damit die
+   stabile 11-Imp-Schwester („barrierefreies bad umbau", Pos 67.2) bündeln — eine Seite, beide
+   Wortordnungen.
+4. **„hausnotruf kosten pflegegrad 2" (2 Imp, 45.8 → 37.5 ↑)**: Bester Wert seit Messbeginn. Bing-Top-10:
+   DRK-Sphäre ×5 (drk.de #1, hausnotruf.asb-hessen.de, drk-hausnotruf.de, drk-hausruf.de,
+   drk-angebote.de), aok.de, verbraucherzentrale.de; Direkt-Fetch pflege-magazin.de/hausnotruf:
+   exakt unser Framing („§ 40" ×5, „Zuschuss" ×5, pflegegrad-unabhängig mit „Pflegegrad 1"-Nennung).
+   → Keine Änderung; Messpunkt setzen. Bei weiterer Verbesserung Richtung Page 2 denselben
+   FAQ-Baustein auf die Schwester „hausnotruf kostenübernahme" (zuletzt Pos 65, am 03.12
+   rausgefallen) ausweiten — gleiche Antwortstruktur (Zuschuss pflegegrad-unabhängig, § 40 SGB XI).
+5. **„wie plane ich ein barrierefreies badezimmer?" (3 Imp, Pos 5.3 konstant)**: Nach der
+   Überlagerungs-/Schnell-Check-Erweiterung (03.12) stabil; in der Bing-Top-10 der Schwester-Query
+   (siehe Empf. 3) ist Planungs-Content komplett abwesend — die DIN-18040-2-Abschn.-5.5.2-Offizialisierung
+   bleibt der differentielle Türöffner Richtung Position 1–3. → Nur beobachten (Erfolgsmessung des
+   03.12-Commits im nächsten Fenster); Änderung erst bei Positionsverfall.
