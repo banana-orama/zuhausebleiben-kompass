@@ -520,3 +520,121 @@ Bewegung im Verlauf (Fenster übergreifend):
 5. **„treppenlift kostenrechner" aus dem Fenster gefallen** (war 5 Messungen konstant 1 Imp/Pos 18.0; Rechner-Block live seit 30.11.): Bei 1-Imp-Queries ist das Abmelden ein Flackern, kein Absturz-Signal — aber die Wirkungsmessung des Rechner-Blocks verschiebt sich. → Beim nächsten Wiederauftauchen die Position als Messung nehmen. Falls die Query **3 Fenster in Folge abwesend** bleibt: gezielte Diagnose, ob /treppenlift-kosten.html deren Impressionen verliert (im Wochenpull dimensions=["page"] auf die Treppenlift-Seite mitlesen), nicht blind weiterbauen.
 
 (Pull-Script: research/gsc_daily_051226.py, Inspektions-Script: research/gsc_inspect_051226.py — beide uncommitted wie gehabt, nicht Teil dieses Commits.)
+
+---
+
+## 2026-12-06 — Fenster 2026-11-26 bis 2026-12-04
+
+API-Antwort: 19 Query-Zeilen (rowLimit 25), 3 Seiten-Zeilen (rowLimit 15). Summe Query-Impressionen: 36, Clicks: 0. Summe Seiten-Impressionen: 44, Clicks: 0. Differenz 8 (ergänzende/anonyme Queries unterhalb Top-25 wie gehabt, heute zusätzlich 1 Homepage-Impression, die querdimensional keiner Top-25-Query zugeordnet ist).
+
+**Hinweis: 0 Clicks im sechsten Fenster in Folge.**
+
+### SERP-Provenanz heute (für die Empfehlungen wichtig)
+
+Google 3. Tag in Folge /sorry/-Botwall. Bing DE ist heute für **alle drei geprüften Queries sauber** (Kontrast zur Bad-Soft-Degradation von gestern): „hausnotruf kosten pflegegrad 2", „badumbau", „badumbau barrierefrei". Wichtiger Strukturbefund: Bing liefert für „badumbau" und „badumbau barrierefrei" **idente Ergebnislisten** (identische Result-Hashes) — Bing behandelt beide Varianten als eine Query. Kompositions-Proxy-Vorbehalt bleibt; URL-Inspection-API weiterhin Method-404 (heute re-getestet, beide Endpunkte) → Crawl-/Index-Diagnose per API weiter nicht möglich.
+
+### Top-Queries (Impressionen, Position, Clicks)
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| altersgerechter badumbau | 1 | 85.0 | 0 |
+| asb hausnotruf kosten | 1 | 69.0 | 0 |
+| bad barrierefrei umbauen kosten | 1 | 61.0 | 0 |
+| badezimmer altersgerecht umbauen | 1 | 79.0 | 0 |
+| badezimmer barrierefrei umbauen | 1 | 98.0 | 0 |
+| badumbau | 2 | 57.0 | 0 |
+| badumbau barrierefrei | 1 | 14.0 | 0 |
+| barrierefreier badumbau | 1 | 49.0 | 0 |
+| barrierefreier umbau | 1 | 95.0 | 0 |
+| barrierefreies bad umbau | 7 | 74.0 | 0 |
+| behindertengerechter umbau bad | 1 | 70.0 | 0 |
+| hausnotruf anbieter | 6 | 57.0 | 0 |
+| hausnotruf kosten pflegegrad 2 | 4 | 22.3 | 0 |
+| hausnotruf-anbieter | 1 | 29.0 | 0 |
+| malteser hausnotruf kosten | 1 | 91.0 | 0 |
+| malteser hausnotruf kosten pflegegrad 2 | 1 | 89.0 | 0 |
+| malteser notrufknopf kosten | 1 | 93.0 | 0 |
+| was kostet der malteser hausnotruf | 1 | 87.0 | 0 |
+| wie plane ich ein barrierefreies badezimmer? | 3 | 5.3 | 0 |
+
+### Top-Seiten
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| / | 1 | 7.0 | 0 |
+| /bad-umbau-barrierefrei.html | 23 | 57.0 | 0 |
+| /hausnotruf-kosten-anbieter-vergleich.html | 20 | 58.6 | 0 |
+
+Erstmals die Homepage in den Seitenzeilen (1 Imp, Pos 7) — querdimensional nicht attribuierbar (Query unterhalb Top-25, Bild vermutlich Brand-Zeile). /hausnotruf-vergleich mit 20 Imp auf 58.6 bester Ø-Wert seit Messreihe.
+
+### NEUE Queries (nicht in vorherigen Einträgen dieser Datei)
+
+1 neue Query:
+
+- **badumbau** (2 Imp, Pos 57.0) — der Bare-Head-Term der Compound-Familie listet erstmals. Attribution per Cross-Dim-Pull (dimensions=["query","page"]) abgesichert: läuft auf /bad-umbau-barrierefrei.html, dieselbe Seite wie „badumbau barrierefrei" (Pos 14). Die Compound-Familie hat damit zwei zeilenfähige Varianten (14.0/57.0).
+
+Rausgefallen gegenüber 05.12-Fenster: **keine** (skriptverifiziert: 19 = 18 + 1 neue; alle Vortags-Queries inkl. „treppenlift kostenrechner"-Lücke bleiben — der Treppenlift-Term ist jetzt 2 Fenster in Folge abwesend).
+
+Bewegung im Verlauf (Fenster übergreifend):
+
+- **„hausnotruf kosten pflegegrad 2" 28.3 → 22.3 (3→4 Imp) — erneut bester Wert seit Messbeginn** (Reihe: 39.7/39.7/45.8/37.5/28.3/22.3). Im Fenster wirken konnten Preistabelle (02.12), Kriterien-/Testsiegel-Block (03.12) und — am Fensterende — das Kostenübernahme-H2 (04.12). Nur 0,3 Imp unter dem Page-2-Filter (Imp>5), die beste Grenzfall-Zeile bisher.
+- „hausnotruf anbieter" 62.4 → 57.0 (5→6 Imp) — erste messbare Verbesserung dieser Variante seit dem Kriterien-/Testsiegel-Block; „hausnotruf-anbieter" stabil 29.0 (1 Imp).
+- „badumbau barrierefrei" unverändert 14.0 (1 Imp) — **drittes konsekutives Listing** (Wochenpull-Signal 04.12 + 05.12 + heute), Stabilität wächst; die ≥20-Stagnations-Regel ist nicht erfüllt.
+- „barrierefreies bad umbau" 9 → 7 Imp, 69.4 → 74.0 — leicht schlechter in einem Fenster, das den 03.12-Commit (cc3a0dc) noch überwiegend vor Re-Crawl wertet; kein Wirkungsurteil möglich.
+- „wie plane ich ein barrierefreies badezimmer?" unverändert 5.3 (3 Imp) — stabil im 5.x-Band.
+- „badezimmer barrierefrei umbauen" unverändert 98.0 — bleibt kollabiert (4. schlechter Wert in Folge), gemäß 04.12-Empf. 3 ohne Einzelmaßnahmen.
+- Malteser-Brand-Cluster unverändert 4 Varianten auf Pos 87–93 (4 Imp) — niedrige Priorität.
+- Seiten: /bad-umbau 23 Imp unverändert (56.7 → 57.0, flach), /hausnotruf-vergleich 17 → 20 Imp (61.8 → 58.6, bester Wert der Reihe), NEU / mit 1 Imp/Pos 7. /treppenlift-kosten.html unverändert abwesend.
+
+### Page-2-Chancen (Impressionen > 5 UND Position 11-30)
+
+**Keine Zeile erfüllt den Filter** (Imp>5 ∧ Pos 11-30) — aber erstmals seit Bestehen des Filters eine Grenzfall-Zeile mit 4 Imps:
+
+- Grenzfall (Pos im Zielband, Imps ≤ 5): **„hausnotruf kosten pflegegrad 2" — 4 Imp, Pos 22.3 (knappster Grenzfall bisher: eine Impression unter dem Filter)**
+- Grenzfall: „badumbau barrierefrei" — 1 Imp, Pos 14.0 (3. Listing)
+- Grenzfall: „hausnotruf-anbieter" — 1 Imp, Pos 29.0
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-06 — Basis: Bing live für 3 Queries, siehe Provenanz)
+
+1. **„hausnotruf kosten pflegegrad 2" (4 Imp, 22.3 — bester Wert, 6. Messung, /hausnotruf-kosten-anbieter-vergleich.html)**:
+   Bing-Top-10 (live, sauber): DRK-Verbandssphäre 6/10 (drk.de #1, kvcham.brk.de #2, brk.de #3, drk-angebote.de #5,
+   drk-hausnotruf.de #7, drk-hausruf.de #9), Malteser #4, AOK #6, verbraucherzentrale.de #8, notrufzen.de #10.
+   #2 und #10 sind Regionalzeilen (Cham) — leichte Geo-Beimischung im Proxy. Kernerkenntnis unverändert und heute
+   doppelt bestätigt: **keine neutrale Vergleichsseite in den Top 10** — das neutrale PG-Framing unserer Vergleichsseite
+   bleibt differentiell. Der Auslöser aus 05.12 (Position ≤ 20) ist NICHT gefeuert (22.3) → keine Änderung, Messpunkt
+   setzen. Bei ≤ 20 im nächsten Fenster: den Direktantwort-Absatz unter dem Kostenübernahme-H2 (live verifiziert:
+   „Hausnotruf-Kostenübernahme durch die Pflegekasse: 27 Euro, aber nur unter Voraussetzungen") auf Snippet-Format
+   schärfen — 1 Satz, Zuschuss pflegegrad-unabhängig, 27 €/Monat netto + 10,49 € einmalig, § 40 Abs. 2 SGB XI,
+   gilt PG 1–5, nur bereits im Artikel belegte Zahlen.
+2. **NEU „badumbau" (2 Imp, Pos 57) + „badumbau barrierefrei" (1 Imp, Pos 14.0, /bad-umbau-barrierefrei.html)**:
+   Die Bing-Identität beider Varianten (idente SERP) plus das erste Head-Listing auf derselben Seite verdichtet die
+   gebuchte Aktion. Bing-Gewinner-Composite: **badumbau-ratgeber.de gewinnt mit seiner HOMEPAGE** (#1, Framing
+   „Barrierefreies Bad: Kosten, Zuschüsse und wichtige Hinweise"), #5 altersgerecht-modernisieren.de/bad/foerderungen
+   („Zuschuss Badsanierung: Förderung mit und ohne Pflegegrad"), dahinter 5 kommerzielle Umbau-Dienste (Viterma,
+   REUTER, badumbauberlin.de, badumbau-zentrale.de, SEGU) + OBI ×2 als Tools. Direkt-Fetch unserer Seite heute:
+   beide H2-Wortordnungen live („Barrierefreies Bad umbauen: Planung" / „Badezimmer barrierefrei umbauen: Kosten und
+   Zuschüsse im Überblick"), aber das Compound **„Badumbau" steht nur 1× im gesamten Dokument** — kein Compound-Heading.
+   → Kein Sofort-Eingriff (Pos 14 stabil, 05.12-Regel „Stagnation ≥ 20 über 3 Fenster" nicht erfüllt). Trigger präzisieren:
+   die Compound-Anchor-Kalibrierung (generische „Bad-Umbau"-Anchors in exakt „Badumbau barrierefrei") auslösen, wenn
+   ERFÜLLT: die 14er-Variante über die nächsten 2 Fenster ≥ 20 stagniert ODER der Head-Term nicht unter ~50 klettert —
+   eine Aktion deckt beide Varianten, weil Bing sie identisch bewertet (und Google beide auf dieselbe Seite mappt).
+3. **„hausnotruf anbieter" 62.4 → 57.0 (6 Imp) / „hausnotruf-anbieter" 29.0 (1 Imp)**: Erste messbare Verbesserung der
+   Space-Variante seit dem 03.12-Kriterien-/Testsiegel-Block — erster positiver Wirkungshinweis ohne Diagnose.
+   Die 05.12-Diagnose-Regel bleibt ABER formell offen und war heute nicht erfüllbar: URL-Inspection-API weiterhin
+   Method-404 (re-getestet), im Vault existiert kein Google-Login (nur Webgo-Postfach/Webmailer) → GSC-UI-Diagnose
+   in diesem Lauf nicht ausführbar. → Regel bleibt: **keine weiteren Content-Zusätze auf der Vergleichsseite**, bis die
+   Abdeckungs-Diagnose (GSC-UI-Sitzung, sobald ein Login/Sitzung vorhanden) nachgeholt ist; bis dahin ist die
+   Pos-Verbesserung als Hinweis, nicht als Wirkungsnachweis zu lesen. Erfolgsmessung des Blocks läuft weiter über
+   beide Query-Varianten.
+4. **„barrierefreies bad umbau" (7 Imp, 74.0) + „wie plane ich …" (3 Imp, 5.3, /bad-umbau-barrierefrei.html)**:
+   Leichte Verschlechterung des 7-Imp-Terms in einem Fenster, das den cc3a0dc-Sektionen (03.12) noch kaum Re-Crawl-
+   Wirkung zurechnet — die Fenster ab 05.12 sind die erste voll lesbare Messung. → Keine Aktion auf beiden Zeilen;
+   die 5.3-Planungsfrage bleibt stabil im 5.x-Band (nächste Erfolgsmessung des 03.12-Schnell-Checks). Erst bei
+   Position ≥ 80 oder Imp < 5 über 2 Fenster wäre das Kosten-/Zuschuss-Modul-Verweis-Modell (03.12-Empf. 3) zu
+   reaktivieren — Trigger jetzt festgelegt.
+5. **Homepage erstmals gelistet (1 Imp, Pos 7) + „treppenlift kostenrechner" 2. Abwesenheit**: Die Homepage-Zeile ist
+   querdimensional keiner Top-25-Query zuzuordnen — als reguläres Brand-/Navigations-Signal lesen, keine Aktion
+   (keine Content-Kalibrierung auf 1-Imp-Zeilen). Der Treppenlift-Term ist jetzt **2 Fenster in Folge abwesend** (war
+   5 Messungen konstant 1 Imp/Pos 18.0): beim nächsten Lauf greift die 05.12-Regel — falls erneut abwesend, gezielte
+   Impressions-Diagnose von /treppenlift-kosten.html (Wochenpull mit dimensions=["page","query"] auf die Seite),
+   nicht blind weiterbauen. Der Rechner-Block (30.11.) bleibt bis zur Diagnose unverändert.
