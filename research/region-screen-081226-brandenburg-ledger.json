@@ -1,0 +1,221 @@
+{
+  "batch": "region-screen-081226-brandenburg",
+  "checked_at": "2026-12-08",
+  "evidence_dir": "research/evidence/region-screen-081226/brandenburg",
+  "notes": "Maschineller Verbatim-Check research/check_quotes_region_screen_081226_bb.py (Normalisierung: U+00AD strippen, NBSP/U+202F -> Leerzeichen, De-Hyphenation am Zeilenumbruch mit Kleinbuchstaben-Heuristik, Whitespace-Collapse ueber Zeilengrenzen). ALLE Quellen live abgerufen am 08.12.2026 (curl bzw. Browser-Render, keine Wayback-Fallbacks noetig). ILB-Website ist Nuxt-SPA: curl-Extrakt 834 Zeichen (leer) vs. gerenderter Text 5.920 Zeichen -> ILB-Programmseite via Hermes-Browser-Session 'bb-screen' gerendert (document.body.innerText), leeres curl-Ergebnis dokumentiert. foerderdatenbank.de traegt die VERALTETE RL-Fassung vom 12.02.2024 (inkl. Treppensitzlift-Ausschluss, Geltungsende 31.12.2025) - amtliche Rechtslage nur via Bravors-Fassung vom 13.02.2026. Parallellauf: Saarland-Subagent schreibt nach region-screen-081226/saarland/, brandenburg-Ordner unberuehrt gelassen.",
+  "sources": [
+    {
+      "id": 1,
+      "label": "Bravors (amtliches Landesrecht-Portal Brandenburg) — WohnraumanpassungsR, Neufassung vom 13.02.2026 (ABl./26 Nr. 9, S. 288) — KERNQUELLE Rechtslage",
+      "url": "https://bravors.brandenburg.de/verwaltungsvorschriften/wohnraumanpassungsr_2026",
+      "evidence": "bravors-wohnraumanpassungsr-2026.txt",
+      "quotes": [
+        "Richtlinie zur Förderung des Abbaus von Barrieren bei vorhandenem Wohnraum (WohnraumanpassungsR)",
+        "vom 13. Februar 2026",
+        "1.1 Das Land gewährt aufgrund des Artikels 47 der Verfassung des Landes Brandenburg nach Maßgabe dieser Richtlinie sowie der Verwaltungsvorschriften zu § 44 der Landeshaushaltsordnung Zuschüsse zur behindertengerechten Anpassung durch Abbau von Barrieren bei vorhandenem Wohnraum.",
+        "Ein Rechtsanspruch auf Gewährung der Fördermittel besteht nicht. Die Bewilligungsstelle entscheidet nach pflichtgemäßem Ermessen im Rahmen der verfügbaren Haushaltsmittel.",
+        "Gegenstand der Förderung ist die Finanzierung der Kosten für bauliche Maßnahmen zur nachträglichen behindertengerechten Anpassung des Wohnraums durch Abbau von Barrieren unter Zugrundelegung der Anforderungen der DIN 18040-2",
+        "Förderfähig sind insbesondere folgende Maßnahmen:",
+        "Verbreiterung der Wohnungseingangs- sowie sonstiger Türen innerhalb der Wohnung,",
+        "bauliche Veränderungen in Küche und Bad zum Abbau von Barrieren,",
+        "bedarfsgerechte Umrüstung von Bedienungs-, Halte-, Stütz- und Hebevorrichtungen in der Wohnung,",
+        "Als bauliche Maßnahme zur behindertengerechten Anpassung durch Abbau von Barrieren zählen auch die Schaffung barrierefreier Zugänge durch den Bau von Rampen und der ausschließliche nachträgliche Einbau höhenüberwindender Hilfsmittel, insbesondere rollstuhlgerechter Senkrecht- oder Schrägaufzüge. Über das geeignete höhenüberwindende Hilfsmittel entscheidet der Einzelfall.",
+        "Förderempfängerinnen oder Förderempfänger sind Eigentümerinnen oder Eigentümer, Erbbauberechtigte oder sonstige Verfügungsberechtigte als Vermieterin oder Vermieter, Mieterin oder Mieter von Mietwohnungen und Eigentümer oder Eigentümerinnen von selbst genutztem Wohneigentum.",
+        "Die Höhe der Eigenleistung soll mindestens 10 Prozent der Gesamtausgaben betragen. Leistungen Dritter, die als Zuschuss gewährt werden, können als Eigenleistung anerkannt werden.",
+        "Berechtigt zur Nutzung der geförderten Wohnungen sind Haushalte, zu denen schwerbehinderte Personen gehören, deren Art und Schwere der Behinderung eine besondere bauliche oder technische Ausgestaltung des Wohnraums erforderlich macht und deren Grad der Behinderung (GdB) grundsätzlich mindestens 80 beträgt.",
+        "Die Förderung kann gewährt werden, wenn die für die Behindertenberatung zuständige Stelle des Landkreises oder der kreisfreien Stadt die Angemessenheit und Dringlichkeit der beantragten Maßnahme bestätigt.",
+        "Bei Förderanträgen von Mieterinnen oder Mietern ist neben der Verpflichtungserklärung der Vermieterin oder des Vermieters auch der Abschluss einer Vereinbarung über die Durchführung der baulichen Maßnahme entsprechend den Anlagen des Antrages erforderlich.",
+        "Nicht förderfähig sind Ausgaben für Maßnahmen, mit denen vor Erteilung des Förderbescheides begonnen wurde. Als Vorhabenbeginn ist grundsätzlich der Abschluss eines der Ausführung zuzurechnenden Lieferungs- und Leistungsvertrages zu werten. Der Erwerb des Objektes, die Planung und eine Baugrundstücksuntersuchung gelten nicht als Vorhabenbeginn.",
+        "Auf schriftlichen Antrag kann die Bewilligungsstelle bestätigen, dass aus einem Vorhabenbeginn kein Grund zur Versagung des Förderbescheides hergeleitet wird (Unschädlichkeitsbestätigung).",
+        "Der Zuschuss beträgt bis zu 12 000 Euro je Wohnung für Maßnahmen nach Nummer 2.1, 14 000 Euro je Wohnung für Maßnahmen nach Nummer 2.2.",
+        "Die gleichzeitige Durchführung von Maßnahmen nach den Nummern 2.1 und 2.2 ist möglich. Die Gesamtfinanzierung der Maßnahme (einschließlich Eigenanteil) muss nachgewiesen werden.",
+        "Eine Kombination mit anderen Förderprogrammen des Landes und dem Programm „Altersgerecht Umbauen“ der Kreditanstalt für Wiederaufbau ist möglich.",
+        "Die geförderte Wohnung ist mindestens über einen Zeitraum von zehn Jahren nach Gewährung der Förderung entsprechend dem Förderzweck zu nutzen (Zweckbindungszeitraum).",
+        "Förderanträge sind unter Vorlage von Kostenvoranschlägen zur Durchführung der beantragten Maßnahmen, des Nachweises der Eigenleistung, der Nachweise gemäß Nummer 4.2 sowie der Bestätigung der Behörde gemäß Nummer 4.3 entsprechend den Anlagen zum Antrag bei der Bewilligungsstelle zu stellen.",
+        "Bewilligungsstelle ist die Investitionsbank des Landes Brandenburg.",
+        "Der Zuschuss wird wie folgt auf ein von der Förderempfängerin oder dem Förderempfänger zu benennendes Konto ausgezahlt: 90 Prozent nach Baubeginn, 10 Prozent nach Prüfung des Verwendungsnachweises über die Baumaßnahme.",
+        "Die Förderempfängerin oder der Förderempfänger hat innerhalb von sechs Monaten nach Bewilligung den Verwendungsnachweis zu führen.",
+        "Für die mit der Zuschussgewährung verbundene Verwaltungstätigkeit wird von der Bewilligungsstelle ein einmaliges Entgelt in Höhe von 1 Prozent des bewilligten Zuschusses erhoben. Das Entgelt wird bei der Auszahlung des Zuschusses beziehungsweise der ersten Rate einbehalten.",
+        "Diese Richtlinie tritt mit Wirkung vom 1. Januar 2026 in Kraft. Sie tritt mit Ablauf des 31. Dezember 2028 außer Kraft."
+      ],
+      "needles_absent": {"Treppenlift": 0, "Treppensitzlift": 0, "Treppen": 0, "Einkommen": 0, "Einkommensgrenze": 0},
+      "needles_note": "Absenz-Needles: 'Treppenlift'/'Treppensitzlift'/'Treppen' 0x in der amtlichen RL-Fassung 2026 (auch 'Einkommen' 0x = keine Einkommensgrenze). Benannte Beispiele fuer hoehenueberwindende Hilfsmittel nur 'rollstuhlgerechter Senkrecht- oder Schrägaufzüge' + Einzelfall-Klausel (Nr. 2.2). Foossa: '12 000' mit Amts-Leerzeichen (Bravors-Schreibweise)."
+    },
+    {
+      "id": 2,
+      "label": "ILB — Produktseite „Behindertengerechte Anpassung von vorhandenem Wohnraum“ (Nuxt-SPA, via Browser-Render 08.12.2026; Kernquelle Status/Antrag)",
+      "url": "https://www.ilb.de/de/wohnungsbau/uebersicht-der-foerderprogramme/behindertengerechte-anpassung-von-vorhandenem-wohnraum/",
+      "evidence": ["ilb-programmseite-rendered.txt", "ilb-programmseite.txt"],
+      "quotes": [
+        "Die ILB fördert die behindertengerechte Anpassung in vorhandenem Wohnraum mit Zuschüssen.",
+        "Richtlinie zur Förderung des Abbaus von Barrieren bei vorhandenem Wohnraum (WohnraumanpassungsR) vom 13. Februar 2026",
+        "Mit dem Programm zur behindertengerechten Anpassung fördert die ILB Vermieter (Eigentümer, Erbbauberechtigte, sonstige Verfügungsberechtigte), Mieter (bei Zustimmung des Vermieters) oder selbst nutzende Wohneigentümer mit Zuschüssen, wenn ein berechtigter Personenkreis zur Nutzung des anzupassenden Wohnraums nachgewiesen wird.",
+        "Gefördert wird ferner der Einbau von Höhen überwindenden Hilfsmitteln, insbesondere rollstuhlgerechter Senkrecht-/Schrägaufzüge und die Schaffung barrierefreier Zugänge durch Rampen.",
+        "Des Höchstsatz je Wohnung beträgt:",
+        "12.000 EUR für bauliche Maßnahmen und den Einbau von automatischen Türöffnern und Notruf- oder Gegensprechanlagen",
+        "14.000 EUR für den Einbau von Höhen überwindenden Hilfsmitteln",
+        "Die gleichzeitige Durchführung der Maßnahmen ist möglich. Leistungen Dritter können als Ersatz für Eigenleistung anerkannt werden.",
+        "Bitte reichen Sie das unterschriebene Antragsformular und folgende Unterlagen bei der ILB ein:",
+        "Bestätigung der Behindertenberatungsstelle und Kopie des Schwerbehindertenausweises",
+        "Kostenvoranschlag und Finanzierungsplan",
+        "Erklärung des Vermieters sowie dessen Vereinbarung mit dem Mieter",
+        "Kopie des Mietvertrages",
+        "Eigentumsnachweis durch Kopie des Grundbuchauszuges.",
+        "Die Richtlinie ist bis zum 31. Dezember 2028 gültig.",
+        "Bei weiteren Fragen wenden Sie sich an das Infotelefon Wohnungsbau der ILB unter 0331 660-1321.",
+        "Mietwohnungen müssen einem Berechtigten für den Zeitraum von mindestens zehn Jahren zur Nutzung überlassen werden."
+      ],
+      "needles_absent": {"Treppenlift": 0, "Treppensitzlift": 0},
+      "needles_note": "Absenz-Needles ueber gerenderte Seite + curl-Rohextrakt (Join): 'Treppenlift' 0x, 'Treppensitzlift' 0x. 'Des Höchstsatz' [sic] = Tippfehler der ILB-Seite, wörtlich übernommen. Kein Antragsstopp-/Auslastungs-Banner auf der Seite (Suchbegriffe nicht vorhanden); Statusdatierung aus RL-Geltungsdauer + Formular-Stand 04/2026. ilb-programmseite.txt = curl-Rohextrakt NUR 834 Zeichen (SPA-Empty-Body-Fall, dokumentiert) — Quotes nur aus ilb-programmseite-rendered.txt."
+    },
+    {
+      "id": 3,
+      "label": "ILB — Richtlinie-PDF (Stand 02/2026) zum Programm Behindertengerechte Anpassung (amtlicher RL-Wortlaut als ILB-Dokument, Kreuzcheck Bravors)",
+      "url": "https://www.ilb.de/media/de/pdf/richtlinie_15233.pdf",
+      "evidence": "ilb-richtlinie-15233.txt",
+      "quotes": [
+        "Behindertengerechte Anpassung von vorhandenem Wohnraum Richtlinie Stand 02.2026",
+        "Als bauliche Maßnahme zur behindertengerechten Anpassung durch Abbau von Barrieren zählen auch die Schaffung barrierefreier Zugänge durch den Bau von Rampen und der ausschließliche nachträgliche Einbau höhenüberwindender Hilfsmittel,",
+        "Über das geeignete höhenüberwindende Hilfsmittel entscheidet der Einzelfall.",
+        "12 000 Euro je Wohnung für Maßnahmen nach Nummer 2.1,",
+        "14 000 Euro je Wohnung für Maßnahmen nach Nummer 2.2.",
+        "Diese Richtlinie tritt mit Wirkung vom 1. Januar 2026 in Kraft. Sie tritt mit Ablauf des 31. Dezember 2028 außer Kraft."
+      ],
+      "needles_absent": {"Treppenlift": 0, "Treppensitzlift": 0, "Treppen": 0},
+      "needles_note": "PDF-Extrakt teilt 'Senkrecht- oder Schrägaufzüge' zeilenumbruchbedingt; deshalb Quote 2 bis 'Hilfsmittel,' + Quote 3 als Einzelsatz. Wortlaut deckungsgleich mit Bravors-Fassung (Nr. 2.2, Nr. 5.4, Nr. 9). 'Treppen' 0x im gesamten RL-PDF."
+    },
+    {
+      "id": 4,
+      "label": "ILB — Kurzinformation-PDF „Behindertengerechte Anpassung von vorhandenem Wohnraum“ (Stand 02/2026)",
+      "url": "https://www.ilb.de/media/de/pdf/kurzinformation_1680.pdf",
+      "evidence": "ilb-kurzinformation-1680.txt",
+      "quotes": [
+        "Behindertengerechte Anpassung von vorhandenem Wohnraum",
+        "Die ILB fördert die behindertengerechte Anpassung in vorhandenem Wohnraum mit Zuschüssen.",
+        "Ziel ist die Verbesserung der Wohnsituation für schwerbehinderte Personen in Mietwohnungen und in selbst genutztem Wohneigentum.",
+        "Die Richtlinie ist bis zum 31. Dezember 2028 gültig.",
+        "Richtlinie zur Förderung des Abbaus von Barrieren bei vorhandenem Wohnraum (WohnraumanpassungsR) vom 13. Februar 2026"
+      ],
+      "needles_absent": {"Treppenlift": 0, "Treppensitzlift": 0},
+      "needles_note": "Kurzinfo bleibt beim RL-Wortlaut; keine Treppenlift-Nennung, keine Zusatzkonditionen ueber RL hinaus."
+    },
+    {
+      "id": 5,
+      "label": "ILB — Antragsformular „Antrag auf Gewährung einer Zuwendung zur Förderung des Abbaus von Barrieren bei vorhandenem Wohnraum (WohnraumanpassungsR)“ (PDF, Stand 04/2026 lt. Programmseite)",
+      "url": "https://www.ilb.de/media/dokumente/dokumente-fuer-programme/dokumente-mit-programmzuordnung/wohnungsbau/ke991032-antragdocx.pdf",
+      "evidence": "ilb-antrag-ke991032.txt",
+      "quotes": [
+        "auf Gewährung einer Zuwendung zur Förderung des Abbaus von Barrieren bei vorhandenem Wohnraum (WohnraumanpassungsR)",
+        "Investitionsbank des Landes Brandenburg Förderbereich Wohnungsbau/Eigentumsmaßnahmen",
+        "Postfach 60 08 07",
+        "Richtlinie zur Förderung des Abbaus von Barrieren bei vorhandenem Wohnraum vom 13. Februar 2026 (WohnraumanpassungsR)",
+        "Barrierefreie Zugänge durch Rampen"
+      ],
+      "needles_absent": {"Treppenlift": 0, "Treppensitzlift": 0, "Aufzug": 0},
+      "needles_note": "Formular ist nicht ausgefüllbar im PDF-Text (Formularfelder), Kern-Footnotes mit RL-Referenz 13.02.2026 + Entgelt-Hinweis vorhanden. 'Rampen' 1x (Maßnahmen-Feld 'Barrierefreie Zugänge durch Rampen'), 'Aufzug' 0x, 'Treppenlift' 0x — auch im Antragsvordruck kein Treppenlift-Maßnahmenfeld."
+    },
+    {
+      "id": 6,
+      "label": "foerderdatenbank.de (BMWK-Bundesportal) — „Abbau von Barrieren bei vorhandenem Wohnraum (WohnraumanpassungsR)“ — OFFIZIELL, ABER RL-Fassung vom 12.02.2024 = VERALTET (läuft dort laut Wortlaut am 31.12.2025 aus)",
+      "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Brandenburg/abbau-von-barrieren-bei-vorhandenem-wohnraum.html",
+      "evidence": "foerderdatenbank-abbau-barrieren.txt",
+      "quotes": [
+        "Das Land Brandenburg unterstützt Sie bei baulichen Maßnahmen zur nachträglichen behindertengerechten Anpassung von bestehendem Wohnraum durch Abbau von Barrieren.",
+        "Die Höhe des Zuschusses beträgt bis zu 90 Prozent der förderfähigen Kosten, jedoch höchstens EUR 12.000 je Wohnung für bauliche Maßnahmen, die der nachträglichen behindertengerechten Anpassung des Wohnraums durch Abbau von Barrieren dienen, und EUR 14.000 je Wohnung für den nachträglichen Einbau von Rampen und anderen höhenüberwindenden Hilfsmitteln sowie die Schaffung barrierefreier Zugänge.",
+        "Reichen Sie Ihren Antrag bitte formgebunden und mit den geforderten Berechtigungsnachweisen vor Beginn der Maßnahme bei der Investitionsbank des Landes Brandenburg ( ILB ) ein.",
+        "als Vermieterin/Vermieter oder Mieterin/Mieter von Mietwohnungen und",
+        "deren Grad der Behinderung mindestens 80 beträgt.",
+        "Die zuständige Stelle muss die Angemessenheit und Dringlichkeit Ihrer Maßnahme bestätigen.",
+        "Als Antragstellerin/Antragsteller müssen Sie sich an der Deckung der Gesamtausgaben in angemessener Höhe beteiligen, mindestens jedoch mit 10 Prozent.",
+        "Der Einbau von Treppensitzliften ist nicht förderfähig. Verfügt der vorhandene Wohnraum bereits über einen Treppensitzlift, sind Maßnahmen, die unmittelbar damit im Zusammenhang stehen, ebenfalls nicht förderfähig.",
+        "Richtlinie zur Förderung des Abbaus von Barrieren bei vorhandenem Wohnraum (WohnraumanpassungsR) vom 12. Februar 2024",
+        "Diese Richtlinie tritt mit Wirkung vom 1. Januar 2024 in Kraft. Sie tritt am 31. Dezember 2025 außer Kraft."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Count-Needle 'Treppensitzlift' = 2x (Singular+Plural im Ausschluss-Satz der RL-Fassung 2024) — die EINZIGE amtliche Treppenlift-Produkt-Nennung im gesamten Brandenburg-Quellenset ist ein EXPLIZITER AUSSCHLUSS, und zwar in der inzwischen abgeloesten RL-Fassung. Portal-Wiedergabe veraltet (Fassung 2024; Bravors Neufassung 13.02.2026 gilt), Betraege 12.000/14.000 aber identisch fortgeschrieben."
+    },
+    {
+      "id": 7,
+      "label": "MIL (Ministerium für Infrastruktur und Landesplanung Brandenburg) — „Förderprogramme der Wohnraumförderung“ (ministerielle Programmbeschreibung)",
+      "url": "https://mil.brandenburg.de/mil/de/service/foerderprogramme/wohnen/foerderprogramme-der-wohnraumfoerderung/",
+      "evidence": "mil-foerderprogramme-wohnen.txt",
+      "quotes": [
+        "Für die Wohnraumförderung erstellt das Ministerium für Infrastruktur und Landesplanung (MIL) die Richtlinien. Die konkrete Förderung wird durch die Investitionsbank des Landes Brandenburg (ILB) übernommen.",
+        "Durch die Richtlinie zur Förderung des Abbaus von Barrieren bei vorhandenem Wohnraum (WohnraumanpassungsR) können schwerstmobilitätseingeschränkte Menschen mit Zuschüssen unterstützt werden, die durch Krankheit oder Unfall ohne Anpassungen nicht mehr in ihren bisherigen Wohnungen oder Häusern bleiben könnten.",
+        "Es können sowohl vorhandene Mietwohnungen als auch vorhandenes Wohneigentum unabhängig von Gebietskulissen gefördert werden.",
+        "Auch für die behindertengerechten Anpassungen des schon genutzten Wohneigentums können Zuschüsse beantragt werden."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Ministerielle Zielgruppen-Beschreibung ('schwerstmobilitätseingeschränkte Menschen') ohne Treppenlift-Nennung; die Mietwohnungsbauförderr-R-Saetze (Aufzug-Förderung) betreffen Mietwohnungsneubau/Bestandsgebaeude, nicht den Treppenlift-Fall."
+    },
+    {
+      "id": 8,
+      "label": "MIL — „Barrierefreier Wohnraum“ (Themen-Seite Wohnraumförderung)",
+      "url": "https://mil.brandenburg.de/mil/de/themen/wohnen/wohnraumfoerderung/barrierefreier-wohnraum/",
+      "evidence": "mil-barrierefreier-wohnraum.txt",
+      "quotes": [
+        "Auch die Richtlinie zur Förderung des Abbaus von Barrieren bei vorhandenem Wohnraum (WohnraumanpassungsR) leistet dazu einen wertvollen Beitrag.",
+        "Dies gilt für den Abstellplatz im Treppenhaus ebenso wie für den nachträglich eingebauten Aufzug oder barrierefreie öffentliche Gebäude und Räume."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "'treppen' 2x NUR als 'Treppenhaus' (Abstellplatz-Beispiel) — kein Treppenlift."
+    },
+    {
+      "id": 9,
+      "label": "LASV (Landesamt für Soziales und Versorgung Brandenburg) — „Eingliederungshilfe/Sozialhilfe“ + Landkreisübersicht Kontaktdaten (Weg 3: örtliche Träger)",
+      "url": "https://lasv.brandenburg.de/lasv/de/soziales/eingliederungshilfesozialhilfe/",
+      "evidence": ["lasv-egh-sozialhilfe.txt", "lasv-landkreisuebersicht.txt"],
+      "quotes": [
+        "Überörtlicher Träger der Eingliederungshilfe/Sozialhilfe, Umsetzung Bundesteilhabegesetz",
+        "Wenn Sie eine Frage zu einem konkreten Einzelfall oder zur Beantragung einer Eingliederungs- oder Sozialhilfeleistung haben, wenden Sie sich bitte an die Mitarbeiter*innen des zuständigen Sozialamtes in Ihrem Landkreis bzw. Ihrer kreisfreien Stadt.",
+        "Geschäftsstelle der Schiedsstelle § 133 SGB IX",
+        "Landkreise und kreisfreie Städte mit den für Soziales/Eingliederungshilfe zuständigen Stellen"
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Join ueber beide Evidence-Dateien: lasv-landkreisuebersicht.pdf listet 18 Träger (14 Landkreise + 4 kreisfreie Städte) mit Sozialamt-Kontakten (amtliche Kontaktdaten-PDF des LASV)."
+    },
+    {
+      "id": 10,
+      "label": "LASV — Verfahrensübersicht-PDF „Verfahren zur Feststellung von Leistungen der Eingliederungshilfe (nach dem 2. Teil SGB IX)“ (Antragsformalitäten Weg 3)",
+      "url": "https://lasv.brandenburg.de/sixcms/media.php/9/Verfahren+zur+Feststellung+von+Leistungen+der+Eingliederungshilfe.pdf",
+      "evidence": "lasv-egh-verfahren.txt",
+      "quotes": [
+        "Verfahren zur Feststellung von Leistungen der Eingliederungshilfe (nach dem 2. Teil SGB IX)",
+        "2. Antragstellung nach § 16 SGB I, § 108 SGB IX",
+        "formlos möglich",
+        "Frist zur Feststellung beträgt zwei Wochen nach",
+        "öTEGH / Sozialamt"
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Verfahrenstabelle: EGH-Antrag 'formlos möglich' (seit 01.01.2020), 2-Wochen-Zuständigkeitsprüfung, Leistungsprüfung durch örtlichen EGH-Träger/Sozialamt. Tabelle sagt nichts zu Wohnraumanpassung als Leistungsinhalt (0x 'Wohnraum') — Leistungsart Wohnraum über § 113 SGB IX nur als Bundesrecht-Kontext."
+    },
+    {
+      "id": 11,
+      "label": "MASGZ (Ministerium für Arbeit, Soziales, Gesundheit und gesellschaftlichen Zusammenhalt) — „Pflegestützpunkte“ (amtliche PSP-Beschreibung, Weg 4)",
+      "url": "https://masgz.brandenburg.de/masgz/de/themen/soziales/pflege/pflegestuetzpunkte/",
+      "evidence": "masgz-pflegestuetzpunkte.txt",
+      "quotes": [
+        "Pflegestützpunkte sind für alle Fragen rund um die Pflege die erste Anlauf- und Informationsstelle für pflegebedürftige Menschen und deren Angehörige und Nahestehenden. Pflegestützpunkte beraten individuell, trägerneutral und kostenlos",
+        "In jedem Landkreis und in jeder kreisfreien Stadt gibt es mindestens einen Pflegestützpunkt. Träger der Stützpunkte sind die Kranken- und Pflegekassen sowie die jeweiligen Landkreise und kreisfreien Städte.",
+        "Das gesamte Beratungsangebot der Brandenburger Pflegestützpunkte steht allen Ratsuchenden kostenfrei zur Verfügung."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Ministerium heisst aktuell 'Ministerium für Arbeit, Soziales, Gesundheit und gesellschaftlichen Zusammenhalt' (MASGZ) — Titelzeile der Seite. Keine Gesamtanzahl der Stützpunkte auf der amtlichen Seite ('mindestens einen' je Kreis/Stadt = 18 Einheiten-Obergrenze-Logik), keine Garantie-Formulierung."
+    },
+    {
+      "id": 12,
+      "label": "pflegestuetzpunkte-brandenburg.de — Netzseite der Brandenburger Pflegestützpunkte (NICHTAMTLICH — gemeinsames Portal der Kassen/Kommunen, Interessenkennzeichnung: Eigenwerbungs-Kontext)",
+      "url": "https://pflegestuetzpunkte-brandenburg.de/",
+      "evidence": "psp-brandenburg-home.txt",
+      "quotes": [
+        "Ihre neutralen und kostenfreien Beratungsstellen der Pflege- und Krankenkassen und der kommunalen Träger",
+        "In allen Landkreisen und kreisfreien Städten des Landes Brandenburg arbeiten Pflegestützpunkte . Sie befinden sich in gemeinsamer Trägerschaft von Krankenkassen, Pflegekassen und kommunalen Trägern.",
+        "Wohnberatung des Pflegestützpunktes Frankfurt (Oder)",
+        "Barrieren abbauen. Lebensqualität erhalten.",
+        "Pflegebedürftige und Interessierte können verschiedene Hilfsmittel und Alltagshilfen besichtigen und sich individuell beraten lassen."
+      ],
+      "needles_absent": {"Treppenlift": 0},
+      "needles_note": "Nichtamtliche Träger-Netzseite — nur als Beratungs-Kontext (u.a. Wohnberatung PSP Frankfurt (Oder), Hilfsmittel-Besichtigung) gezogen, nicht als Förderbedingungs-Quelle. Kein Treppenlift-Auftritt auf der Startseite."
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "slug": "saarland",
+  "name": "Saarland",
+  "teaser": "Neunte ausführlich recherchierte Region: MASFG-Förderrichtlinie zur barrierereduzierenden Anpassung von Wohneigentum (50 % Zuschuss, Deckel 7.500 €/11.250 €), Nachrang der Pflegekasse als formale Nachweis-Pflicht, Einkommensgrenzen nach § 9 WoFG SL, Eingliederungshilfe des Landesamts für Soziales, acht Pflegestützpunkte und der KfW-Stand.",
+  "title": "Förderung im Saarland",
+  "description": "Vier Förderwege im Saarland: MASFG-Zuschuss für barrierereduzierende Anpassung, Eingliederungshilfe, Pflegekasse und der KfW-Stand.",
+  "h1": "Umbau und Förderung im Saarland",
+  "leads": [
+    "Wenn im Saarland ein Treppenlift, ein Aufzug oder ein barrierefreies Bad den Alltag erschwert, laufen mehrere Förderwege parallel: die Pflegekasse, die Förderrichtlinie des Ministeriums für Arbeit, Soziales, Frauen und Gesundheit (MASFG) zur Förderung barrierereduzierender Anpassung vorhandenen Wohneigentums — ein Landes-Zuschussprogramm mit 50 % Förderquote und festen Höchstbeträgen —, die Eingliederungshilfe über das Landesamt für Soziales und die KfW, deren Zuschuss für Barrierereduzierung 2026 ausgeschöpft ist. Diese Seite ordnet die vier Wege für das Saarland — ohne Garantien und ohne Vermittlungsinteresse.",
+    "Eine Saarland-Besonderheit vorab: Das Land verlangt beim Pflegegrad-Fall formal den Nachweis, dass Sie die Pflegekasse zuerst angefragt haben — der Landes-Zuschuss tritt hinter § 40 SGB XI zurück. Die richtige Reihenfolge ist auf dieser Seite kein Stil-Rat, sondern Antragsvoraussetzung. Alle Angaben wurden am 08.12.2026 aus den verlinkten offiziellen Seiten geprüft (MASFG mit Programm- und Pflegestützpunkt-Seite, Saarland-Serviceportal, SIKB, Landesamt für Soziales, Förderrichtlinie und Wohnraumförderungsgesetz als PDF, KfW, Gesetze im Internet). Förderbedingungen ändern sich häufig, und im Einzelfall entscheidet die zuständige Stelle. Diese Seite wurde mit KI-Unterstützung erstellt und redaktionell gegen die Quellen geprüft."
+  ],
+  "sections": [
+    {
+      "h2": "Die vier Förderwege im Überblick",
+      "p": [
+        "Nicht jeder Weg passt zu jedem Haushalt. Die Tabelle zeigt, wer jeweils entscheidet und was Sie vorher klären sollten. Die ausführlichen Antragsstrecken behandeln unsere Ratgeber; die Links dazu finden Sie auf dieser Seite."
+      ],
+      "table": {
+        "head": ["Weg", "Zuständig", "Was infrage kommt", "Vorher klären"],
+        "rows": [
+          ["1. Wohnumfeld-Zuschuss", "Ihre Pflegekasse", "Zuschuss zu wohnumfeldverbessernden Maßnahmen (Ermessensleistung)", "Antrag vor der Beauftragung; im Saarland zusätzlich die formale Nachweis-Pflicht für den Landes-Zuschuss"],
+          ["2. MASFG-Förderrichtlinie „barrierereduzierende Anpassung“", "Ministerium für Arbeit, Soziales, Frauen und Gesundheit (Bewilligungsstelle Referat B3)", "Landes-Zuschuss 50 % mit festen Höchstbeträgen (7.500 €/11.250 € komplett, 5.000 €/7.500 € je Einzelmaßnahme)", "Gültig bis 31.12.2027; Einkommensgrenze § 9 WoFG SL; Mieter sind ausgeschlossen; kein Vertrag vor dem Bescheid"],
+          ["3. Eingliederungshilfe", "Landesamt für Soziales (LAS)", "Leistungen für Wohnraum nach SGB IX im Einzelfall", "Vorrang-Prüfung anderer Stellen zuerst; Bearbeitung kann mehrere Monate dauern"],
+          ["4. KfW-Programme", "KfW (bundesweit), vertrieben auch über die SIKB", "Kredit „Altersgerecht Umbauen“ (159); der Zuschuss 455-B ist derzeit gestoppt", "Aktuellen Programmstand direkt bei der KfW prüfen; Antrag vor Vertragsabschluss"]
+        ]
+      }
+    },
+    {
+      "h2": "Weg 1: Pflegekasse — bundesweit, im Saarland zuerst und nachweisbar",
+      "p": [
+        "Der Wohnumfeld-Zuschuss ist eine bundesweite Leistung: Bei Pflegebedürftigkeit kann die Pflegekasse Maßnahmen zur Verbesserung des Wohnumfeldes subsidiär fördern — als Ermessensleistung, nicht als automatischen Anspruch. Beträge, Fristen und die Genehmigungsfiktion behandeln unsere Ratgeber; dort finden Sie auch den Verweis auf das Gesetz im Original.",
+        "Für das Saarland gilt zusätzlich eine formale Kopplung: Der Zuwendungsantrag des Landes verlangt bei Pflegegrad den „Nachweis der Antragsstellung für einen Zuschuss für eine wohnumfeldverbessernde Maßnahme gemäß § 40 SGB XI bei Vorliegen eines Pflegegrades“. Die Förderrichtlinie ordnet dasselbe als Nachrang-Prinzip an — die zu fördernden Kosten werden um sonstige Leistungen reduziert. Wer einen Pflegegrad hat, sollte also den Pflegekassen-Antrag vor dem Landes-Antrag stellen und den Eingangsbestätigungs-Nachweis für beide Anträge aufbewahren. Auch die Eingliederungshilfe (Weg 3) prüft im Saarland zuerst, ob die Pflegekasse zahlt."
+      ],
+      "cta": {"label": "Wohnumfeld-Zuschuss richtig beantragen: Beträge, Fristen, Form", "slug": "wohnumfeldverbesserung-beantragen"}
+    },
+    {
+      "h2": "Weg 2: MASFG-Zuschuss für barrierereduzierende Anpassung",
+      "p": [
+        "Das Kernstück der saarländischen Förderung ist die Förderrichtlinie des Ministeriums für Arbeit, Soziales, Frauen und Gesundheit „zur Förderung barrierereduzierender Anpassung vorhandenen Wohneigentums“ vom 24. Juni 2026. Die Programmseite erklärt den Stand: „Die Förderrichtlinie wurde verlängert und gilt bis zum 31.12.2027.“ Gefördert wird im selbst genutzten Wohneigentum mit 50 % der nicht durch sonstige Leistungen gedeckten Kosten — bei der komplett barrierefreien Anpassung laut Programmseite „bei älteren Menschen ab der Vollendung des 60. Lebensjahres maximal 7.500 Euro, bei Menschen mit einer erheblichen oder außergewöhnlichen Gehbehinderung mit Merkzeichen „G“ oder „aG“ und/oder einem Pflegegrad nach SBG XI maximal 11.250 Euro“. Für Einzelmaßnahmen lautet die Programmseiten-Formulierung: „Einzelne barrierereduzierende Maßnahmen werden bei älteren Menschen ab der Vollendung des 60. Lebensjahres mit bis maximal 5.000 Euro gefördert, bei Menschen mit einer erheblichen oder außergewöhnlichen Gehbehinderung mit Merkzeichen „G“ oder „aG“ und/oder einem Pflegegrad nach SBG XI mit maximal 7.500 Euro. Dieser Höchstbetrag gilt auch dann, wenn mehrere Einzelmaßnahmen durchgeführt werden.“ Die Übersicht fasst die Konditionen zusammen.",
+        "Die harte Falle ist der Zeitpunkt — sie greift im Saarland früher als in vielen anderen Bundesländern: „Sie dürfen einen Vertrag erst abschließen oder mit den Arbeiten erst tatsächlich beginnen, wenn Sie den Förderbescheid erhalten haben.“ Schon der Vertragsabschluss mit dem Treppenlift-Betrieb oder dem Sanierungsunternehmen zählt als Maßnahmenbeginn. Eilig läuft es nur über den separaten „Antrag auf Zustimmung zum vorzeitigen Maßnahmenbeginn“ (nach den VV zu § 44 LHO) — der ausdrücklich mit Eigenrisiko verbunden ist: „Ich weiß, dass aus der Zustimmung zum vorzeitigen Maßnahmenbeginn nicht auf die Gewährung einer Zuwendung geschlossen werden kann.“",
+        "Zum Anspruch: „Ein Rechtsanspruch auf Förderung besteht nicht, vielmehr entscheidet die Bewilligungsbehörde nach ihrem pflichtgemäßen Ermessen.“ Das Ministerium ordnet Anträge in Eingangsreihenfolge und nach sozialer Dringlichkeit; die Richtlinie sieht die Rückgabe des Antrags vor, wenn die verfügbaren Mittel erschöpft sind. Ein amtlicher Auslastungs- oder Wartezeit-Stand wird auf der Programmseite nicht publiziert (geprüft am 08.12.2026) — fragen Sie vor dem Antrag bei der Bewilligungsstelle nach der aktuellen Mittellage. Die Abgabe ist laut Serviceportal „gebührenfrei“, die Bearbeitungsdauer wird dort mit „2 - 4 Wochen“ angegeben."
+      ],
+      "table": {
+        "head": ["Kondition", "Angabe (Stand 08.12.2026)"],
+        "rows": [
+          ["Rahmen", "Zuschuss 50 % der nicht durch sonstige Leistungen gedeckten Kosten (Förderrichtlinie vom 24.06.2026, gültig bis 31.12.2027)"],
+          ["Komplett barrierefreie Anpassung", "maximal 7.500 € (60+) bzw. maximal 11.250 € (Merkzeichen G/aG und/oder Pflegegrad)"],
+          ["Einzelmaßnahmen", "maximal 5.000 € (60+) bzw. maximal 7.500 € bei 75 % Förderquote (G/aG und/oder Pflegegrad); der Deckel gilt auch bei mehreren Einzelmaßnahmen"],
+          ["Zielgruppe", "Menschen ab 60 Jahren ODER Merkzeichen G/aG und/oder Pflegegrad nach SGB XI im Haushalt"],
+          ["Objekt", "selbst genutztes Wohneigentum im Saarland; Mieter sind ausgeschlossen (eigener Abschnitt unten)"],
+          ["Einkommensgrenze", "§ 9 Abs. 2 Nr. 2 WoFG SL (eigener Abschnitt unten)"],
+          ["Pflegekasse", "Nachrang: bei Pflegegrad Nachweis der §-40-SGB-XI-Antragsstellung; sonstige Leistungen mindern die zu fördernden Kosten"],
+          ["Antrag", "schriftlich oder online (unterzeichnetes Exemplar nachgesendet); gebührenfrei; Bearbeitung laut Serviceportal 2–4 Wochen"],
+          ["Beginn", "kein Vertragsabschluss vor dem Bescheid; Ausnahme nur per „Zustimmung zum vorzeitigen Maßnahmenbeginn“ mit Eigenrisiko"],
+          ["Rechtsanspruch", "nein — Ermessen der Bewilligungsbehörde; Rückgabe des Antrags bei Mittelerschöpfung möglich"]
+        ],
+        "note": "Wörtliche Angaben der MASFG-Förderrichtlinie vom 24. Juni 2026 (in Kraft seit 01.07.2026, außer Kraft am 31.12.2027), der MASFG-Programmseite, des Saarland-Serviceportals und des Antrags auf Zustimmung zum vorzeitigen Maßnahmenbeginn, abgerufen am 08.12.2026. Die Förderrichtlinie liegt als Scan vor und wurde per Texterkennung gegen die zitierten Formulierungen geprüft. Kein Rechtsanspruch; die Bewilligungsstelle (MASFG, Referat B3) entscheidet im Einzelfall."
+      }
+    },
+    {
+      "h2": "Treppenlift im Saarland: Einzelmaßnahme mit Deckel — das Gerät steht nicht in der Richtlinie",
+      "p": [
+        "Ehrliche Einordnung vor der Budgetplanung: Im gültigen RL-Text vom 24. Juni 2026 kommt das Wort „Treppenlift“ nicht vor (maschinell geprüft am 08.12.2026). Als förderfähige Beispiele nennt die Richtlinie Bad-Maßnahmen, die gebäudeinterne Erschließung und „z.B. Einbau von Rampen oder Aufzügen“ zur Verbesserung der Erreichbarkeit. Namentlich genannt wird der Treppenlift nur auf der amtlichen Serviceportal-Detailseite zur Fördermaßnahme: „Typische Maßnahmen sind der barrierefreie Umbau eines Bades oder der Einbau eines Treppenlifts.“",
+        "Zwei Kennzeichnungen gehören dazu. Erstens spiegelt die Serviceportal-Seite noch die alte Richtlinien-Version — sie nennt das Ministerium unter seinem früheren Namen und Einkommenswerte (22.500/34.500 €), die vom heutigen Gesetzestext abweichen; die verbindliche Basis ist die RL vom 24.06.2026. Zweitens gibt es keine feste „Land zahlt X Euro für den Treppenlift“-Aussage: Der Treppenlift ist eine barrierereduzierende Einzelmaßnahme und fällt unter den Einzelmaßnahmen-Deckel — maximal 5.000 € (60+) bzw. maximal 7.500 € bei 75 % Förderquote (Merkzeichen G/aG und/oder Pflegegrad). Welche Einstufung und welcher Deckel für Ihr Vorhaben zählt, bestätigt die Bewilligungsstelle vor dem Antrag. Alternativ deckt der KfW-Kredit 159 Treppenlifte ausdrücklich im Maßnahmenkatalog ab (Weg 4)."
+      ]
+    },
+    {
+      "h2": "Einkommensgrenzen nach § 9 Abs. 2 Nr. 2 WoFG SL",
+      "p": [
+        "Das Saarländische Wohnraumförderungsgesetz (WoFG SL) setzt die Grenze für die Förderung von selbst genutztem Wohneigentum auf 32.000 € für einen Einpersonenhaushalt und 48.000 € für einen Zweipersonenhaushalt fest, zuzüglich 7.800 € für jede weitere zum Haushalt rechnende Person; für Kinder im steuerlichen Sinne erhöht sich die Grenze um weitere 1.300 € je Kind. Die Programmseite listet dieselben Werte und zusätzlich 55.800 € netto/Jahr für einen Dreipersonenhaushalt.",
+        "Die Grenze ist dynamisch: § 9 Abs. 5 WoFG SL ordnet an, dass sie sich zum 1. Januar 2026 und jedem Folgejahr um die Verbraucherpreisindex-Änderung entwickelt und „auf volle 100 Euro aufgerundet und durch das Ministerium für Inneres, Bauen und Sport bekannt gegeben“ wird. Das SIKB-Merkblatt zur Eigentumsförderung (Stand 10/2026) führt die fortgeschriebenen Werte mit 32.100 € (1 Person) und 48.200 € (2 Personen). Wer die Grenze überschreitet, scheidet für den Landes-Zuschuss aus — der KfW-Kredit (Weg 4) ist einkommensunabhängig. Auf der Programmseite wird außerdem angerechnet, was andere Sozialleistungsträger zahlen (Krankenkasse, Pflegekasse, Sozialhilfeträger). Auch eine „angemessene Eigenleistung“ ist laut § 12 WoFG SL Voraussetzung; als Ersatz können laut Gesetzesformulierung besicherte Darlehen anerkannt werden."
+      ]
+    },
+    {
+      "h2": "Mieter im Saarland: kein Landes-Zuschuss — drei Wege bleiben",
+      "p": [
+        "Klarstellung vorab, damit niemand Zeit verliert: Der MASFG-Zuschuss fördert vorhandenes Wohneigentum — Zuwendungsempfänger ist der Bauherr, zum Antragsunterlagen-Paket gehört der Eigentumsnachweis (Grundbuchauszug oder Katasterauszug). Mietwohnungen sind im Saarland also nicht der Fall, in dem ein Landes-Zuschuss direkt an Sie als Mieterin oder Mieter fließt — anders als in Mecklenburg-Vorpommern, wo Mieter ausdrücklich antragsberechtigt sind.",
+        "Für Mieter bleiben drei Routen. Erstens der KfW-Kredit „Altersgerecht Umbauen“ (159) über die Hausbank oder die saarländische Förderbank SIKB: Der SIKB-Steckbrief sagt ausdrücklich: „Jeder kann dieses Förderprogramm nutzen, wenn er durch Kauf Eigentümer des Wohnraums wird, bereits Eigentümer des Wohnraums ist und barrierereduziert umbaut oder Mieter ist und mit Zustimmung des Vermieters umbaut.“ Das ist ein Kredit — er muss zurückgezahlt werden und ist kein Zuschuss. Zweitens die Eingliederungshilfe über das Landesamt für Soziales: Das Merkblatt verlangt auch dort die „Zustimmung bzw. Bestätigung des Eigentümers der Wohnung oder des Hauses, dass die Maßnahme durchgeführt werden darf. (z.B. wenn Sie zur Miete wohnen)“ — der Weg steht Mietenden offen, aber mit Zustimmung des Vermieters. Drittens die bürgerlich-rechtliche Route § 554 BGB („Barrierereduzierung, E-Mobilität, Einbruchsschutz und Steckersolargeräte“): Der Mieter kann bauliche Veränderungen verlangen, die dem Gebrauch durch Menschen mit Behinderungen dienen; der Anspruch besteht nicht, wenn die Veränderung dem Vermieter „nicht zugemutet werden kann“, und „Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.“ Die Pflegekasse (Weg 1) ist an Eigentum nicht gebunden."
+      ],
+      "cta": {"label": "Treppenlift in der Mietwohnung: Zustimmung, Kosten, Förderung", "slug": "treppenlift-mietwohnung"}
+    },
+    {
+      "h2": "Weg 3: Eingliederungshilfe — Leistungen für Wohnraum über das Landesamt für Soziales",
+      "p": [
+        "Bundesrechtliche Grundlage ist das SGB IX: § 113 Abs. 2 ordnet „Leistungen für Wohnraum“ ausdrücklich den Leistungen zur sozialen Teilhabe zu, und § 77 SGB IX beschreibt sie so: „Die Leistungen umfassen Leistungen für die Beschaffung, den Umbau, die Ausstattung und die Erhaltung von Wohnraum, der den besonderen Bedürfnissen von Menschen mit Behinderungen entspricht.“ Im Saarland läuft die Antragstellung über das Landesamt für Soziales (LAS).",
+        "Das LAS-Merkblatt für den barrierefreien Umbau (Stand September 2026) macht die Vorrang-Kaskade explizit: „Bevor vom Landesamt für Soziales Leistungen der Eingliederungshilfe gewährt werden können, müssen mögliche Zuschüsse anderer Stellen geprüft werden.“ — „Bitte prüfen Sie zunächst, ob Ihre Pflegekasse einen Zuschuss für die beantragte Umbaumaßnahme gewährt.“ Danach folgen die Fördermittel des Ministeriums (Weg 2). Die Unterlagen sind konkret: „Mindestens zwei vergleichbare Kostenvoranschläge verschiedener Unternehmen für jede beantragte Maßnahme bzw. jedes Gewerk.“",
+        "Vorsicht bei der Erwartung: „Beauftragen Sie Umbauarbeiten grundsätzlich erst nach Erhalt eines Bewilligungsbescheides.“ Und die Prüfung dauert: „Bitte beachten Sie, dass die Prüfung aufgrund der Komplexität des Verfahrens mehrere Monate dauern kann.“ Die Eingliederungshilfe ersetzt keinen Landes-Zuschuss — sie ist eine Einzelfall-Leistung nach Bedarf, Vorrang- und Eigenbeteiligungsprüfung. Für Haushalte, die über die §-9-WoFG-SL-Grenzen des Landesprogramms hinausliegen, ist sie die zweite saarländische Route, die einen Wohnraum-Umbau tragen kann."
+      ]
+    },
+    {
+      "h2": "Weg 4: KfW — Zuschuss gestoppt, Kredit verfügbar (Stand 08.12.2026)",
+      "p": [
+        "Der KfW-Zuschuss „Barrierereduzierung – Investitionszuschuss“ (455-B) aus dem Programm „Altersgerecht Umbauen“ kann derzeit nicht beantragt werden. Die KfW schreibt auf der Produktseite: „Diesen Zuschuss können Sie nicht mehr beantragen.“ Für eine Wiederaufnahme gilt die Bedingung: „Sollten im Jahr 2027 erneut Bundesmittel für barrierereduzierende Maßnahmen bereitgestellt werden, wird eine Antragstellung wieder möglich sein.“",
+        "Verfügbar ist nach KfW-Angabe der zinsverbilligte Kredit „Altersgerecht Umbauen“ (159) — ein Darlehen „bis zu 50.000 Euro je Wohneinheit“, das zurückgezahlt werden muss. Der Maßnahmenkatalog nennt „Treppenlifte, Senkrecht-, Hebe- oder Plattformlifte installieren“ ausdrücklich. Der Antrag gehört auch hier vor Vertragsabschluss: „vor dem Abschluss von Lieferungs- oder Leistungsverträgen“. Zur Kombination mit der Pflegekasse hält die KfW selbst fest: „Ausnahme: Wird eine Maßnahme (z. B. Badumbau) mit dem Zuschuss der Pflegeversicherung gefördert, können andere Maßnahmen (z. B. Treppenlift) mit dem Kredit der KfW gefördert werden.“",
+        "Saarland-Distribution: Die KfW-Kredit-Route läuft auch über die saarländische Förderbank SIKB, die den Steckbrief „Altersgerecht Umbauen“ mit derselben Obergrenze führt: „Die Förderung umfasst 100 % der förderfähigen Umbaukosten, maximal 50.000 Euro pro Wohneinheit (nach Sanierung).“ Separat existiert die SIKB-Eigentumsförderung als Landes-Kredit (Zinssatz laut Merkblatt „nominal 1,0% p.a.“, Modernisierung mit max. 200.000 € je Wohneinheit, Mindestinvestition 10.000 €) — förderfähig ist dort ausdrücklich die bauliche Eignung einer Wohnung für ältere Menschen oder Menschen mit Behinderungen; der Antrag gehört zwingend vor dem Baustart. Zinssätze listen wir bewusst nicht auf dieser Seite: Sie schwanken im Wochenrhythmus und werden bei Zusage festgelegt. Den aktuellen Stand lesen Sie vor jeder Planung im KfW-Konditionen-Anzeiger bzw. in den SIKB-Merkblättern."
+      ]
+    },
+    {
+      "h2": "Beratung vor dem Antrag: Pflegestützpunkte und Ministerium",
+      "p": [
+        "Für die Pflegethemen rund um den Umbau gibt es im Saarland ein flächendeckendes Beratungsnetz: „Im Saarland gibt es flächendeckend acht Pflegestützpunkte, in jedem Landkreis sowie im Regionalverband Saarbrücken, diese bieten schnelle und zuverlässige Unterstützung sowie kompetente Beratung für hilfe-, betreuungs- oder pflegebedürftige Personen.“ (MASFG). Ein Stützpunkt berät zu Pflegegrad, Pflegekassen-Leistungen und zur Kombination der Wege — er ist keine Vertriebsstelle.",
+        "Die erste Adresse für den Landes-Zuschuss ist das Ministerium selbst (Abteilung B, Referat B3, Bewilligungsstelle der Förderrichtlinie; Anträge gebührenfrei, schriftlich oder online). Lassen Sie sich dort vor dem Antrag bestätigen, ob Ihr Vorhaben als komplett barrierefreie Anpassung oder als Einzelmaßnahme eingestuft wird, welche Einkommensstufe Ihr Haushalt hat und wie die aktuelle Mittel- und Bearbeitungslage ist — ein amtlicher Auslastungs-Stand ist nicht veröffentlicht (geprüft am 08.12.2026), und die Richtlinie erlaubt die Rückgabe des Antrags bei erschöpften Mitteln. Ob Ihr Landkreis oder Ihr Stadtverband zusätzlich eigene Ergänzungsprogramme anbietet, ist amtlich nicht dokumentiert — fragen Sie direkt nach, statt sich auf Anbieter-Angaben zu verlassen."
+      ]
+    },
+    {
+      "h2": "Reihenfolge für Ihren Antrag im Saarland",
+      "p": [
+        "Diese Reihenfolge vermeidet die häufigsten Umwege: abgelehnte Landes-Anträge wegen vorzeitigem Vertragsabschluss, verpasster Pflegekassen-Anträge und Einkommens-Überraschungen, die erst nach dem Antrag auftauchen."
+      ],
+      "bullets": [
+        "Pflegegrad bzw. Merkzeichen G/aG klären — der Bescheid ist die Grundlage für Pflegekasse und Landes-Zuschuss; ab 60 Jahren ist der Landes-Zuschuss auch ohne Pflegegrad möglich.",
+        "Den Pflegekassen-Antrag (§ 40 SGB XI) zuerst stellen und die Eingangsbestätigung aufbewahren — bei Pflegegrad verlangt das Land den Nachweis der Antragsstellung.",
+        "Einkommensgrenze vorprüfen: § 9 Abs. 2 Nr. 2 WoFG SL (32.000 €/48.000 €, zuzüglich 7.800 € je weiterer Person, Kind +1.300 €) mit Ihrem Gesamteinkommen vergleichen; über der Grenze verbleiben KfW-Kredit und Eingliederungshilfe.",
+        "Angebote einholen ist erlaubt, Vertragsabschluss ist es nicht: „Sie dürfen einen Vertrag erst abschließen oder mit den Arbeiten erst tatsächlich beginnen, wenn Sie den Förderbescheid erhalten haben.“ Bei gesundheitlicher Eile: separaten Antrag auf Zustimmung zum vorzeitigen Maßnahmenbeginn stellen (Eigenrisiko).",
+        "Antrag stellen (gebührenfrei, schriftlich oder online) und Unterlagen komplett beilegen: Kostenvoranschlag, Eigentumsnachweis, Nachweis G/aG oder Pflegegrad, Einkommenserklärung, bei Pflegegrad der §-40-Nachweis.",
+        "Parallel prüfen: Landesamt für Soziales (zwei Kostenvoranschläge, Beginn erst nach Bescheid) und KfW-Kredit 159 für Teile des Vorhabens, solange der 455-B-Zuschuss gestoppt ist."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Gibt es im Saarland einen Zuschuss für den Treppenlift?",
+      "a": "Ja, aber nicht als eigene Treppenlift-Zeile in der Richtlinie: Das Wort „Treppenlift“ steht im gültigen RL-Text vom 24.06.2026 nicht (geprüft am 08.12.2026) — gefördert wird der Treppenlift als barrierereduzierende Einzelmaßnahme unter dem Deckel von maximal 5.000 € (ab 60 Jahren) bzw. maximal 7.500 € bei 75 % Förderquote (Merkzeichen G/aG und/oder Pflegegrad). Das amtliche Serviceportal nennt den „Einbau eines Treppenlifts“ ausdrücklich als typische Maßnahme; seine Einkommens- und Ministeriums-Angaben spiegeln noch die alte RL-Version. Kein Vertrag vor dem Bescheid."
+    },
+    {
+      "q": "Wie viel Landesförderung ist im Saarland möglich?",
+      "a": "50 % der nicht durch sonstige Leistungen gedeckten Kosten — bei der komplett barrierefreien Anpassung maximal 7.500 € (60+) bzw. maximal 11.250 € (Merkzeichen G/aG und/oder Pflegegrad), bei Einzelmaßnahmen maximal 5.000 € bzw. 7.500 €. Der Einzelmaßnahmen-Deckel gilt auch, wenn mehrere Einzelmaßnahmen durchgeführt werden. Voraussetzungen: selbst genutztes Wohneigentum im Saarland, Einkommen unter der §-9-Grenze des WoFG SL, keine feste Zusage — die Bewilligungsstelle entscheidet nach Ermessen, Anträge können bei Mittelerschöpfung zurückgegeben werden."
+    },
+    {
+      "q": "Kann ich als Mieterin oder Mieter den MASFG-Zuschuss beantragen?",
+      "a": "Nein. Die Richtlinie fördert vorhandenes Wohneigentum; zum Antrag gehört der Eigentumsnachweis, und Zuwendungsempfänger ist der Bauherr. Ihre Routen als Mietende: KfW-Kredit 159 über die Hausbank oder SIKB mit Zustimmung des Vermieters (Rückzahlung, kein Zuschuss), Eingliederungshilfe über das Landesamt für Soziales mit Zustimmung des Eigentümers sowie die §-554-BGB-Route (Verlangen der Barrierereduzierung, Zumutbarkeitsgrenze, abweichende Vereinbarungen unwirksam). Die Pflegekasse ist an Eigentum nicht gebunden."
+    },
+    {
+      "q": "Wann darf ich Aufträge erteilen?",
+      "a": "Erst nach dem Förderbescheid: „Sie dürfen einen Vertrag erst abschließen oder mit den Arbeiten erst tatsächlich beginnen, wenn Sie den Förderbescheid erhalten haben.“ Im Saarland zählt bereits der Vertragsabschluss als Maßnahmenbeginn — ein bereits unterschriebener Treppenlift- oder Sanierungsvertrag vor dem Bescheid ist der Abwehr-Fall. Bei gesundheitlich dringenden Maßnahmen gibt es den separaten „Antrag auf Zustimmung zum vorzeitigen Maßnahmenbeginn“ (VV zu § 44 LHO) — er garantiert keine Förderung und erfolgt auf eigenes finanzielles Risiko."
+    },
+    {
+      "q": "Wie hoch sind die Einkommensgrenzen?",
+      "a": "§ 9 Abs. 2 Nr. 2 WoFG SL: 32.000 € für einen Einpersonenhaushalt, 48.000 € für einen Zweipersonenhaushalt, zuzüglich 7.800 € je weiterer Person und 1.300 € je Kind (im steuerlichen Sinne). Die Grenze wird jährlich zum 1. Januar an den Verbraucherpreisindex angepasst und auf volle 100 € aufgerundet — das SIKB-Merkblatt (Stand 10/2026) führt die fortgeschriebenen Werte 32.100 €/48.200 €. Die MASFG-Programmseite listet zusätzlich 55.800 € für einen Dreipersonenhaushalt. Vorsicht: Das Serviceportal nennt noch alte Werte (22.500/34.500 €) — verbindlich sind die Gesetzestext-Werte mit der Indexierung."
+    },
+    {
+      "q": "Lohnt sich der KfW-Kredit neben dem Landes-Zuschuss?",
+      "a": "Er ist die Ergänzung, solange der KfW-Zuschuss 455-B gestoppt ist: Der Kredit „Altersgerecht Umbauen“ (159) stellt „bis zu 50.000 Euro je Wohneinheit“ zur Verfügung, nennt Treppenlifte ausdrücklich im Maßnahmenkatalog und lässt laut KfW die Kombination zu — Pflegekassenzuschuss für eine Maßnahme, KfW-Kredit für andere. Er muss zurückgezahlt werden. Beachten Sie die Anrechnungsregeln der saarländischen Richtlinie (KfW-Leistungen mindern die zu fördernden Kosten) und den Nachrang der Pflegekasse: Rechnen Sie die Kombination erst durch, bevor Sie irgendetwas beauftragen."
+    }
+  ],
+  "ctaEarly": {
+    "label": "Landes-Zuschuss im Kontext: der Treppenlift-Förderüberblick",
+    "slug": "treppenlift-zuschuss"
+  },
+  "standLine": "Alle Angaben am 08.12.2026 aus den verlinkten offiziellen Seiten geprüft (Ministerium für Arbeit, Soziales, Frauen und Gesundheit MASFG mit Programm- und Pflegestützpunkt-Seite, Saarland-Serviceportal, SIKB mit Steckbrief und Merkblättern, Landesamt für Soziales mit Merkblatt, Förderrichtlinie vom 24.06.2026 und Amtsblatt mit dem WoFG SL als PDF, KfW, Gesetze im Internet). Förderbedingungen ändern sich häufig; prüfen Sie vor jedem Antrag den aktuellen Stand bei der zuständigen Stelle.",
+  "sources": [
+    {"label": "Saarland.de (MASFG) — Programmseite „Fördermaßnahme für alters- oder behindertengerechtes barrierefreies Wohnen“ (Standardartikel vom 10.07.2026: RL-Verlängerung bis 31.12.2027, Höchstbeträge 7.500/11.250 € und 5.000/7.500 €, Einkommenswerte 32.000/48.000/55.800 €, Anrechnung Sozialleistungsträger)", "url": "https://www.saarland.de/masfg/DE/portale/sozialesleben/leistungensoziales/wohnraum/wohnraum.html", "checked_at": "2026-12-08"},
+    {"label": "Saarland-Serviceportal — Detailseite „Fördermaßnahme für alters- oder behindertengerechtes barrierefreies Wohnen“ (Treppenlift als typische Maßnahme 3×, gebührenfrei, Bearbeitungsdauer 2–4 Wochen, Vertragsverbot vor dem Bescheid; spiegelt noch die alte RL-Version — gekennzeichnet)", "url": "https://service.saarland.de/detail?pstCatId=100048560&pstId=100281872", "checked_at": "2026-12-08"},
+    {"label": "MASFG — Förderrichtlinie „zur Förderung barrierereduzierender Anpassung vorhandenen Wohneigentums“ vom 24. Juni 2026 (PDF-Scan, in Kraft 01.07.2026, außer Kraft 31.12.2027): 50 %/Höchstbeträge, „Rampen oder Aufzügen“, kein Rechtsanspruch, Nachrang, Mittelerschöpfung; Text per OCR gegen Zitate geprüft", "url": "https://www.saarland.de/SharedDocs/Downloads/DE/msgff/tp_soziales/downloads_menschenmitbehinderung/download_f%C3%B6rderrichtlinie_wohnraum.pdf?v=9", "checked_at": "2026-12-08"},
+    {"label": "Saarländisches Wohnraumförderungsgesetz (WoFG SL vom 12.06.2024) im Amtsblatt I Nr. 29/2024, S. 548 ff. (PDF): § 9 Abs. 2 Nr. 2 Einkommensgrenzen 32 000/48 000 € (+7 800/+1 300), § 9 Abs. 5 Indexierung „auf volle 100 Euro aufgerundet“, § 12 angemessene Eigenleistung", "url": "https://www.saarland.de/SharedDocs/Downloads/DE/mibs/tp_stadtentwicklung/staedtebaufoerderung/downloads_Startseite/Aenderung_Staedtebaufoerderrichtlinien2024.pdf", "checked_at": "2026-12-08"},
+    {"label": "MASFG — Zuwendungsantrag zur Fördermaßnahme (PDF, Stand 20.12.2024): Nachweis-Pflicht „Antragsstellung für einen Zuschuss für eine wohnumfeldverbessernde Maßnahme gemäß § 40 SGB XI bei Vorliegen eines Pflegegrades“, Eigentumsnachweis", "url": "https://www.saarland.de/SharedDocs/Downloads/DE/msgff/tp_soziales/downloads_menschenmitbehinderung/download_f%C3%B6rderrichtlinie_zuwendungsantrag.pdf?__blob=publicationFile&v=5", "checked_at": "2026-12-08"},
+    {"label": "MASFG — „Antrag auf Zustimmung zum vorzeitigen Maßnahmenbeginn“ (VV zu § 44 LHO; Eigenrisiko-Formulierung)", "url": "https://www.saarland.de/SharedDocs/Downloads/DE/msgff/tp_soziales/downloads_menschenmitbehinderung/download_f%C3%B6rderrichtlinie_antragzustimmung.docx?__blob=publicationFile&v=2", "checked_at": "2026-12-08"},
+    {"label": "SIKB — Steckbrief „Altersgerecht Umbauen“ (KfW-159-Route über die saarländische Förderbank: 100 % der förderfähigen Umbaukosten, max. 50.000 € je Wohneinheit, Mieter mit Zustimmung des Vermieters, Antrag bei der Hausbank vor Beginn, Förderbereich „Vertikale Erschließung/Überwindung von Niveauunterschieden“)", "url": "https://www.sikb.de/steckbrief_altersgerecht_umbauen", "checked_at": "2026-12-08"},
+    {"label": "SIKB — Merkblatt „EIGENTUMSFÖRDERUNG Kreditförderung“ (Stand 10/2026): Zinssatz nominal 1,0 % p.a., Modernisierung 200.000 € je Wohneinheit, Mindestinvest 10.000 €, Barriere-Eignung förderfähig, fortgeschriebene Einkommensgrenzen 32.100/48.200 €, Antrag vor Baustart", "url": "https://www.sikb.de/sites/default/files/SIKB/Merkbl%C3%A4tter/Wohnbau/Eigentumsfoerderung_10_2026.pdf", "checked_at": "2026-12-08"},
+    {"label": "Landesamt für Soziales Saarland — Merkblatt „Antrag auf finanzielle Unterstützung für einen barrierefreien Umbau“ (Stand September 2026): Vorrang-Kaskade Pflegekasse/Ministerium, zwei Kostenvoranschläge, Eigentümer-Zustimmung bei Miete, Beginn nach Bescheid, Bearbeitung mehrere Monate", "url": "https://www.saarland.de/SharedDocs/Downloads/DE/landesamt-fuer-soziales/behinderten_Umbau.pdf?__blob=publicationFile&v=2", "checked_at": "2026-12-08"},
+    {"label": "Saarland.de (MASFG) — Pflegestützpunkte („flächendeckend acht Pflegestützpunkte, in jedem Landkreis sowie im Regionalverband Saarbrücken“)", "url": "https://www.saarland.de/masfg/DE/portale/sozialesleben/leistungensoziales/pflege/pflegestuetzpunkte", "checked_at": "2026-12-08"},
+    {"label": "KfW — Produktseite 455-B „Barrierereduzierung – Investitionszuschuss (455-B)“ (Stopp-Wortlaut, 2027-Bedingung für Wiederaufnahme)", "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/F%C3%B6rderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/", "checked_at": "2026-12-08"},
+    {"label": "KfW — Produktseite 159 „Altersgerecht Umbauen – Kredit (159)“ (bis 50.000 Euro je Wohneinheit, Treppenlifte im Maßnahmenkatalog, Antrag vor Vertragsabschluss, Kombinationsausnahme mit Pflegekassenzuschuss)", "url": "https://www.kfw.de/159", "checked_at": "2026-12-08"},
+    {"label": "Gesetze im Internet — § 113 SGB IX (Leistungen zur Sozialen Teilhabe, Nr. 1 „Leistungen für Wohnraum“)", "url": "https://www.gesetze-im-internet.de/sgb_9_2018/__113.html", "checked_at": "2026-12-08"},
+    {"label": "Gesetze im Internet — § 77 SGB IX (Leistungen für Wohnraum: Beschaffung, Umbau, Ausstattung, Erhaltung)", "url": "https://www.gesetze-im-internet.de/sgb_9_2018/__77.html", "checked_at": "2026-12-08"},
+    {"label": "Gesetze im Internet — § 554 BGB „Barrierereduzierung, E-Mobilität, Einbruchsschutz und Steckersolargeräte“ (Mieter-Verlangensroute, Zumutbarkeitsgrenze, abweichende Vereinbarungen unwirksam)", "url": "https://www.gesetze-im-internet.de/bgb/__554.html", "checked_at": "2026-12-08"}
+  ],
+  "related": [
+    {
+      "label": "Treppenlift in der Mietwohnung — Vermieter-Zustimmung und Kosten",
+      "slug": "treppenlift-mietwohnung"
+    },
+    {
+      "label": "Wohnumfeld-Zuschuss beantragen — Ablauf und Fristen",
+      "slug": "wohnumfeldverbesserung-beantragen"
+    },
+    {
+      "label": "Treppenlift-Kosten: was wirklich zu zahlen ist",
+      "slug": "treppenlift-kosten"
+    }
+  ]
+}

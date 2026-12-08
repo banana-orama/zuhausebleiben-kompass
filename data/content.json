@@ -168,7 +168,8 @@
         {"slug":"sachsen","name":"Sachsen"},
         {"slug":"schleswig-holstein","name":"Schleswig-Holstein"},
         {"slug":"thueringen","name":"Thüringen"},
-        {"slug":"brandenburg","name":"Brandenburg"}
+        {"slug":"brandenburg","name":"Brandenburg"},
+        {"slug":"saarland","name":"Saarland"}
       ]
     }
   ]
