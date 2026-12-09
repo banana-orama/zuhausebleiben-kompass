@@ -838,3 +838,83 @@ Mit dimensionFilterGroups + absoluter URL (siehe Technik-Notiz):
 3. **„hausnotruf kündigen" (1 Imp, 87.0, Zuordnung unverändert auf die Vergleichsseite)**: Bing-SERP: 6 aclick-Ads (u. a. Kündigungs-Generator-Ads), erste Organische Malteser-Kündigungsformular #7, dahinter Vorlagen-Space (kuendigungmuster.com #8) — Muster wie gestern. → Crosslink d8d9519 (exakt-Query-Anchor aus hausnotruf-sturzerkennung) ist erst ab dem **nächsten Fenster** lesbar (Commit nach Fensterende); **kein weiterer Edit**. Falls nach 2 lesbaren Fenstern die Query weiter auf die Vergleichsseite mappt: dritten exakt-Query-Anchor aus einem dritten Hausnotruf-Artikel (z. B. Kosten- oder Angehörigen-Artikel) auf /hausnotruf-kuendigen.html setzen.
 4. **Treppenlift (Diagnose oben)**: Eskalationsregel feuerte nicht — **kein Edit, Messband läuft**. Die neue 72.0-Impression bestätigt Index-Sichtbarkeit; der Rechner-Block bleibt ohne eigenen Nachweis. Weiter gültig: bei ~2 weiteren Wochen nahe-0-Impressionen Rechner-Block als wirkungslos bewerten und das Modul auf Wartung/Rückbau-FAQ umplanen (60d-Nachfrage dort: 64.5/66/76) — erst nach der weiterhin offenen GSC-UI-Index-Diagnose.
 5. **NEU „hausnotrufe im vergleich" (1 Imp, 75.0) + „kosten für treppenlift" (1 Imp, 72.0)**: Beide 1-Imp-Zeilen — **keine Content-Kalibrierung auf 1-Imp-Zeilen** (Regel). Notiert als Messband: der Vergleichs-Cluster zählt jetzt 3 Wortformen (2+2+1 Imp) — falls das Cluster kumuliert ≥ 6 Imp über 2 Fenster erreicht, wäre eine kompakte Vergleichs-Snippet-Verdichtung auf der Vergleichsseite (Vergleichs-Intro mit exakt-Query-Phrase) die nächste kalibrierte Stufe; Trigger heute nicht erfüllt.
+
+## 2026-12-09 — Fenster 2026-11-29 bis 2026-12-07
+
+API-Antwort: 22 Query-Zeilen (rowLimit 25), 4 Seiten-Zeilen (rowLimit 15). Summe Query-Impressionen: 40, Clicks: 0. Summe Seiten-Impressionen: 45, Clicks: 0. Differenz 5 (ergänzende/anonyme Queries unterhalb Top-25 wie gehabt).
+
+**Hinweis: 0 Clicks im neunten Fenster in Folge.**
+
+### SERP-Provenanz heute (für die Empfehlungen wichtig)
+
+GSC-API fehlerfrei (Token 1. Versuch, CLOUDSDK_PYTHON-Fix aktiv, beide Calls HTTP 200). Das Such-Backend lieferte für alle drei Check-Queries gemischte Fallback-Sets ohne aclick-Anzeigenzeilen — als Kompositions-Proxy lesen, nicht als exaktes Ranking. URL-Inspection-API heute nicht re-getestet (stand: Method-404); die GSC-UI-Abdeckungs-/Index-Diagnose bleibt blockiert (kein Login im Vault).
+
+### Top-Queries (Impressionen, Position, Clicks)
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| barrierefreies bad umbau | 5 | 56.6 | 0 |
+| hausnotruf kosten pflegegrad 2 | 5 | 26.4 | 0 |
+| hausnotruf anbieter | 3 | 48.7 | 0 |
+| kostenübernahme hausnotruf | 3 | 27.0 | 0 |
+| badumbau | 2 | 57 | 0 |
+| badumbau barrierefrei | 2 | 55.5 | 0 |
+| hausnotruf caritas kosten | 2 | 66 | 0 |
+| hausnotruf vergleich | 2 | 46.5 | 0 |
+| malteser hausnotruf kosten pflegegrad 2 | 2 | 91.5 | 0 |
+| wie plane ich ein barrierefreies badezimmer? | 2 | 5.5 | 0 |
+| altersgerechter badumbau | 1 | 85 | 0 |
+| bad barrierefrei umbauen kosten | 1 | 61 | 0 |
+| badezimmer barrierefrei umbauen | 1 | 98 | 0 |
+| barrierefreier badumbau | 1 | 86 | 0 |
+| behindertengerechter umbau bad | 1 | 70 | 0 |
+| hausnotruf kündigen | 1 | 87 | 0 |
+| hausnotrufe im vergleich | 1 | 75 | 0 |
+| kosten für treppenlift | 1 | 72 | 0 |
+| kosten malteser hausnotruf | 1 | 94 | 0 |
+| malteser hausnotruf kosten | 1 | 91 | 0 |
+| malteser notrufknopf kosten | 1 | 93 | 0 |
+| was kostet der malteser hausnotruf | 1 | 87 | 0 |
+
+### Top-Seiten
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| /hausnotruf-kosten-anbieter-vergleich.html | 25 | 58.7 | 0 |
+| /bad-umbau-barrierefrei.html | 18 | 53.9 | 0 |
+| / | 1 | 7 | 0 |
+| /treppenlift-kosten.html | 1 | 72 | 0 |
+
+### NEUE Queries (nicht in vorherigen Einträgen dieser Datei)
+
+**Keine neuen Queries** — alle 22 Zeilen stehen bereits in der Historie (skriptverifiziert gegen 39 distinct Top-Query-Zeilen der Datei). Rausgefallen gegenüber 08.12-Fenster: **„hausnotruf-anbieter“** (1/29.0 — damit enden 6 konsekutive exakt-29.0-Listings; die Space-Variante „hausnotruf anbieter“ bleibt gelistet). Zeilenrechnung: 22 = 23 − 1; skriptgeprüft.
+
+### Bewegung im Verlauf (Fenster übergreifend)
+
+- **„kostenübernahme hausnotruf“ 2/38.5 → 3/27.0** — Imp-Reihe 1→2→3, zweitbeste Position der Reihe (nach der entwerteten 11.0-Spitze), erstmals im Grenzfall-Band mit ≥ 3 Imp. Das 08.12-Messband-Regime (kein Edit, Weiterkalibrierung erst bei stabiler Rückkehr ins 11–20-Band) bleibt unverändert.
+- **„barrierefreies bad umbau“ 7/68.4 → 5/56.6 — beste Position der Reihe** (76.0/76.9/67.2/67.2/69.4/74.0/69.8/68.4/56.6), aber Imps 7→5. Zugleich bester Seiten-Ø seit dem 07.12-Spitzenwert: /bad-umbau 18/53.9. Wirkungslesen mit Vorsicht: der Kalibrier-Edit 2796d83 (live 08.12 09:32) liegt NACH dem Datenende dieses Fensters (07.12) — erst die Fenster ab 30.11–08.12 sind die erste (teil-)lesbare Messung.
+- **„hausnotruf anbieter“ 5/57.0 → 3/48.7 — erste Sub-50-Zeile der Space-Variante**, aber Imps 5→3. Eingriffe auf der Zielseite: Preistabelle/Kriterien-/Testsiegel-Block (02./03.12) und Kostenübernahme-H2 (04.12). Die 05.12-Diagnose-vor-Content-Regel (keine Content-Zusätze vor GSC-UI-Abdeckungs-Diagnose) bleibt aktiv.
+- **„hausnotruf kosten pflegegrad 2“ exakt identisch zum Vortagsfenster: 5/26.4** — stabile Grenzfall-Zeile; ≤-20-Trigger weiter nicht gefeuert.
+- „badumbau barrierefrei“ unverändert 2/55.5 (2. Messung des Kollaps-Bands); Head-Term „badumbau“ unverändert 2/57 (>50). Der 06.12-Trigger feuerte am 08.12, der Kalibrier-Edit ist committed (2796d83) — Messband beginnt ab den nächsten Fenstern, hier keine Aktion.
+- „wie plane ich ein barrierefreies badezimmer?“ 3/5.3 → 2/5.5 — erste Imp-Delle der Messreihe (1/1/3/3/3/3/3/2) bei stabiler 5.x-Position; Beobachtungspunkt, keine Aktion.
+- „hausnotruf kündigen“ unverändert 1/87, **3. Listing weiter auf der Vergleichsseite** statt /hausnotruf-kuendigen.html; der d8d9519-Crosslink (07.12 22:38) liegt nach dem Datenende des Fensters — nächstes Fenster ist die erste voll lesbare Messung.
+- Malteser-Brand-Cluster: „malteser hausnotruf kosten pflegegrad 2“ erstmals mit 2 Imp (2/91.5); Cluster jetzt 5 Varianten / 6 Imp (87–94) — Priorität unverändert niedrig.
+- „hausnotruf caritas kosten“ 1/66 → 2/66 (die 08.12-Rückkehr-Query mit verdoppelten Imps, Position exakt stabil).
+- Vergleichs-Cluster ohne „hausnotruf-anbieter“: „hausnotruf vergleich“ 2/46.5 unverändert + „hausnotrufe im vergleich“ 1/75 unverändert = 3 Imp (vorher 5 mit der 29.0-Zeile).
+- Seiten: /hausnotruf-vergleich 25 Imp konstant (58.8 → 58.7); /bad-umbau 21 → 18 Imp (55.8 → 53.9, zweitbester Ø der Reihe); /treppenlift-kosten 1/72 unverändert (2. Messung nach der Rückkehr); / unverändert 1/7 (4. Listing, querdimensional keiner Top-25-Query zuzuordnen — Brand-/Navigations-Signal, keine Aktion).
+
+### Page-2-Chancen (Impressionen > 5 UND Position 11-30)
+
+**Keine Zeile erfüllt den Filter** (Imp>5 ∧ Pos 11-30) — Grenzfälle:
+
+- Grenzfall (Position im Zielband, Imps ≤ 5): **„kostenübernahme hausnotruf“ — 3 Imp, Pos 27.0 (beste Grenzfall-Position mit ≥ 3 Imp seit Messbeginn)**
+- Grenzfall: „hausnotruf kosten pflegegrad 2“ — 5 Imp, Pos 26.4 (4. Grenzfall-Listing in Folge)
+- Grenzfall (Imps > 5, Position außerhalb): „barrierefreies bad umbau“ — 5 Imp, Pos 56.6
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-09 — Basis: Such-Backend-Proxy für 3 Queries; siehe Provenanz)
+
+1. **„kostenübernahme hausnotruf“ (3 Imp, 27.0)**: Kein Edit — das 08.12-Regime (Messband 2–3 Fenster, Weiterkalibrierung erst bei stabiler Rückkehr ins 11–20-Band) bleibt, Trigger nicht gefeuert. SERP-Differenzial heute dokumentiert: ALLE Top-Ergebnisse tragen die Vertragspartner-Voraussetzung im Snippet (Pflegewegweiser NRW #1: „muss der Anbieter einen Vertrag mit Ihrer Pflegekasse haben“; Platz 7: „Anbieter ist Vertragspartner der Kasse und rechnet 27 Euro netto ab · Kostenübernahme vor der Installation beantragt“) plus kombinierte Voraussetzungs-Formel (Pflegetipp #2: „mindestens Pflegegrad 1, häusliche Pflege, … allein lebend“). Live-Check unserer Vergleichsseite: „Vertragspartner“ 6× vorhanden — Kernvoraussetzung gedeckt; die Antrag-Timing-Formulierung („vor der Installation/Montage beantragen“) steht 0× auf der Seite. → Prüfpunkt für eine spätere Freigabe (nur wenn der ≤-20-Trigger feuert), kein Sofort-Edit: dann wäre eine Zeile mit Antrag-vor-Installation-Timing im Voraussetzungs-Absatz das kalibrierte Differenzial.
+2. **„barrierefreies bad umbau“ (5 Imp, 56.6 — bester Reihenwert) + „badumbau barrierefrei“ (2/55.5)**: Die gebuchte Compound-Anchor-Kalibrierung ist committed (2796d83, live 08.12, Sektion „Badumbau barrierefrei: Häufige Planungsfehler vermeiden“ in exakter Query-Wortform). SERP-Proxy bestätigt das Zielmuster unverändert (BILD „Kosten, Förderung & Planung“ weiter gelistet; #1 mit je-Maßnahme-Spannen Wanne→Dusche 4.000–6.000 € / WC 1.900–3.000 €). → **Keine Zusatzaktion in diesem Job**; Erfolgsmessung des 2796d83-Edits: Rückkehr des 14er-Bands bzw. Zweitlisting-Imps + Head-Term < 50 innerhalb 2 Fenster, erste (teil-)lesbare Messung im Fenster ab 30.11.
+3. **„hausnotruf anbieter“ (3 Imp, 48.7 — erste Sub-50-Zeile)**: Proxy-SERP zeigt unverändert den Vergleichs-/Test-Space (notrufsysteme.de #1, pflege-magazin.de #2 mit Test-Kriterien-Ranking [Erreichbarkeit, Reaktionszeit, Kostentransparenz, Rezensionen], deinpflegevergleich.de #3 mit „ab 0 € mit Pflegegrad“, hausnotruf-anbieter-vergleich.de #4 mit Bundesland-für-Bundesland-Regionalwinkel). → **Kein Content-Zusatz** (05.12-Regel vor offener GSC-UI-Abdeckungs-Diagnose weiter aktiv). Die Sub-50-Zeile als erster positiver Trendwert der Space-Variante notieren; Erfolgsmessung des 03.12-Blocks läuft weiter über beide Varianten (Space 48.7; Bindestrich-Variante aus dem Fenster gefallen).
+4. **„hausnotruf kündigen“ (1 Imp, 87.0, 3. Listing auf der Vergleichsseite)**: Kein Edit — d8d9519 (07.12) ist erst ab dem nächsten Fenster voll lesbar. Falls die Query danach weiterhin auf die Vergleichsseite mappt: gebuchten dritten exakt-Query-Anchor aus einem dritten Hausnotruf-Artikel (08.12-Empf. 3) ziehen. Erfolgsmessung: qp-Pull-Zuordnung der Query.
+5. **Treppenlift & Stabilitätsband**: „kosten für treppenlift“ unverändert 1/72 (2. Messung nach der Rückkehr); „treppenlift kostenrechner“ bleibt abwesend — der Rechner-Block (30.11.) hat weiter keinen eigenen Impression-Nachweis; die 07.12-Bedingung (bei ~2 weiteren Wochen nahe-0-Impressionen → Modul-Umplanung auf Wartung/Rückbau-FAQ, erst nach der offenen GSC-UI-Index-Diagnose) läuft weiter. „wie plane ich …?“ 2/5.5: erste Imp-Delle bei stabiler Position — nur Beobachtungspunkt, keine Aktion.
