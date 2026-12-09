@@ -100,6 +100,133 @@
       "url": "https://developers.google.com/search/docs/appearance/google-images",
       "title": "Google Search Central: Bild-SEO-Best Practices",
       "accessed": "2026-10-14"
+    },
+    {
+      "id": 6,
+      "url": "https://www.tke-homesolutions.de/",
+      "title": "TK Home Solutions: Treppenlift-Modelle und Preisliste (S100/S200, Ab-Preise, Kostenuebersicht)",
+      "accessed": "2026-12-09",
+      "evidence_file": "research/evidence/kurvenlift-091226/tke-home-091226.html",
+      "quotes": [
+        {
+          "text": "Treppenlift / Sitzlift kurvige Treppe im Innenbereich ab € 10.000,-",
+          "verified": true
+        },
+        {
+          "text": "Treppenlift / Sitzlift gerade Treppe im Innenbereich ab € 5.300,-",
+          "verified": true
+        },
+        {
+          "text": "Kurvige Treppenlifte werden nur selten zur Miete angeboten, weil sie meist Maßanfertigungen sind – hier ist ein Kauf häufig die sinnvollere Lösung.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "url": "https://www.lifta.de/treppenlift/kurvige-treppe",
+      "title": "Lifta: Treppenlift fuer kurvige Treppen — Einbau, Modelle und Kosten",
+      "accessed": "2026-12-09",
+      "evidence_file": "research/evidence/kurvenlift-091226/lifta-kurvig.html",
+      "quotes": [
+        {
+          "text": "Das leitende Schienensystem wird exakt auf die jeweilige Treppenform abgestimmt und individuell angefertigt – inklusive aller Biegungen.",
+          "verified": true
+        },
+        {
+          "text": "Nicht jedes Modell eignet sich für sehr enge Wendeltreppen",
+          "verified": true
+        },
+        {
+          "text": "Individuelle Fertigung verlängert ggf. die Lieferzeit",
+          "verified": true
+        },
+        {
+          "text": "Auf Basis des Aufmaßes wird die Schiene individuell geplant und passgenau gefertigt.",
+          "verified": false
+        },
+        {
+          "text": "In der Regel dauert der Einbau nur wenige Stunden und kommt ohne aufwendige Umbauarbeiten aus.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "url": "https://hiro.de/treppenlift/",
+      "title": "HIRO LIFT: Treppenlifte — Massanfertigung fuer gerade, kurvige und Wendeltreppen",
+      "accessed": "2026-12-09",
+      "evidence_file": "research/evidence/kurvenlift-091226/hiro-treppenlift.html",
+      "quotes": [
+        {
+          "text": "Ein HIRO Treppenlift ist eine Maßanfertigung für gerade, kurvige und Wendeltreppen im Innen- und Außenbereich.",
+          "verified": true
+        },
+        {
+          "text": "Die Pflegekasse bezuschusst den Einbau eines Treppenlifts ab Pflegegrad 1 mit bis zu 4.180 Euro je Maßnahme.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "url": "https://hiro.de/treppenlift-mieten/",
+      "title": "HIRO LIFT: Treppenlift mieten — Fahrbahn-Einzelanfertigung bei kurvigem Verlauf",
+      "accessed": "2026-12-09",
+      "evidence_file": "research/evidence/kurvenlift-091226/hiro-mieten-091226.html",
+      "quotes": [
+        {
+          "text": "Bei einem kurvigen Fahrbahnverlauf (wie auf den drei unteren Bildern) ist in der Regel jede Fahrbahn eine Einzelanfertigung.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "url": "https://hiro.de/gebrauchte-treppenlifte-jahreslifte/",
+      "title": "HIRO LIFT: Gebrauchte Treppenlifte (Jahreslifte) — kurvige Fahrbahn nicht uebertragbar",
+      "accessed": "2026-12-09",
+      "evidence_file": "research/evidence/kurvenlift-091226/hiro-gebrauchte-091226.html",
+      "quotes": [
+        {
+          "text": "Insbesondere bei einem kurvigen Treppenlift wird man eine bestehende Fahrbahn nicht einfach in ein anderes Treppenhaus einbauen können, denn kein Treppenhaus gleicht dem anderen.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "url": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/treppenlifte-das-muessen-sie-ueber-planung-und-umsetzung-wissen-10711",
+      "title": "Verbraucherzentrale: Treppenlifte — das muessen Sie ueber Planung und Umsetzung wissen",
+      "accessed": "2026-12-09",
+      "evidence_file": "research/evidence/kurvenlift-091226/vz-treppenlifte-091226.html",
+      "quotes": [
+        {
+          "text": "Lifter lassen sich in fast jedem Treppenhaus installieren. Auch für enge Wendeltreppen gibt es Lösungen. Der Einbau ist jedoch kompliziert und erfordert sorgfältige Planung.",
+          "verified": true
+        },
+        {
+          "text": "Vereinbaren Sie möglichst einen Festpreis für den Einbau. Bei einem Kostenvoranschlag ist eine Überschreitung bis zu 20 Prozent ohne Anzeige möglich.",
+          "verified": true
+        },
+        {
+          "text": "Bei Versprechen wie \"Maßanfertigung und Lieferung sofort\" sollten Sie skeptisch werden.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
+      "title": "§ 40 SGB XI — Pflegehilfsmittel und wohnumfeldverbessernde Massnahmen (gesetze-im-internet.de)",
+      "accessed": "2026-12-09",
+      "evidence_file": "research/evidence/kurvenlift-091226/gii-sgb11-40-091226.html",
+      "quotes": [
+        {
+          "text": "Die Zuschüsse dürfen einen Betrag in Höhe von 4 180 Euro je Maßnahme nicht übersteigen.",
+          "verified": true
+        }
+      ]
     }
   ]
 }

@@ -39,6 +39,7 @@ SUMMARIES = {
     "treppenlift-steuerlich-absetzen": "Treppenlift und Badumbau steuerlich geltend machen: Handwerkerleistung (20 % der Arbeitskosten, max. 1.200 €) oder außergewöhnliche Belastung, Nachweise und Förderfalle § 35a Abs. 3.",
     "treppenlift-schmale-treppe": "Treppenlift auf schmaler Treppe: Gerätemindestbreiten ab 61 cm und Gebäudemaße 70–100 cm unterscheiden, richtig messen, Alternativen prüfen und das Aufmaß vorbereiten.",
     "treppenlift-maximalgewicht": "Tragkraft verstehen: die Grenze gilt für Person plus Zuladung, belegte Herstellerwerte von 125 bis 200 kg, Ausführung statt Modellpauschale fragen und das Angebot prüfen.",
+    "treppenlift-kurvige-treppe": "Treppenlift bei kurviger Treppe: gebogene Schiene nach Aufmaß als Maßanfertigung, TK-Ab-Preise gerade/kurvig im Vergleich (5.300/10.000 Euro), Miete und Gebraucht-Kauf mit Herstellerbegründung als Grenzfälle, Aufmaß-Gespräch und formunabhängiger Pflegekassen-Zuschuss.",
     "treppenlift-aussentreppen-aussenlift": "Treppenlift für die Außentreppe: was einen Außenlift wetterfest macht, Preisspannen von Herstellern und Fachportalen mit dokumentierter Streuung, Winter-Praxis und Angebots-Checkliste.",
     "treppenlift-plattformlift-rollstuhllift": "Plattformlift für Rollstuhlfahrer: vier Bauarten getrennt (Hublift, gerade/kurvig, Homelift), Portal-Spannen und Herstellerpreise nebeneinander, Maße und Tragkraft mit dokumentierten Widersprüchen, Angebots-Checkliste.",
     "treppenlift-sitzlift-oder-stehlift": "Sitzlift oder Stehlift: drei Fragen zur Bauform, Rollstuhl-Grenze des Stehlifts, belegte 80-cm-Basis mit dokumentierter 55-cm-Portalstreuung, Absenz-Checks bei HIRO/TKE und die Fragen für das Aufmaß-Angebot.",
@@ -82,7 +83,7 @@ SUMMARIES = {
 SECTION_MAP = [
     ("Treppenlift", ["treppenlift-kosten", "treppenlift-angebote-vergleichen", "treppenlift-firmen-vergleich", "treppenlift-gebraucht-oder-neu",
                      "treppenlift-mieten", "treppenlift-mieten-oder-kaufen", "treppenlift-mietwohnung", "treppenlift-zuschuss", "treppenlift-steuerlich-absetzen",
-                     "treppenlift-schmale-treppe", "treppenlift-maximalgewicht", "treppenlift-aussentreppen-aussenlift", "treppenlift-plattformlift-rollstuhllift", "treppenlift-sitzlift-oder-stehlift", "treppenlift-finanzierung", "treppenlift-unserioese-anbieter", "treppenlift-foerderung-ohne-pflegegrad", "treppenlift-aufmass-termin", "treppenlift-eigentumswohnung-weg"]),
+                     "treppenlift-schmale-treppe", "treppenlift-kurvige-treppe", "treppenlift-maximalgewicht", "treppenlift-aussentreppen-aussenlift", "treppenlift-plattformlift-rollstuhllift", "treppenlift-sitzlift-oder-stehlift", "treppenlift-finanzierung", "treppenlift-unserioese-anbieter", "treppenlift-foerderung-ohne-pflegegrad", "treppenlift-aufmass-termin", "treppenlift-eigentumswohnung-weg"]),
     ("Bad barrierefrei umbauen", ["bad-umbau-barrierefrei", "badumbau-kosten", "badumbau-angebote-vergleichen",
                                   "bodengleiche-dusche-altbau", "wanne-zur-dusche"]),
     # pflegegrad-beantragen is NOT listed: the thin legacy stub was folded into the

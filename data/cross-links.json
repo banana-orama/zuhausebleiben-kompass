@@ -106,17 +106,23 @@
       "hilfsmittel-dusch-wc-uebernahme"
     ],
     "treppenlift-kosten": [
+      "treppenlift-kurvige-treppe",
       "treppenlift-maximalgewicht",
+      "treppenlift-mieten-oder-kaufen"
+    ],
+    "treppenlift-gebraucht-oder-neu": [
+      "treppenlift-kurvige-treppe"
+    ],
+    "treppenlift-mieten": [
+      "treppenlift-kurvige-treppe",
       "treppenlift-mieten-oder-kaufen"
     ],
     "treppenlift-sitzlift-oder-stehlift": [
       "treppenlift-plattformlift-rollstuhllift"
-    ],
-    "treppenlift-mieten": [
-      "treppenlift-mieten-oder-kaufen"
     ]
   },
   "rationale": {
+    "treppenlift-kurvige-treppe": "NEU 09.12.2026: Kurvenlift-Briefing. Inbound auf 3 natürlichen Hosts: treppenlift-kosten (GSC-gelistete Treppenlift-Seite, Front-Position), treppenlift-gebraucht-oder-neu und treppenlift-mieten (beide diskutieren kurvige Fahrbahn-Grenzen — Leser landen im Entscheidungs-Ratgeber).",
     "pflegegrad-antrag-ablauf-fristen": "Entlastungs-Pfad nach Bescheid (verhinderungspflege-ueberblick) + Wohnraumanpassung nach Pflegegrad (tuerbreiten): natürliche Anschlussfragen",
     "treppenlift-mietwohnung": "Zustimmungs- plus Mess-Thema, § 554 BGB Kontext; Cross-Cluster care↔lift bewusst whitelistet",
     "hausnotruf-kosten-anbieter-vergleich": "Sturzprävention + Wohnung: Förderpfad als redaktioneller Anschluss, kein Werbecharakter; Cross-Cluster bewusst whitelistet",
