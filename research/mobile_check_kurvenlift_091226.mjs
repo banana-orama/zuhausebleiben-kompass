@@ -1,6 +1,6 @@
 // Mobile-Check 390px für treppenlift-kurvige-treppe (Launch-Build in dist/).
 // Route https://zuhausebleiben-kompass.de/assets/** -> lokale dist (Launch-Build nutzt absolute Asset-URLs).
-// Prüft: kein Horizontal-Overflow, Bild mit echter Höhe, Early-CTA-Anker #abschnitt-8,
+// Prüft: kein Horizontal-Overflow, Bild mit echter Höhe, Early-CTA-Anker #abschnitt-15 (Checkliste = Sektion 15 nach der 16-Sektionen-Restrukturierung),
 // 10 Checklisten-Bullets, FAQ via textContent lesbar (details), Tabelle ohne Overflow,
 // denied-state: 0 optionale Requests (kein gtm/gtag/collect).
 import { chromium } from 'playwright';
@@ -53,15 +53,15 @@ const img = await page.evaluate(() => {
 });
 if (!img || !img.w) fails.push('Bild ohne naturalWidth (Alt-Box-Fake)');
 else if (img.ch < 120) fails.push(`Bildhöhe verdächtig klein: ${img.ch}px`);
-const anchor = await page.evaluate(() => !!document.querySelector('#abschnitt-8'));
-if (!anchor) fails.push('Early-CTA-Anker #abschnitt-8 fehlt');
+const anchor = await page.evaluate(() => !!document.querySelector('#abschnitt-15'));
+if (!anchor) fails.push('Early-CTA-Anker #abschnitt-15 fehlt');
 const bullets = await page.evaluate(() => document.querySelectorAll('article ul li').length);
 if (bullets < 10) fails.push(`Nur ${bullets} Bullets`);
 const cta = await page.evaluate(() => {
   const a = document.querySelector('[data-cta-id="checklist_top"]');
   return a ? { href: a.getAttribute('href'), text: a.textContent.trim() } : null;
 });
-if (!cta || cta.href !== '#abschnitt-8' || !/Checkliste/.test(cta.text)) fails.push(`Early-CTA: ${JSON.stringify(cta)}`);
+if (!cta || cta.href !== '#abschnitt-15' || !/Checkliste/.test(cta.text)) fails.push(`Early-CTA: ${JSON.stringify(cta)}`);
 const faqText = await page.evaluate(() => [...document.querySelectorAll('details')].map(d => d.textContent).join(' '));
 if (!/kurvige Treppe/.test(faqText) || !/4.180/.test(faqText)) fails.push('FAQ-Text (details) unvollständig');
 // Tabelle: Haus-Design rollt Tabellen mobil in .table-scroll (min-width 580px) — der Dokument-Overflow (oben geprüft = 0) ist das Gate.
