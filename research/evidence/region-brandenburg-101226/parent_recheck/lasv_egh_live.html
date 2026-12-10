@@ -1,0 +1,1604 @@
+<!DOCTYPE html>
+<html lang="de" id="mais2red.c.678059.de">
+  <head>
+                    
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width"/>
+    <title>Eingliederungshilfe/&shy;Sozialhilfe | LASV</title>
+
+
+        
+    <meta name="description" content="Landesamt für Soziales und Versorgung des Landes Brandenburg"/>
+    <meta name="keywords" content="Subpage Soziales"/>
+
+    <meta name="google-site-verification" content="x6gk4F_bayXULS95rXWXVRxAk5QaY7DsAIqZr5AVcWQ"/>
+    
+            <script>
+    var conword_config={
+        disable_rtl_attribute:false,
+        disable_language_switcher:true,
+        ai_notification:"modal"
+    };
+</script>
+<script id="conword-root" charset="utf-8" src="https://static.conword.io/js/v2/mdjdbrandenburg/conword.js"></script>
+
+<script>
+
+document.addEventListener("Conword:ready", function(){
+	my_languages=Conword.get_available_languages();
+	for (var langkey in my_languages) {
+
+		language_meta=my_languages[langkey];
+
+		// now you can make use of the language object - see the chapter above.
+		// eg:  language_meta.name or language_meta.name_en ...
+		console.debug(language_meta.name,language_meta.name_en);
+
+		// to check if the langkey is the currently active language:
+		active=false;
+		if(Conword.get_current_language()==langkey) active=true;
+		
+		// jquery example of adding menu items
+		$language_dropdown.append('<li><a class="'+active+'" href="javascript:start_conwordio_translation(\''+langkey+'\');" data-lang="'+langkey+'" data-langname="'+language_meta.name+'" title="Diese Seite auf \''+language_meta.name+'\' übersetzen">'+language_meta.name+'</a></li>');
+
+	}
+});
+
+// example of a wrapper to call multiple actions (translation, menu controls, tracking, ...) at the same time
+function start_conwordio_translation(lang){
+	Conword.translate(lang);
+	hide_menu();
+	matomo_track('Translation',lang);
+}
+
+</script>
+
+    <link type="text/css" rel="stylesheet" href="https://style.brandenburg.de/2_7/css/vendors/vendor.min.css"/>
+	<script>
+	    (function(){
+		var cookies, theme, themes = [];
+		function readCookie(name,c,C,i){
+		    if(cookies){ return cookies[name]; }
+		    c = document.cookie.split('; ');
+		    cookies = {};
+		    for(i=c.length-1; i>=0; i--){
+			C = c[i].split('=');
+			cookies[C[0]] = C[1];
+		    }
+		    return cookies[name];
+		}
+		    theme = readCookie("ThemeCookie");
+		if (theme && theme != "undefined") {
+                        document.write("<link type=\"text/css\" translate=\"no\" title=\"standard\" rel=\"stylesheet\" href=\"https://style.brandenburg.de/2_7/css/themes/colorsonly/" + theme + ".css\">");
+            document.write("<link type=\"text/css\" translate=\"no\" title=\"standard\" rel=\"stylesheet\" href=\"https://style.brandenburg.de/2_7/css/themes/base.css\">");
+            
+		}else{
+        
+                    document.write("<link type=\"text/css\" translate=\"no\" title=\"standard\" rel=\"stylesheet\" href=\"https://style.brandenburg.de/2_7/css/themes/colorsonly/standard.css\">");
+            document.write("<link type=\"text/css\" translate=\"no\" title=\"standard\" rel=\"stylesheet\" href=\"https://style.brandenburg.de/2_7/css/themes/base.css\">");
+            
+		}
+	    })();
+	</script>
+
+            <link type="text/css" rel="stylesheet" href="https://style.brandenburg.de/2_7/css/vendors/jquery-ui.css"/>
+      
+
+	<link rel="icon" type="image/x-icon" href="https://style.brandenburg.de/2_2/favicon.ico" />
+	
+    
+<link rel="alternate" type="application/rss+xml" title="Test RSS-Feed: Pressemitteilungen" href="/~test-rss-feed-pressemitteilungenrss.xml" />
+
+      <style>
+
+          /* mais2red.c.677916.de  mais2red.c.677916.de */
+
+          
+
+
+          .m2-fa:after, .m2-fa:before, div.bb-area-content a[href^="https://"]:not([href*="https://lasv.brandenburg.de"]):after, div.bb-area-content a:after {
+              font: normal normal normal 14px/1 'FontAwesome';
+              font-size: inherit;
+              text-rendering: auto;
+          }
+
+          div.bb-area-footer-content a[href^="https://"]:not([href*="https://lasv.brandenburg.de"]):after, div.bb-area-footer-content a:after {
+              font: normal normal normal 14px/1 'FontAwesome';
+              font-size: inherit;
+              text-rendering: auto;
+          }
+
+          div.bb-area-content a[href^="https://"]:not([href*="https://lasv.brandenburg.de"]):after {
+              content: "\f08e";
+              display: inline-block;
+              margin-left: 0.3rem;
+          }
+
+          div.bb-area-content a[href^="http://"]:not([href*="https://lasv.brandenburg.de"]):after {
+              content: "\f08e";
+              display: inline-block;
+              margin-left: 0.3rem;
+          }
+
+          div.bb-area-footer-content a[href^="https://"]:not([href*="https://lasv.brandenburg.de"]):after {
+              content: "\f08e";
+              display: inline-block;
+              margin-left: 0.3rem;
+          }
+
+          div.bb-area-footer-content a[href^="http://"]:not([href*="https://lasv.brandenburg.de"]):after {
+              content: "\f08e";
+              display: inline-block;
+              margin-left: 0.3rem;
+          }
+
+
+        
+   </style>
+                
+    
+
+
+<link rel="stylesheet" type="text/css" href="https://style.brandenburg.de/css/vendors/cookieconsent.min.css" />
+	<script src="https://style.brandenburg.de/js/vendors/cookieconsent.min.js"></script>
+	<script>
+	    window.addEventListener("load", function(){
+	    window.cookieconsent.initialise({
+         "elements": {
+             allow: '<a href="#" aria-label="allow cookies" title="Hier klicken um: Webanalyse zuzulassen" role="button" tabindex="0" class="cc-btn cc-allow">Webanalyse<br>zulassen</a>',
+             dismiss: '<a href="#" aria-label="dismiss cookie message" title="Hier klicken um: Webanalyse nicht zuzulassen" role="button" tabindex="0" class="cc-btn button cc-dismiss">Webanalyse<br>ablehnen</a>',
+         },
+        "palette": {
+                "popup": {
+                "background": "#efefef",
+                "text": "#404040"
+            },
+        },
+        revokable:true,
+        revokeBtn:"<a role=\"button\" id=\"activateconset\" href=\"#\" class=\"cc-revoke cc-top cc-color-override-648574014 \" tabindex=\"1\" title=\"Hier klicken um: Die Einwilligung zur Webanalyse ändern.\" style=\"display: none;\">Einwilligung</a>",
+
+        onStatusChange: function(status) {
+            console.log(this.hasConsented() ? 'disable cookies' : 'enable cookies');
+            if (status == "allow") {
+                window.location.reload(true);
+                sessionStorage.setItem("piwikid", "");
+            }else{
+                sessionStorage.removeItem("piwikid");
+            }
+
+        },
+        "theme": "classic",
+        "position": "top",
+        "type": "opt-in",
+        "content": {
+		"href": "/lasv/de/allgemein/datenschutz/#datenschutz",
+		"message":  "" + "<p>" +
+                    "<strong>Einwilligung</strong><br>" +
+                    "Wir (" +
+                    "Landesamt für Soziales und Versorgung" +
+                    ") möchten personenbezogene Daten verarbeiten, um Nutzungsstatistiken zu erstellen und die Darstellung der Website zu verbessern. Dazu erstellen wir aus den von Ihrem Gerät übermittelten Daten ein für maximal 24 Stunden gespeichertes pseudonymes Besucherprofil. Aus diesen Daten geht unter anderem hervor, was für einen Browser und was für ein Gerät Sie nutzen und welche Unterseiten Sie auf unserer Website aufrufen. Wir verwenden diese Daten nur in zusammengefasster, das heißt nicht auf Sie beziehbarer, Form. Dadurch können wir messen, wie beliebt unsere Seiten sind (Nutzungsstatistiken) und die Darstellung der Website verbessern.</p><p>Wenn Sie auf &quot;Webanalyse zulassen&quot; klicken, willigen Sie in die Verarbeitung Ihrer personenbezogener Daten zur oben beschriebenen Webanalyse ein. Wenn Sie auf &quot;Webanalyse ablehnen&quot; klicken, verarbeiten wir diese Daten nicht und Sie können die Website trotzdem nutzen.</p><p>Sie können Ihre Einwilligung jederzeit in diesem Einwilligungsbanner oder der Datenschutzerklärung widerrufen. Dort finden Sie auch weitere Informationen zur Webanalyse." +
+                    "<a href=\"#\" aria-label=\"dismiss cookie message\" tabindex=\"0\" class=\"cc-close\">&#x2716;</a>",
+        "allow": "Webanalyse<br>zulassen",
+        "dismiss": "Webanalyse<br>ablehnen",
+        "link": "Unsere Datenschutzerklärung."+"</p>",
+        "close": "&#x274c;",
+	      }
+	    })});
+	</script>	
+
+
+</head>
+
+<body>
+
+<div id="totop" class="bb-stage">
+    <div class="row bb-area-header opensearchserver.ignore">
+        <div class="columns">
+            <div class="row">
+    <div class="small-12 medium-6  columns m2-sprungmarke">
+        <nav aria-label="Sprunglinks">
+            <ul id="m2-sprungmarken">
+                <li><a tabindex="0" class="m2-sprung-unsichtbar" href="#activateconset">Einwilligung zur Webanalyse</a></li>
+                <li><a tabindex="0" class="m2-sprung-unsichtbar" href="#colorchange">Auswahl alternativer Farben</a></li>
+                <li><a tabindex="0" class="m2-sprung-unsichtbar" href="#bb-search-bar">Suche</a></li>
+                <li><a tabindex="0" class="m2-sprung-unsichtbar" href="#maincontent">Inhalt anspringen</a></li>
+                <li><a tabindex="0" class="m2-sprung-unsichtbar" href="#mainstart">Hauptnavigation anspringen</a></li>
+                <li><a tabindex="2" class="m2-sprung-unsichtbar" href="#asidecontent">Marginalspalte anspringen</a></li>                <li><a tabindex="0" class="m2-sprung-unsichtbar" href="#footernavigation">Servicebereich anspringen</a></li>
+            </ul>
+        </nav>
+        
+    </div>
+    <div class="small-12 medium-6  columns ">
+        <div class="title-bar bb-title-bar" data-responsive-toggle="bb-tool-menu" data-hide-for="medium">
+            
+                                    <button id="bb-toolbar-button" class="menu-icon bb-menu-icon" type="button" aria-label="Toolbar-Menü" data-toggle></button>
+                                    <!-- span for="bb-toolbar-button" class="bb-toolbar-button-bg" >Toolbar-Menü</span -->
+                                <div class="title-bar-title bb-title-bar-title" data-toggle>
+                                    Toolbar-Menü                                </div>        </div>
+        <div class="top-bar bb-top-tool-bar" id="bb-tool-menu">
+            <div class="top-bar-right">
+                <ul id="languagemenu" class="menu" data-responsive-menu="drilldown medium-dropdown" data-back-button='<li class="js-drilldown-back"><a title="Zurück">Zurück</a></li>'>
+                                                            
+
+                                                <li>
+                                                    <a data-linkhref="/lasv/de/" href="/lasv/de/" title="&#68;&#101;&#117;&#116;&#115;&#99;&#104;" class="bb-pipe-items" lang="de">
+                                                        de
+                                                    </a>
+                                                </li>
+                                                                <li id="conword_translater" class="has-submenu" style="background: transparent !important;border-right:solid 1px #161616;">
+<a id="conword_translater" href="#" title="Mit der Maus berühren um den Übersetzer zu öffnen." class="bb-last-menu-element bb-is-submenu bb-theme-switcher">
+weitere Sprachen<div id="firstdiv" style='white-space: break-spaces!important;position:absolute;background-color:#FFFFFF;border: 1px solid rgb(0, 0, 0); top: 0px; z-index: 1;left: 100px;top:25px;width: 200px;font-size: 0.8rem;padding: 0.2rem;display:none;'>Drücken Sie Enter um den Übersetzer zu öffnen..</div>
+</a>
+                        <ul id="conwordswitch" translate="no" class="reso submenu menu vertical bb-submenu is-dropdown-submenu first-sub" data-submenu="" aria-hidden="true" role="menu" style="">
+                            
+<li class="is-submenu-item is-dropdown-submenu-item" role="menuitem"><a class="bb-dropdown-items clickable" href="javascript:Conword.translate('de')">Deutsch</a></li>
+
+<li class="is-submenu-item is-dropdown-submenu-item" role="menuitem"><a class="bb-dropdown-items clickable" href="javascript:Conword.translate('en')">English</a></li>
+
+<li class="is-submenu-item is-dropdown-submenu-item" role="menuitem"><a class="bb-dropdown-items clickable" href="javascript:Conword.translate('pl')">Polski</a></li>
+
+<li class="is-submenu-item is-dropdown-submenu-item" role="menuitem"><a class="bb-dropdown-items clickable" href="javascript:Conword.translate('ar')">اللغة العربية</a></li>
+
+<li class="is-submenu-item is-dropdown-submenu-item" role="menuitem"><a class="bb-dropdown-items clickable" href="javascript:Conword.translate('uk')">Українська</a></li>
+
+<li class="is-submenu-item is-dropdown-submenu-item" role="menuitem"><a class="bb-dropdown-items clickable" href="javascript:Conword.translate('ru')">Русский</a></li>
+                        </ul>
+</li>
+
+                                
+
+<li id="colorchange" class="has-submenu" style="background: transparent !important;">
+<a id="acolorchange" href="#" title="Mit der Maus berühren um die Farbauswahl zu öffnen" class="bb-last-menu-element bb-is-submenu bb-theme-switcher">
+Farbwechsel
+<div id="firstdiv" style='white-space: break-spaces!important;position:absolute;background-color:#FFFFFF;border: 1px solid rgb(0, 0, 0); top: 0px; z-index: 1;left: 100px;top:25px;width: 200px;font-size: 0.8rem;padding: 0.2rem;display:none;'>Drücken Sie Enter oder Pfeil nach unten um Farbauswahl zu öffnen..</div>
+</a>
+<ul id="themeSwitcher" class="reso submenu menu vertical bb-submenu" data-submenu >
+
+						<li data-theme="standard"  style="position:relative;">
+						    <a href="#Standard" title='Klicken um die Farbauswahl auszuwählen.' class="bb-dropdown-items clickable">
+							<i class="fa fa-square bb-standard" aria-hidden="true"></i>
+							<i class="fa fa-square bb-standardCom" aria-hidden="true"></i>
+							Standard						    </a>
+                            <div style="position:absolute;background-color: white;border: 1px solid rgb(0, 0, 0);top: 0;z-index: 1;left: 180px;top:25px;width: 200px;font-size: 0.8rem;padding: 0.2rem;display:none;">Drücken Sie die Leertaste um Standard zu bestätigen.</div>
+						</li>
+
+						<li data-theme="monochrome"  style="position:relative;">
+						    <a href="#Monochrome" title='Klicken um die Farbauswahl auszuwählen.' class="bb-dropdown-items clickable">
+							<i class="fa fa-square bb-monochrome" aria-hidden="true"></i>
+							<i class="fa fa-square bb-monochromeCom" aria-hidden="true"></i>
+							Monochrome						    </a>
+                            <div style="position:absolute;background-color: white;border: 1px solid rgb(0, 0, 0);top: 0;z-index: 1;left: 180px;top:25px;width: 200px;font-size: 0.8rem;padding: 0.2rem;display:none;">Drücken Sie die Leertaste um Monochrome zu bestätigen.</div>
+						</li>
+
+</ul>
+</li>                </ul>
+            </div>
+        </div>
+    </div>
+</div>        </div>
+    </div>
+    <div class="row bb-border">
+        <div class="columns">
+            <header>
+                				<div class="row bb-area-header opensearchserver.ignore">
+				    <div class="columns">			      
+					<div class="row">
+					                                    <div class="small-12 columns" id="bb-absenderkennung">
+                                    <a href="https://lasv.brandenburg.de"
+                                       title="Landesamt für Soziales und Versorgung">
+					  Landesamt für Soziales und Versorgung Brandenburg (LASV)                                    </a>
+                                </div>					</div>
+					<div class="row">
+					                                    <div class="columns" id="bb-logo-bar">
+                                    <div class="row">
+                                        <div class="small-12 medium-6 columns bb-logo" style="width: auto;height:auto;max-height: 110px;">
+                                            <a href="https://www.brandenburg.de" title=" Link zur externen Seite: https://www.brandenburg.de">
+                                                <img id="bb-wort-bild-marke" src="https://style.brandenburg.de/img/logos/Wort_Bildmarke.svg"
+                                                     alt="Link zum Landesportal Brandenburg">
+
+                                            </a>
+                                        </div>
+                                    <div class="hide-for-small-only medium-2 columns bb-logo">&nbsp;</div>
+                                        <div class="xxxhide-for-small-only medium-4 columns bb-logo text-right" style="width: auto;">
+                                            
+<a href="/lasv/de/" title="Logo des Landesamt für Soziales und Versorgung des Land Brandenburg (LASV)"><img class="theme-logo" src="/sixcms/media.php/9/LASV-Logo-2025-Schutz.svg" title="Logo des Landesamt für Soziales und Versorgung des Land Brandenburg (LASV)" alt="Logo des Landesamt für Soziales und Versorgung des Land Brandenburg (LASV)"></a>                                        </div>
+                                    </div>
+                                </div>					</div>
+					<div class="row">
+					    <div class="large-12 columns" id="bb-nav">
+						<div class="large-9 large-push-3 columns" id="bb-nav2">
+						    		    <div class="title-bar bb-title-bar" data-responsive-toggle="bb-nav-menu"
+                                             data-hide-for="medium">
+                                            <span for="bb-navbar-button" class="bb-navbar-button-bg" data-toggle>
+                                                <button id="bb-navbar-button" class="menu-icon bb-menu-icon" type="button" aria-label="Hauptmenü"></button>
+                                            </span>
+                                            <div class="title-bar-title bb-title-bar-title" data-toggle>
+                                                Hauptmenü                                            </div>
+                                        </div> 
+                                        <div class="top-bar bb-top-nav-bar" id="bb-nav-menu">
+                                            <div class="top-bar-right">
+                                               <nav id="mainnavigation" aria-label="Hauptmenü">
+                                                   <ul class="menu bb-root-menu" data-responsive-menu="dropdown">
+                                                    <!-- Desktop Menu Items -->
+                                                    <li id="mainstart" style="position:relative;">
+                                                            <a data-linkhref="https://lasv.brandenburg.de/lasv/de/" tabindex="0" href="https://lasv.brandenburg.de/lasv/de/"
+                                                               class="bb-nav-menu-item">
+                                                               Start                                                              </a>
+                                                    </li>
+						    
+                                                    <li style="position:relative;" class="has-submenu" data-linkhref="#">
+                                                        <a tabindex="0" href="#"                                                            style="cursor:default"                                                            class="bb-nav-menu-item">Themen</a>
+                                                        <ul class="submenu menu vertical bb-submenu" data-submenu>
+                                                                  
+                                                              
+                                                    <li style="position:relative;" class="has-submenu" data-linkhref="https://lasv.brandenburg.de/lasv/de/schwerbehinderung/">
+                                                        <a tabindex="0" href="https://lasv.brandenburg.de/lasv/de/schwerbehinderung/"                                                                                                                        class="dropdown-items bb-dropdown-items">Schwerbehinderung </a>
+                                                                                                            </li>
+                                                    <li style="position:relative;" class="has-submenu" data-linkhref="https://lasv.brandenburg.de/lasv/de/integration-inklusion/">
+                                                        <a tabindex="0" href="https://lasv.brandenburg.de/lasv/de/integration-inklusion/"                                                                                                                        class="dropdown-items bb-dropdown-items">Integration|Inklusion</a>
+                                                                                                            </li>
+                                                    <li style="position:relative;" class="has-submenu" data-linkhref="https://lasv.brandenburg.de/lasv/de/pflege-aufsicht/">
+                                                        <a tabindex="0" href="https://lasv.brandenburg.de/lasv/de/pflege-aufsicht/"                                                                                                                        class="dropdown-items bb-dropdown-items">Pflege|Aufsicht</a>
+                                                                                                            </li>
+                                                    <li style="position:relative;" class="has-submenu" data-linkhref="https://lasv.brandenburg.de/lasv/de/soziales/">
+                                                        <a tabindex="0" href="https://lasv.brandenburg.de/lasv/de/soziales/"                                                                                                                        class="dropdown-items bb-dropdown-items">Soziales</a>
+                                                                                                            </li>
+                                                    <li style="position:relative;" class="has-submenu" data-linkhref="https://lasv.brandenburg.de/lasv/de/soziales-entschaedigungsrecht/">
+                                                        <a tabindex="0" href="https://lasv.brandenburg.de/lasv/de/soziales-entschaedigungsrecht/"                                                                                                                        class="dropdown-items bb-dropdown-items">Soziales Entschädigungsrecht </a>
+                                                                                                            </li>
+                                                    <li style="position:relative;" class="has-submenu" data-linkhref="https://lasv.brandenburg.de/lasv/de/zuwendungen-foerderungen/">
+                                                        <a tabindex="0" href="https://lasv.brandenburg.de/lasv/de/zuwendungen-foerderungen/"                                                                                                                        class="dropdown-items bb-dropdown-items">Zuwendungen|Förderungen</a>
+                                                                                                            </li>
+                                                    <li style="position:relative;" class="has-submenu" data-linkhref="https://lasv.brandenburg.de/lasv/de/lasv-stellt-sich-vor/">
+                                                        <a tabindex="0" href="https://lasv.brandenburg.de/lasv/de/lasv-stellt-sich-vor/"                                                                                                                        class="dropdown-items bb-dropdown-items">LASV stellt sich vor</a>
+                                                                                                            </li>
+</ul>                                                    </li>
+                                                    <li style="position:relative;" class="has-submenu" data-linkhref="https://lasv.brandenburg.de/lasv/de/lasv-stellt-sich-vor/karriere/">
+                                                        <a tabindex="0" href="https://lasv.brandenburg.de/lasv/de/lasv-stellt-sich-vor/karriere/"                                                                                                                        class="bb-nav-menu-item">Karriere</a>
+                                                                                                            </li>
+                                                    <li style="position:relative;" class="has-submenu" data-linkhref="https://lasv.brandenburg.de/lasv/de/lasv-stellt-sich-vor/kontakt/">
+                                                        <a tabindex="0" href="https://lasv.brandenburg.de/lasv/de/lasv-stellt-sich-vor/kontakt/"                                                                                                                        class="bb-nav-menu-item">Kontakt </a>
+                                                                                                            </li>
+                                                    <li style="position:relative;" class="has-submenu" data-linkhref="https://lasv.brandenburg.de/lasv/de/allgemein/leichte-sprache/">
+                                                        <a tabindex="0" href="https://lasv.brandenburg.de/lasv/de/allgemein/leichte-sprache/"                                                                                                                        class="bb-nav-menu-item">Leichte Sprache</a>
+                                                                                                            </li>
+						                                                    </ul>
+                                                </nav>
+                                            </div>
+					</div>						</div>
+						<div class="bb-bottom-border">
+						</div>
+					    </div>
+					</div>
+				    </div>
+				</div>
+            </header>
+            				<div class="row bb-area-content">
+				    <div class="columns">
+					<div class="bb-content">
+					    <div class="row">
+						<div class="columns small-12 medium-7 large-9 text-justify">
+						    <div class="row">
+							<div class="columns opensearchserver.ignore">
+						    				      <div class="bb-breadcrumbs opensearchserver.ignore" id="bb-breadcrumbs1">
+					  <span title="Sie sind hier:">
+					      Sie sind hier:
+					  </span>
+					  <!--<i class="fa fa-caret-right"></i>
+
+					      <a href="https://lasv.brandenburg.de/lasv/de/"
+						 title="Link zur Seite: Start  "
+						 class="bb-nav-menu-item">
+						 Start  					      </a>-->
+					                                         
+
+                      <i class="fa fa-caret-right"></i>
+                        <a href="/lasv/de/"                        title="Link zur Seite: Start  "
+                        >
+                        Start                          </a>
+                                       
+
+                      <i class="fa fa-caret-right"></i>
+                        <a href="/lasv/de/soziales/"                        title="Link zur Seite: Soziales &ndash; Themenübersicht"
+                        >
+                        Soziales                        </a>
+					  					  <i class="fa fa-caret-right"></i>
+					  <a
+					      title="diese Seite:  Eingliederungshilfe/&shy;Sozialhilfe "
+					      class="bb-nav-menu-item"
+					      style="cursor: default; text-decoration: none; color: rgb(22, 22, 22);" onmouseover="this.style.color='#161616'"
+					      >
+					      Eingliederungshilfe/&shy;Sozialhilfe 					  </a>
+				      </div>							</div>
+						    </div>
+						</div>
+						<div class="small-12 medium-3 columns">
+						    <div class="row">
+							<div class="columns opensearchserver.ignore">
+						    <div id="bb-search-bar" class="opensearchserver.ignore">
+<form name="suchformular" id="osssearchform" action=/lasv/de/allgemein/suche/ method="post">
+                               <input type="hidden" name="start" id="start" value="0" />
+                <input type="hidden" name="row" id="df-entry" value="20" />
+                <input type="hidden" name="index" id="ossindex" value=lasv.brandenburg.de /> 
+   <div class="input-group">
+      <label for="osssearchbox" class="hide">Suche</label>
+      <input type="text" class="input-group-field bb-input-group-field"
+            placeholder="Suchbegriffe"
+            title="Suchbegriffe"
+            name="phrase"
+            id="osssearchbox"
+            value=""
+            autocomplete="on" 
+            aria-label="Suche" />
+        <div class="input-group-button">
+            <button id="search" class="button bb-searchbutton" name="Suche in allen Inhalten" type="submit" 
+                    title="Suche in allen Inhalten">
+                                <span class="show-for-sr">Suche in allen Inhalten</span>
+                                <i class="fa fa-search fa-lg"></i>
+            </button>
+        </div>
+    </div>
+</form>
+</div><!-- // #bb-search-bar -->							</div>
+						    </div>
+						</div>
+					    </div>
+					    <main id="maincontent">
+					    <div id="inhalt" class="row" data-mais-site-id="mais2red.c.678059.de">
+                        						
+                                    <section><div class="small-12 medium-9 columns bb-content-splitter-right">
+
+                                    
+                                    <section><div class="row">
+
+
+	<!-- 582388 |  -->
+
+
+<div class="columns bb-text-justify-xx trennung"><h1>Eingliederungshilfe/&shy;Sozialhilfe</h1></div>
+
+<div class="row"><div class="columns bb-text-justify-xx trennung">
+        <div class="columns text-justify-xx " data-mais-paragraph-id="mais2red.c.746750.de">
+
+
+							    <!-- 582386 | 13.06.2023 |  -->
+							    <!-- | texte | paragraphs | m2_tpl_frnt_maincntnt_grids_texte_paragraphs -->
+							   							    
+<div style="clear:both;"></div>
+<section class="show-for-small-only ">
+
+	<!-- m2_tpl_frnt_maincntnt_grids_texte_paragraphs_choice_pic_center -->
+	 <figure class="thumbnail bb-thumbnail">
+            <div class="figure_wrapper"><a class="bb-image-lupe" href="#" title="Bild vergrößern" data-featherlight="/sixcms/media.php/9/06012020150536525.4397538.jpg">                 <div>
+                    <img
+                            alt="Gruppe von Menschen am Konferenztisch."
+                            title="06012020150536525.jpg"
+                            data-caption="&copy; stock.adobe.com <br/><small style='float: right; margin: 10px 30px 0 0;'>Zum Schließen die ESC-Taste drücken</small>"                    style="
+                                        "
+                            class="bb-image bb-image-centered"
+                            src="/sixcms/media.php/9/06012020150536525.4397538.jpg"
+
+                            data-alt="Gruppe von Menschen am Konferenztisch."                    >
+                 </div>
+		
+                <div class="figure__hover-layer">
+                        <p class="bb-image-caption">Bild vergrößern<i title="Bild vergrößern" class="bb-icon-text fa fa-search fa-lg"></i></p>		  
+                   </div></a></div>             <figcaption>
+                                <small>&copy; stock.adobe.com </small>            </figcaption>
+        </figure>
+
+<div style="clear:both;"><h2>&Uuml;ber&ouml;rtlicher Tr&auml;ger der Eingliederungshilfe/Sozialhilfe, Umsetzung Bundesteilhabegesetz</h2>
+<p>Wir gew&auml;hrleisten umfassende Beratung und Unterst&uuml;tzung der &ouml;rtlichen Tr&auml;ger der Eingliederungshilfe/Sozialhilfe, um personenzentrierte Teilhabeleistungen und inklusive Angebote f&uuml;r behinderte Menschen im Land Brandenburg sicherzustellen und weiter zu entwickeln.</p></div></section>
+<div class="  show-for-medium">
+
+
+<div class="top bb-textpic-center bb-text-justify-xx">
+
+
+    
+    <figure class="thumbnail bb-thumbnail">
+        
+                <img
+                        alt="Gruppe von Menschen am Konferenztisch."
+                        title="06012020150536525.jpg"
+                data-caption="06012020150536525.jpg | &copy; stock.adobe.com  <br/><small style='float: right; margin: 10px 30px 0 0;'>Zum Schließen die ESC-Taste drücken</small>"
+                data-alt="Gruppe von Menschen am Konferenztisch."
+                style=""
+                class=" bb-image-centered"
+                
+                src="/sixcms/media.php/9/06012020150536525.4397538.jpg"
+                
+                >
+                
+        <figcaption>
+            
+            <small class="bb-pic-underline ">&copy; stock.adobe.com </small>
+        </figcaption>
+        
+    </figure>
+</div>
+<div class="bb-text-justify-xx">
+    <h2>&Uuml;ber&ouml;rtlicher Tr&auml;ger der Eingliederungshilfe/Sozialhilfe, Umsetzung Bundesteilhabegesetz</h2>
+<p>Wir gew&auml;hrleisten umfassende Beratung und Unterst&uuml;tzung der &ouml;rtlichen Tr&auml;ger der Eingliederungshilfe/Sozialhilfe, um personenzentrierte Teilhabeleistungen und inklusive Angebote f&uuml;r behinderte Menschen im Land Brandenburg sicherzustellen und weiter zu entwickeln.</p></div>
+</div>
+
+<div style="clear:both;"></div></div>
+    
+
+</div></div>
+<div class="row"><div class="columns bb-text-justify-xx trennung">
+        <div class="columns text-justify-xx " data-mais-paragraph-id="mais2red.c.757116.de">
+
+
+							    <!-- 582389 | 28.06.2023 |  -->
+							    <!-- | struktur | accordion | m2_tpl_frnt_maincntnt_grids_struktur_accordion -->
+							   							    <div class="row bb-accordion-component " id="582389">
+    <div class="columns bb-bottom-space">
+            <details title="Weiterführende Informationen" id="mais2redc767901de" >
+            <summary class="bb-summary-border-first">
+                
+                <h2 class="bb-h6-bold bb-summary-headline">Weiterführende Informationen</h2>            </summary>
+            <div class="bb-summary-content">
+                
+<!-- EMBED: m2_tpl_frnt_maincntnt_grids_texte_paragraphs | 582393 -->
+
+<div style="clear:both;"></div>
+<section class="show-for-small-only ">
+
+<div style="clear:both;"><p>Wenn Sie eine Frage zu einem konkreten Einzelfall oder zur Beantragung einer Eingliederungs- oder Sozialhilfeleistung haben, wenden Sie sich bitte an die Mitarbeiter*innen des zust&auml;ndigen Sozialamtes in Ihrem Landkreis bzw. Ihrer kreisfreien Stadt.</p></div></section>
+<div class="  show-for-medium">
+<div class="bb-text-justify-xx">
+    <p>Wenn Sie eine Frage zu einem konkreten Einzelfall oder zur Beantragung einer Eingliederungs- oder Sozialhilfeleistung haben, wenden Sie sich bitte an die Mitarbeiter*innen des zust&auml;ndigen Sozialamtes in Ihrem Landkreis bzw. Ihrer kreisfreien Stadt.</p></div>
+</div>
+
+<div style="clear:both;"></div>
+<!-- EMBED: m2_tpl_frnt_maincntnt_grids_dynamictext_iconlist | 582394 -->
+    <ul class="bb-list-icon m2-list-icon ">
+<!-- | downloadlink | m2_tpl_frnt_maincntnt_grids_dynamictext_iconlist_downloadlink -->
+    
+
+<li class="m2-fa"><a class="m2-fa m2-link-media" 
+                     href="/sixcms/media.php/9/Landkreis%C3%BCbersicht_Kontaktdaten.pdf"
+                     aria-label="Download einer Datei vom Typ: PDF"
+                     title="Link zum Download:  &ndash; Landkreisübersicht_Kontaktdaten.pdf (95.9&nbsp;KB)"
+                     >Landkreisübersicht_Kontaktdaten.pdf</a> (95.9&nbsp;KB)  </li>    </ul>            <div style="clear:both;width:100%"></div>
+          </div>
+        </details>
+            <details title="Überörtlicher Träger der Eingliederungshilfe" id="mais2redc757107de" >
+            <summary class="bb-summary-border">
+                
+                <h2 class="bb-h6-bold bb-summary-headline">Überörtlicher Träger der Eingliederungshilfe</h2>            </summary>
+            <div class="bb-summary-content">
+                
+<!-- EMBED: m2_tpl_frnt_maincntnt_grids_texte_paragraphs | 582404 -->
+
+<div style="clear:both;"></div>
+<section class="show-for-small-only ">
+
+<div style="clear:both;"><p>Aufgaben gem. Ausf&uuml;hrungsgesetz <a href="https://bravors.brandenburg.de/gesetze/ag_sgbix" target="_blank" rel="noopener noreferrer" title="SGB IX">SGB IX</a>:</p>
+<ul>
+<li>Mitwirkung beim Abschluss von Rahmenvereinbarungen</li>
+<li>Fachlich-konzeptionelle Beratung der &ouml;rtlichen Tr&auml;ger der Eingliederungshilfe</li>
+<li>Empfehlende Rundschreiben zur einheitlichen Rechtsanwendung</li>
+<li>Weiterentwicklung des Bedarfsermittlungsinstrumentes und des Gesamtplanverfahrens</li>
+<li>Fachliche Einsch&auml;tzung von Einzelf&auml;llen</li>
+<li>Pr&uuml;fung der fachlichen Anforderungen an andere Leistungsanbieter</li>
+<li>Zielvereinbarungen und Modellvorhaben</li>
+<li>Organisation und Durchf&uuml;hrung von Fortbildungen</li>
+<li>Gesch&auml;ftsstelle/Mitgliedschaft Brandenburger Steuerungskreis</li>
+<li>Gesch&auml;ftsstelle/Mitgliedschaft Brandenburger Kommission</li>
+<li>Gesch&auml;ftsstelle der Schiedsstelle <a href="https://www.sozialgesetzbuch-sgb.de/sgbix/133.html" target="_blank" rel="noopener noreferrer" title="&sect; 133 SGB IX">&sect; 133 SGB IX</a></li>
+</ul></div></section>
+<div class="  show-for-medium">
+<div class="bb-text-justify-xx">
+    <p>Aufgaben gem. Ausf&uuml;hrungsgesetz <a href="https://bravors.brandenburg.de/gesetze/ag_sgbix" target="_blank" rel="noopener noreferrer" title="SGB IX">SGB IX</a>:</p>
+<ul>
+<li>Mitwirkung beim Abschluss von Rahmenvereinbarungen</li>
+<li>Fachlich-konzeptionelle Beratung der &ouml;rtlichen Tr&auml;ger der Eingliederungshilfe</li>
+<li>Empfehlende Rundschreiben zur einheitlichen Rechtsanwendung</li>
+<li>Weiterentwicklung des Bedarfsermittlungsinstrumentes und des Gesamtplanverfahrens</li>
+<li>Fachliche Einsch&auml;tzung von Einzelf&auml;llen</li>
+<li>Pr&uuml;fung der fachlichen Anforderungen an andere Leistungsanbieter</li>
+<li>Zielvereinbarungen und Modellvorhaben</li>
+<li>Organisation und Durchf&uuml;hrung von Fortbildungen</li>
+<li>Gesch&auml;ftsstelle/Mitgliedschaft Brandenburger Steuerungskreis</li>
+<li>Gesch&auml;ftsstelle/Mitgliedschaft Brandenburger Kommission</li>
+<li>Gesch&auml;ftsstelle der Schiedsstelle <a href="https://www.sozialgesetzbuch-sgb.de/sgbix/133.html" target="_blank" rel="noopener noreferrer" title="&sect; 133 SGB IX">&sect; 133 SGB IX</a></li>
+</ul></div>
+</div>
+
+<div style="clear:both;"></div>            <div style="clear:both;width:100%"></div>
+          </div>
+        </details>
+            <details title="Überörtlicher Träger der Sozialhilfe" id="mais2redc757108de" >
+            <summary class="bb-summary-border">
+                
+                <h2 class="bb-h6-bold bb-summary-headline">Überörtlicher Träger der Sozialhilfe</h2>            </summary>
+            <div class="bb-summary-content">
+                
+<!-- EMBED: m2_tpl_frnt_maincntnt_grids_texte_paragraphs | 582397 -->
+
+<div style="clear:both;"></div>
+<section class="show-for-small-only ">
+
+<div style="clear:both;"><p>Aufgaben gem. Ausf&uuml;hrungsgesetz <a href="https://bravors.brandenburg.de/gesetze/ag_sgbxii" target="_blank" rel="noopener noreferrer" title="SGB XII">SGB XII</a>, z. B:</p>
+<ul>
+<li>Unterst&uuml;tzung der &ouml;rtlichen Tr&auml;ger der Sozialhilfe bei den Aufgaben der Hilfe zur Pflege (<a href="https://www.sozialgesetzbuch-sgb.de/sgbxii/61.html" target="_blank" rel="noopener noreferrer" title="&sect;&sect; 61-66 SGB XII">&sect;&sect; 61-66 SGB XII</a>) , Hilfe zur &Uuml;berwindung besonderer sozialer Schwierigkeiten (<a href="https://www.sozialgesetzbuch-sgb.de/sgbxii/67.html" target="_blank" rel="noopener noreferrer" title="&sect;&sect; 67 ff. SGB XII">&sect;&sect; 67 ff. SGB XII</a>) und Blindenhilfe (<a href="https://www.sozialgesetzbuch-sgb.de/sgbxii/72.html" target="_blank" rel="noopener noreferrer" title="&sect; 72 SGB XII">&sect; 72 SGB XII</a>)</li>
+<li>Gesch&auml;ftsstelle/Mitgliedschaft Brandenburger Kommission</li>
+<li>Anerkennung von sozialhilfeerg&auml;nzenden und -ersetzenden Leistungen sowie Modellvorhaben gem&auml;&szlig; <a href="https://bravors.brandenburg.de/gesetze/ag_sgbxii" target="_blank" rel="noopener noreferrer" title="&sect; 10 Abs. 3 AG-SGB XII">&sect; 10 Abs. 3 AG-SGB XII</a></li>
+</ul></div></section>
+<div class="  show-for-medium">
+<div class="bb-text-justify-xx">
+    <p>Aufgaben gem. Ausf&uuml;hrungsgesetz <a href="https://bravors.brandenburg.de/gesetze/ag_sgbxii" target="_blank" rel="noopener noreferrer" title="SGB XII">SGB XII</a>, z. B:</p>
+<ul>
+<li>Unterst&uuml;tzung der &ouml;rtlichen Tr&auml;ger der Sozialhilfe bei den Aufgaben der Hilfe zur Pflege (<a href="https://www.sozialgesetzbuch-sgb.de/sgbxii/61.html" target="_blank" rel="noopener noreferrer" title="&sect;&sect; 61-66 SGB XII">&sect;&sect; 61-66 SGB XII</a>) , Hilfe zur &Uuml;berwindung besonderer sozialer Schwierigkeiten (<a href="https://www.sozialgesetzbuch-sgb.de/sgbxii/67.html" target="_blank" rel="noopener noreferrer" title="&sect;&sect; 67 ff. SGB XII">&sect;&sect; 67 ff. SGB XII</a>) und Blindenhilfe (<a href="https://www.sozialgesetzbuch-sgb.de/sgbxii/72.html" target="_blank" rel="noopener noreferrer" title="&sect; 72 SGB XII">&sect; 72 SGB XII</a>)</li>
+<li>Gesch&auml;ftsstelle/Mitgliedschaft Brandenburger Kommission</li>
+<li>Anerkennung von sozialhilfeerg&auml;nzenden und -ersetzenden Leistungen sowie Modellvorhaben gem&auml;&szlig; <a href="https://bravors.brandenburg.de/gesetze/ag_sgbxii" target="_blank" rel="noopener noreferrer" title="&sect; 10 Abs. 3 AG-SGB XII">&sect; 10 Abs. 3 AG-SGB XII</a></li>
+</ul></div>
+</div>
+
+<div style="clear:both;"></div>
+<!-- EMBED: m2_tpl_frnt_maincntnt_grids_dynamictext_iconlist | 582398 -->
+    <ul class="bb-list-icon m2-list-icon ">
+<!-- | publikation | m2_tpl_frnt_maincntnt_grids_dynamictext_iconlist_publikation -->
+    
+
+<li class="m2-fa"><a
+        href="/lasv/de/publikationen/detail/~07-07-2023-antrag-auf-erklaerung-zur-erstattungsfaehigkeit-der-ausgaben"
+        title="Link zur Publikation: Antrag auf Erklärung zur Erstattungsfähigkeit der Ausgaben"
+        >Antrag auf Erklärung zur Erstattungsfähigkeit der Ausgaben</a> </li>    </ul>            <div style="clear:both;width:100%"></div>
+          </div>
+        </details>
+            <details title="Weitere Aufgaben" id="mais2redc757109de" >
+            <summary class="bb-summary-border">
+                
+                <h2 class="bb-h6-bold bb-summary-headline">Weitere Aufgaben</h2>            </summary>
+            <div class="bb-summary-content">
+                
+<!-- EMBED: m2_tpl_frnt_maincntnt_grids_texte_paragraphs | 582400 -->
+
+<div style="clear:both;"></div>
+<section class="show-for-small-only ">
+
+<div style="clear:both;"><ul>
+<li>Sozialhilfe f&uuml;r Deutsche im Ausland <a href="https://www.gesetze-im-internet.de/sgb_12/__24.html" target="_blank" rel="noopener noreferrer" title="&sect; 24 SGB XII">&sect; 24 SGB XII</a></li>
+<li>Mitglied der Bundesarbeitsgemeinschaft der &uuml;ber&ouml;rtlichen Eingliederungs- und Sozialhilfetr&auml;ger</li>
+<li>Zust&auml;ndige Stelle f&uuml;r die Pr&uuml;fung zum anerkannten Abschluss Gepr&uuml;fte Fachkraft zur Arbeits- und Berufsf&ouml;rderung in Werkst&auml;tten f&uuml;r behinderte Menschen (gFAB)</li>
+<li>Gesch&auml;ftsstelle der Schiedsstelle <a href="https://www.gesetze-im-internet.de/sgb_12/__81.html" target="_blank" rel="noopener noreferrer" title="&sect; 81 SGB XII">&sect; 81 SGB XII</a></li>
+<li>Einvernehmenserteilung im Rahmen Anerkennungsverfahren Werkst&auml;tten f&uuml;r behinderte Menschen (<a href="https://www.gesetze-im-internet.de/sgb_9_2018/__225.html" target="_blank" rel="noopener noreferrer" title="&sect; 225 SGB IX">&sect; 225 SGB IX</a>)</li>
+</ul></div></section>
+<div class="  show-for-medium">
+<div class="bb-text-justify-xx">
+    <ul>
+<li>Sozialhilfe f&uuml;r Deutsche im Ausland <a href="https://www.gesetze-im-internet.de/sgb_12/__24.html" target="_blank" rel="noopener noreferrer" title="&sect; 24 SGB XII">&sect; 24 SGB XII</a></li>
+<li>Mitglied der Bundesarbeitsgemeinschaft der &uuml;ber&ouml;rtlichen Eingliederungs- und Sozialhilfetr&auml;ger</li>
+<li>Zust&auml;ndige Stelle f&uuml;r die Pr&uuml;fung zum anerkannten Abschluss Gepr&uuml;fte Fachkraft zur Arbeits- und Berufsf&ouml;rderung in Werkst&auml;tten f&uuml;r behinderte Menschen (gFAB)</li>
+<li>Gesch&auml;ftsstelle der Schiedsstelle <a href="https://www.gesetze-im-internet.de/sgb_12/__81.html" target="_blank" rel="noopener noreferrer" title="&sect; 81 SGB XII">&sect; 81 SGB XII</a></li>
+<li>Einvernehmenserteilung im Rahmen Anerkennungsverfahren Werkst&auml;tten f&uuml;r behinderte Menschen (<a href="https://www.gesetze-im-internet.de/sgb_9_2018/__225.html" target="_blank" rel="noopener noreferrer" title="&sect; 225 SGB IX">&sect; 225 SGB IX</a>)</li>
+</ul></div>
+</div>
+
+<div style="clear:both;"></div>            <div style="clear:both;width:100%"></div>
+          </div>
+        </details>
+    </div>
+</div></div>
+    
+
+</div></div>
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div></section>
+						                            						    <div class="row">
+							<div class="columns">
+
+
+
+                                							    <a href="javascript:window.print()" class="button bb-submit-button opensearchserver.ignore"
+							       title="Seite drucken">
+								<i class="fa fa-print"></i> Seite drucken							    </a>
+							</div>
+						    </div>
+                                                </div>
+
+                    </section>
+                                            
+                                                <aside>
+                                                    <div id="asidecontent" class="small-12 medium-3 columns trennung">
+                                                        <div class="row">
+                                                            <div class="columns">
+                                                            <!-- marginal test | 582388 | m2_tpl_frnt_mrgcntnt_prgrphs | m2_tpl_frnt_mrgcntnt_prgrphs__items -->
+
+<!-- m2_tpl_frnt_mrgcntnt_prgrphs_kontakte_items_kontaktchoice -->
+<h2 class="">Robert Kersten</h2>
+
+
+
+<dl class="address ">
+    
+    
+
+    
+
+       
+
+
+
+
+
+    <dt class="">Ansprechpartner:</dt>
+    <dd>
+    	<dl itemscope itemtype="http://schema.org/Person">
+
+
+
+
+   	  
+			                  
+          
+                          
+        <dt>E-Mail:</dt><dd itemprop="email"><iframe class="m2link" name="m2link" width=1 height=1 ></iframe><a title="Schreiben Sie eine E-Mail" target="m2link" href="/lasv/de/allgemein/mailhandler/~mais2red.c.757110.de">Robert.Kersten&#64;<span style="visibility:hidden;">&shy;</span>lasv.brandenburg.de</a></dd>              			  <dt>Telefon:</dt><dd><i class="bb-icon-text fa fa-phone"></i><a class="bb-link-phone" href="tel:+493552893184">+49 355 2893 184</a></dd>              			  			  
+
+
+    </dl>
+            </dd>
+
+
+
+</dl>
+
+<div style="clear:both;"></div>
+
+
+<div style="clear:both;">
+ <hr /></div>
+
+<div class="bb-panel-gray"><h2  class=" bb-h6 bb-panel-header-red">Weitere Themen</h2><ul class="bb-list-icon m2-list-icon ">
+
+<li class="m2-fa">
+   <a href="/lasv/de/soziales/eingliederungshilfesozialhilfe/gepruefte-fachkraft-fuer-arbeits-und-berufsfoerderung/"        title="Link zur Seite: Geprüfte Fachkraft für Arbeits- und Berufsförderung"
+                        >Geprüfte Fachkraft für Arbeits- und Berufsförderung</a>
+    
+                                
+</li>
+
+<li class="m2-fa">
+   <a href="/lasv/de/soziales/eingliederungshilfesozialhilfe/geschaeftsstelle-der-brandenburger-kommissionen/"        title="Link zur Seite: Geschäftsstelle der Brandenburger Kommissionen"
+                        >Geschäftsstelle der Brandenburger Kommissionen</a>
+    
+                                
+</li>
+
+<li class="m2-fa">
+   <a href="/lasv/de/soziales/eingliederungshilfesozialhilfe/geschaeftsstelle-der-schiedsstellen/"        title="Link zur Seite: Geschäftsstelle der Schiedsstellen"
+                        >Geschäftsstelle der Schiedsstellen</a>
+    
+                                
+</li>
+
+<li class="m2-fa">
+   <a href="/lasv/de/soziales/eingliederungshilfesozialhilfe/itp-brandenburg/"        title="Link zur Seite: ITP Brandenburg"
+                        >ITP Brandenburg</a>
+    
+                                
+</li>
+
+<li class="m2-fa">
+   <a href="/lasv/de/soziales/eingliederungshilfesozialhilfe/pruefung-andere-leistungsanbieter/"        title="Link zur Seite: Prüfung andere Leistungsanbieter"
+                        >Prüfung andere Leistungsanbieter</a>
+    
+                                
+</li>
+
+<li class="m2-fa">
+   <a href="/lasv/de/soziales/eingliederungshilfesozialhilfe/rundschreiben/"        title="Link zur Seite: Rundschreiben"
+                        >Rundschreiben</a>
+    
+                                
+</li>
+
+</ul></div><div class="bb-panel-gray ">
+<h2 class=" bb-h6 bb-panel-header-red">Downloads</h2><ul class="bb-list-icon m2-list-icon trennung">
+      <!-- m2_tpl_frnt_mrgcntnt_prgrphs_iconlist_items_downloadlink -->
+      
+
+
+<li class="m2-fa"><a class="m2-fa m2-link-media" 
+                     href="/sixcms/media.php/9/Verfahren%20zur%20Feststellung%20von%20Leistungen%20der%20Eingliederungshilfe.pdf"
+                     aria-label="Download einer Datei vom Typ: PDF"
+                     title="Link zum Download:  &ndash; Verfahren zur Feststellung von Leistungen der Eingliederungshilfe.pdf (78.0&nbsp;KB)"
+                     >Verfahren zur Feststellung von Leistungen der Eingliederungshilfe.pdf</a> (78.0&nbsp;KB)  </li>
+      <!-- m2_tpl_frnt_mrgcntnt_prgrphs_iconlist_items_downloadlink -->
+      
+
+
+<li class="m2-fa"><a class="m2-fa m2-link-media" 
+                     href="/sixcms/media.php/9/%C2%A710%20Antrag%20EEEL_SEEL%20final_2024.pdf"
+                     aria-label="Download einer Datei vom Typ: PDF"
+                     title="Link zum Download:  &ndash; Antrag auf Erklärung zur Erstattungsfähigkeit der Ausgaben gem. § 16 Abs. 1 Satz 2 AG-SGB IX / § 10 Abs. 3 Satz 1 AG-SGB XII (206.8&nbsp;KB)"
+                     >Antrag auf Erklärung zur Erstattungsfähigkeit der Ausgaben gem. § 16 Abs. 1 Satz 2 AG-SGB IX / § 10 Abs. 3 Satz 1 AG-SGB XII</a> (206.8&nbsp;KB)  </li>    </ul>
+
+</div><div class="bb-panel-gray ">
+<h2 class=" bb-h6 bb-panel-header-red">Weiterführende Links</h2><ul class="bb-list-icon m2-list-icon trennung">
+      <!-- m2_tpl_frnt_mrgcntnt_prgrphs_iconlist_items_externer -->
+      
+
+
+
+<li class="m2-fa"><a rel="external" class="m2-fa m2-link-extern" href="https://bravors.brandenburg.de/gesetze/ag_sgbix" title="Gesetz zur Ausführung des Neunten Buches Sozialgesetzbuch (AG-SGB IX)">Gesetz zur Ausführung des Neunten Buches Sozialgesetzbuch (AG-SGB IX)</a> </li>
+
+      <!-- m2_tpl_frnt_mrgcntnt_prgrphs_iconlist_items_externer -->
+      
+
+
+
+<li class="m2-fa"><a rel="external" class="m2-fa m2-link-extern" href="https://bravors.brandenburg.de/gesetze/ag_sgbxii" title="Gesetz zur Ausführung des Zwölften Buches Sozialgesetzbuch (AG-SGB XII)">Gesetz zur Ausführung des Zwölften Buches Sozialgesetzbuch (AG-SGB XII)</a> </li>
+    </ul>
+
+</div>
+
+
+
+<a style="text-decoration:none;" href="https://www.bagues.de/de/"
+                                    title="Bundesarbeitsgemeinschaft der überörtlichen Träger der Sozialhilfe und der Eingliederungshilfe  (externer Verweis)" class="externer" data-externer="true" rel="external" >
+
+    <div class="bb-panel-margin-bottom ">
+    
+
+                <figure style="margin-bottom: 0rem !important;">
+                                                        <img class="bb-image m2-linkbanner" src="/sixcms/media.php/9/logo_bagues_259x109.4397907.png" alt="Grafik Banner BAGüS" title="Bundesarbeitsgemeinschaft der überörtlichen Träger der Sozialhilfe und der Eingliederungshilfe">                                                                        <figcaption>
+                                        
+                                        
+                                    </figcaption>
+                                </figure>
+    </div>
+</a>
+<div style="clear:both;">
+ <hr /></div>
+
+
+
+
+<a style="text-decoration:none;" href="https://www.berufundfamilie.de/"
+                                    title="Audit: berufundfamilie  (externer Verweis)" class="externer" data-externer="true" rel="external" >
+
+    <div class="bb-panel-margin-bottom ">
+    
+
+                <figure style="margin-bottom: 0rem !important;">
+                                                        <img class="bb-image m2-linkbanner" src="/sixcms/media.php/9/audit_bf_rz_2009_DE_RGB_247x247.4398930.png" alt="Logo: audit berufundfamilie 2009" title="Audit: berufundfamilie">                                                                        <figcaption>
+                                        
+                                        
+                                    </figcaption>
+                                </figure>
+    </div>
+</a>
+                                                            <hr>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </aside>
+											    </div>
+                                            </main>
+					</div>
+				    </div>
+				</div>
+
+
+					      
+
+
+        </div>
+    </div>
+    <footer id="footernavigation">
+
+        <div class="row bb-area-footer opensearchserver.ignore">
+            <div class="columns">
+                		    <div class="row bb-area-footer-content">
+                        <div class="large-12 columns">			    
+			    <div class="bb-breadcrumbs" id="bb-breadcrumbs2">
+                                <span title="Sie sind hier:">
+                                    Sie sind hier:
+                                </span>
+				    <!-- <i class="fa fa-caret-right"></i>
+				    <a href="https://lasv.brandenburg.de/lasv/de/"
+				       title="Link zur Seite: Start  "
+				       class="bb-nav-menu-item">
+				       Start  				    </a> -->
+				                                           
+
+                      <i class="fa fa-caret-right"></i>
+                        <a href="/lasv/de/"                        title="Link zur Seite: Start  "
+                        >
+                        Start                          </a>
+                                       
+
+                      <i class="fa fa-caret-right"></i>
+                        <a href="/lasv/de/soziales/"                        title="Link zur Seite: Soziales &ndash; Themenübersicht"
+                        >
+                        Soziales                        </a>
+				    <i class="fa fa-caret-up"></i>
+				    <a href="#totop" 
+					title="zum Seitenanfang von: Eingliederungshilfe/&shy;Sozialhilfe ">
+					Eingliederungshilfe/&shy;Sozialhilfe 				    </a>
+                            </div>
+                        </div>
+                    </div>                <div class="row bb-area-footer-content">
+
+
+                    <div class="medium-12 large-9 columns">
+                        <div id="bb-info-bar">
+                            <div class="row">
+                                <h2 class="bb-sr">Info-Links</h2>
+                                <div class="columns small-12 medium-6 large-6">
+                                    
+				    <h3 class="bb-h6 italic">Themenbereiche</h3>
+				    <ul class="bb-list-dark m2-list-dark-icon">
+					
+<!-- m2_temp_front_44_3_masterlinks_items_internlinkblock -->
+            <li class="m2-fa">
+   <a href="/"      title="Link zur Seite: "
+      > 
+       Schwerbehinderung</a> </li>
+<!-- m2_temp_front_44_3_masterlinks_items_internlinkblock -->
+            <li class="m2-fa">
+   <a href="/lasv/de/integration-inklusion/"      title="Link zur Seite: Integration|Inklusion &ndash; Integrationsamt"
+      > 
+       Integration & Inklusion</a> </li>
+<!-- m2_temp_front_44_3_masterlinks_items_internlinkblock -->
+            <li class="m2-fa">
+   <a href="/lasv/de/pflege-aufsicht/"      title="Link zur Seite: Pflege|Aufsicht &ndash; Themenübersicht"
+      > 
+       Pflege & Aufsicht</a> </li>
+<!-- m2_temp_front_44_3_masterlinks_items_internlinkblock -->
+            <li class="m2-fa">
+   <a href="/lasv/de/soziales/"      title="Link zur Seite: Soziales &ndash; Themenübersicht"
+      > 
+       Soziales</a> </li>
+<!-- m2_temp_front_44_3_masterlinks_items_internlinkblock -->
+            <li class="m2-fa">
+   <a href="/lasv/de/zuwendungen-foerderungen/"      title="Link zur Seite: Zuwendungen | Förderungen &ndash; Themenübersicht"
+      > 
+       Zuwendungen</a> </li>
+<!-- m2_temp_front_44_3_masterlinks_items_internlinkblock -->
+            <li class="m2-fa">
+   <a href="/lasv/de/lasv-stellt-sich-vor/"      title="Link zur Seite: LASV stellt sich vor &ndash; Themenübersicht"
+      > 
+       LASV & Karriere</a> </li>
+<!-- m2_temp_front_44_3_masterlinks_items_internlinkblock -->
+            <li class="m2-fa">
+   <a href="/lasv/de/pflege-aufsicht/ueberwachungsstelle-barrierefreies-internet/"      title="Link zur Seite: Überwachungsstelle Barrierefreies Internet &ndash; Überwachungsstelle für Barrierefreiheit von Web- und Anwendungstechnologien im Land Brandenburg"
+      > 
+       Überwachungsstelle Barrierefreies Internet</a> </li>
+<!-- m2_temp_front_44_3_masterlinks_items_internlinkblock -->
+            <li class="m2-fa">
+   <a href="/lasv/de/allgemein/seitenuebersicht/"      title="Link zur Seite: Seitenübersicht"
+      > 
+       Seitenübersicht</a> </li>				    </ul>
+                                </div>
+                                <div class="columns small-12 medium-6 large-6">
+                                    
+				    <h3 class="bb-h6 italic">Service</h3>
+				    <ul class="bb-list-dark m2-list-dark-icon">
+					
+<!-- m2_temp_front_44_3_masterlinks_items_externer -->
+      <li class="m2-fa">
+    <a class="m2-fa m2-link-extern" 
+       href="https://schwerbehindertenantrag.brandenburg.de/" 
+rel="external"
+       title="Link zur externen Seite: Online-Antrag Schwerbehinderung"
+       >Online-Antrag Schwerbehinderung</a> </li>      
+<!-- m2_temp_front_44_3_masterlinks_items_externer -->
+      <li class="m2-fa">
+    <a class="m2-fa m2-link-extern" 
+       href="https://lasv-service.brandenburg.de" 
+rel="external"
+       title="Link zur externen Seite: Online-Abfrage Bearbeitungsstand"
+       >Online-Abfrage Bearbeitungsstand</a> </li>      
+<!-- m2_temp_front_44_3_masterlinks_items_externer -->
+      <li class="m2-fa">
+    <a class="m2-fa m2-link-extern" 
+       href="https://www.pflegefonds.net/" 
+rel="external"
+       title="Link zur externen Seite: Online-Portal Pflegefonds.net"
+       >Online-Portal Pflegefonds.net</a> </li>      
+<!-- m2_temp_front_44_3_masterlinks_items_externer -->
+      <li class="m2-fa">
+    <a class="m2-fa m2-link-extern" 
+       href="https://afm.brandenburg.de/intelliform/forms/lasv/buerger_brandenburgs/Familienferienreisen/index" 
+rel="external"
+       title="Link zur externen Seite: Online-Antrag: Familienferienreisen"
+       >Online-Antrag: Familienferienreisen</a> </li>      
+<!-- m2_temp_front_44_3_masterlinks_items_internlinkblock -->
+            <li class="m2-fa">
+   <a href="/lasv/de/allgemein/leichte-sprache/"      title="Link zur Seite: Leichte Sprache &ndash; Informationen in Leichter Sprache"
+      > 
+       Leichte Sprache</a> </li>
+<!-- m2_temp_front_44_3_masterlinks_items_internlinkblock -->
+            <li class="m2-fa">
+   <a href="/lasv/de/allgemein/barrierefreiheit/feedbackformular-zur-barrierefreiheit/"      title="Link zur Seite: Feedbackformular zur Barrierefreiheit"
+      > 
+       Feedbackformular zur Barrierefreiheit</a> </li>
+<!-- m2_temp_front_44_3_masterlinks_items_externer -->
+      <li class="m2-fa">
+    <a class="m2-fa m2-link-extern" 
+       href="https://afm.brandenburg.de/intelliform/forms/lasv/buerger_brandenburgs/ZKL/index?return=https://lasv.brandenburg.de" 
+rel="external"
+       title="Link zur externen Seite: Zentrales Kontaktformular LASV"
+       >Zentrales Kontaktformular LASV</a> </li>      
+<!-- m2_temp_front_44_3_masterlinks_items_internlinkblock -->
+            <li class="m2-fa">
+   <a href="/#Oeffnungszeiten"      title="Link zur Seite: "
+      > 
+       Allgemeine Öffnungszeiten</a> </li>				    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="medium-12 large-3 columns">
+                        <div id="bb-link-bar-right">
+                            <div class="row">
+                                <h2 class="bb-sr">Service-Links</h2>
+                                <div class="medium-6 large-12 columns">
+                                    
+				    <h3 class="bb-h6 italic">Links</h3>
+				    <ul class="bb-list-dark m2-list-dark-icon">
+                    <li><a rel="external" href="https://www.brandenburg.de" title="Linkt zur externen Seite: Landesportal Brandenburg">Landesportal Brandenburg</a></li>                    <li><a rel="external" href="https://service.brandenburg.de" title="Link zur externen Seite: Serviceportal Brandenburg">Serviceportal Brandenburg</a></li>					
+<!-- m2_temp_front_44_3_masterlinks_items_externer -->
+      <li class="m2-fa">
+    <a class="m2-fa m2-link-extern" 
+       href="http://www.odabs.org/" 
+rel="external"
+       title="Link zur externen Seite: ODABS"
+       >ODABS</a> </li>      
+<!-- m2_temp_front_44_3_masterlinks_items_externer -->
+      <li class="m2-fa">
+    <a class="m2-fa m2-link-extern" 
+       href="http://www.beruf-und-familie.de" 
+rel="external"
+       title="Link zur externen Seite: Beruf und Familie"
+       >Beruf und Familie</a> </li>      
+<!-- m2_temp_front_44_3_masterlinks_items_externer -->
+      <li class="m2-fa">
+    <a class="m2-fa m2-link-extern" 
+       href="https://masgz.brandenburg.de" 
+rel="external"
+       title="Link zur externen Seite: MASGZ"
+       >MASGZ</a> </li>      
+<!-- m2_temp_front_44_3_masterlinks_items_externer -->
+      <li class="m2-fa">
+    <a class="m2-fa m2-link-extern" 
+       href="https://karriere-in-brandenburg.de/stellenangebote" 
+rel="external"
+       title="Link zur externen Seite: Karriereportal BRB"
+       >Karriereportal BRB</a> </li>      				    </ul>
+
+                                    <div>
+                                    <ul class="bb-icon-container">
+    <li><a href="https://www.facebook.com/profile.php?id=61586504918525" target="_blank"><i title="Zur Facebook-Fanpage" class="bb-icon fa fa-facebook fa-lg"></i></a></li>                        <li><a href="https://www.instagram.com/socialmedia.lasv.brandenburg/" target="_blank"><i title="Zur Instagram-Seite" class="bb-icon fa fa-instagram fa-lg"></i></a></li>            <li><a href="https://www.linkedin.com/company/12518256" target="_blank"><i title="Zur LinkedIn Seite" class="bb-icon fa fa-linkedin fa-lg"></i></a></li>        </ul>                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row bb-area-footer-bar">
+                    <div class="columns">
+                        <div id="bb-footer-bar" class="row columns" >
+    <div class="hide-for-small-only medium-5 large-5" style="float:left">
+        <span class="hide-for-small-only" style="font-size:initial; float:left">2026 | Landesregierung Brandenburg</span>
+        <div style="clear:both;"></div>
+    </div>
+    <div class="small-12 medium-7 large-7" style="float:left">
+        <ul style="margin-bottom: 0px; list-style: none; line-height: 2; display:flex; justify-content: end; flex-wrap: wrap;">
+
+    <li class="bb-footer-items-right">
+        <a  href="/lasv/de/allgemein/impressum/"
+        title="Link zur Seite: Impressum"
+        class="bb-footer-items-right">Impressum</a>     </li>
+
+    <li class="bb-footer-items-right">
+        <a  href="/lasv/de/allgemein/datenschutz/"
+        title="Link zur Seite: Datenschutz &ndash; Datenschutzerklärung"
+        class="bb-footer-items-right">Datenschutz</a>     </li>
+
+    <li class="bb-footer-items-right">
+        <a  href="/lasv/de/allgemein/barrierefreiheit/"
+        title="Link zur Seite: Barrierefreiheit &ndash; Erklärung zur Barrierefreiheit – Landesamt für Soziales und Versorgung"
+        class="bb-footer-items-right">Barrierefreiheit</a>     </li>
+</ul>    </div>
+</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+</div>
+    <!-- all Vendor JavaScript Library !-->
+    <script src="https://style.brandenburg.de/js/vendor.min.js"></script>
+    <!-- ThemSwitch!-->
+    <script src="https://style.brandenburg.de/js/vendors/themeswitch.js"></script>
+    <!-- all brandenburg.de JavaScript !-->
+    <script src="https://style.brandenburg.de/js/finalApp.min.js"></script>
+    
+
+
+<!-- autocomplete -->
+      <script>
+         $(function() {
+            $( "#osssearchbox" ).autocomplete({
+               source: "/boss/web/autoc.php?index=lasv.brandenburg.de",
+               minLength: 2
+            });
+         });
+      </script> 
+<!-- Ende Autocomplete -->
+
+
+
+
+
+
+<script>
+    (function ($) {
+        "use strict";
+        var load = function (el, url) {
+            if (url) {
+                el.load(url);
+            }
+        }, init = function () {
+            $("[data-ajax-url]").each(function () {
+                var el = $(this);
+
+                load(el, el.data("ajax-url"));
+            });
+        };
+        init();
+        $("body").on("mais.load", function () {
+            init();
+        });
+    }(jQuery));
+
+    $.featherlightGallery.prototype.afterContent = function () {
+        var caption = this.$currentTarget.find('img').attr('data-caption');
+        this.$instance.find('.bb-feather-caption').remove();
+        $('<div class="bb-feather-caption">').html(caption).appendTo(this.$instance.find('.featherlight-content'));
+        var alt = this.$currentTarget.find('img').attr('data-alt');
+        $('img').attr('alt', alt);
+    };
+
+    $.featherlight.prototype.afterContent = function () {
+        var caption = this.$currentTarget.find('img').attr('data-caption');
+        this.$instance.find('.bb-feather-caption').remove();
+        $('<div class="bb-feather-caption">').html(caption).appendTo(this.$instance.find('.featherlight-content'));
+        var alt = this.$currentTarget.find('img').attr('data-alt');
+        $('img').attr('alt', alt);
+
+    };
+
+</script>
+    <script type="text/javascript" src="https://style.brandenburg.de/js/vendors/warenkorb/basket.js"></script>
+    
+
+<script>
+    $(document).ready(function () {
+
+        window.addEventListener("beforeprint", function () {
+            document.querySelectorAll("textarea").forEach((textarea) => {
+                const div = document.createElement("div");
+                div.textContent = textarea.value;
+                div.style.whiteSpace = "pre-wrap";
+                div.style.border = "1px solid black"; // Optional: für bessere Sichtbarkeit
+                div.style.padding = "5px";
+                div.style.minHeight = textarea.offsetHeight + "px"; // Behält Höhe bei
+                div.classList.add("print-replacement"); // Für späteres Wiederfinden
+
+                textarea.style.display = "none"; // Textarea verstecken
+                textarea.parentNode.insertBefore(div, textarea);
+            });
+        });
+
+        window.addEventListener("afterprint", function () {
+            document.querySelectorAll(".print-replacement").forEach((div) => {
+                const textarea = div.nextElementSibling; // Das ursprüngliche Textarea-Feld
+                if (textarea && textarea.tagName.toLowerCase() === "textarea") {
+                    textarea.style.display = "block"; // Wieder anzeigen
+                    div.parentNode.removeChild(div); // Sicheres Entfernen
+                }
+            });
+        });
+
+
+
+        $("body").prepend('<div id="overlay" class="ui-widget-overlay" style="z-index: 1001; display: none;"></div>');
+        $("body").prepend("<div id='PleaseWait' style='font-size:5rem;  display: none; z-index: 1002; height:200px; margin:0;  position: absolute; top: 30%; left: 50%; -ms-transform: translate(-30%, -50%); transform: translate(-30%, 50%); '><i class='fa fa-spinner fa-spin'></i></div>");
+        var back_to_top_button = ['<a href="#totop" class="back-to-top button bb-submit-button opensearchserver.ignore hide-for-small-only" title="Nach Oben"><i title="Nach Oben" class="fa fa-caret-up fa-lg"></i> Nach Oben </a>'].join("");
+        $("body").append(back_to_top_button);
+
+        $(".back-to-top").hide();
+
+        $('.datepicker').datepicker({
+                prevText: '&#x3c;zurück', prevStatus: '',
+                prevJumpText: '&#x3c;&#x3c;', prevJumpStatus: '',
+                nextText: 'Vor&#x3e;', nextStatus: '',
+                nextJumpText: '&#x3e;&#x3e;', nextJumpStatus: '',
+                currentText: 'heute', currentStatus: '',
+                todayText: 'heute', todayStatus: '',
+                clearText: '-', clearStatus: '',
+                closeText: 'schließen', closeStatus: '',
+                monthNames: ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni',
+                    'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
+                monthNamesShort: ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun',
+                    'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'],
+                dayNames: ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'],
+                dayNamesShort: ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'],
+                dayNamesMin: ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'],
+                showMonthAfterYear: false,
+                showOn: 'both',
+                dateFormat: 'dd.mm.yy',
+                buttonText: "<i class='fa fa-calendar'></i>"
+            }
+        );
+
+        $(function () {
+            $(window).scroll(function () {
+                if ($(this).scrollTop() > 200) {
+                    $('.back-to-top').fadeIn();
+                } else {
+                    $('.back-to-top').fadeOut();
+                }
+            });
+
+            $('.back-to-top').click(function () {
+                $('body,html').animate({
+                    scrollTop: 0
+                }, 800);
+                return false;
+            });
+        });
+
+        // JQuery-UI-ComboBox für <select>-Felder
+
+        $( function() {
+            $.widget( "custom.combobox", {
+                _create: function() {
+                    this.wrapper = $( "<span>" )
+                        .addClass( "custom-combobox small-12 medium-12 large-12" )
+                        .insertAfter( this.element );
+
+                    this.element.hide();
+                    this._createAutocomplete();
+                    this._createShowAllButton();
+                },
+
+                _createAutocomplete: function() {
+                    var selected = this.element.children( ":selected" ),
+                        value = selected.val() ? selected.text() : "";
+
+                    this.input = $( "<input>" )
+                        .appendTo( this.wrapper )
+                        .val( value )
+                        .attr( "title", "" )
+                        .addClass( "" )
+                        .autocomplete({
+                            delay: 0,
+                            minLength: 0,
+                            source: this._source.bind( this )
+                        })
+                        .tooltip({
+                            classes: {
+                                "ui-tooltip": "ui-state-highlight"
+                            }
+                        });
+
+                    this._on( this.input, {
+                        autocompleteselect: function( event, ui ) {
+                            ui.item.option.selected = true;
+                            this._trigger( "select", event, {
+                                item: ui.item.option
+                            });
+                        },
+
+                        autocompletechange: "_removeIfInvalid"
+                    });
+                },
+
+                _createShowAllButton: function() {
+                    var input = this.input,
+                        wasOpen = false;
+
+                    $( "<a>" )
+                        .attr( "tabIndex", -1 )
+                        .attr( "title", "Alle anzeigen" )
+                        .tooltip()
+                        .appendTo( this.wrapper )
+                        .button({
+                            icons: {
+                                primary: "ui-icon-triangle-1-s"
+                            },
+                            text: false
+                        })
+                        .removeClass( "ui-corner-all" )
+                        .addClass( "custom-combobox-toggle ui-corner-right" )
+                        .on( "mousedown", function() {
+                            wasOpen = input.autocomplete( "widget" ).is( ":visible" );
+                        })
+                        .on( "click", function() {
+                            input.trigger( "focus" );
+
+                            // Close if already visible
+                            if ( wasOpen ) {
+                                return;
+                            }
+
+                            // Pass empty string as value to search for, displaying all results
+                            input.autocomplete( "search", "" );
+                        });
+                },
+
+                _source: function( request, response ) {
+                    var matcher = new RegExp( $.ui.autocomplete.escapeRegex(request.term), "i" );
+                    response( this.element.children( "option" ).map(function() {
+                        var text = $( this ).text();
+                        if ( this.value && ( !request.term || matcher.test(text) ) )
+                            return {
+                                label: text,
+                                value: text,
+                                option: this
+                            };
+                    }) );
+                },
+
+                _removeIfInvalid: function( event, ui ) {
+
+                    // Selected an item, nothing to do
+                    if ( ui.item ) {
+                        return;
+                    }
+
+                    // Search for a match (case-insensitive)
+                    var value = this.input.val(),
+                        valueLowerCase = value.toLowerCase(),
+                        valid = false;
+                    this.element.children( "option" ).each(function() {
+                        if ( $( this ).text().toLowerCase() === valueLowerCase ) {
+                            this.selected = valid = true;
+                            return false;
+                        }
+                    });
+
+                    // Found a match, nothing to do
+                    if ( valid ) {
+                        return;
+                    }
+
+                    // Remove invalid value
+                    this.input
+                        .val( "" )
+                        .attr( "title", value + " wurde nicht gefunden." )
+                        .tooltip( "open" );
+                    this.element.val( "" );
+                    this._delay(function() {
+                        this.input.tooltip( "close" ).attr( "title", "" );
+                    }, 2500 );
+                    this.input.autocomplete( "instance" ).term = "";
+                },
+
+                _destroy: function() {
+                    this.wrapper.remove();
+                    this.element.show();
+                }
+            });
+
+            $( ".bb_combobox" ).combobox();
+            $( "#toggle" ).on( "click", function() {
+                $( ".bb_combobox" ).toggle();
+            });
+        } );
+
+
+        //LSP:BusBB: Button mit Klasse toogleout öffnet alle Accordion mit Klasse busbb-acordion
+        $('.toggleout').click(function () {
+            $(this).hide();
+            $('.togglein').show();
+            $('.busbb-accordion').show();
+            return false;
+        });
+
+        $('.togglein').click(function () {
+            $(this).hide();
+            $('.toggleout').show();
+            $('.busbb-accordion').hide();
+            return false;
+        });
+
+
+        var tilde = window.location.href;
+        var tildeTilde = tilde.split('~');
+        var myanchor = tildeTilde[1];
+        if (typeof myanchor != "undefined" && $('#' + myanchor).length) {
+            $('html, body').animate({
+                'scrollTop': $('#' + myanchor).offset().top
+            }, 300);
+        }
+        $('form').submit(function () {
+
+            var pass = true;
+            //some validations
+
+            if (pass == false) {
+                return false;
+            }
+           // $("#overlay, #PleaseWait").show();
+
+            return true;
+        });
+    });
+
+    /**
+     * copy local Links to Zwischenablage
+     * @param myInput
+     */
+    function myLinkCopyFunction(myInput) {
+        var copyText = document.getElementById(myInput).value;
+        var elem = document.createElement("textarea");
+        document.body.appendChild(elem);
+        elem.value = copyText;
+        elem.select();
+        document.execCommand("copy");
+        document.body.removeChild(elem);
+        /* Alert the copied text */
+        alert("Kopiert: " + copyText);
+    }
+
+    let codeText = document.querySelector('#code-text');
+    let handleCopyClick = document.querySelector('#copy-code');
+
+    if(handleCopyClick){
+        handleCopyClick.addEventListener('click', () => {
+            let text = codeText.textContent;
+            navigator.clipboard.writeText(`${text} `);
+
+        })
+    };
+
+
+    // Nur für SERVICE -> BUSBB Funktionen
+    
+
+</script>
+
+<script type="text/javascript">
+
+    <!-- path to viewer config and build dir -->
+
+    window.MpConfigPath = '/bbviewer2/';
+    window.MpMastercodePath = '/bbviewer2/';
+
+    document.addEventListener('mp-addons-init', function (e) {
+
+
+        
+        //console.log('Marker ueber Suche.');
+        //console.log(MpJsApi.getMarkerAsPointCoords());
+        //console.log('Marker aus Karte.');
+        //console.log(MpJsApi.getMarkerCoords());
+        //console.log('aufruf addmarker.');
+
+    }       , false);
+
+
+    document.addEventListener('mpjsapi-ready', function (e) {
+        //console.log('mpjsapi-ready.');
+        //console.log(MpJsApi.getMarkerAsPointCoords());
+    }, false);
+
+
+
+    /**
+     * Gibt alle Koordinaten wieder, welche über die Suche erstellt wurden
+     */
+    function getSearchMarker()  {
+        //console.log(MpJsApi.getMarkerAsPointCoords());
+    }
+
+    /**
+     * Gibt alle Koordinaten wieder, welche über addMarker erstellt wurden
+     */
+    function getMapMarker()  {
+        //console.log(MpJsApi.getMarkerCoords());
+    }
+
+
+    function addOnClickMarker(coordinate) {
+
+        MpJsApi.removeMarker(999);
+
+        var html = '<div class="trennung karte_marker" ><button style="color: #9c0606; float: right; padding: 0 5px;" onclick="removeMarker(); return false;">X</button><div>Sie haben folgende Koordinaten für ihren Standort gesetzt: '+coordinate+'</div></div>';
+        MpJsApi.addHTMLMarker(coordinate, { color: "green", id: 999, popup: { hoverContent: html, content: html, className: "karte-tp-popup"} });
+        MpJsApi.toggleMarkerTooltip(999, true)
+        var coordinate_click = coordinate;
+        //console.log('coordinate_click');
+        //console.log(coordinate_click);
+
+
+    }
+    function removeMarker() {
+        MpJsApi.removeMarker(999);
+
+    }
+
+    function setAddMarkerOnClick() {
+        MpJsApi.setAddMarkerOnClick(true, addOnClickMarker);
+    }
+
+
+</script>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const dependencies = [
+            { id: "bbvz", script: "https://style.brandenburg.de/js/vendors/bbvz.js" }
+        ];
+
+        dependencies.forEach(dep => {
+            const element = document.getElementById(dep.id);
+            if (element) {
+                //console.log(`'${dep.id}' gefunden. Lade '${dep.script}'...`);
+                const script = document.createElement("script");
+                script.src = dep.script;
+                //script.onload = () => console.log(`Skript '${dep.script}' erfolgreich geladen.`);
+                //script.onerror = () => console.error(`Fehler beim Laden von '${dep.script}'.`);
+                document.body.appendChild(script);
+            } else {
+                //console.log(`'${dep.id}' wurde nicht gefunden. '${dep.script}' wird nicht geladen.`);
+            }
+        });
+    });
+
+
+</script>
+
+
+
+
+
+
+
+</body>
