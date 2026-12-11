@@ -51,6 +51,7 @@
     ],
     "hausnotruf-angehoerige-einrichten": [
       "hausnotruf-kosten-anbieter-vergleich",
+      "hausnotruf-kuendigen",
       "hausnotruf-schluesselhinterlegung",
       "hausnotruf-mobil-gps-unterwegs"
     ],
@@ -119,6 +120,9 @@
     ],
     "treppenlift-sitzlift-oder-stehlift": [
       "treppenlift-plattformlift-rollstuhllift"
+    ],
+    "hausnotruf-alarm-ablauf": [
+      "hausnotruf-kuendigen"
     ]
   },
   "rationale": {
