@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 660" width="980" height="660" role="img" aria-labelledby="gtitle gdesc">
+  <title id="gtitle">Badumbau in der Mietwohnung: die drei Routen nach der Zustimmung</title>
+  <desc id="gdesc">Ablaufdiagramm in zwei Schritten. Schritt 1: Zustimmung nach Paragraph 554 BGB einholen — Anspruch auf Erlaubnis fuer behindertengerechte Veraenderungen, Ausnahme Unzumutbarkeit, keine automatische Zustimmung nach Wartefrist. Danach drei Routen: Route A Vermieter modernisiert mit Ankuendigung drei Monate vorab in Textform (Paragraph 555c), Duldung und Haerte-Einwand (Paragraph 555d), kuenftige Miete (Paragraph 555f); Route B Mieter finanziert mit Erlaubnis nach Paragraph 554, Pflegekasse bis 4.180 Euro je Massnahme (Paragraph 40 Absatz 4 SGB XI) und KfW-Kredit 159, der Mieter ausdruecklich foerdert; Route C geteiltes Vorhaben per Vereinbarung (Paragraph 555f). Schritt 2: Endzustand und Rueckbau schriftlich vereinbaren (Paragraph 555f BGB), danach Angebote vergleichen und Baubeginn.</desc>
+  <style>
+    .t{font-family:-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#243b35}
+    .h{font-size:26px;font-weight:700;fill:#194533}
+    .sub{font-size:14px;fill:#53655e}
+    .cardhead{font-size:15px;font-weight:700;fill:#194533}
+    .leg{font-size:13.5px;fill:#243b35}
+    .fine{font-size:12.5px;fill:#53655e}
+    .note{fill:#f4f7f4;stroke:#d8dfd6}
+    .edge{stroke:#c3cdc5;stroke-width:2;fill:none}
+    .mk{fill:#4d7d68}
+  </style>
+  <rect width="980" height="660" fill="#ffffff"/>
+  <text class="h" x="60" y="52">Badumbau in der Mietwohnung: drei Routen</text>
+  <text class="sub" x="60" y="78">Zustimmung und Kosten nach geprüften Gesetzestexten (Stand 11.12.2026) — keine Rechtsberatung.</text>
+
+  <rect x="60" y="104" width="860" height="92" rx="10" class="note"/>
+  <text class="cardhead" x="82" y="132">Schritt 1 · Zustimmung nach § 554 BGB</text>
+  <text class="leg" x="82" y="156">Anspruch auf Erlaubnis für behindertengerechte Veränderungen — Ausnahme: Unzumutbarkeit (Abs. 1).</text>
+  <text class="leg" x="82" y="176">Keine automatische Zustimmung nach Wartefrist; die Erlaubnis betrifft den Umbau, nicht die Finanzierung.</text>
+
+  <path d="M 490,196 L 490,214 L 195,214 L 195,232" class="edge"/>
+  <polygon class="mk" points="189,223 201,223 195,232"/>
+  <path d="M 490,196 L 490,232" class="edge"/>
+  <polygon class="mk" points="484,223 496,223 490,232"/>
+  <path d="M 490,196 L 490,214 L 785,214 L 785,232" class="edge"/>
+  <polygon class="mk" points="779,223 791,223 785,232"/>
+
+  <rect x="60" y="236" width="270" height="196" rx="10" class="note"/>
+  <text class="cardhead" x="82" y="266">Route A · Vermieter baut</text>
+  <text class="leg" x="82" y="292">Ankündigung 3 Monate vorab,</text>
+  <text class="leg" x="82" y="311">Textform, Umfang, Dauer (§ 555c)</text>
+  <text class="leg" x="82" y="330">Duldung, Härte-Einwand (§ 555d)</text>
+  <text class="leg" x="82" y="349">Vereinbarung, künftige Miete</text>
+  <text class="leg" x="82" y="368">(§ 555f)</text>
+  <text class="leg" x="82" y="394">Ihr Thema: Vorarbeiten,</text>
+  <text class="leg" x="82" y="413">Ausstattungswünsche, Härte in</text>
+  <text class="leg" x="82" y="432">Textform</text>
+
+  <rect x="355" y="236" width="270" height="196" rx="10" class="note"/>
+  <text class="cardhead" x="377" y="266">Route B · Mieter baut</text>
+  <text class="leg" x="377" y="292">Erlaubnis nach § 554 BGB</text>
+  <text class="leg" x="377" y="311">Pflegekasse: bis 4.180 Euro</text>
+  <text class="leg" x="377" y="330">je Maßnahme (§ 40 Abs. 4 SGB XI)</text>
+  <text class="leg" x="377" y="349">KfW-Kredit 159: Mieter sind</text>
+  <text class="leg" x="377" y="368">ausdrücklich gefördert</text>
+  <text class="leg" x="377" y="394">Ihr Thema: Endzustand,</text>
+  <text class="leg" x="377" y="413">Rückbau, besondere Sicherheit</text>
+  <text class="leg" x="377" y="432">(§ 554 Abs. 1 Satz 3)</text>
+
+  <rect x="650" y="236" width="270" height="196" rx="10" class="note"/>
+  <text class="cardhead" x="672" y="266">Route C · Geteiltes Vorhaben</text>
+  <text class="leg" x="672" y="292">Vereinbarung nach § 555f BGB:</text>
+  <text class="leg" x="672" y="311">zeitliche und technische</text>
+  <text class="leg" x="672" y="330">Durchführung, Gewährleistung,</text>
+  <text class="leg" x="672" y="349">künftige Höhe der Miete</text>
+  <text class="leg" x="672" y="394">Ihr Thema: klarer Split —</text>
+  <text class="leg" x="672" y="413">welche Bauteile wem gehören,</text>
+  <text class="leg" x="672" y="432">wer wartet, wer baut ab</text>
+
+  <path d="M 195,432 L 195,452 L 490,452 L 490,466" class="edge"/>
+  <polygon class="mk" points="484,457 496,457 490,466"/>
+  <path d="M 490,432 L 490,466" class="edge"/>
+  <polygon class="mk" points="484,457 496,457 490,466"/>
+  <path d="M 785,432 L 785,452 L 490,452 L 490,466" class="edge"/>
+
+  <rect x="60" y="470" width="860" height="96" rx="10" class="note"/>
+  <text class="cardhead" x="82" y="498">Schritt 2 · Endzustand und Rückbau schriftlich klären (§ 555f BGB)</text>
+  <text class="leg" x="82" y="522">Durchführung, Gewährleistungsrechte und künftige Miete lassen sich per Vereinbarung regeln —</text>
+  <text class="leg" x="82" y="541">der Endzustand bei Mietende gehört ausdrücklich dazu. Danach: Angebote vergleichen, dann Baubeginn.</text>
+
+  <text class="fine" x="60" y="594">Schema-Grafik, KI-unterstützt erstellt. Quellen: §§ 554, 555c, 555d, 555f BGB; § 40 SGB XI; KfW 159 (Stand 11.12.2026).</text>
+</svg>

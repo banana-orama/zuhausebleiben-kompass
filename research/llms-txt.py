@@ -47,6 +47,7 @@ SUMMARIES = {
     "badumbau-angebote-vergleichen": "Badumbau-Angebote anhand von Umfang, Abdichtung, Zusatzarbeiten und Zahlungsregeln Position für Position vergleichen.",
     "bodengleiche-dusche-altbau": "Prüfpunkte, ob die bodengleiche Dusche im Altbau machbar ist: Aufbauhöhe, Fallrohrweg, Decke und Konstruktion.",
     "wanne-zur-dusche": "Varianten des Wannentauschs vergleichen, offene Baufragen klären und Angebote prüfen, inklusive Förderorientierung.",
+    "badumbau-mietwohnung": "Badumbau in der Mietwohnung: Zustimmungsanspruch nach § 554 BGB mit Unzumutbarkeits-Grenze, drei Kosten-Routen (Vermieter modernisiert nach §§ 555c/555d, Mieter finanziert, geteilt per § 555f), Pflegekassen-Zuschüsse bis 4.180 Euro und KfW-Kredit 159 mit ausdrücklicher Mieter-Elegibilität, Zustimmungs-Checkliste — alle Zitate gegen Gesetzestexte geprüft, keine Zustimmungsfiktion.",
     "pflegegrad-antrag-ablauf-fristen": "Pflegegrad beantragen: formloser Antrag, Begutachtung, Bescheidfrist 25 Arbeitstage, Widerspruch und Klage in Fristen.",
     "hilfsmittel-pflegekasse-uebernahme": "Pflegehilfsmittel über die Pflegekasse nach §§ 33/40 SGB XI: Hilfsmittelverzeichnis, Eigenanteil 10 % max. 25 €, 42-€-Pauschale.",
     "hilfsmittel-dusch-wc-uebernahme": "Dusch-WC über die Kasse: gelistete Toilettenaufsätze mit Wascheinrichtung (Produktgruppe 33.40.05) mit enger Arm- und Hand-Indikation über die Krankenkasse, komplette Anlagen als Wohnumfeld-Einzelfall der Pflegekasse, plus Antrags-Checkliste.",
@@ -85,7 +86,7 @@ SECTION_MAP = [
                      "treppenlift-mieten", "treppenlift-mieten-oder-kaufen", "treppenlift-mietwohnung", "treppenlift-zuschuss", "treppenlift-steuerlich-absetzen",
                      "treppenlift-schmale-treppe", "treppenlift-kurvige-treppe", "treppenlift-maximalgewicht", "treppenlift-aussentreppen-aussenlift", "treppenlift-plattformlift-rollstuhllift", "treppenlift-sitzlift-oder-stehlift", "treppenlift-finanzierung", "treppenlift-unserioese-anbieter", "treppenlift-foerderung-ohne-pflegegrad", "treppenlift-aufmass-termin", "treppenlift-eigentumswohnung-weg"]),
     ("Bad barrierefrei umbauen", ["bad-umbau-barrierefrei", "badumbau-kosten", "badumbau-angebote-vergleichen",
-                                  "bodengleiche-dusche-altbau", "wanne-zur-dusche"]),
+                                  "badumbau-mietwohnung", "bodengleiche-dusche-altbau", "wanne-zur-dusche"]),
     # pflegegrad-beantragen is NOT listed: the thin legacy stub was folded into the
     # Antrag guide on 2026-11-03 (audit #9) — it is a noindex redirect page now.
     ("Pflegegrad, Hilfsmittel und Sicherheit", ["pflegegrad-antrag-ablauf-fristen",
