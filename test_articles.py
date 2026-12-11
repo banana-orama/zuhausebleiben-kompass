@@ -21,6 +21,12 @@ articles=list((ROOT/'content-ready').glob('*.json'))
 assert len(articles)==46, f'expected 46 articles, got {len(articles)}'
 for f in articles:
     a=json.loads(f.read_text());p=Doc();p.feed((ROOT/'dist'/f'{a["slug"]}.html').read_text())
+    _raw=(ROOT/'dist'/f'{a["slug"]}.html').read_text()
+    # End-CTA-Transparenz (2026-12-11): Template-Wording an die aktiven Partner-Placements
+    # angepasst (Malteser 112616, Aroundhome 68536) — jede Artikelseite trägt die korrekte
+    # Formulierung, die stale Vorgänger-Zeile steht 0× (sitewide-Assert in test_site.py).
+    assert 'vermittelt selbst keine Anfragen an Fachbetriebe' in _raw,(f,'endCTA transparency wording missing')
+    assert 'vermittelt derzeit noch keine Angebote' not in _raw,(f,'stale endCTA claim still present')
     assert all(x in p.ids for x in p.refs),(f,'broken anchor')
     assert len(p.images)==1,(f,'missing article illustration')
     for image in p.images:

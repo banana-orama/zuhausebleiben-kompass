@@ -65,6 +65,10 @@ guide_url=json.loads((root.parent/'data/content.json').read_text())['brand']['ba
 assert 'http-equiv="refresh"' in stub and 'pflegegrad-antrag-ablauf-fristen.html' in stub,('stub must meta-refresh to the guide',)
 assert ('rel="canonical" href="'+guide_url+'"') in stub,('stub canonical must point to the guide',guide_url)
 assert not any('Entwurf zur ersten Orientierung' in f.read_text() for f in files),('pre-launch draft prose must be gone from the launch build (audit #9)',)
+# End-CTA-Transparenz (2026-12-11): „Unser Portal vermittelt derzeit noch keine Angebote."
+# ist seit den aktiven Partner-Placements (Malteser 112616, Aroundhome 68536) irreführend —
+# 0× im Launch-Build; die korrekte Formulierung wird je Artikel in test_articles.py geprüft.
+assert not any('vermittelt derzeit noch keine Angebote' in f.read_text() for f in files),('stale endCTA mediation claim must be gone from the launch build',)
 # Audit #6b/#10 (2026-11-03): og:image >=1200px (PNG, nicht nur SVG), twitter card und
 # explizite Referrer-Policy auf JEDER Seite; og:image-Maße/alt gesetzt; og:url = canonical.
 import struct
@@ -85,5 +89,5 @@ for f in files:
     assert '<meta name="referrer" content="strict-origin-when-cross-origin">' in h,(f,'referrer policy missing')
     _can=(h.split('rel="canonical" href="')[1].split('"')[0]) if 'rel="canonical" href="' in h else ''
     assert _can and ('property="og:url" content="'+_can+'"') in h,(f,'og:url must mirror canonical')
-mode='PREVIEW (noindex)' if not __import__('os').environ.get('INDEX') else 'LAUNCH (index)'
+mode='LAUNCH (index)' if 'index,follow' in (root/'index.html').read_text()[:1200] else 'PREVIEW (noindex)'
 print(f'PASS: {len(files)} HTML pages, internal links, single H1, no forms, datenschutz in sitemap ({len(locs)} locs), {mode}, XML valid.')
