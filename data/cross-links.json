@@ -52,8 +52,7 @@
     "hausnotruf-angehoerige-einrichten": [
       "hausnotruf-kosten-anbieter-vergleich",
       "hausnotruf-kuendigen",
-      "hausnotruf-schluesselhinterlegung",
-      "hausnotruf-mobil-gps-unterwegs"
+      "hausnotruf-schluesselhinterlegung"
     ],
     "treppenlift-unserioese-anbieter": [
       "treppenlift-angebote-vergleichen",
@@ -71,7 +70,8 @@
       "treppenlift-schmale-treppe"
     ],
     "wanne-zur-dusche": [
-      "badumbau-angebote-vergleichen"
+      "badumbau-angebote-vergleichen",
+      "badumbau-mietwohnung"
     ],
     "badumbau-kosten": [
       "badumbau-angebote-vergleichen",
@@ -104,7 +104,8 @@
       "pflegegrad-antrag-ablauf-fristen"
     ],
     "bad-umbau-barrierefrei": [
-      "hilfsmittel-dusch-wc-uebernahme"
+      "hilfsmittel-dusch-wc-uebernahme",
+      "badumbau-mietwohnung"
     ],
     "treppenlift-kosten": [
       "treppenlift-kurvige-treppe",
@@ -122,12 +123,19 @@
       "treppenlift-plattformlift-rollstuhllift"
     ],
     "hausnotruf-alarm-ablauf": [
-      "hausnotruf-kuendigen"
+      "hausnotruf-kuendigen",
+      "hausnotruf-mobil-gps-unterwegs"
+    ],
+    "badumbau-mietwohnung": [
+      "badumbau-angebote-vergleichen",
+      "wanne-zur-dusche"
     ]
   },
   "rationale": {
+    "hausnotruf-alarm-ablauf": "FIX 11.12.2026 (cap-3-Invariante): a04fb63 machte angehoerige-einrichten 4 Ziele tief — der lokale Gate (test_cross_links: genau 3 + alle Ziele) war bei HEAD strukturell rot, CI führt den Gate nicht. mobil-gps (dort geschnitten) haette nur 1 Inbound behalten -> zweiter Front-Slot hier (2 Eintraege, cap-3-safe, care-intern). kuendigen-Anchor bleibt Front auf beiden Hosts (GSC-Trigger d8d9519 unveraendert).",
     "treppenlift-kurvige-treppe": "NEU 09.12.2026: Kurvenlift-Briefing. Inbound auf 3 natürlichen Hosts: treppenlift-kosten (GSC-gelistete Treppenlift-Seite, Front-Position), treppenlift-gebraucht-oder-neu und treppenlift-mieten (beide diskutieren kurvige Fahrbahn-Grenzen — Leser landen im Entscheidungs-Ratgeber).",
     "pflegegrad-antrag-ablauf-fristen": "Entlastungs-Pfad nach Bescheid (verhinderungspflege-ueberblick) + Wohnraumanpassung nach Pflegegrad (tuerbreiten): natürliche Anschlussfragen",
+    "badumbau-mietwohnung": "NEU 11.12.2026: Mietwohnungs-Badumbau-Briefing (SERP-geführte Cluster-Erweiterung; Badumbau-Head-Term mit erstem Imp-Plus 2->4 im 11.12-Fenster). Alle 6 Quellen verbatim gegen Gesetzestexte geprüft (gii §§ 554/555c/555d/555f, SGB XI §40, KfW 159) — Echo-Korrektur: keine Zustimmungsfiktion im BGB, KfW 159 fördert Mieter ausdrücklich. Cross-Slots: wanne-zur-dusche und bad-umbau-barrierefrei (Front-Position, cap-3-safe, je 2 Front-Einträge), Artikel interner Pfad: angebote-vergleichen + wanne-zur-dusche; Early-CTA über specialMap auf wohnumfeldverbesserung-beantragen (Pflegekasse-Route, Cluster-Regel: bad→zuschuss erlaubt wohnumfeld als bewussten Care-Cross über specialMap-Vorbild bodengleiche→treppenlift-mietwohnung).",
     "treppenlift-mietwohnung": "Zustimmungs- plus Mess-Thema, § 554 BGB Kontext; Cross-Cluster care↔lift bewusst whitelistet",
     "hausnotruf-kosten-anbieter-vergleich": "Sturzprävention + Wohnung: Förderpfad als redaktioneller Anschluss, kein Werbecharakter; Cross-Cluster bewusst whitelistet",
     "hausnotruf-sturzerkennung-oder-knopf": "Sturzprävention + Wohnung: Förderpfad als redaktioneller Anschluss, kein Werbecharakter; Cross-Cluster bewusst whitelistet",
