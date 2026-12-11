@@ -45,11 +45,11 @@ check('Herausgeber + Quellenstand', /Tobias Batke/.test(meta || '') && /2026-12-
 
 // 3. TOC-Anker + Early-CTA Checklisten-Ziel existiert
 const tocLinks = await page.$$eval('.article-toc a', els => els.map(e => e.getAttribute('href')));
-check('TOC hat 7 Abschnitte', (tocLinks || []).length === 7, `${(tocLinks || []).length} Links`);
-const checkAnchor = tocLinks && tocLinks.includes('#abschnitt-6');
-check('TOC-Ziel Checkliste (#abschnitt-6)', !!checkAnchor);
-const anchorOk = await page.$eval('#abschnitt-6', el => el.id === 'abschnitt-6').catch(() => false);
-check('Anchor #abschnitt-6 existiert im Ziel', !!anchorOk);
+check('TOC hat 13 Abschnitte', (tocLinks || []).length === 13, `${(tocLinks || []).length} Links`);
+const checkAnchor = tocLinks && tocLinks.includes('#abschnitt-10');
+check('TOC-Ziel Checkliste (#abschnitt-10)', !!checkAnchor);
+const anchorOk = await page.$eval('#abschnitt-10', el => el.id === 'abschnitt-10').catch(() => false);
+check('Anchor #abschnitt-10 existiert im Ziel', !!anchorOk);
 const early = await page.$eval('[aria-label="Nächste Schritte"]', el => el.innerHTML).catch(() => '');
 check('Early-CTA: Zur Checkliste', /Zur Checkliste/.test(early || ''));
 check('Early-CTA: Wohnumfeld-Zuschuss beantragen (specialMap)', /wohnumfeldverbesserung-beantragen\.html/.test(early || ''));
