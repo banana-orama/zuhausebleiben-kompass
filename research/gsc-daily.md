@@ -1165,3 +1165,8 @@ Rausgefallen gegenüber 11.12-Fenster (1 Zeile): malteser notrufknopf kosten (1/
 5. **Seiten-Regime: kein Eingriff, Messbänder weiter** — /hausnotruf-vergleich setzt das 09./10.12-Muster fort (Ø 60.2 → 56.2 bei Imps 29 → 28); /bad-umbau bricht es (beides zurück: Imps 14 → 12 Reihen-Tief, Ø 55.4 → 58.8). Treppenlift unverändert: „kosten für treppenlift“ 5. Messung 1/72; „treppenlift kostenrechner“ 8. Fenster ohne Imp-Nachweis — die 07.12-Umplanungs-Bedingung (~2 Wochen nahe-0 → Wartung/Rückbau-FAQ, erst nach Index-Diagnose) läuft weiter (5 Einzeln-Imps über 5 Fenster = nicht strikt nahe-0). / 1/7 (Brand-/Navigationssignal).
 
 (Pull-Script: research/gsc_daily_121226.py — uncommitted wie gehabt, nicht Teil dieses Commits.)
+
+## 12.12 Nachtrag: beide fälligen Aktionen ausgeführt (live, CI 48967409401)
+- **PG2 ≤-20-Trigger**: Antrag-vor-Installation-Zeile auf der Vergleichsseite live (nur Artikel-eigene belegte Elemente: Pflegeberatung/Bescheid/27-€-netto — keine neuen Zahlen). Wirkungsmessung „hausnotruf kosten pflegegrad 2" ab Fenster 03.12–11.12.
+- **Kündigen-Anchor**: bereits 11.12 gezogen (alarm-ablauf + angehoerige-einrichten, Front-Slots, live) — der 12.12-Run zählte das noch als fällig, weil das Fenster am 10.12 endete. NICHT erneut ziehen; Messung der Zuordnung ab Fenster 11.12–19.12.
+- **badumbau-Band 2796d83: geschlossen (negativ)** — kein zweiter Edit, wie im Run protokolliert.
