@@ -1170,3 +1170,85 @@ Rausgefallen gegenüber 11.12-Fenster (1 Zeile): malteser notrufknopf kosten (1/
 - **PG2 ≤-20-Trigger**: Antrag-vor-Installation-Zeile auf der Vergleichsseite live (nur Artikel-eigene belegte Elemente: Pflegeberatung/Bescheid/27-€-netto — keine neuen Zahlen). Wirkungsmessung „hausnotruf kosten pflegegrad 2" ab Fenster 03.12–11.12.
 - **Kündigen-Anchor**: bereits 11.12 gezogen (alarm-ablauf + angehoerige-einrichten, Front-Slots, live) — der 12.12-Run zählte das noch als fällig, weil das Fenster am 10.12 endete. NICHT erneut ziehen; Messung der Zuordnung ab Fenster 11.12–19.12.
 - **badumbau-Band 2796d83: geschlossen (negativ)** — kein zweiter Edit, wie im Run protokolliert.
+
+---
+
+## 2026-12-13 — Fenster 2026-12-03 bis 2026-12-11
+
+API-Antwort: 22 Query-Zeilen (rowLimit 25), 4 Seiten-Zeilen (rowLimit 15). Summe Query-Impressionen: 41, Clicks: 0. Summe Seiten-Impressionen: 45, Clicks: 0. Differenz 4 (ergänzende/anonyme Queries unterhalb Top-25 wie gehabt).
+
+**Hinweis: 0 Clicks im dreizehnten Fenster in Folge.**
+
+### SERP-Provenanz heute
+
+GSC-API fehlerfrei (Token 1. Versuch, CLOUDSDK_PYTHON-Fix aktiv, alle 3 Calls HTTP 200 — query/page/qp-Cross-Dim via research/gsc_daily_131226.py; Werte konsistent mit dem Vorab-cURL-Pull, Filter-Lektion 08.12 beachtet). Such-Backend heute: **Bing mit aclick-Ads** für „hausnotruf kosten pflegegrad 2“ (7 Ads-Slots vor 3 Organischen) und „hausnotruf kündigen“ (3 Ads vor 7 Organischen); **organische Top-10 ohne aclick** für „badumbau barrierefrei“ (Komposition identisch zum 08.12-Muster: HEWI/Seniovo/BILD/BW-Leitfaden) und für die Preis-Variante „hausnotruf preis monatlich“ (Kosten-2026-Komposite mit Preis-Ankern). Google-Botwall-Situation ungeprüft geblieben. URL-Inspection-API nicht re-getestet (Stand: Method-404); die GSC-UI-Abdeckungs-/Index-Diagnose bleibt blockiert (kein Login im Vault).
+
+### Top-Queries (Impressionen, Position, Clicks)
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| badumbau | 7 | 52.6 | 0 |
+| hausnotruf anbieter | 3 | 50.3 | 0 |
+| hausnotruf kosten pflegegrad 2 | 3 | 19.3 | 0 |
+| kostenübernahme hausnotruf | 3 | 27.0 | 0 |
+| barrierefrei umbauen | 2 | 41.0 | 0 |
+| hausnotruf vergleich | 2 | 46.5 | 0 |
+| caritas hausnotruf kosten | 2 | 62.0 | 0 |
+| hausnotruf caritas kosten | 2 | 66.0 | 0 |
+| barrierefreies bad umbau | 2 | 68.5 | 0 |
+| kündigung malteser hausnotruf | 2 | 68.5 | 0 |
+| badumbau behindertengerecht | 2 | 70.5 | 0 |
+| hausnotruf preis | 1 | 18.0 | 0 |
+| kosten für treppenlift | 1 | 72.0 | 0 |
+| kosten hausnotruf asb | 1 | 73.0 | 0 |
+| hausnotrufe im vergleich | 1 | 75.0 | 0 |
+| malteser hausnotruf kündigen | 1 | 79.0 | 0 |
+| barrierefreier badumbau | 1 | 86.0 | 0 |
+| hausnotruf kündigen | 1 | 87.0 | 0 |
+| malteser notruf kosten | 1 | 90.0 | 0 |
+| kosten malteser hausnotruf | 1 | 94.0 | 0 |
+| malteser hausnotruf kosten pflegegrad 2 | 1 | 94.0 | 0 |
+| badumbau barrierefrei | 1 | 97.0 | 0 |
+
+### Top-Seiten
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| /hausnotruf-kosten-anbieter-vergleich.html | 28 | 58.6 | 0 |
+| /bad-umbau-barrierefrei.html | 15 | 60.7 | 0 |
+| / | 1 | 7 | 0 |
+| /treppenlift-kosten.html | 1 | 72 | 0 |
+
+### NEUE Queries (nicht in vorherigen Einträgen dieser Datei)
+
+**Keine neuen Queries** — alle 22 Zeilen identische Menge zum Vortagsfenster (skriptverifiziert gegen alle Top-Query-Tabellen der Datei, 41 distinct; 0 NEU, 0 raus, 0 Rückkehr). Bewegung heute ausschließlich Intra-Zeilen (siehe Verlauf).
+
+### Bewegung im Verlauf (Fenster übergreifend)
+
+- **„badumbau“ Head-Term 4/56.2 → 7/52.6 — bester Imp- UND bester Positions-Wert der Reihe** (Pos-Reihe 57.0/57.0/56.2/56.2/52.6, Imp-Reihe 2/2/4/4/7). Erstes voll post-2796d83-Fenster (Edit live 08.12 09:32) NACH der 12.12-Band-Schließung (Endmessung „negativ“ im Fenster bis 10.12). Das Erfolgskriterium bleibt unerfüllt (Head-Term ≥ 50; qp: weiter nur EIN Listing auf /bad-umbau-barrierefrei.html, kein Zweitlisting; Compound weiter geschwächt, siehe unten) — das Band bleibt gemäß 12.12-Regel geschlossen; der Wert wird als Messband-Datenpunkt ohne Wirkungsurteil dokumentiert.
+- **„badumbau barrierefrei“ 2/55.5 → 1/97.0 — 5. Stufe der Verschlechterung** (14.0 → 55.5×4 → 97.0); bestätigt das 12.12-Endurteil: der Compound hat vom 2796d83-Edit nicht profitiert. Kein zweiter Edit (Band geschlossen).
+- **„hausnotruf kosten pflegegrad 2“ 4/17.0 → 3/19.3 — zweite konsekutive ≤20-Messung** (Band-Reihe …26.4×4 → 17.0 → 19.3; Imps 4→3). Die Antrag-vor-Installation-Zeile (live 12.12, CI 48967409401) liegt NACH dem Fensterende (11.12) — erste (1-Tage-)Messung im Fenster 04.12–12.12 (Run 14.12), voll lesbar ab Fenster 05.12–13.12 (Run 15.12); keine weitere Änderung.
+- Kündigen-Cluster unverändert: „hausnotruf kündigen“ 1/87 (**7. Listing auf der Vergleichsseite**), „kündigung malteser hausnotruf“ 2/68.5, „malteser hausnotruf kündigen“ 1/79 — Cluster 3 Varianten/4 Imp; /hausnotruf-kuendigen.html weiter 0 qp-Imps. Die 11.12-Anchor-Extras (alarm-ablauf + angehoerige-einrichten) liegen am Fensterende — heute nur Teil-Messung, voll lesbar ab dem nächsten Fenster.
+- „hausnotruf preis“ unverändert 1/18.0 (2. Messung im Grenzfall-Band); „kostenübernahme hausnotruf“ unverändert 3/27.0 (5. Listing in diesem Band). Beide Messband-Regimes unverändert.
+- „barrierefreies bad umbau“ 1/60.0 → 2/68.5 (Imp-Erholung, Position zurück); „barrierefrei umbauen“ unverändert 2/41.0 (Bestwert-Messband der Bad-Varianten).
+- **„wie plane ich ein barrierefreies badezimmer?“ 2. Fenster in Folge abwesend** (war 10 Messungen im 5.x-Band, dann 2/5.5 → raus) — bei 2-3-Imp-Sample Flackern möglich; Rückkehr beobachten, keine Aktion.
+- Cluster-Summen: Hausnotruf-Space 14 Zeilen/24 Imp (Vortag 14/25), Bad-Space 6 Zeilen/15 Imp (Vortag 6/12 — konsistent mit dem /bad-umbau-Seitenwert 12 → 15), Treppenlift 1 (±0), Homepage 1 (±0).
+- Seiten: /hausnotruf-vergleich 28 Imp konstant (56.2 → 58.6, Ø leicht zurück im Best-Band); **/bad-umbau 12 → 15 Imp — Reihen-Tief korrigiert** (Ø 58.8 → 60.7, leicht zurück); /treppenlift unverändert 1/72 (6. Messung nach der Rückkehr; „treppenlift kostenrechner“ 9. Fenster abwesend); / unverändert 1/7 (8. Listing — Brand-/Navigations-Signal).
+
+### Page-2-Chancen (Impressionen > 5 UND Position 11-30)
+
+**Keine Zeile erfüllt den Filter** (Imp>5 ∧ Pos 11-30) — Grenzfälle (Position im Zielband, Imps ≤ 5):
+
+- Grenzfall: „hausnotruf kosten pflegegrad 2“ — 3 Imp, Pos 19.3 (2. konsekutive Messung im ≤20-Band)
+- Grenzfall: „hausnotruf preis“ — 1 Imp, Pos 18.0 (2. Messung)
+- Grenzfall: „kostenübernahme hausnotruf“ — 3 Imp, Pos 27.0 (5. Listing in diesem Band)
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-13 — Basis: Bing-Ads+Organisch für PG2/Kündigen, organische Top-10 für Badumbau/Preis; siehe Provenanz)
+
+1. **„badumbau“ Head-Term (7 Imp, 52.6 — bestes Reihen-Bild; Band bleibt geschlossen)**: SERP-Organisch heute ohne aclick, Komposition identisch zum 08.12-Muster (HEWI „9 Planungsfehler“ #1, Seniovo/HORNBACH-Gruppe #4, BILD „Kosten, Förderung & Planung“ #5, BW-Leitfaden #6, Zuschuss-/Kosten-Sites dahinter) — kein neues Kompositions-Delta, das einen Eingriff rechtfertigt. → **Kein Edit, Band nicht wieder öffnen** (12.12-Regel „nicht nachschieben“); 7/52.6 als Messband-Datenpunkt führen. Der Compound (1/97.0) zeigt gegenläufig, dass die Head-Term-Gewinne nicht eindeutig dem Edit zuschreibbar sind — erst falls der Head-Term in den nächsten 2 Fenstern < 50 rutscht: als positives Band dokumentieren, trotzdem keine Nachjustierung.
+2. **„hausnotruf kosten pflegegrad 2“ (3 Imp, 19.3 — 2. ≤20-Messung)**: SERP (Bing, 7 aclick-Ads vor 3 Organischen) unverändert: alle Organischen tragen „Pflegegrad 2 + Kosten“ im Titel (pflegekompass „bis 27 € netto im Monat“, hausnotruf-ratgeber „Ab Pflegegrad 2 übernimmt die Pflegekasse die vollen Kosten“, pflege.net); die Genehmigungs-Timing-Framings (pflege-panorama/pflegekompass, 12.12-Empf. 1) bleiben das bestätigte Differenzial der live 12.12 gegangenen Antrag-Zeile. → **Keine Änderung; Erfolgsmessung der Antrag-Zeile ab dem nächsten Fenster** (Teil-Messung Fenster 04.12–12.12, voll lesbar ab 05.12–13.12). Imp-Rückgang 4→3 nicht überdeuten (1-Zeilen-Sample).
+3. **Kündigen-Cluster (7. Listing auf der Vergleichsseite, 3 Varianten/4 Imp)**: SERP (Bing, 3 Ads) bestätigt das 11.12-Bild: Vorlagen-/Muster-Space (musterschreiben.de #5: „Rückgabe des Geräts regeln, Pflegekasse informieren, Schlussabrechnung anfordern“, kuendigungmuster.com #8), Anbieter-Slots strukturell besetzt (Malteser #6, DRK-FAQ #7), junior-senior.de #4 mit exakt unserer Informations-Schicht (Frist/Umzug/Pflegeheim/Rückgabe + Mustertext). Neu gelistet: vertrag-kuendigen.com #10 („rechtlich verschiedene Verträge … rechnet einen Hausnotruf-Vertrag durch und endet mit einem Kündigungsschreiben“) — bestätigt, dass die Fristen-/Vertragsabgrenzungs-Schicht der differentielle Spielraum bleibt. → **Kein Edit vor der ersten voll lesbaren Messung der 11.12-Anchors** (nächstes Fenster); falls die qp-Zuordnung danach weiter auf die Vergleichsseite mappt: Diagnose des Titel-/Snippet-Deltas von /hausnotruf-kuendigen.html (warum wählt Google den Vergleichsartikel?), keine weiteren Anchor-Spreads.
+4. **„hausnotruf preis“ (1 Imp, 18.0, 2. Messung im Band)**: SERP-Proxy („hausnotruf preis monatlich“): Komposition unverändert Preis-Anker + Kassen-Hook (hausnotruf-ratgeber „27,00 €“ #1, pflege-panorama „23–29 €/Monat, Eigenanteil oft 0 €“, BeWo 27/35/52-€-Anker, klartext-pflege „Kasse zahlt seit 01.04.2026 27 € netto ab PG 1 + 10,49 € Installation“). Malteser-Snippet zeigt erneut „ab 25,50 € monatlich“ — laut 02.12-Live-Check auf malteser.de NICHT verifizierbar (Snippet-Promo/Cache), unsere 27-€-netto-Quellenkette bleibt maßgeblich. → **Kein Edit** (1-Imp-Regel); beobachten, ob die „preis“-Wortform zur Sub-Familie wächst (Kosten-/Preis-/Vergleichs-Familie heute 14 Zeilen/24 Imp — größte Imp-Fläche der Domain).
+5. **Treppenlift & Beobachtungsband**: „kosten für treppenlift“ unverändert 1/72 (6. Messung); „treppenlift kostenrechner“ 9. Fenster abwesend — der Rechner-Block (30.11.) hat weiter keinen eigenen Impression-Nachweis; die 07.12-Umplanungs-Bedingung (~2 Wochen nahe-0 → Wartung/Rückbau-FAQ, erst nach Index-Diagnose) läuft weiter (6 Einzeln-Imps über 6 Fenster = nicht strikt nahe-0). „wie plane ich …?“ 2. Abwesenheit: nur Beobachtungspunkt; bei 3. Abwesenheit die Query in den 60d-Pull mit dimensions=[„page“,„query“] mitlesen. / 1/7: Brand-/Navigationssignal, keine Aktion.
+
+(Pull-Script: research/gsc_daily_131226.py — uncommitted wie gehabt, nicht Teil dieses Commits.)
