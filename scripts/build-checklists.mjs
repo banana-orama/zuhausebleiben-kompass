@@ -146,7 +146,7 @@ const CHECKLISTS = [
     blocks: [
       {t: 'table', sec: 1, title: 'Vertragslage prüfen: Laufzeit, Frist, Verlängerung'},
       {t: 'ul', sec: 4, title: 'Das Kündigungsschreiben: sieben Bausteine'},
-      {t: 'ul', sec: 7, title: 'Vor dem Absenden: letzter Prüf-Gang'}
+      {t: 'ul', sec: 8, title: 'Vor dem Absenden: letzter Prüf-Gang'}
     ]
   }
 ];

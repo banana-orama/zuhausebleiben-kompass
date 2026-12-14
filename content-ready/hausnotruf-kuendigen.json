@@ -1,7 +1,7 @@
 {
   "slug": "hausnotruf-kuendigen",
   "title": "Hausnotruf kündigen: Fristen, Widerruf",
-  "description": "Hausnotruf kündigen: 14 Tage Widerruf, gesetzliche Frist-Grenzen, Kündigungsbutton online, Todesfall und Geräte-Rückgabe — mit Checkliste vor dem Absenden.",
+  "description": "Hausnotruf kündigen: 14 Tage Widerruf, Frist-Grenzen, Kündigungsbutton online, Todesfall, Geräte-Rückgabe — mit Kündigungs-Muster zum Kopieren und Checkliste.",
   "h1": "Hausnotruf kündigen: Fristen, Wege und Sonderfälle",
   "intro": "Einen Hausnotruf-Vertrag beenden Sie im Regelfall mit einer ordentlichen Kündigung nach der Frist Ihres Vertrags; frisch Abgeschlossene haben oft noch ein 14-tägiges Widerrufsrecht.[4][7] Beides hat gesetzliche Grenzen, die Ihnen der Anbieter nicht freiwillig nennt: Mindestlaufzeiten von mehr als zwei Jahren sind in Allgemeinen Geschäftsbedingungen unwirksam, und eine stillschweigende Verlängerung ist nur zulässig, wenn Sie das verlängerte Vertragsverhältnis jederzeit mit höchstens einem Monat Frist kündigen können.[2] Für Verträge, die Sie online abschließen können, schreibt das Gesetz eine gut sichtbare Kündigungs-Schaltfläche vor; fehlen Schaltfläche und Bestätigungsseite, können Sie jederzeit ohne Einhaltung einer Kündigungsfrist kündigen.[3] Dieser Ratgeber zeigt die drei Wege, die Fristen und die typischen Fallen — inklusive Todesfall, Umzug und Wechsel mit Pflegekasse.",
   "sections": [
@@ -21,13 +21,31 @@
         "Als konkretes, am 5. November 2026 direkt abgerufenes Beispiel gibt der Malteser Hausnotruf an, der Vertrag sei jederzeit mit einer Frist von einem Monat zum Monatsende in Textform kündbar — per Brief, E-Mail, Fax oder über das Online-Formular.[8][9] Das ist eine Anbieterangabe, kein geprüfter Standard: Die Frist Ihres eigenen Vertrags kann abweichen."
       ],
       "table": {
-        "headers": ["Situation im Vertrag", "Was das für Ihre Kündigung bedeutet"],
+        "headers": [
+          "Situation im Vertrag",
+          "Was das für Ihre Kündigung bedeutet"
+        ],
         "rows": [
-          ["Unbefristet mit vertraglicher Frist", "Sie kündigen zum nächsten zulässigen Termin; die Frist steht im Vertrag — das Beispiel-Angebot nennt einen Monat zum Monatsende.[8]"],
-          ["Mindestlaufzeit von mehr als zwei Jahren (in AGB)", "Die Klausel ist unwirksam; im Ergebnis bleiben Sie höchstens zwei Jahre gebunden, danach gilt die kurze Frist.[2]"],
-          ["Automatische Verlängerung um feste Zeit", "Unwirksam, wenn sie nicht in ein jederzeit mit einem Monat kündbares Verhältnis auf unbestimmte Zeit mündet.[2]"],
-          ["Kein Kündigungsbutton beim Online-Abschluss", "Kündigung jederzeit ohne Einhaltung einer Kündigungsfrist möglich.[3]"],
-          ["Widerrufsfrist läuft noch", "Widerruf statt Kündigung: 14 Tage, ohne Begründung, die rechtzeitige Absendung genügt.[4]"]
+          [
+            "Unbefristet mit vertraglicher Frist",
+            "Sie kündigen zum nächsten zulässigen Termin; die Frist steht im Vertrag — das Beispiel-Angebot nennt einen Monat zum Monatsende.[8]"
+          ],
+          [
+            "Mindestlaufzeit von mehr als zwei Jahren (in AGB)",
+            "Die Klausel ist unwirksam; im Ergebnis bleiben Sie höchstens zwei Jahre gebunden, danach gilt die kurze Frist.[2]"
+          ],
+          [
+            "Automatische Verlängerung um feste Zeit",
+            "Unwirksam, wenn sie nicht in ein jederzeit mit einem Monat kündbares Verhältnis auf unbestimmte Zeit mündet.[2]"
+          ],
+          [
+            "Kein Kündigungsbutton beim Online-Abschluss",
+            "Kündigung jederzeit ohne Einhaltung einer Kündigungsfrist möglich.[3]"
+          ],
+          [
+            "Widerrufsfrist läuft noch",
+            "Widerruf statt Kündigung: 14 Tage, ohne Begründung, die rechtzeitige Absendung genügt.[4]"
+          ]
         ]
       }
     },
@@ -64,6 +82,57 @@
       "paragraphs_after": [
         "Schicken Sie das Schreiben so ab, dass Sie den Zugang nachweisen können — per Einschreiben oder per E-Mail mit Lesebestätigung. Für den Widerruf genügt nach dem Gesetz die rechtzeitige Absendung;[4] bei der ordentlichen Kündigung hängt das Ende am Zugang beim Anbieter, deshalb fordern Sie die Bestätigung ein und haken nach, bis sie da ist."
       ]
+    },
+    {
+      "heading": "Kündigungs-Muster zum Kopieren",
+      "paragraphs": [
+        "Das folgende Muster setzt die sieben Bausteine in einen kopierfertigen Text für die ordentliche Kündigung um — per Brief oder E-Mail; im Beispiel-Angebot genügt Textform, und die Kündigung ist per Brief, E-Mail, Fax oder Online-Formular möglich.[9] Ersetzen Sie jeden Platzhalter in eckigen Klammern und übernehmen Sie den Termin aus Ihrem eigenen Vertrag: Bei unbefristeter Laufzeit kündigen Sie zum nächsten zulässigen Termin,[8] bei Frist-Klauseln in Allgemeinen Geschäftsbedingungen ziehen die gesetzlichen Grenzen — keine Bindung über zwei Jahre, Frist höchstens ein Monat.[2]",
+        "Diese Vorlage ist ein Muster ohne Gewähr und keine Rechtsberatung: Maßgeblich sind die Kündigungsregeln Ihres Anbieters — Frist, Form und Empfängeranschrift stehen in Ihrem Vertrag und Ihren Vertragsunterlagen. Läuft die Widerrufsfrist von 14 Tagen noch, widerrufen Sie statt zu kündigen; Widerruf und Kündigung sind verschiedene Erklärungen.[4][7] Und fehlt beim Online-Abschluss der Kündigungsbutton, können Sie jederzeit ohne Einhaltung einer Kündigungsfrist kündigen.[3]"
+      ],
+      "table": {
+        "headers": [
+          "Muster: Kündigung eines Hausnotruf-Vertrags — Platzhalter in eckigen Klammern ersetzen"
+        ],
+        "rows": [
+          [
+            "[Name]"
+          ],
+          [
+            "[Straße und Hausnummer]"
+          ],
+          [
+            "[PLZ und Ort]"
+          ],
+          [
+            "[Anbieter]"
+          ],
+          [
+            "[Anschrift des Anbieters]"
+          ],
+          [
+            "Betreff: Kündigung meines Hausnotruf-Vertrags, Vertragsnummer [Vertragsnummer]"
+          ],
+          [
+            "Sehr geehrte Damen und Herren,"
+          ],
+          [
+            "hiermit kündige ich den oben genannten Hausnotruf-Vertrag ordentlich und fristgerecht zum [Datum, z. B. „zum nächstmöglichen Termin“]."
+          ],
+          [
+            "Bitte bestätigen Sie mir den Zugang dieser Kündigung, das genaue Enddatum sowie die Rückgabe-Regelung für die Geräte."
+          ],
+          [
+            "Für Rückfragen erreichen Sie mich unter [Telefon oder E-Mail]."
+          ],
+          [
+            "Mit freundlichen Grüßen"
+          ],
+          [
+            "[Name] (bei Brief: mit Unterschrift)"
+          ]
+        ],
+        "note": "Muster ohne Gewähr: Die Kündigungsregeln Ihres Anbieters (Frist, Form, Empfänger) sind maßgeblich. Schicken Sie das Schreiben so ab, dass Sie den Zugang nachweisen, und bewahren Sie die Bestätigung mit Enddatum auf."
+      }
     },
     {
       "heading": "Todesfall und Umzug: wer kündigt, was am neuen Wohnort gilt",
