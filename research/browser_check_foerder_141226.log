@@ -1,0 +1,35 @@
+# Browser-Check Förder-Prüflauf 14.12.2026 (echtes Chromium, Session foerder)
+
+## KfW 455-B (Investitionszuschuss Barrierereduzierung) — sichtbarer Text (innerText)
+- „Diesen Zuschuss können Sie nicht mehr beantragen" PASS
+- „ausgeschöpft" PASS
+- „Laufende Anträge nicht betroffen" PASS
+- „reserviert" PASS
+- „2027" PASS
+- „noch nicht mit Ihrem Vorhaben begonnen" PASS
+- „Neustart" sichtbar: False
+- 2026-Treffer im sichtbaren Text: 1 (einzig Copyright-Footer „2026 KfW, Frankfurt am Main")
+- → kein Wiederaktivierungs-/Neustart-Hinweis; Antragstopp unverändert
+
+## KfW 159 (Altersgerecht Umbauen – Kredit) — DOM (textContent, normalisiert um
+# U+00AD/Zero-Width/nbsp — die Seite trägt Soft-Hyphens, im statischen HTML als
+# &shy;-Entity, im Browser-DOM als U+00AD-Zeichen)
+- „Vorbehalt verfügbarer Haushaltsmittel" PASS
+- „Fachunternehmen" PASS
+- „Treppenlifte" PASS
+- „Kombination der Förderungen für die gleiche Maßnahme ist nicht möglich" PASS
+- „Privatpersonen (Eigentümer/innen und Mieter/innen, unabhängig vom Alter)" PASS
+- Kombinations-FAQ-Verbatim („Wird eine Maßnahme (z. B. Badumbau) … mit dem Kredit der KfW gefördert werden.") PASS
+- „Rechtsanspruch" PASS
+- „Nachfinanzierung" PASS
+- „vor dem Abschluss von Lieferungs- oder Leistungsverträgen" PASS
+- Zinssatz gerendert: „Zinssatz: ab 3,00 % effektivem Jahres­zins"
+  → unverändert zu 16.11./23.11./30.11. (09.11.: 3,19 %); statischer Abruf zeigt weiterhin Platzhalter „ab -,-- %"
+  → kein Artikel nennt einen konkreten KfW-Zins (Ex-post-Grep leer seit 16.11.), keine Content-Folge
+
+## Statischer curl-Abgleich (fetched research/evidence/foerder-141226-*.html)
+- verify_foerder_141226.py: 53/53 Assertionen PASS (1 False-FAIL korrigiert:
+  NRW.BANK-Headline „Zinsgünstige Darlehen bis 220.000 €" großes Z — case-robuster
+  Substring-Needle wie im 30.11-Lauf; Claim intakt)
+
+Abrufdatum aller Quellen: 14.12.2026 (curl 8/8 HTTP 200 im Erstversuch).
