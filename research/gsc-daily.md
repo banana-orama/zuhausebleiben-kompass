@@ -1346,3 +1346,97 @@ Rausgefallen gegenüber 13.12-Fenster: **keine**. Rückkehr aus früheren Fenste
 5. **Treppenlift & Beobachtungsband**: Kein Edit. Treppenlift-Seite 7 Imp/60d (nicht strikt nahe-0) — die 07.12-Umplanungs-Bedingung (~2 Wochen nahe-0 → Wartung/Rückbau-FAQ, erst nach Index-Diagnose) läuft weiter; „treppenlift kostenrechner“ 10. Fenster ohne eigenen Nachweis. Planungsfrage: bei 4. Abwesenheit die 60d-Lektüre erneut ziehen (Imp-Verlauf /bad-umbau im Blick). „/“ aus dem Seitenbild gefallen: Brand-/Navigationssignal-Flackern bei 1-Imp-Sample, keine Aktion.
 
 (Pull-Script: research/gsc_daily_141226.py, Diagnose: research/gsc_diag_141226.py — uncommitted wie gehabt, nicht Teil dieses Commits.)
+
+---
+
+## 2026-12-15 — Fenster 2026-12-05 bis 2026-12-13
+
+API-Antwort: 24 Query-Zeilen (rowLimit 25), 3 Seiten-Zeilen (rowLimit 15). Summe Query-Impressionen: 44, Clicks: 0. Summe Seiten-Impressionen: 46, Clicks: 0. Differenz 2 (ergänzende/anonyme Queries unterhalb Top-25 wie gehabt).
+
+**Hinweis: 0 Clicks im fünfzehnten Fenster in Folge.** Erstes voll lesbares Fenster für die Antrag-vor-Installation-Zeile (live 12.12) — Auswertung unten.
+
+### SERP-Provenanz heute
+
+GSC-API fehlerfrei (Token 1. Versuch, CLOUDSDK_PYTHON-Fix aktiv, alle Calls HTTP 200 — query/page/qp-Fenster-Pull + 60d-Diagnose qp/query/page via research/gsc_daily_151226.py + research/gsc_diag_151226.py; rowLimits nicht erreicht, Filter-Lektion 08.12 beachtet). Such-Backend heute: organische SERP-Proxys (Keenable/DDGS-Rescue) für „hausnotruf paket“, „badumbau barrierefrei“ und „hausnotruf kosten pflegegrad 2“ — Proxy-Ranking, NICHT Googles Auslieferung; für die NEU-Query nur als Space-Einordnung lesen. Keine eigenen Seiten gefetcht (Messfenster ohne Eingriff, keine Deploy-Prüfung nötig). URL-Inspection-API nicht re-getestet (Stand: Method-404); GSC-UI-Index-Diagnose bleibt blockiert (kein Login im Vault).
+
+### Top-Queries (Impressionen, Position, Clicks)
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| badumbau | 5 | 50.8 | 0 |
+| kostenübernahme hausnotruf | 3 | 27.0 | 0 |
+| badumbau barrierefrei | 3 | 46.3 | 0 |
+| barrierefreier badumbau | 3 | 76.7 | 0 |
+| hausnotruf kosten pflegegrad 2 | 2 | 27.0 | 0 |
+| barrierefrei umbauen | 2 | 41.0 | 0 |
+| hausnotruf vergleich | 2 | 46.5 | 0 |
+| hausnotruf anbieter | 2 | 60.5 | 0 |
+| caritas hausnotruf kosten | 2 | 62.0 | 0 |
+| hausnotruf caritas kosten | 2 | 66.0 | 0 |
+| barrierefreies bad umbau | 2 | 68.5 | 0 |
+| kündigung malteser hausnotruf | 2 | 68.5 | 0 |
+| badumbau behindertengerecht | 2 | 70.5 | 0 |
+| hausnotruf ab pflegegrad 1 | 2 | 74.0 | 0 |
+| hausnotruf paket | 1 | 7.0 | 0 |
+| hausnotruf preis | 1 | 18.0 | 0 |
+| kosten für treppenlift | 1 | 72.0 | 0 |
+| kosten hausnotruf asb | 1 | 73.0 | 0 |
+| hausnotrufe im vergleich | 1 | 75.0 | 0 |
+| malteser hausnotruf kündigen | 1 | 79.0 | 0 |
+| hausnotruf kündigen | 1 | 87.0 | 0 |
+| malteser notruf kosten | 1 | 90.0 | 0 |
+| kosten malteser hausnotruf | 1 | 94.0 | 0 |
+| malteser hausnotruf kosten pflegegrad 2 | 1 | 94.0 | 0 |
+
+### Top-Seiten
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| /hausnotruf-kosten-anbieter-vergleich.html | 28 | 59.8 | 0 |
+| /bad-umbau-barrierefrei.html | 17 | 57.8 | 0 |
+| /treppenlift-kosten.html | 1 | 72.0 | 0 |
+
+### NEUE Queries (nicht in vorherigen Einträgen dieser Datei)
+
+**1 neue Query** (skriptverifiziert gegen alle Top-Query-Tabellen der Datei, 42 distinct):
+
+- **„hausnotruf paket“** (1 Imp, Pos 7.0) — qp-Zuordnung: Vergleichsseite. Erste „paket“-Wortform überhaupt **UND Bestwert aller je dokumentierten Hausnotruf-Zeilen** (bisherige Bestmarken: 17.0/18.0/19.3 im Grenzfall-Band) — erste nachweisliche Page-1-Position im Hausnotruf-Space.
+
+Rausgefallen gegenüber 14.12-Fenster: **keine**. Rückkehr aus früheren Fenstern: keine. Zeilenrechnung: 23 − 0 + 1 = 24; skriptgeprüft.
+
+### Bewegung im Verlauf (Fenster übergreifend)
+
+- **„hausnotruf kosten pflegegrad 2“ 3/19.3 → 2/27.0 — erster voll lesbarer Antrag-Zeilen-Test ohne messbaren Hebel**: Reihe …26.4×4 → 17.0 → 19.3 → 27.0; die Query fällt aus dem ≤20-Band zurück ins 27er-Grenzfall-Band, Imps 3→2. qp weiter Vergleichsseite. 2-Imp-Sample — nicht überdeuten; Messband weiter führen (2. voll lesbare Messung = nächstes Fenster).
+- **NEU „hausnotruf paket“ 1/7.0** (s. NEUE Queries) — die Hausnotruf-Familie wächst um die Paket-Wortform direkt auf Page 1.
+- **„badumbau barrierefrei“ 2/59.5 → 3/46.3 — bester dokumentierter Compound-Wert** (Reihe 55.5×3 → 97.0 → 59.5 → 46.3): die Erholung trägt jetzt über das alte 55.5-Band hinaus. **„barrierefreier badumbau“ 1/86 → 3/76.7** (Imp-Plus + Position ↑). Head-Term „badumbau“ exakt unverändert 5/50.8 (Kriterium < 50 weiter nicht erfüllt; Band bleibt gemäß 12.12-Regel geschlossen).
+- Kündigen-Cluster unverändert 3 Varianten/4 Imp — **9. Listing auf der Vergleichsseite**; /hausnotruf-kuendigen.html weiter 0 qp-Imps (14.12-Diagnose-Befund „Suchbild-unsichtbar“ hält).
+- Unverändert: „kostenübernahme hausnotruf“ 3/27.0 (7. Messung), „hausnotruf preis“ 1/18.0 (4. Messung), „barrierefrei umbauen“ 2/41.0 (Bestwert-Messband der Bad-Varianten), „barrierefreies bad umbau“ 2/68.5, „badumbau behindertengerecht“ 2/70.5, Vergleichs-Familie „hausnotruf vergleich“ 2/46.5 + „hausnotrufe im vergleich“ 1/75, Caritas-Space 4 Imp (2/62 + 2/66), ASB-Wortform 1/73, Malteser-Brand-Cluster 5 Varianten/6 Imp (68.5–94).
+- Rückläufig: „hausnotruf anbieter“ 3/50.3 → 2/60.5 (Imp-Rückgang + Position zurück); PG-Familie 5 → 4 Imp (PG2-Anteil 3→2).
+- „wie plane ich ein barrierefreies badezimmer?“ **4. Fenster in Folge abwesend** → 60d-Lektüre ausgeführt (Regel 13.12; eigener Abschnitt unten). Treppenlift: „kosten für treppenlift“ 1/72 unverändert; „treppenlift kostenrechner“ **11. Fenster abwesend** (Mitlesen im 60d-Pull, s. Diagnose).
+- Cluster-Summen: Hausnotruf-Space 17 Zeilen/26 Imp (Vortag 16/27 — Paket-Zeile neu, PG2/anbieter je −1), Bad-Space 6 Zeilen/17 Imp (Vortag 6/14 — +3 über die beiden Erholungs-Compounds), Treppenlift 1/1 (±0), Homepage 0 (2. Fenster ohne /-Zeile; 60d-Bild: 3 Imp, Ø 4.3).
+- Seiten: **/bad-umbau 14 → 17 Imp — Reihen-Hoch** (12/15/14/17) mit Best-Ø 57.8 (Reihe 58.8/60.7/58.5/57.8); /hausnotruf-vergleich 30 → 28 Imp (Ø 59.8; Reihe …28/30/28); /treppenlift unverändert 1/72.
+
+### Diagnosen (4. Abwesenheit „wie plane ich“ — 60d-Lektüre, Regel 13.12; Treppenlift-Mitlesen)
+
+- 60d-Pull (15.10.–13.12., rowLimits nicht erreicht): „wie plane ich ein barrierefreies badezimmer?“ nur als bekannte 3-Imp-Zeile bei Pos 5.3 (21.–26.11.-Band), qp auf /bad-umbau; keine weiteren/neuen Zeilen (55 qp-Zeilen gesamt). Die Query liefert seit Ende November keine Impression mehr.
+- /bad-umbau im 60d-Bild: **81 Imp (Ø 58.2)**, gegen 78/60d am Vortag; im Tagesfenster Reihen-Hoch 17 Imp — der Query-Schwund ist **kein Seiten-Gesundheitsproblem** (Präferenz-/Formulierungs-Drift im Suchverhalten). Urteil: keine Aktion; bei 5. Abwesenheit den Fall als „Query veraltet“ schließen.
+- Treppenlift-Mitlesen: „treppenlift kostenrechner“ im 60d-Pull weiter nur die alte 1/18.0-Einzelzeile (21.–26.11.-Band) — **11. Fenster ohne eigenen Nachweis** des Rechner-Blocks (30.11.); /treppenlift 7 Imp/60d (unverändert, Ø 61.0) — die 07.12-Umplanungs-Bedingung (~2 Wochen nahe-0 → Wartung/Rückbau-FAQ, erst nach Index-Diagnose) läuft weiter.
+
+### Page-2-Chancen (Impressionen > 5 UND Position 11-30)
+
+**Keine Zeile erfüllt den Filter** (Imp>5 ∧ Pos 11-30) — Grenzfälle (Position im Zielband, Imps ≤ 5):
+
+- Grenzfall: „hausnotruf kosten pflegegrad 2“ — 2 Imp, Pos 27.0 (aus dem ≤20-Band zurück im Grenzfall-Band)
+- Grenzfall: „hausnotruf preis“ — 1 Imp, Pos 18.0 (4. Messung)
+- Grenzfall: „kostenübernahme hausnotruf“ — 3 Imp, Pos 27.0 (7. Listing in diesem Band)
+- Kein Grenzfall, aber erwähnenswert: NEU „hausnotruf paket“ liegt mit Pos 7.0 **über** dem Band (Page 1).
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-15 — Basis: organische SERP-Proxys + 60d-Diagnose; siehe Provenanz)
+
+1. **NEU „hausnotruf paket“ (1 Imp, 7.0, qp Vergleichsseite) — erstes Top-10-Signal im Hausnotruf-Space**: 1-Imp-Regel → **Messband, kein Edit**. Proxy-SERP: keine dedizierte „Hausnotruf Paket“-Landingpage unter den gelieferten Top-7; die Paket-Wortform ist strukturell im Space (Johanniter „drei individuelle Hausnotrufpakete/Basispaket“, DRK „erweiterte Servicepakete“, pflegekompass Basis-/Komplett-Spalten) — die Vergleichsseite trägt die Paket-Differenzierung bereits. Falls die Wortform in 2-3 Fenstern auf 3+ Imps wächst: Paket-/Tarif-FAQ-Block auf der Vergleichsseite als Content-Edit-Buchung diskutieren (nicht in diesem Job).
+2. **PG2 „hausnotruf kosten pflegegrad 2“ 2/27.0 — Antrag-Zeile erstmal negativ/neutral**: Kein Edit; SERP-Kernbotschaft unverändert (pflegeweide #1 „27 €, Eigenanteil meist 0“, pflege-panorama „27 € netto + 10,49 € Anschlusspauschale“, pflegekompass — alle pflegegrad-unabhängig, gedeckt durch unsere Quellenkette). 2-Imp-Sample nicht überdeuten. **Regel ab heute: falls die 2. voll lesbare Messung (nächstes Fenster) ebenfalls ≥ 26 — ≤20-Band als transient dokumentieren und die Antrag-Zeile als neutral bewerten** (kein Rückbau, nur Buchführung).
+3. **„badumbau barrierefrei“ 3/46.3 (bester dokumentierter Wert)**: **Kein Edit, Band bleibt geschlossen** (12.12-Regel „nicht nachschieben“). Proxy-SERP: blauarbeit #1 (DIN 18040-2/§ 40-Frame), BILD #2, ADAC #3, aroundhome #4 (eigener Partner, 30 %-Provision) — Mischbild Ratgeber + Regionalbetriebe, kein Kompositions-Delta, das einen Eingriff rechtfertigt. Head-Term „badumbau“ exakt 5/50.8 wie Vortag: Kriterium < 50 weiter nicht erfüllt.
+4. **Kündigungs-Outcome unverändert**: Cluster 9. Listing auf der Vergleichsseite (3 Varianten/4 Imp), /hausnotruf-kuendigen.html weiter 0 qp-Imps — der 14.12-Diagnose-Befund (Suchbild-unsichtbar, Muster-Delta statt On-Page-Defekt) hält. Der gebuchte nächste Content-Edit (**Kündigungs-Muster als Kopierblock** auf /hausnotruf-kuendigen.html) bleibt ausstehend; keine weiteren Anchor-Spreads, kein Edit an der Vergleichsseite.
+5. **Beobachtungsbänder**: „wie plane ich“ 4. Abwesenheit — 60d-Lektüre entlastet die Seite (/bad-umbau Reihen-Hoch 17/81-60d); bei 5. Abwesenheit Fall schließen, keine Aktion. Treppenlift: „treppenlift kostenrechner“ 11. Fenster ohne Nachweis — 07.12-Umplanungs-Bedingung läuft weiter (Seite 7 Imp/60d = nicht strikt nahe-0). „/“ 2. Fenster ohne Tageszeile: Brand-/Navigationssignal-Flackern bei 1-Imp-Sample, 60d-Bild vorhanden, keine Aktion.
+
+(Pull-Script: research/gsc_daily_151226.py, Diagnose: research/gsc_diag_151226.py — uncommitted wie gehabt, nicht Teil dieses Commits.)
