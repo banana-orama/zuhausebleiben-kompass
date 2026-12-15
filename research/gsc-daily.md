@@ -1440,3 +1440,8 @@ Rausgefallen gegenüber 14.12-Fenster: **keine**. Rückkehr aus früheren Fenste
 5. **Beobachtungsbänder**: „wie plane ich“ 4. Abwesenheit — 60d-Lektüre entlastet die Seite (/bad-umbau Reihen-Hoch 17/81-60d); bei 5. Abwesenheit Fall schließen, keine Aktion. Treppenlift: „treppenlift kostenrechner“ 11. Fenster ohne Nachweis — 07.12-Umplanungs-Bedingung läuft weiter (Seite 7 Imp/60d = nicht strikt nahe-0). „/“ 2. Fenster ohne Tageszeile: Brand-/Navigationssignal-Flackern bei 1-Imp-Sample, 60d-Bild vorhanden, keine Aktion.
 
 (Pull-Script: research/gsc_daily_151226.py, Diagnose: research/gsc_diag_151226.py — uncommitted wie gehabt, nicht Teil dieses Commits.)
+
+## 15.12 Nachtrag (milo): Statuskorrekturen zum Run
+- **Kündigungs-Muster-Kopierblock ist bereits LIVE (14.12, Commit 8f9660f, CI 49273595980)** — der Run kannte das noch nicht (Fenster endete 13.12). Empfehlung 4 damit erledigt; Erfolgsmessung: erste qp-Impressionen auf /hausnotruf-kuendigen.html (Basis 0/60d).
+- **PG2-Regel gebucht:** 2. voll lesbare Messung 27.0 ≥26 → ≤20-Band als transient. Antrag-Zeile kein Hebel — kein weiterer Edit, Band läuft.
+- **„hausnotruf paket“ 1/7.0 = erste Page-1-Position im Hausnotruf-Space** — Paket-FAQ-Buchung bei 3+ Imps (1-Imp-Regel).
