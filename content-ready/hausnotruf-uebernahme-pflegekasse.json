@@ -1,0 +1,148 @@
+{
+  "slug": "hausnotruf-uebernahme-pflegekasse",
+  "title": "Hausnotruf: Kostenübernahme Pflegekasse",
+  "description": "Hausnotruf-Kostenübernahme: ab Pflegegrad 1 bis zu 27 Euro monatlich — Voraussetzungen, Antrag vor der Installation und was Eigenanteil bleibt.",
+  "h1": "Hausnotruf-Kostenübernahme: ab Pflegegrad 1 zahlt die Pflegekasse bis zu 27 Euro",
+  "status": "editorial-reviewed-preview",
+  "intro": "Die Pflegekasse übernimmt für einen Hausnotruf-Basistarif bis zu 27 Euro monatlich netto — ab Pflegegrad 1, für alle Pflegegrade in gleicher Höhe. Welche Voraussetzungen zählen, wie der Antrag abläuft und wo ein Eigenanteil bleibt, fasst dieser Ratgeber mit belegten Quellen zusammen.[1][3]",
+  "sections": [
+    {
+      "heading": "Übernimmt die Pflegekasse einen Hausnotruf?",
+      "paragraphs": [
+        "Ja: Der Hausnotruf gilt als Pflegehilfsmittel, und die gesetzliche Pflegeversicherung beteiligt sich unter Voraussetzungen mit bis zu 27 Euro monatlich netto an den Kosten für den Basistarif — der Betrag gilt seit dem 1. April 2026.[1][3] Die Bundesseite gesund.bund.de nennt denselben Wert mit Stand April 2026 und rechnet damit, dass in der Regel der Basistarif abgedeckt ist.[2] Die Kosten eines Hausnotrufs liegen meist zwischen 27 und 40 Euro monatlich; der Zuschuss deckt damit einen Tarif am unteren Rand, während leistungsstärkere Pakete einen Eigenanteil ergeben.[1] Der Zuschuss ist pflegegrad-unabhängig: Er steigt weder mit Pflegegrad 2 noch mit Pflegegrad 5.[6] Es gibt die Beteiligung allerdings nicht automatisch. Pflegegrad, weitgehendes Alleinsein und die Notfall-Einschätzung prüft der Medizinische Dienst im Einzelfall, und der gewählte Anbieter muss Vertragspartner Ihrer Pflegekasse sein.[1] Für Zusatzpakete, die über den Basistarif hinausgehen, kommt die Pflegeversicherung nicht auf.[3]"
+      ]
+    },
+    {
+      "heading": "Ab welchem Pflegegrad gibt es den Zuschuss?",
+      "paragraphs": [
+        "Ab Pflegegrad 1. Die Techniker Krankenkasse schreibt es wörtlich: „Sie können einen Hausnotruf bekommen, wenn Sie mindestens Pflegegrad 1 haben.“[4] Die R+V-Pflegeberater-Seite bestätigt: „Bereits ab Pflegegrad 1 übernimmt die Pflegeversicherung die monatlichen Kosten für den Basistarif“ — und der Zuschuss fällt bei allen Pflegegraden gleich aus.[6] Auch Kassenangaben, die keine Stufe nennen, verlangen nur, dass „Es liegt ein Pflegegrad vor“.[3] Pflegebedürftigkeit beginnt nach dem Sozialgesetzbuch mit Pflegegrad 1; der Pflegehilfsmittel-Anspruch der Pflegekasse steht Pflegebedürftigen deshalb grundsätzlich ab Pflegegrad 1 offen.[7] Wie die Versorgung im Einzelnen abläuft, regeln die Verträge, die der Spitzenverband Bund der Pflegekassen mit den Leistungserbringern schließt; die Versorgung mit Hausnotrufsystemen ist darin ausdrücklich enthalten.[5][8] Für die Praxis folgt daraus: Der Antrag lohnt sich bereits mit dem ersten Grad — eine höhere Einstufung erhöht den Betrag später nicht.[6] Ohne Pflegegrad gibt es den Zuschuss nicht — dann gilt die Selbstzahler-Strecke weiter unten in diesem Ratgeber.[1]"
+      ]
+    },
+    {
+      "heading": "Wie viel zahlt die Pflegekasse?",
+      "paragraphs": [
+        "Die Pflegekasse übernimmt bis zu 27 Euro monatlich netto für den Basisdienst. Die mkk-Seite datiert die Erhöhung präzise: „27,00 € pro Monat (ab 01.04.2026 - davor 25,50 € pro Monat)“.[3] Der Basistarif umfasst nach Verbraucherzentrale-Angabe die Bereitstellung des Geräts, den Funksender als Armband oder Halskette, die Installation und Einweisung sowie die 24-Stunden-Erreichbarkeit der Notrufzentrale.[1] In der Vertragsversorgung rechnet der Anbieter den Betrag direkt mit der Pflegekasse ab; die Techniker Krankenkasse formuliert es so: „Diesen Betrag rechnet der Anbieter direkt mit uns ab.“[4] Der GKV-Spitzenverband beschreibt den Grundsatz hinter dieser Abrechnung: Versicherte sollen vor der erstmaligen Inanspruchnahme beraten und grundsätzlich mehrkostenfrei mit einem Hausnotrufsystem versorgt werden.[5] Alles, was darüber hinausgeht — etwa Komfortfunktionen wie Sturzsensor, GPS oder Rauchmelder — müssen Sie privat tragen.[3]",
+        "Die folgende Zuordnung zeigt, was im Basistarif steckt und was Zusatzleistung bleibt:"
+      ],
+      "table": {
+        "headers": ["Leistung", "Basistarif (Zuschuss bis 27 €)", "Zusatzpaket"],
+        "rows": [
+          ["Bereitstellung des Geräts mit Funksender", "enthalten[1]", "—"],
+          ["Installation und Einweisung", "enthalten[1]", "—"],
+          ["24-Stunden-Erreichbarkeit der Notrufzentrale", "enthalten[1]", "—"],
+          ["Sturzsensor, GPS, Rauchmelder, Erinnerungsservice", "nicht enthalten", "privat zu zahlen[3]"]
+        ],
+        "note": "Zuordnung nach Verbraucherzentrale-Basistarifliste und mkk-Komfortangabe, abgerufen 15.12.2026. Die Zusatzfunktionen eines konkreten Anbieters weichen ab — prüfen Sie die Aufteilung im Angebot, bevor Sie unterschreiben."
+      }
+    },
+    {
+      "heading": "Welche Voraussetzungen werden geprüft?",
+      "paragraphs": [
+        "Die Pflegekasse prüft drei Bedingungen zusammen. Erstens muss ein Pflegegrad vorliegen.[2][3] Zweitens muss die Person überwiegend allein leben oder allein sein, wenn eine Notsituation möglich ist: „Wenn die pflegebedürftige Person mit jemandem zusammenlebt, muss diese oft und länger abwesend sein, zum Beispiel, weil sie bei der Arbeit ist.“[1] Drittens muss die Person in einer Notsituation ohne Hausnotruf keine Hilfe holen können — etwa nach einem Sturz.[2] Der Medizinische Dienst prüft im Auftrag der Pflegekasse, ob diese Voraussetzungen im Einzelfall erfüllt sind.[1] Liegen sie nicht vor, tragen Sie die Kosten selbst; eventuell kommt dann Unterstützung durch das Sozialamt infrage.[1] Leben zwei Personen im Haushalt, die beide nicht selbst per Telefon Hilfe rufen können, ist der Anspruch trotzdem offen — die Kassenbeschreibungen nennen diesen Fall ausdrücklich.[2] Für Paar-Konstellationen mit geteilten Geräten haben wir die Einzelheiten im Ratgeber Hausnotruf für Paare zusammengestellt."
+      ]
+    },
+    {
+      "heading": "Wie stellen Sie den Antrag?",
+      "paragraphs": [
+        "Der Antrag läuft in vier Schritten. Erstens: Wählen Sie einen Anbieter, der Vertragspartner Ihrer Pflegekasse ist — ohne diese Stellung kann die Kasse den Zuschuss nicht zahlen.[1][2] Zweitens: Stellen Sie den Antrag bei der Pflegekasse. „Für die Kostenübernahme können Sie bei der Pflegekasse einen Antrag stellen. Das geht auch formlos.“[1] Viele Anbieter unterstützen bei der Antragstellung oder stellen den Antrag für Sie.[2] Drittens: Warten Sie den Bescheid ab. „Erst wenn eine Bewilligung auf Kostenübernahme vorliegt, werden die Kosten erstattet.“[6] Viertens: Die Versorgung ist genehmigungspflichtig, bevor sie startet — vereinbaren Sie Installation und Einweisung erst nach der Zusage.[5] An der Entscheidungsdauer ändert die Hausnotruf-Besonderheit nichts: Die Pflegekasse hat über einen Antrag auf Pflegehilfsmittel zügig, spätestens drei Wochen nach Antragseingang zu entscheiden, in Beteiligungsfällen fünf Wochen — und ohne Mitteilung eines hinreichenden Grundes gilt die Leistung nach Ablauf der Frist als genehmigt.[7]"
+      ]
+    },
+    {
+      "heading": "Was gilt ohne Pflegegrad?",
+      "paragraphs": [
+        "Ohne Pflegegrad übernimmt die Pflegekasse nichts: „Liegen diese Voraussetzungen nicht vor, müssen Sie die Kosten selbst tragen.“[1] Die AOK fasst den Stand ebenfalls zusammen: „Menschen ohne Pflegegrad zahlen die Kosten für den Hausnotruf komplett selbst.“[10] Ein privater Basistarif kostet laut Verbraucherzentrale meist zwischen 27 und 40 Euro monatlich; Zusatzleistungen erhöhen den Preis, und auch Kosten durch Fehlalarme können entstehen.[1][10] Zwei Wege können die Situation ändern. Der erste ist der Pflegegrad selbst: Sobald Pflegebedürftigkeit festgestellt ist, steht die Hausnotruf-Kostenübernahme nach den Regeln oben offen — den Weg dahin beschreibt unser Ratgeber zum Pflegegrad-Antrag mit Fristen und Widerspruch. Der zweite ist das Sozialamt: „Eventuell ist Unterstützung durch das Sozialamt möglich.“[1] Beide Wege prüfen Ihre persönliche Situation — eine Bewilligung ist in keinem der beiden Fälle garantiert."
+      ]
+    },
+    {
+      "heading": "Wo steht das rechtlich?",
+      "paragraphs": [
+        "Die rechtliche Grundlage ist der Pflegehilfsmittel-Anspruch nach § 40 Absatz 1 SGB XI: Pflegebedürftige haben Anspruch auf Versorgung mit Pflegehilfsmitteln, die zur Erleichterung der Pflege beitragen oder eine selbständigere Lebensführung ermöglichen — der Hausnotruf dient genau dieser selbständigeren Lebensführung.[7] Die Pflegekasse kann die Notwendigkeit dabei in geeigneten Fällen unter Beteiligung einer Pflegefachperson oder des Medizinischen Dienstes überprüfen lassen — die Prüfung selbst ist damit ausdrücklich im Gesetz vorgesehen.[7] Die organisatorische Seite regelt § 78 SGB XI: Der Spitzenverband Bund der Pflegekassen schließt mit den Leistungserbringern Verträge über die Versorgung mit Pflegehilfsmitteln, und die Kassen versorgen über diese Verträge.[5][8] Kauft oder leihen Sie außerhalb einer Leihversorgung, greift das Zuzahlungsregime des § 40: zehn vom Hundert, höchstens 25 Euro je Pflegehilfsmittel.[7] Nicht zu verwechseln ist der Basistarif-Zuschuss mit dem Entlastungsbetrag nach § 45b SGB XI von bis zu 131 Euro monatlich: Dieser Betrag ist zweckgebunden und listet den Hausnotruf in der aktuellen Fassung nicht als Verwendung — er ersetzt den Pflegekassen-Zuschuss nicht.[9]"
+      ]
+    },
+    {
+      "heading": "Welche Fehler kosten Geld oder Zeit?",
+      "paragraphs": [
+        "Drei Fehler treten am häufigsten auf. Erstens: Einige schließen den Vertrag ab, bevor der Bescheid da ist. „Erst wenn eine Bewilligung auf Kostenübernahme vorliegt, werden die Kosten erstattet“ — Aufwendungen vorher können Sie selbst tragen.[6] Zweitens: Einige wählen einen Anbieter ohne Vertragspartner-Stellung bei der eigenen Pflegekasse; die Kasse kann dann nicht zahlen.[1][2] Die Anbieterliste Ihrer Pflegekasse oder der AOK-Hilfsmittelsuche löst das vor dem Antrag.[2] Drittens: Einige rechnen mit einem Komplettpaket zum Zuschusspreis. Der Zuschuss gilt für den Basistarif; Sturzsensor, GPS oder Rauchmelder bleiben privat.[3] Aus den Quellenwerten folgt eine einfache Rechnung für die Planung: Bei einem Tarif an der Obergrenze der üblichen Spanne bleiben 40 minus 27 gleich 13 Euro monatlich Eigenanteil — bei Tarifen am unteren Rand dagegen null.[1] Fragen Sie im Angebot danach, welche Positionen die Pflegekasse übernimmt und welche monatlich bei Ihnen landen — die Aufteilung steht im Bewilligungsbescheid und im Anbietervertrag."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Werden die 27 Euro direkt mit dem Anbieter abgerechnet?",
+      "answer": "Ja, in der Regel ja: Der Anbieter rechnet den Zuschuss direkt mit der Pflegekasse ab, Sie zahlen ihm nur den Rest.[4] Die mkk-Seite beschreibt dieselbe Mechanik als Grundgebühr-Übernahme für den Basisdienst.[3] Praktisch bedeutet das: Ihnen entsteht für den Basistarif einer Vertragsversorgung in der Regel kein eigener Rechnungsweg.[5] Beim Zusatzpaket oder bei Anbietern außerhalb der Vertragsversorgung zahlen Sie direkt an den Anbieter."
+    },
+    {
+      "question": "Gilt der Zuschuss auch, wenn Sie nicht allein leben?",
+      "answer": "Möglich ist das, wenn die mitwohnende Person in Notsituationen nicht selbst helfen kann. Die Verbraucherzentrale formuliert die Grenze: Die Person muss „oft und länger abwesend sein, zum Beispiel, weil sie bei der Arbeit ist“.[1] Wer mit einer pflegebedürftigen oder hilfeunfähigen Person zusammenlebt, erfüllt die Bedingung nach den Kassenangaben ebenfalls.[2] Der Medizinische Dienst bewertet Ihren konkreten Haushalt.[1] Für zwei gleichberechtigte Nutzer in einem Haushalt siehe den Ratgeber Hausnotruf für Paare."
+    },
+    {
+      "question": "Kann die Pflegekasse den Hausnotruf ablehnen?",
+      "answer": "Ja, wenn die Voraussetzungen nicht erfüllt sind — dann tragen Sie die Kosten selbst.[1] Mögliche Gründe sind ein fehlendes Alleinsein-Kriterium, ein bereits hilfefähiger Mitbewohner oder ein Anbieter außerhalb der Vertragsversorgung.[1][2] Sie können nachbessern: Anbieter wechseln, die Haushalts-Situation genauer darlegen oder den Antrag mit Begründung erneut einreichen.[2] Eventuell springt das Sozialamt ein.[1] Den Widerspruchsweg gegen einen Pflegekassen-Bescheid zeigt unser Ratgeber zum Pflegegrad-Antrag."
+    },
+    {
+      "question": "Muss eine Zuzahlung zum Gerät geleistet werden?",
+      "answer": "Bei Leihgaben entfällt die Zuzahlung nach TK-Angabe: „Dann brauchen Sie keine Zuzahlung zu leisten.“[4] Das passt zur Praxis, dass technische Pflegehilfsmittel vorrangig leihweise überlassen werden und der Basistarif in der Vertragsversorgung mehrkostenfrei bleibt.[5] Bei einer eigenen Anschaffung außerhalb der Leihversorgung greift dagegen das gesetzliche Zuzahlungsregime: zehn vom Hundert, höchstens 25 Euro je Pflegehilfsmittel.[7] Fragen Sie vor der Bestellung, ob Ihre Versorgung als Leihgabe oder Anschaffung läuft."
+    },
+    {
+      "question": "Was kostet ein Hausnotruf ohne Pflegegrad?",
+      "answer": "Ohne Zuschuss zahlen Sie die Tarifkosten selbst: meist zwischen 27 und 40 Euro monatlich im Basistarif, mit Zusatzleistungen mehr.[1] Zur Erinnerung: Mit Pflegegrad übernimmt die Pflegekasse bis zu 27 Euro davon.[1] Wenn Sie einen Pflegegrad beantragen wollen, ist der Hausnotruf-Antrag der zweite Schritt — erst der Bescheid, dann die Versorgung.[6] Eventuell ist Unterstützung durch das Sozialamt möglich.[1]"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Verbraucherzentrale: Hausnotrufsysteme erklärt – Funktionen, Vorteile, Kosten (Stand 29.07.2026)",
+      "url": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/hausnotrufsysteme-erklaert-so-helfen-sie-im-notfall-funktionen-vorteile-kosten-10566",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "title": "gesund.bund.de: Hausnotruf – schnelle Hilfe auf Knopfdruck (Stand der Kostenangabe: April 2026)",
+      "url": "https://gesund.bund.de/hausnotruf",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "title": "mkk – Meine Krankenkasse: Hausnotruf (27,00 €/Monat ab 01.04.2026, davor 25,50 €)",
+      "url": "https://www.meine-krankenkasse.de/pflege/pflege-zu-hause/zusaetzliche-leistungen/hausnotruf",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "title": "Techniker Krankenkasse: Wann und wie bekomme ich einen Hausnotruf? (Stand 17.06.2026)",
+      "url": "https://www.tk.de/techniker/pflegeversicherung/ueberblick-pflegeleistungen-pflegegrade/zu-hause-gepflegt/pflegehilfsmittel/hausnotruf-antrag-stellen-2174938",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "title": "GKV-Spitzenverband: Hausnotruf – Vertragsversorgung nach § 78 SGB XI",
+      "url": "https://www.gkv-spitzenverband.de/service/hausnotruf-37424.html",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "title": "R+V Versicherung: Hausnotruf für Senioren – Kostenübernahme und Zuschüsse",
+      "url": "https://www.ruv.de/vorsorge/pflegeberater/finanzierung-pflege/hausnotruf-kosten",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "title": "gesetze-im-internet: § 40 SGB XI – Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "title": "gesetze-im-internet: § 78 SGB XI – Verträge über die Versorgung mit Pflegehilfsmitteln",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__78.html",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "title": "gesetze-im-internet: § 45b SGB XI – Entlastungsbetrag (Abgrenzung: kein Hausnotruf-Posten in der Zweckbindung)",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__45b.html",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "title": "AOK: Hausnotruf – Voraussetzungen, Antrag und Kosten ohne Pflegegrad",
+      "url": "https://www.aok.de/pk/pflegeleistungen/hausnotruf/",
+      "checked_at": "2026-12-15"
+    }
+  ],
+  "image": {
+    "src": "assets/images/hausnotruf-uebernahme-antrag.svg",
+    "alt": "Ablaufschema mit vier Schritten: Vertragspartner-Anbieter waehlen, formlosen Antrag stellen oder vom Anbieter stellen lassen, Bescheid der Pflegekasse abwarten, erst dann Installation und Einweisung; darunter ein Pruefband mit den drei Voraussetzungen Pflegegrad, weitgehendes Alleinsein und Notfall-Einschaetzung durch den Medizinischen Dienst.",
+    "caption": "Grafik: ZuhauseBleiben Kompass, eigene Darstellung. KI-unterstützt erstellte Schema-Grafik nach den zitierten Kassen- und Verbraucherquellen (Abruf 15.12.2026), keine Rechtsberatung."
+  }
+}

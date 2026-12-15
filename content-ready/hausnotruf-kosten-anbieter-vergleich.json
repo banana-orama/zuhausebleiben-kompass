@@ -3,7 +3,7 @@
   "title": "Hausnotruf: Kosten, Anbieter & Vertrag",
   "description": "Was Hausnotruf monatlich kostet, was der Basistarif enthalten muss, wie Pflegekasse, Vertrag und Kündigung zusammenpassen – mit Vergleichscheckliste.",
   "h1": "Hausnotruf: Kosten, Anbieter und was Verträge wirklich enthalten",
-  "intro": "Meist 27 bis 40 Euro monatlich kostet ein Hausnotruf-Basistarif (Verbraucherzentrale-Angabe) — bei Pflegegrad 2 oder höher übernimmt die Pflegekasse davon bis zu 27 Euro pro Monat. Ein Hausnotruf verbindet Sie im Notfall per Knopfdruck mit einer rund um die Uhr besetzten Zentrale, die Hilfe organisiert.[1] Die Verbraucherzentrale nennt für den Basistarif meist 27 bis 40 Euro monatlich; die Pflegekasse kann bei Pflegegrad unter Voraussetzungen bis zu 27 Euro monatlich übernehmen.[1] Wichtiger als der Preis ist der Leistungsumfang: Geräte, Einweisung, Störungsbeseitigung, Reichweite, Einsatzregeln und Kündigungsrecht unterscheiden sich zwischen Anbietern. Dieser Ratgeber zeigt, was in einen Vergleich gehört, und liefert eine Checkliste für das Beratungsgespräch.",
+  "intro": "Meist 27 bis 40 Euro monatlich kostet ein Hausnotruf-Basistarif (Verbraucherzentrale-Angabe) — ab Pflegegrad 1 übernimmt die Pflegekasse davon bis zu 27 Euro pro Monat. Ein Hausnotruf verbindet Sie im Notfall per Knopfdruck mit einer rund um die Uhr besetzten Zentrale, die Hilfe organisiert.[1] Die Verbraucherzentrale nennt für den Basistarif meist 27 bis 40 Euro monatlich; die Pflegekasse kann bei Pflegegrad unter Voraussetzungen bis zu 27 Euro monatlich übernehmen.[1] Wichtiger als der Preis ist der Leistungsumfang: Geräte, Einweisung, Störungsbeseitigung, Reichweite, Einsatzregeln und Kündigungsrecht unterscheiden sich zwischen Anbietern. Dieser Ratgeber zeigt, was in einen Vergleich gehört, und liefert eine Checkliste für das Beratungsgespräch.",
   "sections": [
     {
       "heading": "Wofür die monatliche Gebühr da ist – und was dazugehören sollte",
@@ -159,8 +159,8 @@
         "rows": [
           [
             "Pflegegrad 1",
-            "nicht pauschal zugesichert — Pflegeberatung einschalten.[1]",
-            "Bescheid der Pflegekasse abwarten"
+            "ab Pflegegrad 1: bis zu 27 Euro monatlich netto.[1]",
+            "Voraussetzungen gelten; Bescheid abwarten"
           ],
           [
             "Pflegegrad 2",
@@ -183,11 +183,12 @@
             "Anbieter muss Pflegekassen-Vertragspartner sein.[1]"
           ]
         ],
-        "note": "Die Höhe ist pflegegrad-unabhängig: von Pflegegrad 2 bis 5 bleibt es bei bis zu 27 Euro monatlich netto, Stand seit dem 1. April 2026, geprüft am 04.11.2026."
+        "note": "Die Höhe ist pflegegrad-unabhängig: von Pflegegrad 1 bis 5 bleibt es bei bis zu 27 Euro monatlich netto, Stand seit dem 1. April 2026, geprüft am 15.12.2026."
       },
       "paragraphs_after": [
         "Notrufsysteme gehören zu den technischen Pflegehilfsmitteln; das Bundesgesundheitsministerium nennt sie ausdrücklich als Beispiel neben Pflegebett und Lagerungshilfen, und der Anspruch folgt aus § 40 SGB XI.[2] Liegen die Voraussetzungen nicht vor, tragen Sie die Kosten selbst; eventuell kann das Sozialamt unterstützen.[1] Der Anbieter muss außerdem Vertragspartner Ihrer Pflegekasse sein.[1]",
-        "Rechnen Sie zunächst mit dem vollen Betrag, bis die Übernahme schriftlich bestätigt ist; die Zusatzleistungen bleiben nach Angaben der Verbraucherzentrale privat zu zahlen.[1]"
+        "Rechnen Sie zunächst mit dem vollen Betrag, bis die Übernahme schriftlich bestätigt ist; die Zusatzleistungen bleiben nach Angaben der Verbraucherzentrale privat zu zahlen.[1]",
+        "Wer Voraussetzungen, Antrag und Eigenanteil Schritt für Schritt durchgehen will, findet die Details im [Ratgeber zur Hausnotruf-Kostenübernahme](/hausnotruf-uebernahme-pflegekasse.html)."
       ]
     },
     {
@@ -248,7 +249,7 @@
     },
     {
       "question": "Hausnotruf: Gilt der Zuschuss bei jedem Pflegegrad?",
-      "answer": "Die Höhe ist pflegegrad-unabhängig: Bei Pflegegrad 2 oder höher übernimmt die Pflegekasse für den Basistarif einheitlich bis zu 27 Euro monatlich netto (April 2026); ein höherer Grad – Pflegegrad 3, 4 oder 5 – erhöht den Betrag nicht.[1] Rechtsgrundlage ist § 40 SGB XI, weil der Hausnotruf zu den technischen Pflegehilfsmitteln zählt.[2] Immer nötig bleiben die übrigen Voraussetzungen: Die Person ist fast den ganzen Tag allein und kann im Notfall keine Hilfe über ein handelsübliches Telefon rufen; der Medizinische Dienst prüft das, und der Anbieter muss Vertragspartner der Pflegekasse sein.[1] Beim Pflegegrad 1 oder ohne Pflegegradbescheid lohnt der Weg über die Pflegeberatung: Sie prüft den Einzelfall und bereitet die Begutachtung vor – den Antrag mit Fristen bereitet der Ratgeber zum Pflegegrad-Antrag vor (Link am Seitenanfang)."
+      "answer": "Die Höhe ist pflegegrad-unabhängig: Ab Pflegegrad 1 übernimmt die Pflegekasse für den Basistarif einheitlich bis zu 27 Euro monatlich netto (April 2026); ein höherer Grad – Pflegegrad 2, 3, 4 oder 5 – erhöht den Betrag nicht.[1] Rechtsgrundlage ist § 40 SGB XI, weil der Hausnotruf zu den technischen Pflegehilfsmitteln zählt.[2] Immer nötig bleiben die übrigen Voraussetzungen: Die Person ist fast den ganzen Tag allein und kann im Notfall keine Hilfe über ein handelsübliches Telefon rufen; der Medizinische Dienst prüft das, und der Anbieter muss Vertragspartner der Pflegekasse sein.[1] Ohne Pflegegradbescheid lohnt der Weg über die Pflegeberatung: Sie prüft den Einzelfall und bereitet die Begutachtung vor – den Antrag mit Fristen bereitet der Ratgeber zum Pflegegrad-Antrag vor (Link am Seitenanfang)."
     },
     {
       "question": "Auf welchen Preis darf ich mich bei einem konkreten Anbieter verlassen?",
@@ -269,9 +270,9 @@
   ],
   "sources": [
     {
-      "title": "Verbraucherzentrale: Hausnotrufsysteme erklärt – Funktionen, Vorteile, Kosten",
+      "title": "Verbraucherzentrale: Hausnotrufsysteme erklärt – Funktionen, Vorteile, Kosten (Stand 29.07.2026)",
       "url": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/hausnotrufsysteme-erklaert-so-helfen-sie-im-notfall-funktionen-vorteile-kosten-10566",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-15"
     },
     {
       "title": "Bundesgesundheitsministerium: Pflegehilfsmittel",

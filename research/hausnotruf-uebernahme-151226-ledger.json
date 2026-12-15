@@ -1,0 +1,167 @@
+{
+  "task": "hausnotruf-uebernahme-pflegekasse — Ledger 15.12.2026",
+  "note": "Alle Zitate verbatim aus den heute (2026-12-15) abgerufenen Rohseiten (research/evidence/hausnotruf-uebernahme-151226/). Cleaner beider Seiten identisch: Tags strippen, HTML-Entities dekodieren, U+00AD strippen, Whitespace kollabieren. Gesetze-im-Internet bleibt ISO-8859-1/cp1252; KfW-Lektion betrifft hier keine Quelle.",
+  "checked_at": "2026-12-15",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Verbraucherzentrale: Hausnotrufsysteme erklärt – Funktionen, Vorteile, Kosten (Stand 29.07.2026)",
+      "url": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/hausnotrufsysteme-erklaert-so-helfen-sie-im-notfall-funktionen-vorteile-kosten-10566",
+      "file": "vz.html",
+      "checked_at": "2026-12-15",
+      "quotes": [
+        "Die Kosten liegen im Basistarif meist zwischen 27 und 40 Euro monatlich – je nach Leistung.",
+        "Mit Pflegegrad übernimmt die Pflegekasse bis zu 27 Euro monatlich.",
+        "Seit dem 1. April 2026 liegen die bei 27 Euro monatlich.",
+        "Bereitstellung des Geräts",
+        "Installation und Einweisung",
+        "24-Stunden-Erreichbarkeit der Notrufzentrale",
+        "Das geht auch formlos.",
+        "Wenn ein Pflegegrad vorhanden ist und die beantragende Person fast den ganzen Tag allein ist.",
+        "Wenn die pflegebedürftige Person mit jemandem zusammenlebt, muss diese oft und länger abwesend sein, zum Beispiel, weil sie bei der Arbeit ist.",
+        "Der Medizinische Dienst prüft für die Pflegekasse, ob die Voraussetzungen erfüllt sind.",
+        "Liegen diese Voraussetzungen nicht vor, müssen Sie die Kosten selbst tragen.",
+        "Eventuell ist Unterstützung durch das Sozialamt möglich.",
+        "Der Hausnotrufanbieter muss Vertragspartner der Pflegekasse sein.",
+        "Stand: 29. Juli 2026"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "gesund.bund.de: Hausnotruf – schnelle Hilfe auf Knopfdruck (BZgA-Bundesseite)",
+      "url": "https://gesund.bund.de/hausnotruf",
+      "file": "gesundbund.html",
+      "checked_at": "2026-12-15",
+      "quotes": [
+        "Die gesetzliche Pflegeversicherung kann auf Antrag zurzeit Kosten von bis zu 27 Euro monatlich übernehmen.",
+        "man einen Pflegegrad besitzt",
+        "Der Basistarif kostet monatlich durchschnittlich 27 Euro (Stand: April 2026).",
+        "muss der Anbieter des Hausnotrufs von dieser anerkannt sein"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "mkk (Meine Krankenkasse): Hausnotruf – Leistung 27,00 €/Monat, davor 25,50 €",
+      "url": "https://www.meine-krankenkasse.de/pflege/pflege-zu-hause/zusaetzliche-leistungen/hausnotruf",
+      "file": "mkk.html",
+      "checked_at": "2026-12-15",
+      "quotes": [
+        "die monatliche Grundgebühr für den Basisdienst in Höhe von 27,00 € pro Monat (ab 01.04.2026 - davor 25,50 € pro Monat)",
+        "Kosten für zusätzliche Komfortfunktionen (z.B. Sturzsensor, GPS, Rauchmelder) müssen privat getragen werden.",
+        "Es liegt ein Pflegegrad vor.",
+        "Die pflegebedürftige Person lebt allein oder ist überwiegend allein.",
+        "Die pflegebedürftige Person ist aufgrund von gesundheitlicher Einschränkungen jederzeit auf schnelle Hilfe angewiesen."
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Techniker Krankenkasse: Wann und wie bekomme ich einen Hausnotruf? (Stand 17.06.2026)",
+      "url": "https://www.tk.de/techniker/pflegeversicherung/ueberblick-pflegeleistungen-pflegegrade/zu-hause-gepflegt/pflegehilfsmittel/hausnotruf-antrag-stellen-2174938",
+      "file": "tk.html",
+      "checked_at": "2026-12-15",
+      "quotes": [
+        "Sie können einen Hausnotruf bekommen, wenn Sie mindestens Pflegegrad 1 haben.",
+        "Wir bezuschussen einen Hausnotruf in der Regel mit 27 Euro im Monat",
+        "Diesen Betrag rechnet der Anbieter direkt mit uns ab.",
+        "Bei Leihgaben entfällt die Zuzahlung",
+        "Dann brauchen Sie keine Zuzahlung zu leisten.",
+        "Sie selbst leisten für technische Pflegehilfsmittel nur die gesetzliche Zuzahlung."
+      ]
+    },
+    {
+      "id": 5,
+      "title": "GKV-Spitzenverband: Hausnotruf (Vertragsversorgung, § 78 SGB XI)",
+      "url": "https://www.gkv-spitzenverband.de/service/hausnotruf-37424.html",
+      "file": "gkv.html",
+      "checked_at": "2026-12-15",
+      "quotes": [
+        "Nach § 78 Abs.1 SGB XI haben Versicherte Anspruch auf Versorgung mit Pflegehilfsmitteln entsprechend dem Pflegehilfsmittelverzeichnis.",
+        "Dieser umfasst auch die Versorgung mit Hausnotrufsystemen.",
+        "Vor der erstmaligen Inanspruchnahme eines Hausnotrufsystems haben die Leistungserbringer die Versicherten zu beraten und grundsätzlich mehrkostenfrei mit einem Hausnotrufsystem zu versorgen.",
+        "Dies ist genehmigungspflichtig."
+      ]
+    },
+    {
+      "id": 6,
+      "title": "R+V Versicherung: Hausnotruf für Senioren – Kostenübernahme und Zuschüsse",
+      "url": "https://www.ruv.de/vorsorge/pflegeberater/finanzierung-pflege/hausnotruf-kosten",
+      "file": "ruv.html",
+      "checked_at": "2026-12-15",
+      "quotes": [
+        "Bereits ab Pflegegrad 1 übernimmt die Pflegeversicherung die monatlichen Kosten für den Basistarif.",
+        "der Zuschuss fällt bei allen Pflegegraden gleich aus",
+        "Eventuell anfallende Zusatzleistungen müssen jedoch selbst bezahlt werden.",
+        "Erst wenn eine Bewilligung auf Kostenübernahme vorliegt, werden die Kosten erstattet."
+      ]
+    },
+    {
+      "id": 7,
+      "title": "gesetze-im-internet: § 40 SGB XI – Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen (konsolidierte Fassung)",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
+      "file": "gii-sgb11-40.html",
+      "checked_at": "2026-12-15",
+      "quotes": [
+        "Pflegebedürftige haben Anspruch auf Versorgung mit Pflegehilfsmitteln, die zur Erleichterung der Pflege oder zur Linderung der Beschwerden des Pflegebedürftigen beitragen oder ihm eine selbständigere Lebensführung ermöglichen, soweit die Hilfsmittel nicht wegen Krankheit oder Behinderung von der Krankenversicherung oder anderen zuständigen Leistungsträgern zu leisten sind.",
+        "Die Pflegekasse kann in geeigneten Fällen die Notwendigkeit der Versorgung mit den beantragten Pflegehilfsmitteln unter Beteiligung einer Pflegefachperson oder des Medizinischen Dienstes überprüfen lassen.",
+        "Versicherte, die das 18. Lebensjahr vollendet haben, haben zu den Kosten der Pflegehilfsmittel mit Ausnahme der Pflegehilfsmittel nach Absatz 2 eine Zuzahlung von zehn vom Hundert, höchstens jedoch 25 Euro je Pflegehilfsmittel an die abgebende Stelle zu leisten.",
+        "Die Pflegekasse hat über einen Antrag auf Pflegehilfsmittel oder Zuschüsse zu wohnumfeldverbessernden Maßnahmen zügig, spätestens bis zum Ablauf von drei Wochen nach Antragseingang",
+        "Erfolgt keine Mitteilung eines hinreichenden Grundes, gilt die Leistung nach Ablauf der Frist als genehmigt."
+      ],
+      "note": "Fassungs-Check 15.12.: Abs. 3 Satz 4 = 10 %/max 25 € (konsistent zum Gist-Fix 14.12); Abs. 4 = Wohnumfeld (4.180/16.720); § 40 trägt KEINE ab-PG1-Erhaltungsklausel mehr — die ab-PG1-Aussage wird daher nur über die Kassen-Quellen [3][4][6] belegt, nicht über eine Paragraphen-Zeile."
+    },
+    {
+      "id": 10,
+      "title": "AOK: Hausnotruf – Voraussetzungen, Antrag, Kosten ohne Pflegegrad (Aktualisiert 29.10.2025)",
+      "url": "https://www.aok.de/pk/pflegeleistungen/hausnotruf/",
+      "file": "aok.html",
+      "checked_at": "2026-12-15",
+      "quotes": [
+        "Menschen ohne Pflegegrad zahlen die Kosten für den Hausnotruf komplett selbst.",
+        "Ebenso können Kosten durch Fehlalarme entstehen.",
+        "Sobald Sie sich für einen Hausnotrufanbieter entschieden haben, stellt dieser den Antrag bei der Pflegekasse für Sie.",
+        "Alternativ können Sie auch selbst den Antrag formlos stellen",
+        "Die Pflegekasse beteiligt sich an den Kosten für den Hausnotruf, wenn folgende Voraussetzungen erfüllt sind:",
+        "die monatliche Miete sowie den Abbau des Geräts, sollte es nicht mehr benötigt werden"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "gesetze-im-internet: § 45b SGB XI – Entlastungsbetrag (Abgrenzung: kein Hausnotruf-Posten)",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__45b.html",
+      "file": "gii-sgb11-45b.html",
+      "checked_at": "2026-12-15",
+      "quotes": [
+        "Pflegebedürftige in häuslicher Pflege haben Anspruch auf einen Entlastungsbetrag in Höhe von bis zu 131 Euro monatlich.",
+        "Der Betrag ist zweckgebunden einzusetzen"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "gesetze-im-internet: § 78 SGB XI – Verträge über die Versorgung mit Pflegehilfsmitteln",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__78.html",
+      "file": "gii-sgb11-78.html",
+      "checked_at": "2026-12-15",
+      "quotes": [
+        "Der Spitzenverband Bund der Pflegekassen schließt mit den Leistungserbringern oder deren Verbänden Verträge über die Versorgung der Versicherten mit Pflegehilfsmitteln, soweit diese nicht nach den Vorschriften des Fünften Buches über die Hilfsmittel zu vergüten sind."
+      ]
+    }
+  ],
+  "absenzen": [
+    {
+      "note": "Entlastungsbetrag (§ 45b SGB XI, 131 €) nennt in dieser Fassung KEINE Hausnotruf-Verwendung — Artikel darf ihn daher nicht als Hausnotruf-Route darstellen",
+      "file": "gii-sgb11-45b.html",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__45b.html",
+      "needle_absent": "Hausnotruf"
+    },
+    {
+      "note": "Konsolidierter § 40 trägt KEINE 'ab Pflegegrad 1'-Erhaltungsklausel mehr (Fassungs-Check) — ab-PG1-Aussagen nur über Kassen-Quellen belegen, nie als Paragraphen-Zeile ausgeben",
+      "file": "gii-sgb11-40.html",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
+      "needle_absent": "ab Pflegegrad 1"
+    }
+  ],
+  "arithmetik": [
+    {"check": "mkk-Betragsentwicklung konsistent mit VZ/gii-Systematik", "assertion": "25,50 (vor 01.04.2026) < 27,00 (ab 01.04.2026) = Betragsstand, den VZ mit 'Seit dem 1. April 2026' und gesund.bund.de mit '(Stand: April 2026)' decken", "result": "PASS"},
+    {"check": "27 € Zuschuss vs. VZ-Basistarif-Spanne 27–40 €", "assertion": "Unterkante der Spanne = Zuschusshöhe → Basis-Tarif am Zuschusswert bei Vertragsanbietern gedeckt, Mehrkosten nur oberhalb", "result": "PASS"}
+  ]
+}
