@@ -1,0 +1,62 @@
+# Verhinderungspflege 2026 nach Pflegegrad? – amtlich belegte Tabelle (Stand 15.12.2026)
+
+**Letzte Prüfung:** 2026-12-15 (gesetze-im-internet.de §§ 39/41/42a/37 SGB XI, BAnz-Bek. v. 14.11.2024, Bundestags-Drucksache 21/9687)
+
+## Wichtig: nicht pflegegrad-gestaffelt
+
+Verhinderungspflege hat **keine Beträge nach Pflegegrad**. Die Höhe hängt davon ab, **wer** die Ersatzpflege übernimmt (§ 39 SGB XI, Fassung seit 1. Juli 2025):
+
+## Verhinderungspflege: die Höchstbeträge
+
+| Wer übernimmt die Ersatzpflege? | Höchstbetrag je Kalenderjahr |
+|---|---|
+| Pflegedienst oder andere nicht nahestehende Personen | bis zu **3.539 €** (Gemeinsamer Jahresbetrag, gemeinsam mit Kurzzeitpflege) |
+| Nahe Angehörige/Wohnungsgenossen, **erwerbsmäßig** | bis zu **3.539 €** |
+| Nahe Angehörige, **nicht erwerbsmäßig** | regelmäßig **Pflegegeldbetrag für bis zu 2 Monate** (siehe unten) + notwendige Aufwendungen auf Nachweis darüber hinaus |
+
+## Referenz: Pflegegeld je Monat (§ 37 SGB XI, Grundlage für nahe Angehörige)
+
+| Pflegegrad | Pflegegeld/Monat | 2 Monate (nahe Angehörige) |
+|---|---|---|
+| Pflegegrad 2 | 347 € | 694 € |
+| Pflegegrad 3 | 599 € | 1.198 € |
+| Pflegegrad 4 | 800 € | 1.600 € |
+| Pflegegrad 5 | 990 € | 1.980 € |
+
+## Regeln (§ 39 SGB XI)
+
+- Längstens **8 Wochen je Kalenderjahr**; mindestens Pflegegrad 2.
+- **Kein vorheriger Antrag** nötig; Erstattung mit Kostennachweis bis zum Ablauf des Folgejahres.
+- Der **Gemeinsame Jahresbetrag von 3.539 €** gilt zusammen für Verhinderungspflege UND Kurzzeitpflege (§ 42a SGB XI) – was einer Leistung verbraucht, fehlt der anderen.
+- Pflegegeld läuft während der Verhinderungspflege für bis zu 8 Wochen zur Hälfte weiter (§ 37 Abs. 3 SGB XI).
+- Tagespflege ist daneben unbegrenzt nutzbar (keine Anrechnung, § 41 Abs. 3 SGB XI).
+
+## Tages-/Nachtpflege zum Vergleich (§ 41 Abs. 2 SGB XI, je Kalendermonat)
+
+| Pflegegrad | Gesamtwert/Monat |
+|---|---|
+| Pflegegrad 2 | 721 € |
+| Pflegegrad 3 | 1.357 € |
+| Pflegegrad 4 | 1.685 € |
+| Pflegegrad 5 | 2.085 € |
+
+Pflegekasse übernimmt die pflegebedingten Aufwendungen inkl. Betreuung, medizinischer Behandlungspflege und Beförderung; Unterkunft, Verpflegung und Investitionskosten trägt die Familie privat.
+
+## Änderung ab 1. Januar 2027 geplant (PNOG – Bundestagsbeschluss 11.12.2026, Bundesrat voraussichtlich 18.12.2026)
+
+- Der Gemeinsame Jahresbetrag **entfällt**. Für Kurzzeitpflege samt Akutversorgung ist ein **Überbrückungsbetrag von bis zu 3.539 €/Jahr** vorgesehen.
+- Verhinderungspflege bleibt eigener Anspruch (künftig **§ 39b SGB XI**) mit pflegegrad-gestaffelten Jahresbeträgen: **1.100 € (PG 2), 1.650 € (PG 3), 2.375 € (PG 4), 3.000 € (PG 5)**.
+- Nahe Angehörige ohne Erwerbsmäßigkeit: bisheriger Rahmen (2 Monatspflegegelder + Nachweis-Aufwendungen) bleibt.
+- Tagespflege-Beträge und der Entlastungsbetrag bleiben unverändert.
+- Dynamisierung 2028 entfällt; ab 2029 jährliche Inflationsanpassung. Pflegegeld steigt zum 1.1.2028 auf **356/608/809/999 €** (PG 2–5).
+- Bis zum Abschluss des Verfahrens können sich Inhalte und Termine noch ändern.
+
+## Quellen
+
+- §§ 39/41/42a/37 SGB XI: https://www.gesetze-im-internet.de/sgb_11/__39.html (Abruf 15.12.2026)
+- § 42a SGB XI (Gemeinsamer Jahresbetrag): https://www.gesetze-im-internet.de/sgb_11/__42a.html (Abruf 15.12.2026)
+- BMG-Bek. Leistungsbeträge ab 01.01.2025 (BAnz AT 12.12.2024 B7): https://www.gesetze-im-internet.de/sgb11_30bek_2025/BJNR634700024.html (Abruf 15.12.2026)
+- Bundestags-Drucksache 21/9687 (PNOG, beschlossen 11.12.2026): https://dip21.bundestag.de/dip21/btd/21/096/2109687.pdf (Abruf 15.12.2026)
+- Vollständiger Überblick mit Entscheidungsmatrix: https://zuhausebleiben-kompass.de/verhinderungspflege-tagespflege-ueberblick.html
+
+*Erstellt von [zuhausebleiben-kompass.de](https://zuhausebleiben-kompass.de/) — keine individuelle Rechtsberatung.*
