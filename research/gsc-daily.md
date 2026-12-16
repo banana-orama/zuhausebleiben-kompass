@@ -1445,3 +1445,98 @@ Rausgefallen gegenüber 14.12-Fenster: **keine**. Rückkehr aus früheren Fenste
 - **Kündigungs-Muster-Kopierblock ist bereits LIVE (14.12, Commit 8f9660f, CI 49273595980)** — der Run kannte das noch nicht (Fenster endete 13.12). Empfehlung 4 damit erledigt; Erfolgsmessung: erste qp-Impressionen auf /hausnotruf-kuendigen.html (Basis 0/60d).
 - **PG2-Regel gebucht:** 2. voll lesbare Messung 27.0 ≥26 → ≤20-Band als transient. Antrag-Zeile kein Hebel — kein weiterer Edit, Band läuft.
 - **„hausnotruf paket“ 1/7.0 = erste Page-1-Position im Hausnotruf-Space** — Paket-FAQ-Buchung bei 3+ Imps (1-Imp-Regel).
+
+---
+
+## 2026-12-16 — Fenster 2026-12-06 bis 2026-12-14
+
+API-Antwort: **25 Query-Zeilen (rowLimit 25 erstmals erreicht — die Top-25-Kante schneidet heute zusätzliche Long-Tail-Zeilen ab)**, 3 Seiten-Zeilen (rowLimit 15). Summe Query-Impressionen: **45 — neuer Reihen-Rekord** (bisher 44 an 01./15.12), Clicks: 0. Summe Seiten-Impressionen: 47, Clicks: 0. Differenz 2 (ergänzende/anonyme Queries unterhalb Top-25; zusammen mit 15.12 kleinster Wert der Reihe).
+
+**Hinweis: 0 Clicks im sechzehnten Fenster in Folge.**
+
+### SERP-Provenanz heute
+
+GSC-API fehlerfrei (Token 1. Versuch, CLOUDSDK_PYTHON-Fix aktiv, alle 3 Calls HTTP 200 — query/page/qp-Cross-Dim via research/gsc_daily_161226.py + research/gsc_qp_161226.py; Werte konsistent mit dem Vorab-cURL-Pull, Filter-Lektion 08.12 beachtet). Such-Backend: Kompositions-Proxys für alle 4 Check-Queries („hausnotruf kosten pflegegrad 2" und „hausnotruf paket" im keenable-Format; „patronus-uhr kosten" und „hausnotrufknopf kosten" auf exa-Basis inkl. aclick-/Organik-Zeilen) — kein Google-Rangbild. URL-Inspection-API nicht re-getestet (Stand: Method-404); die GSC-UI-Abdeckungs-/Index-Diagnose bleibt blockiert (kein Login im Vault).
+
+### Top-Queries (Impressionen, Position, Clicks)
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| badumbau | 6 | 53 | 0 |
+| badumbau barrierefrei | 3 | 46.3 | 0 |
+| barrierefreier badumbau | 3 | 76.7 | 0 |
+| barrierefreies bad umbau | 3 | 51 | 0 |
+| badumbau behindertengerecht | 2 | 70.5 | 0 |
+| barrierefrei umbauen | 2 | 41 | 0 |
+| caritas hausnotruf kosten | 2 | 62 | 0 |
+| hausnotruf ab pflegegrad 1 | 2 | 74 | 0 |
+| hausnotruf caritas kosten | 2 | 66 | 0 |
+| hausnotrufknopf kosten | 2 | 71.5 | 0 |
+| kostenübernahme hausnotruf | 2 | 35 | 0 |
+| kündigung malteser hausnotruf | 2 | 68.5 | 0 |
+| patronus-uhr kosten | 2 | 64 | 0 |
+| hausnotruf anbieter | 1 | 71 | 0 |
+| hausnotruf kosten pflegegrad 2 | 1 | 4.0 | 0 |
+| hausnotruf paket | 1 | 7.0 | 0 |
+| hausnotruf preis | 1 | 18.0 | 0 |
+| hausnotruf vergleich | 1 | 54 | 0 |
+| hausnotrufe im vergleich | 1 | 75 | 0 |
+| kosten für treppenlift | 1 | 72 | 0 |
+| kosten hausnotruf asb | 1 | 73 | 0 |
+| malteser hausnotruf kosten pflegegrad 2 | 1 | 94 | 0 |
+| malteser hausnotruf kündigen | 1 | 79 | 0 |
+| malteser notruf kosten | 1 | 90 | 0 |
+| vergleich hausnotruf | 1 | 50 | 0 |
+
+### Top-Seiten
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| /hausnotruf-kosten-anbieter-vergleich.html | 27 | 61.7 | 0 |
+| /bad-umbau-barrierefrei.html | 19 | 55.9 | 0 |
+| /treppenlift-kosten.html | 1 | 72 | 0 |
+
+### NEUE Queries (nicht in vorherigen Einträgen dieser Datei)
+
+**3 neue Queries** (skriptverifiziert gegen alle Top-Query-Tabellen der Datei, 47 distinct; qp-Zuordnung je Zeile per Cross-Dim-Pull abgesichert):
+
+1. **„hausnotrufknopf kosten"** (2 Imp, Pos 71.5) — qp: Vergleichsseite. Geräte-Begriff generisch („Notrufknopf" ohne Verbandsmarke — bisher nur „malteser notrufknopf kosten" als Einzelzeile).
+2. **„patronus-uhr kosten"** (2 Imp, Pos 64) — qp: Vergleichsseite. Erste produkt-spezifische NEU-Query der Messreihe (Notrufuhr-Gerät mit Abo-Modell).
+3. **„vergleich hausnotruf"** (1 Imp, Pos 50) — qp: Vergleichsseite. 4. Wortform des Vergleichs-Clusters.
+
+Rausgefallen gegenüber 15.12-Fenster: **„hausnotruf kündigen"** (1/87 — der 9-Listing-Streak auf der Vergleichsseite endet; bei 1-Imp-Sample als Flackern lesbar) und **„kosten malteser hausnotruf"** (1/94). Zeilenrechnung: 24 − 2 + 3 = 25; skriptgeprüft.
+
+### Bewegung im Verlauf (Fenster übergreifend)
+
+- **„hausnotruf kosten pflegegrad 2" 2/27.0 → 1/4.0 — neue Bestmarke der gesamten Messreihe** (bisherige Bestwerte: 5.3 / 7.0 / 11.0), qp: Vergleichsseite. Reihe: …26.4×4 → 17.0 → 19.3 → 27.0 → 4.0; Imp-Reihe 5→4→3→2→1. Die 15.12-Regel („2. voll lesbare Messung ≥ 26 → ≤20-Band als transient dokumentieren") **FEUERT NICHT** (4.0 < 26) — das Regime ist stattdessen Extremvolatilität bei schrumpfender Basis („Position ↑ bei Imp ↓" am Extrem, 10.12-Muster). Der 4.0-Messwert liegt vollständig **vor** Briefing 47 (Ratgeber + Echo-Korrektur live 15.12 12:50, Fenster endet 14.12) — keine Zuschreibung möglich; 1-Imp-Sample, kein Wirkungsurteil.
+- **NEU-Geräte-Subfamilie**: „hausnotrufknopf kosten" 2/71.5 + „patronus-uhr kosten" 2/64 = 4 Imp über 2 Zeilen — erste impressionstragende Geräte-/Knopf-Kosten-Familie der Messreihe.
+- „hausnotruf paket" unverändert 1/7.0 — **2. konsekutive Page-1-Messung bei exakt gleicher Position**; Paket-FAQ-Buchungs-Regel (3+ Imps) weiter nicht erfüllt.
+- **Bad-Cluster auf Reihen-Hoch: 19 Imp über 6 Zeilen** (Vortag 17). „barrierefreies bad umbau" 2/68.5 → 3/51 (Imps + Position ↑); „badumbau barrierefrei" exakt 3/46.3 wie Vortag (Bestwert-Band gehalten); „barrierefreier badumbau" exakt 3/76.7; Head-Term „badumbau" 5/50.8 → 6/53 (Imp+1, Position leicht zurück — Kriterium < 50 weiter nicht erfüllt, Band bleibt gemäß 12.12-Regel geschlossen).
+- Kündigen-Cluster: „hausnotruf kündigen" rausgefallen; Cluster jetzt 2 Varianten/3 Imp („kündigung malteser hausnotruf" 2/68.5 und „malteser hausnotruf kündigen" 1/79 exakt unverändert). Der Muster-Kopierblock (live 14.12, 8f9660f) war im Fenster ~0 Tage lesbar — erste voll lesbare Messung im nächsten Fenster; Erfolgsmessung: erste qp-Zeile auf /hausnotruf-kuendigen.html (60d-Basis 0).
+- Rückläufig: „kostenübernahme hausnotruf" 3/27.0 → 2/35 (aus dem Grenzfall-Band gefallen; 8. Messung), „hausnotruf anbieter" 2/60.5 → 1/71, „hausnotruf vergleich" 2/46.5 → 1/54. Exakt stabil: „hausnotruf preis" 1/18.0 (5. Messung), „hausnotruf ab pflegegrad 1" 2/74, Caritas-Space 4 Imp (2/62 + 2/66), ASB-Wortform 1/73.
+- Malteser-Brand-Cluster 4 Varianten/5 Imp (68.5–94) — Priorität unverändert niedrig. Vergleichs-Wortfamilie jetzt 3 Formen/3 Imp (1/50 NEU + 1/54 + 1/75); „hausnotruf-anbieter" (Bindestrich-Variante) weiter abwesend.
+- Cluster-Summen: Hausnotruf-Space 18 Zeilen/25 Imp (Vortag 17/26), Bad-Space 6/19 (Vortag 6/17 — Reihen-Hoch), Treppenlift 1/1 (±0).
+- Seiten: **/bad-umbau 17 → 19 Imp — bestes Imp-Niveau seit dem 08.12-Fenster (21)** bei Ø 55.9 (zweitbest seit 11.12/55.4); /hausnotruf-vergleich 28 → 27 Imp (weiter im Rekord-Band 27–30) bei **Ø 61.7 — schwächster Wert seit dem 03.12-Fenster (63.6)**; /treppenlift unverändert 1/72 (8. Messung nach der Rückkehr); „/" 3. Fenster ohne Tageszeile (Brand-/Navigationssignal-Flackern, 60d-Bild vorhanden, keine Aktion).
+
+### Diagnose (Buchführung nach 13./15.12-Regeln)
+
+- **„wie plane ich ein barrierefreies badezimmer?" — 5. Fenster in Folge abwesend** → die 15.12-Schlussregel feuert: Fall als **„Query veraltet" geschlossen** (Imp-Basis seit Ende November null; die 60d-Lektüre vom 15.12 entlastet /bad-umbau als Seite). Keine weitere Beobachtung nötig.
+- Treppenlift: „treppenlift kostenrechner" **12. Fenster** ohne eigenen Imp-Nachweis; Seite 1/72 unverändert — die 07.12-Umplanungs-Bedingung (~2 Wochen nahe-0 → Wartung/Rückbau-FAQ, erst nach Index-Diagnose) läuft weiter (8 Einzeln-Imps über 8 Fenster = nicht strikt nahe-0).
+
+### Page-2-Chancen (Impressionen > 5 UND Position 11-30)
+
+**Keine Zeile erfüllt den Filter** (Imp>5 ∧ Pos 11-30) — Grenzfälle:
+
+- Grenzfall: „hausnotruf preis" — 1 Imp, Pos 18.0 (5. Messung, exakt konstant)
+- Aus dem Grenzfall-Band gefallen: „kostenübernahme hausnotruf" (2/35 — Position außerhalb)
+- Über dem Band (Page 1): „hausnotruf kosten pflegegrad 2" 1/4.0 und „hausnotruf paket" 1/7.0 (2. Messung) — beide bei 1-Imp-Sample.
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-16 — Basis: Kompositions-Proxys; siehe Provenanz)
+
+1. **„hausnotruf kosten pflegegrad 2" (1 Imp, Pos 4.0 — Bestmarke ohne Wirkungsurteil)**: 1-Imp-Regel → **kein Edit**. Proxy-SERP: die Top-4 tragen durchgehend „Pflegegrad 2 + Kosten" im Titel, davon zwei mit STALE-Preisen (25,50 € = Vor-01.04.2026-Rate); die korrekt pflegegrad-unabhängigen 27-€-Framings ranken dahinter. Briefing 47 (Ratgeber „hausnotruf-uebernahme-pflegekasse": ab PG 1 bis 27 € netto „davor 25,50", live 15.12 12:50) ist exakt auf dieses SERP-Muster kalibriert. → **Erfolgsmessung in den nächsten 2-3 Fenstern: qp-Zuordnung der PG-Familie (PG2/PG1/kostenübernahme)** — konsolidiert die Family auf den neuen Ratgeber, ist das der erste Lesepunkt; bleibt sie auf der Vergleichsseite, misst das Band weiter das Antrag-Zeilen-Ökosystem. ≤20-Band-Regime bleibt offen (transient-Regel nicht gefeuert).
+2. **„hausnotruf paket" (1 Imp, Pos 7.0, 2. konsekutive Messung)**: Messband weiter (1-Imp-Regel); die Paket-FAQ-Buchung bei 3+ Imps bleibt gebucht (15.12-Nachtrag). Proxy-SERP: Top-8 ausnahmslos Anbieter-/Verbands-Paketseiten (SHS, Johanniter Basis/Komfort/Premium ab 27/55/85 €, DRK ×3, Malteser 27/60,40/64,90 €, bpa 49 € einmalig + 27 €/Monat, BRK Paketfinder) — **keine neutrale Vergleichsseite außer uns** (Pos 7). Der White-Space-Befund stützt die geplante Paket-/Tarif-FAQ; keine Aktion jetzt.
+3. **NEU-Geräte-Subfamilie „patronus-uhr kosten" (2/64) + „hausnotrufknopf kosten" (2/71.5)**: 2-Imp-Regel → **kein Edit**; als Wachstums-Messband führen. Patronus-SERP: Brand-dominiert (Ads auf die exakte Query gebucht, offizielle Preis-/Kostenübernahme-Seiten, Retail 49 €/Monat bzw. 89 € Gerät); Knopf-SERP: VZ-Ratgeber (Stand 29.07.2026) + Verbands-Pakettabellen — Komposition = Service-Kosten mit Pakettabellen, die die Vergleichsseite bereits trägt. → **Trigger (neu gebucht): kumuliert die Knopf-/Geräte-Familie über 2 Fenster ≥ 6 Imp → Gerätekosten-/Zubehör-Spalte in der 7-Verbände-Tabelle prüfen** (nur bereits belegte Anbieter-Zeilen), nicht in diesem Job.
+4. **Auflösung des 10.12-Open-Items „30,35 €"**: patronus-uhr.de/kostenuebernahme nennt „bis zu 30,35 € monatlich" = **die alte Brutto-Rate (25,50 € × 1,19, gültig bis 31.03.2026)** — keine zusätzliche Zuschussstufe, sondern stale Brutto-Darstellung (aktuelles Brutto 32,13 € bei 27 € netto; identische netto/brutto-Logik bei RUV und DRK-HNR bestätigt). Die 27-€-netto-Quellenkette bleibt unverändert maßgeblich; der 10.12-Vorbehalt ist damit erledigt — reiner Buchführungseintrag, kein Content-Edit.
+5. **Stabilitätsband**: Head-Term „badumbau" 6/53 — Kriterium < 50 weiter nicht erfüllt, Band bleibt geschlossen (12.12-Regel „nicht nachschieben"); Bad-Seite mit 19 Imp/Ø 55.9 als positives Cluster-Messband. Kündigen-Cluster: Streak-Bruch bei 1-Imp-Sample als Flackern lesen — Kopierblock-Messung ab nächstem Fenster (qp-Zeile /hausnotruf-kuendigen.html). Treppenlift unverändert (12. Fenster kostenrechner-Abwesenheit, 07.12-Bedingung läuft); „/" 3. Fenster ohne Zeile. Vergleichs-Wortfamilie 3 Imp — Trigger (< 6 Imp über 2 Fenster) nicht erfüllt.
+
+(Pull-Scripts: research/gsc_daily_161226.py, research/gsc_qp_161226.py — uncommitted wie gehabt, nicht Teil dieses Commits.)
