@@ -1,0 +1,79 @@
+Deutscher Bundestag
+
+Drucksache 21/9139
+
+21. Wahlperiode
+
+11.11.2026
+
+Beschlussempfehlung und Bericht
+des Finanzausschusses (7. Ausschuss)
+
+a) zu dem Gesetzentwurf der Bundesregierung
+– Drucksache 21/8283 –
+
+Entwurf eines Jahressteuergesetzes 2026
+
+b) zu dem Gesetzentwurf der Abgeordneten Thomas Fetsch, Kay Gottschalk,
+Hauke Finger, weiterer Abgeordneter und der Fraktion der AfD
+– Drucksache 21/3025 –
+
+Entwurf eines Gesetzes zur Änderung der Abgabenordnung
+
+A. Problem
+Zu Buchstabe a
+In verschiedenen Bereichen des deutschen Steuerrechts hat sich fachlich gebotener Gesetzgebungsbedarf ergeben. Dies betrifft insbesondere notwendige Anpassungen an EU-Recht und EuGH-Rechtsprechung sowie Reaktionen auf Rechtsprechung des Bundesfinanzhofs.
+Daneben besteht ein Erfordernis zur Regelung von Verfahrens- und Zuständigkeitsfragen, zu Folgeänderungen, Anpassungen aufgrund von vorangegangenen
+Gesetzesänderungen und von Fehlerkorrekturen.
+Zu Buchstabe b
+Der Gesetzentwurf der Fraktion der AfD problematisiert, dass Rechtsanwältinnen
+und Rechtsanwälte seit dem 01.01.2022 verpflichtet sind, das besondere elektronische Anwaltspostfach (beA) in der Kommunikation mit allen Gerichten aktiv
+zu nutzen. Passivnutzungspflicht besteht bereits seit dem Jahr 2016. Darüber hinaus besteht die Berufspflicht, im beA eingehende Nachrichten gemäß § 31a Absatz 6 BRAO zur Kenntnis zu nehmen. Die Bundesrechtsanwaltskammer ist gemäß § 20 Absatz 1 RAVPV gehalten, das beA auf der Grundlage des OSCI-Pro­
+
+Drucksache 21/9139
+
+–2–
+
+Deutscher Bundestag – 21. Wahlperiode
+
+tokollstandards zu betreiben, um die Kommunikation mit Gerichten, Behörden,
+Unternehmen, Organisationen sowie Bürgerinnen und Bürgern zu gewährleisten.
+Der OSCI ist der Übermittlungsstandard, den die Koordinierungsstelle für ITStandards (KoSIT) im Auftrag des IT-Planungsrats für den Bereich des EGovernments betreibt. Gemäß § 19 Absatz 2 RAVPV kann das besondere elektronische Anwaltspostfach auch der elektronischen Kommunikation mit anderen
+Personen oder Stellen dienen. Innerhalb der EGVP-Infrastruktur ist die Kommunikation zwischen den verschiedenen besonderen elektronischen Postfächern vorgesehen. § 6 Absatz 2 Nummer 2 ERVV regelt ausdrücklich, dass das besondere
+elektronische Behördenpostfach für andere Inhaber von besonderen elektronischen Postfächern adressierbar sein muss. Eine Beschränkung auf gerichtliche
+Verfahren sieht diese Vorschrift gerade nicht vor.
+Steuerberater sind seit dem 01.01.2023, vgl. insoweit klarstellend BFH, XI B
+101/22 (Beschluss vom 24.03.2022), ebenfalls uneingeschränkt zur aktiven Nutzung des besonderen elektronischen Steuerberaterpostfachs (beSt) im Rechtsverkehr mit den Finanzgerichten verpflichtet. Die Kommunikation mit den Finanzbehörden über die Steuerberaterplattform (beSt) ist gemäß § 11 Absatz 2 StBPPV
+für Steuerberater allerdings ausgeschlossen. Die Bundessteuerberaterkammer forderte im Sommer 2024 diesbezüglich Gleichbehandlung mit den Rechtsanwälten
+und folglich die Möglichkeit der beSt-Kommunikation mit den Finanzbehörden.
+Mit dem Jahressteuergesetz 2024 wurde in der Abgabenordnung (AO) stattdessen
+§ 87 Absatz 1 Satz 2 implementiert, der die elektronische Kommunikation mit der
+Finanzverwaltung nur noch über das System ELSTER bzw. die Schnittstelle ERiC
+ermöglicht. Die besonderen elektronischen Anwalts- und Steuerberaterpostfächer
+(beA bzw. beSt), deren Nutzung im finanzgerichtlichen Verfahren verpflichtend
+ist, vgl. insoweit § 52d FGO, werden seitdem von der elektronischen Kommunikation mit den Finanzbehörden gesetzlich ausgeschlossen.
+Der mit dem Jahressteuergesetz 2024 eingeführte einseitige Ausschluss der Kommunikation über die besonderen elektronischen Postfächer mit den Finanzbehörden widerspricht der Idee eines einheitlichen elektronischen Rechtsverkehrs und
+benachteiligt Anwälte, Steuerberater und deren unternehmerische wie private
+Mandanten. Er widerspricht außerdem Beschlüssen der Justizministerkonferenzen, die aktive und passive Nutzungspflichten des elektronischen Rechtsverkehrs
+auf weitere Akteure ausweiten will.
+B. Lösung
+Zu Buchstabe a
+Der vorliegende Gesetzentwurf enthält eine Vielzahl thematisch nicht oder nur
+partiell miteinander verbundener Einzelmaßnahmen, die überwiegend technischen Charakter haben.
+Inhaltlich hervorzuheben sind insbesondere folgende steuerliche Regelungen
+bzw. Regelungsbereiche:
+–
+
+Verfahrenserleichterung für Quellensteuerentlastung von der Steuer nach
+§ 50a des Einkommensteuergesetzes – EStG (Lizenzen) (§ 50c EStG)
+
+–
+
+Anhebung der Anmeldeschwelle i. R. d. Forschungszulagengesetzes (§ 4
+FZulG)
+
+–
+
+Anpassung Zinssatz für die Vollverzinsung nach § 233a der Abgabenordnung – AO (§ 238 AO)
+
+

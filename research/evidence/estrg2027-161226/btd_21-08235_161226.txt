@@ -1,0 +1,6015 @@
+Deutscher Bundestag
+21. Wahlperiode
+
+Gesetzentwurf
+der Bundesregierung
+
+Entwurf eines Einkommensteuerreformgesetzes 2027
+
+A. Problem und Ziel
+In Zeiten dynamischer technologischer Entwicklungen und des demographischen
+Wandels gilt es, Wachstumspotentiale zu stärken und die Arbeit als Lebensgrundlage der Bürgerinnen und Bürger zu sichern. Kriege und sich verschlechternde
+Handelsbedingungen verstärken das Bedürfnis nach Sicherheit. Deutschland
+muss dabei auf seinen Stärken aufbauen, und sich zugleich an die aktuellen gesellschaftlichen und wirtschaftlichen Rahmenbedingungen anpassen. Ziel ist es,
+zukunftsfähige Reformen steuerpolitisch zu flankieren.
+B. Lösung
+Das vorliegende Gesetz stärkt langfristig das Arbeitskräfte- und Wachstumspotential. Durch höhere Grund- und Kinderfreibeträge, die Anhebung des Kindergeldes sowie einen höheren Reichensteuersatz als Gegenfinanzierung werden sowohl Wachstumsimpulse gesetzt als auch dem Gerechtigkeitsaspekt Rechnung
+getragen. Die strukturelle Zukunftsorientierung erfordert auch dementsprechende
+Fiskalregeln und einen besonderen Zerlegungsmaßstab für Rechenzentren, der
+den Zielen der Rechenzentrumsstrategie der Bundesregierung – insbesondere der
+Stärkung der digitalen Souveränität und Wettbewerbsfähigkeit Deutschlands –
+Rechnung trägt.
+Die im Gesetz vorgesehenen steuerlichen Entlastungsmaßnahmen erhöhen die
+verfügbaren Einkommen. Durch die Anhebung des Arbeitnehmer-Pauschbetrags
+wird zudem ein Beitrag zum Bürokratieabbau geleistet. Subventionen werden mit
+Augenmaß abgebaut. Daher wird die steuerliche Absetzbarkeit der abzugsfähigen
+Aufwendungen für Handwerkerleistungen von 20 Prozent auf 15 Prozent und der
+Höchstbetrag von 1 200 Euro auf 900 Euro reduziert.
+Gleichzeitig gilt es, Arbeitsanreize gezielt zu setzen, daher werden die maximal
+zulässigen Stundenlöhne bei steuerlich begünstigten Sonn- und Feiertagszuschlägen angehoben.
+Inhaltlich hervorzuheben sind insbesondere folgende steuerliche Regelungen
+bzw. Regelungsbereiche:
+–
+
+Anhebung des maximal berücksichtigungsfähigen Grundlohnbetrags bei
+steuerlich begünstigten Sonn- und Feiertagszuschlägen (§ 3b Absatz 2
+Satz 1 des Einkommensteuergesetzes – EStG),
+
+Drucksache 21/8235
+28.09.2026
+
+Drucksache 21/8235
+
+–2–
+
+Deutscher Bundestag – 21. Wahlperiode
+
+–
+
+Anhebung des Arbeitnehmer-Pauschbetrags (§ 9a Satz 1 Nummer 1 Buchstabe a EStG),
+
+–
+
+Umsetzung der Reformbestrebungen beim Einkommensteuertarif, einschließlich Freistellung des Existenzminimums von Erwachsenen und Kindern etc. (§§ 32, 32a, 39b EStG),
+
+–
+
+Anhebung des Kindergeldes ab Januar 2027 von 259 Euro auf 267 Euro monatlich sowie Anhebung des Kindergeldes ab Januar 2028 auf 272 Euro monatlich (§ 66 EStG und § 6 des Bundeskindergeldgesetzes – BKGG),
+
+–
+
+Absenkung des Prozentsatzes der abzugsfähigen Aufwendungen und des
+Höchstbetrages der Steuerermäßigung für Handwerkerleistungen (§ 35a Absatz 3 Satz 1 EStG),
+
+–
+
+Anhebung des einheitlichen Pauschsteuersatzes bei sog. Mini-Jobs von
+2 Prozent auf 5 Prozent (§ 40a Absatz 2 EStG),
+
+–
+
+Einführung eines besonderen gewerbesteuerlichen Zerlegungsmaßstabes für
+Betreiber von Rechenzentren (§ 29 Absatz 1 Nummer 4 des Gewerbesteuergesetzes – GewStG).
+
+C. Alternativen
+Keine.
+D. Haushaltsausgaben ohne Erfüllungsaufwand
+(Steuermehr- und -mindereinnahmen (-) in Mio. Euro)
+Gebietskörperschaft
+
+volle Jahreswirkung*
+2027
+
+2028
+
+2029
+
+2030
+
+2031
+
+- 1 550
+
+- 5 605
+
+- 5 545
+
+- 5 470
+
+- 5 360
+
+Bund
+
+- 555
+
+- 2 301
+
+- 2 267
+
+- 2 238
+
+- 2 188
+
+Länder
+
+- 690
+
+- 2 396
+
+- 2 378
+
+- 2 343
+
+- 2 296
+
+Gemeinden
+
+- 305
+
+- 908
+
+- 900
+
+- 889
+
+- 876
+
+Insgesamt
+
+Kassenjahr
+2027
+
+2029
+
+2030
+
+2031
+
+Insgesamt
+
+- 4 515
+
+- 6 020
+
+- 5 705
+
+- 5 655
+
+- 5 585
+
+Bund
+
+- 1 910
+
+- 2 504
+
+- 2 343
+
+- 2 321
+
+- 2 293
+
+Länder
+
+- 1 919
+
+- 2 572
+
+- 2 439
+
+- 2 419
+
+- 2 386
+
+- 686
+
+- 944
+
+- 923
+
+- 915
+
+- 906
+
+Gemeinden
+*
+
+2028
+
+Wirkung im Veranlagungsjahr
+
+Im Bereich der Sozialversicherungen entstehen durch die Änderungen der Berücksichtigung von Sonn- und Feiertagszuschlägen in der Sozialversicherungsentgeltverordnung Mindereinnahmen bei den Sozialversicherungsbeiträgen. Eine
+exakte Bestimmung der Höhe der Mindereinnahmen ist aufgrund einer fehlenden
+belastbaren Datengrundlage nicht möglich. Eine grobe Abschätzung der Mindereinnahmen im Bereich der Sozialversicherungen ergibt eine Belastung in Höhe
+von rund 300 Mio. Euro pro Jahr.
+
+Deutscher Bundestag – 21. Wahlperiode
+
+Drucksache 21/8235
+
+–3–
+
+E. Erfüllungsaufwand
+E.1 Erfüllungsaufwand für Bürgerinnen und Bürger
+Für die Bürgerinnen und Bürger reduziert sich der Erfüllungsaufwand um
+108 033 Stunden.
+Die Reduzierung des jährlichen Erfüllungsaufwands in Stunden resultiert vollständig aus nationalen Rechtsänderungen.
+Der Erfüllungsaufwand für Bürgerinnen und Bürger unterliegt der erweiterten
+„One in, one out“-Regel (Beschluss des Staatssekretärsausschusses Staatsmodernisierung und Bürokratierückbau vom 26. September 2025).
+E.2 Erfüllungsaufwand für die Wirtschaft
+Für die Anpassung der Entgeltabrechnungssysteme entsteht einmaliger Aufwand
+in Höhe von 1 Mio. Euro.
+Der Erfüllungsaufwand für die Wirtschaft unterliegt der erweiterten „One in, one
+out“-Regel (Beschluss des Staatssekretärsausschusses Staatsmodernisierung und
+Bürokratierückbau vom 26. September 2025).
+E.3 Erfüllungsaufwand der Verwaltung
+Veränderung des jährlichen Erfüllungsaufwands (in Tsd. Euro):
+
+- 17 180,8
+
+davon auf Bundesebene (in Tsd. Euro):
+
+0
+
+davon Sozialversicherung (in Tsd. Euro):
+
+0
+
+davon auf Landesebene (in Tsd. Euro):
+
+- 17 180,8
+
+Einmaliger Erfüllungsaufwand (in Tsd. Euro):
+
+0
+
+davon auf Bundesebene (in Tsd. Euro):
+
+0
+
+davon Sozialversicherung (in Tsd. Euro):
+
+0
+
+davon auf Landesebene (in Tsd. Euro):
+
+0
+
+davon auf kommunaler Ebene (in Tsd. Euro)
+
+0
+
+Die Reduzierung des Erfüllungsaufwands resultiert vollständig aus nationalen
+Rechtsänderungen.
+Hinsichtlich der weiteren Auswirkungen auf den Erfüllungsaufwand der Verwaltung wird auf die ausführlichen Darstellungen im Allgemeinen Teil der Begründung verwiesen.
+Der Erfüllungsaufwand für die Verwaltung unterliegt der erweiterten „One in, one
+out“-Regel (Beschluss des Staatssekretärsausschusses Staatsmodernisierung und
+Bürokratierückbau vom 26. September 2025).
+
+Drucksache 21/8235
+
+–4–
+
+Deutscher Bundestag – 21. Wahlperiode
+
+F. Weitere Kosten
+Der Wirtschaft, einschließlich mittelständischer Unternehmen, entstehen keine
+direkten sonstigen Kosten.
+Auswirkungen auf Einzelpreise und das Preisniveau, insbesondere auf das Verbraucherpreisniveau, sind nicht zu erwarten.
+
+Deutscher Bundestag – 21. Wahlperiode
+
+Drucksache 21/8235
+
+–5–
+
+BUNDESREPUBLIK DEUTSCHLAND
+DER BUNDESKANZLER
+
+Berlin, 28. September 2026
+
+An die
+Präsidentin des
+Deutschen Bundestages
+Frau Julia Klöckner
+Platz der Republik 1
+11011 Berlin
+
+Sehr geehrte Frau Bundestagspräsidentin,
+hiermit übersende ich den von der Bundesregierung beschlossenen
+Entwurf eines Einkommensteuerreformgesetzes 2027
+mit Begründung und Vorblatt (Anlage).
+Ich bitte, die Beschlussfassung des Deutschen Bundestages herbeizuführen.
+Federführend ist das Bundesministerium der Finanzen.
+Der Gesetzentwurf ist dem Bundesrat am 4. September 2026 als besonders eilbedürftig zugeleitet worden.
+Die Stellungnahme des Bundesrates zu dem Gesetzentwurf sowie die Auffassung der Bundesregierung zu der Stellungnahme des Bundesrates werden unverzüglich nachgereicht.
+Mit freundlichen Grüßen
+Friedrich Merz
+
+Deutscher Bundestag – 21. Wahlperiode
+
+–7–
+
+Drucksache 21/8235
+
+Entwurf eines Einkommensteuerreformgesetzes 2027
+Vom ...
+
+Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
+Inhaltsübersicht
+Artikel 1
+
+Änderung des Einkommensteuergesetzes
+
+Artikel 2
+
+Weitere Änderung des Einkommensteuergesetzes
+
+Artikel 3
+
+Änderung des Gewerbesteuergesetzes
+
+Artikel 4
+
+Änderung des Bundeskindergeldgesetzes
+
+Artikel 5
+
+Weitere Änderung des Bundeskindergeldgesetzes
+
+Artikel 6
+
+Änderung der Sozialversicherungsentgeltverordnung
+
+Artikel 7
+
+Inkrafttreten
+
+Artikel 1
+Änderung des Einkommensteuergesetzes
+Das Einkommensteuergesetz in der Fassung der Bekanntmachung vom 8. Oktober 2009 (BGBl. I S. 3366,
+3862), das zuletzt durch Artikel 7 des Gesetzes vom 29. Juni 2026 (BGBl. 2026 I Nr. 197) geändert worden ist,
+wird wie folgt geändert:
+1.
+
+In § 3b Absatz 2 Satz 1 wird die Angabe „mit höchstens 50 Euro anzusetzen“ durch die Angabe „für Nachtarbeit mit höchstens 50 Euro sowie für Sonntags- und Feiertagsarbeit mit höchstens 75 Euro anzusetzen“
+ersetzt.
+
+2.
+
+§ 9a Satz 1 Nummer 1 Buchstabe a wird durch den folgenden Buchstaben a ersetzt:
+„a)
+
+von den Einnahmen aus nichtselbständiger Arbeit vorbehaltlich Buchstabe b:
+ein Arbeitnehmer-Pauschbetrag von 1 430 Euro;“.
+
+3.
+
+§ 32 Absatz 6 Satz 1 wird durch den folgenden Satz ersetzt:
+„Bei der Veranlagung zur Einkommensteuer wird für jedes zu berücksichtigende Kind des Steuerpflichtigen
+ein Freibetrag von 3 564 Euro für das sächliche Existenzminimum des Kindes (Kinderfreibetrag) sowie ein
+Freibetrag von 1 464 Euro für den Betreuungs- und Erziehungs- oder Ausbildungsbedarf des Kindes vom
+Einkommen abgezogen.“
+
+4.
+
+§ 32a Absatz 1 wird durch den folgenden Absatz 1 ersetzt:
+„(1) Die tarifliche Einkommensteuer bemisst sich nach dem auf volle Euro abgerundeten zu versteuernden Einkommen. Sie beträgt ab dem Veranlagungszeitraum 2027 vorbehaltlich der §§ 32b, 32d, 34, 34a,
+34b und 34c jeweils in Euro für zu versteuernde Einkommen
+1.
+
+bis 12 564 Euro (Grundfreibetrag):
+0;
+
+Drucksache 21/8235
+
+2.
+
+–8–
+
+Deutscher Bundestag – 21. Wahlperiode
+
+von 12 565 Euro bis 17 799 Euro:
+(952,24 • y + 1 400) • y;
+
+3.
+
+von 17 800 Euro bis 70 600 Euro:
+(170,74 • z + 2 397) • z + 993,86;
+
+4.
+
+von 70 601 Euro bis 249 999 Euro:
+0,42 • x – 11 241,73;
+
+5.
+
+von 250 000 Euro bis 279 999 Euro:
+0,45 • x – 18 741,70;
+
+6.
+
+von 280 000 Euro an:
+0,47 • x – 24 341,68.
+
+Die Größe „y“ ist ein Zehntausendstel des den Grundfreibetrag übersteigenden Teils des auf einen vollen
+Euro-Betrag abgerundeten zu versteuernden Einkommens. Die Größe „z“ ist ein Zehntausendstel des
+17 799 Euro übersteigenden Teils des auf einen vollen Euro-Betrag abgerundeten zu versteuernden Einkommens. Die Größe „x“ ist das auf einen vollen Euro-Betrag abgerundete zu versteuernde Einkommen. Der
+sich ergebende Steuerbetrag ist auf den nächsten vollen Euro-Betrag abzurunden.“
+5.
+
+§ 35a Absatz 3 Satz 1 wird durch den folgenden Satz ersetzt:
+„Für die Inanspruchnahme von Handwerkerleistungen für Renovierungs-, Erhaltungs- und Modernisierungsmaßnahmen ermäßigt sich die tarifliche Einkommensteuer, vermindert um die sonstigen Steuerermäßigungen, auf Antrag um 15 Prozent der Aufwendungen des Steuerpflichtigen, höchstens jedoch um 900 Euro.“
+
+6.
+
+§ 39b Absatz 2 Satz 7 wird durch den folgenden Satz ersetzt:
+„In den Steuerklassen V und VI ist die Jahreslohnsteuer zu berechnen, die sich aus dem Zweifachen des
+Unterschiedsbetrags zwischen dem Steuerbetrag für das Eineinviertelfache und dem Steuerbetrag für das
+Dreiviertelfache des zu versteuernden Jahresbetrags nach § 32a Absatz 1 ergibt; die Jahreslohnsteuer beträgt
+jedoch mindestens 14 Prozent des zu versteuernden Jahresbetrags, für den 14 251 Euro übersteigenden Teil
+des zu versteuernden Jahresbetrags höchstens 42 Prozent, für den 35 299 Euro übersteigenden Teil des zu
+versteuernden Jahresbetrags 42 Prozent, für den 200 000 Euro übersteigenden Teil des zu versteuernden Jahresbetrags 45 Prozent und für den 224 000 Euro übersteigenden Teil des zu versteuernden Jahresbetrags
+47 Prozent.“
+
+7.
+
+In § 40a Absatz 2 wird die Angabe „2 Prozent“ durch die Angabe „5 Prozent“ ersetzt.
+
+8.
+
+§ 52 Absatz 1 wird durch den folgenden Absatz 1 ersetzt:
+„(1) Diese Fassung des Gesetzes ist, soweit in den folgenden Absätzen nichts anderes bestimmt ist,
+erstmals für den Veranlagungszeitraum 2027 anzuwenden. Beim Steuerabzug vom Arbeitslohn gilt Satz 1
+mit der Maßgabe, dass diese Fassung erstmals auf den laufenden Arbeitslohn anzuwenden ist, der für einen
+nach dem 31. Dezember 2026 endenden Lohnzahlungszeitraum gezahlt wird, und auf sonstige Bezüge, die
+nach dem 31. Dezember 2026 zufließen. Beim Steuerabzug vom Kapitalertrag gilt Satz 1 mit der Maßgabe,
+dass diese Fassung des Gesetzes erstmals auf Kapitalerträge anzuwenden ist, die dem Gläubiger nach dem
+31. Dezember 2026 zufließen.“
+
+9.
+
+§ 66 Absatz 1 wird durch den folgenden Absatz 1 ersetzt:
+„(1) Das Kindergeld beträgt monatlich für jedes Kind 267 Euro.“
+
+Deutscher Bundestag – 21. Wahlperiode
+
+–9–
+
+Drucksache 21/8235
+
+Artikel 2
+Weitere Änderung des Einkommensteuergesetzes
+Das Einkommensteuergesetz, das zuletzt durch Artikel 1 dieses Gesetzes geändert worden ist, wird wie folgt
+geändert:
+1.
+
+§ 32 Absatz 6 Satz 1 wird durch den folgenden Satz ersetzt:
+„Bei der Veranlagung zur Einkommensteuer wird für jedes zu berücksichtigende Kind des Steuerpflichtigen
+ein Freibetrag von 3 654 Euro für das sächliche Existenzminimum des Kindes (Kinderfreibetrag) sowie ein
+Freibetrag von 1 464 Euro für den Betreuungs- und Erziehungs- oder Ausbildungsbedarf des Kindes vom
+Einkommen abgezogen.“
+
+2.
+
+§ 32a Absatz 1 wird durch den folgenden Absatz 1 ersetzt:
+„(1) Die tarifliche Einkommensteuer bemisst sich nach dem auf volle Euro abgerundeten zu versteuernden Einkommen. Sie beträgt ab dem Veranlagungszeitraum 2028 vorbehaltlich der §§ 32b, 32d, 34, 34a,
+34b und 34c jeweils in Euro für zu versteuernde Einkommen
+1.
+
+bis 12 900 Euro (Grundfreibetrag):
+0;
+
+2.
+
+von 12 901 Euro bis 17 799 Euro:
+(1 017,55 • y + 1 400) • y;
+
+3.
+
+von 17 800 Euro bis 70 600 Euro:
+(170,74 • z + 2 397) • z + 930,08;
+
+4.
+
+von 70 601 Euro bis 249 999 Euro:
+0,42 • x – 11 305,52;
+
+5.
+
+von 250 000 Euro bis 279 999 Euro:
+0,45 • x – 18 805,49;
+
+6.
+
+von 280 000 Euro an:
+0,47 • x – 24 405,47.
+
+Die Größe „y“ ist ein Zehntausendstel des den Grundfreibetrag übersteigenden Teils des auf einen vollen
+Euro-Betrag abgerundeten zu versteuernden Einkommens. Die Größe „z“ ist ein Zehntausendstel des
+17 799 Euro übersteigenden Teils des auf einen vollen Euro-Betrag abgerundeten zu versteuernden Einkommens. Die Größe „x“ ist das auf einen vollen Euro-Betrag abgerundete zu versteuernde Einkommen. Der
+sich ergebende Steuerbetrag ist auf den nächsten vollen Euro-Betrag abzurunden.“
+3.
+
+§ 39b Absatz 2 Satz 7 wird durch den folgenden Satz ersetzt:
+„In den Steuerklassen V und VI ist die Jahreslohnsteuer zu berechnen, die sich aus dem Zweifachen des
+Unterschiedsbetrags zwischen dem Steuerbetrag für das Eineinviertelfache und dem Steuerbetrag für das
+Dreiviertelfache des zu versteuernden Jahresbetrags nach § 32a Absatz 1 ergibt; die Jahreslohnsteuer beträgt
+jedoch mindestens 14 Prozent des zu versteuernden Jahresbetrags, für den 14 528 Euro übersteigenden Teil
+des zu versteuernden Jahresbetrags höchstens 42 Prozent, für den 35 299 Euro übersteigenden Teil des zu
+versteuernden Jahresbetrags 42 Prozent, für den 200 000 Euro übersteigenden Teil des zu versteuernden Jahresbetrags 45 Prozent und für den 224 000 Euro übersteigenden Teil des zu versteuernden Jahresbetrags
+47 Prozent.“
+
+Drucksache 21/8235
+
+4.
+
+– 10 –
+
+Deutscher Bundestag – 21. Wahlperiode
+
+§ 52 Absatz 1 wird durch den folgenden Absatz 1 ersetzt:
+„(1) Diese Fassung des Gesetzes ist, soweit in den folgenden Absätzen nichts anderes bestimmt ist,
+erstmals für den Veranlagungszeitraum 2028 anzuwenden. Beim Steuerabzug vom Arbeitslohn gilt Satz 1
+mit der Maßgabe, dass diese Fassung erstmals auf den laufenden Arbeitslohn anzuwenden ist, der für einen
+nach dem 31. Dezember 2027 endenden Lohnzahlungszeitraum gezahlt wird, und auf sonstige Bezüge, die
+nach dem 31. Dezember 2027 zufließen. Beim Steuerabzug vom Kapitalertrag gilt Satz 1 mit der Maßgabe,
+dass diese Fassung des Gesetzes erstmals auf Kapitalerträge anzuwenden ist, die dem Gläubiger nach dem
+31. Dezember 2027 zufließen.“
+
+5.
+
+§ 66 Absatz 1 wird durch den folgenden Absatz 1 ersetzt:
+„(1) Das Kindergeld beträgt monatlich für jedes Kind 272 Euro.“
+
+Artikel 3
+Änderung des Gewerbesteuergesetzes
+Das Gewerbesteuergesetz in der Fassung der Bekanntmachung vom 15. Oktober 2002 (BGBl. I S. 4167),
+das zuletzt durch Artikel 8 des Gesetzes vom 29. Juni 2026 (BGBl. 2026 I Nr. 197) geändert worden ist, wird wie
+folgt geändert:
+1.
+
+§ 29 Absatz 1 wird wie folgt geändert:
+a)
+
+In Nummer 1 wird die Angabe „Nummern 2 und 3“ durch die Angabe „Nummern 2 bis 4“ ersetzt.
+
+b)
+
+In Nummer 3 wird die Angabe „steht.“ durch die Angabe „steht;“ ersetzt.
+
+c)
+
+Nach Nummer 3 wird die folgende Nummer 4 eingefügt:
+„4.
+
+2.
+
+bei Betrieben, die ausschließlich Rechenzentren nach § 2 Nummer 18 des Energieeffizienzgesetzes betreiben, zu einem Zehntel das in Nummer 1 bezeichnete Verhältnis und zu neun Zehnteln
+das Verhältnis, in dem die Summe der nicht redundanten elektrischen Nennanschlussleistung in
+allen Betriebsstätten (§ 28) zur nicht redundanten elektrischen Nennanschlussleistung in den einzelnen Betriebsstätten steht.“
+
+§ 36 Absatz 5d wird durch den folgenden Absatz 5d ersetzt:
+„(5d) § 29 Absatz 1 Nummer 3 und § 31 Absatz 3 in der jeweiligen Fassung des Artikels 9 des Gesetzes
+vom 2. Dezember 2024 (BGBl. 2024 I Nr. 387) sind erstmals für den Erhebungszeitraum 2025 anzuwenden.
+§ 29 Absatz 1 Nummer 4 in der Fassung des Artikels 3 des Gesetzes vom … (BGBl. I Nr. …) [einsetzen:
+Ausfertigungsdatum und Fundstelle des vorliegenden Änderungsgesetzes] ist erstmals für den Erhebungszeitraum 2027 anzuwenden.“
+
+Artikel 4
+Änderung des Bundeskindergeldgesetzes
+Das Bundeskindergeldgesetz in der Fassung der Bekanntmachung vom 28. Januar 2009 (BGBl. I S. 142,
+3177), das zuletzt durch Artikel 10 des Gesetzes vom 16. April 2026 (BGBl. 2026 I Nr. 107) geändert worden ist,
+wird wie folgt geändert:
+§ 6 Absatz 1 wird durch den folgenden Absatz 1 ersetzt:
+„(1) Das Kindergeld beträgt monatlich für jedes Kind 267 Euro.“
+
+Deutscher Bundestag – 21. Wahlperiode
+
+– 11 –
+
+Drucksache 21/8235
+
+Artikel 5
+Weitere Änderung des Bundeskindergeldgesetzes
+Das Bundeskindergeldgesetz, das zuletzt durch Artikel 4 dieses Gesetzes geändert worden ist, wird wie folgt
+geändert:
+§ 6 Absatz 1 wird durch den folgenden Absatz 1 ersetzt:
+„(1) Das Kindergeld beträgt monatlich für jedes Kind 272 Euro.“
+
+Artikel 6
+Änderung der Sozialversicherungsentgeltverordnung
+Die Sozialversicherungsentgeltverordnung vom 21. Dezember 2006 (BGBl. I S. 3385), die zuletzt durch Artikel 11 des Gesetzes vom 16. Januar 2026 (BGBl. 2026 I Nr. 14) geändert worden ist, wird wie folgt geändert:
+§ 1 Absatz 1 wird wie folgt geändert:
+1.
+
+Satz 1 wird wie folgt geändert:
+a)
+
+Nummer 1 wird durch die folgende Nummer 1 ersetzt:
+„1.
+
+b)
+2.
+
+einmalige Einnahmen, laufende Zulagen, Zuschläge, Zuschüsse sowie ähnliche Einnahmen, die
+zusätzlich zu Löhnen oder Gehältern gewährt werden, soweit sie lohnsteuerfrei sind,“.
+
+In Nummer 4a wird die Angabe „Satz 3 und 4“ durch die Angabe „die Sätze 4 und 5“ ersetzt.
+
+Satz 2 wird durch die folgenden Sätze ersetzt:
+„Satz 1 Nummer 1 bis 4a, 9 bis 11, 13, 15 und 16 gilt nur für solche Einnahmen, Zuwendungen und Leistungen, die von dem Arbeitgeber oder einem Dritten mit der Entgeltabrechnung für den jeweiligen Abrechnungszeitraum lohnsteuerfrei belassen oder pauschal besteuert werden. Satz 1 Nummer 1 gilt nicht für
+
+3.
+
+1.
+
+Sonntags- und Feiertagszuschläge, die nicht in einem Tarifvertrag geregelt sind, unter dessen Geltungsbereich das Arbeitsverhältnis fällt und dessen Bestimmungen für das Arbeitsverhältnis gelten, sowie
+Nachtarbeitszuschläge, soweit das Entgelt, auf dessen Grundlage diese Sonn-, Feiertags- und Nachtarbeitszuschläge berechnet werden, mehr als 25 Euro pro Stunde beträgt,
+
+2.
+
+Vermögensbeteiligungen nach § 19a Absatz 1 Satz 1 des Einkommensteuergesetzes und
+
+3.
+
+Einnahmen, die allein nach § 3 Nummer 21 des Einkommensteuergesetzes steuerfrei sind.“
+
+In dem neuen Satz 5 wird die Angabe „Satz 3“ durch die Angabe „Satz 4“ ersetzt.
+
+Artikel 7
+Inkrafttreten
+(1) Dieses Gesetz tritt vorbehaltlich des Absatzes 2 am 1. Januar 2027 in Kraft.
+(2) Die Artikel 2 und 5 treten am 1. Januar 2028 in Kraft.
+
+Drucksache 21/8235
+
+– 12 –
+
+Deutscher Bundestag – 21. Wahlperiode
+
+Begründung
+
+A. Allgemeiner Teil
+
+I.
+
+Zielsetzung und Notwendigkeit der Regelungen
+
+In Zeiten dynamischer technologischer Entwicklungen und des demographischen Wandels gilt es, Wachstumspotentiale zu stärken und die Arbeit als Lebensgrundlage der Bürgerinnen und Bürger zu sichern. Kriege und sich
+verschlechternde Handelsbedingungen verstärken das Bedürfnis nach Sicherheit. Deutschland muss dabei auf
+seinen Stärken aufbauen, und sich zugleich an die aktuellen gesellschaftlichen und wirtschaftlichen Rahmenbedingungen anpassen. Ziel ist es, zukunftsfähige Reformen steuerpolitisch zu flankieren.
+Dieser Entwurf steht im Kontext der gefährdeten rechtzeitigen Erreichung der Ziele der Resolution der Generalversammlung der Vereinten Nationen vom 25. September 2015 „Transformation unserer Welt: die UN-Agenda
+2030 für nachhaltige Entwicklung“ und trägt zur Erreichung von Nachhaltigkeitsziels 8 bei, dauerhaftes, inklusives und nachhaltiges Wirtschaftswachstum, produktive Vollbeschäftigung und menschenwürdige Arbeit für alle
+zu fördern.
+II.
+
+Wesentlicher Inhalt des Entwurfs
+
+Das Steuerentlastungs- und Reformgesetz 2027 stärkt langfristig das Arbeitskräfte- und Wachstumspotential.
+Durch höhere Grund- und Kinderfreibeträge, die Anhebung des Kindergeldes sowie einen höheren Reichensteuersatz als Gegenfinanzierung werden sowohl Wachstumsimpulse gesetzt als auch dem Gerechtigkeitsaspekt
+Rechnung getragen. Die strukturelle Zukunftsorientierung erfordert auch dementsprechende Fiskalregeln und einen besonderen Zerlegungsmaßstab für Rechenzentren, der den Zielen der Rechenzentrumsstrategie der Bundesregierung – insbesondere der Stärkung der digitalen Souveränität und Wettbewerbsfähigkeit Deutschlands –
+Rechnung trägt.
+Die im Gesetz vorgesehenen steuerlichen Entlastungsmaßnahmen erhöhen die verfügbaren Einkommen. Durch
+die Anhebung des Arbeitnehmer-Pauschbetrags wird zudem ein Beitrag zum Bürokratieabbau geleistet. Subventionen werden mit Augenmaß abgebaut. Daher wird die steuerliche Absetzbarkeit der abzugsfähigen Aufwendungen für Handwerkerleistungen von 20 Prozent auf 15 Prozent und der Höchstbetrag von 1 200 Euro auf 900 Euro
+reduziert.
+Gleichzeitig gilt es, Arbeitsanreize gezielt zu setzen, daher werden die maximal zulässigen Stundenlöhne bei
+steuerlich begünstigten Sonn- und Feiertagszuschlägen angehoben.
+Inhaltlich hervorzuheben sind insbesondere folgende steuerliche Regelungen bzw. Regelungsbereiche:
+–
+
+Anhebung des maximal berücksichtigungsfähigen Grundlohnbetrags bei steuerlich begünstigten Sonn- und
+Feiertagszuschlägen (§ 3b Absatz 2 Satz 1 des Einkommensteuergesetzes – EStG),
+
+–
+
+Anhebung des Arbeitnehmer-Pauschbetrags (§ 9a Satz 1 Nummer 1 Buchstabe a EStG),
+
+–
+
+Umsetzung der Reformbestrebungen beim Einkommensteuertarif, einschließlich Freistellung des Existenzminimums von Erwachsenen und Kindern etc. (§§ 32, 32a, 39b EStG),
+
+–
+
+Anhebung des Kindergeldes ab Januar 2027 von 259 Euro auf 267 Euro monatlich sowie Anhebung des
+Kindergeldes ab Januar 2028 auf 272 Euro monatlich (§ 66 EStG und § 6 des Bundeskindergeldgesetzes –
+BKGG),
+
+–
+
+Absenkung des Prozentsatzes der abzugsfähigen Aufwendungen und des Höchstbetrages der Steuerermäßigung für Handwerkerleistungen (§ 35a Absatz 3 Satz 1 EStG),
+
+Deutscher Bundestag – 21. Wahlperiode
+
+– 13 –
+
+Drucksache 21/8235
+
+–
+
+Anhebung des einheitlichen Pauschsteuersatzes bei sog. Mini-Jobs von 2 Prozent auf 5 Prozent (§ 40a Absatz 2 EStG),
+
+–
+
+Einführung eines besonderen gewerbesteuerlichen Zerlegungsmaßstabes für Betreiber von Rechenzentren
+(§ 29 Absatz 1 Nummer 4 des Gewerbesteuergesetzes – GewStG).
+
+III.
+
+Exekutiver Fußabdruck
+
+Interessenvertreterinnen und Interessenvertreter sowie beauftragte Dritte haben nicht wesentlich zum Inhalt des
+Gesetzentwurfs beigetragen (§ 43 Absatz 1 Nummer 13 der Gemeinsamen Geschäftsordnung der Bundesministerien).
+IV.
+
+Alternativen
+
+Keine.
+V.
+
+Gesetzgebungskompetenz
+
+Für die Änderung des Einkommensteuergesetzes (Artikel 1 und 2) ergibt sich die Gesetzgebungskompetenz des
+Bundes aus Artikel 105 Absatz 2 Satz 2 erste Alternative des Grundgesetzes (GG), da das Steueraufkommen diesbezüglich dem Bund ganz oder teilweise zusteht.
+Für die Änderung des Gewerbesteuergesetzes (Artikel 3) ergibt sich die Gesetzgebungskompetenz des Bundes
+aus Artikel 105 Absatz 2 Satz 2 zweite Alternative i. V. mit Artikel 72 Absatz 2 GG. Danach hat der Bund das
+Gesetzgebungsrecht, wenn und soweit die Herstellung gleichwertiger Lebensverhältnisse im Bundesgebiet oder
+die Wahrung der Rechts- oder Wirtschaftseinheit im gesamtstaatlichen Interesse eine bundesgesetzliche Regelung
+erforderlich macht. Die bundesgesetzliche Regelung ist zur Wahrung der Rechts- und Wirtschaftseinheit im gesamtstaatlichen Interesse erforderlich, da die in der jeweiligen Gemeinde belegenen Betriebsstätten des Steuerpflichtigen gewerbesteuerpflichtig sind und der Gewerbeertrag einheitlich für alle Betriebstätten ermittelt wird.
+Für die Änderung des Bundeskindergeldgesetzes (Artikel 4 und 5) ergibt sich die Gesetzgebungskompetenz des
+Bundes aus Artikel 74 Absatz 1 Nummer 7 GG (öffentliche Fürsorge). Die Berechtigung des Bundes zur Inanspruchnahme der Gesetzgebungskompetenz ergibt sich aus Artikel 72 Absatz 2 GG. Die Regelungen in den
+Artikeln 4 und 5 dienen sowohl der Herstellung gleichwertiger Lebensverhältnisse als auch der Wahrung der
+Rechtseinheit. Denn mit den das Kindergeld betreffenden Änderungen werden die Änderungen des Einkommensteuergesetzes nachvollzogen. Der Kindergeldanspruch der Eltern, die in Deutschland nicht unbeschränkt steuerpflichtig, aber in einer Weise mit dem deutschen Arbeits-, Dienst- und Sozialrechtssystem verbunden sind, die
+eine Kindergeldzahlung angemessen erscheinen lässt, soll unter denselben Voraussetzungen und in derselben
+Höhe bestehen wie bei in Deutschland unbeschränkt steuerpflichtigen Eltern. Des Weiteren lässt sich nur durch
+die Gesetzgebung des Bundes eine einheitliche Rechtsanwendung in Bezug auf die Behandlung der Kindergelderhöhung gewährleisten.
+VI.
+
+Vereinbarkeit mit dem Recht der Europäischen Union und völkerrechtlichen Verträgen
+
+Unvereinbarkeiten mit höherrangigem Recht sind nicht zu erkennen.
+VII.
+1.
+
+Gesetzesfolgen
+Rechts- und Verwaltungsvereinfachung
+
+Mit dem Gesetzentwurf ist keine Rechts- und Verwaltungsvereinfachung verbunden.
+
+Drucksache 21/8235
+
+2.
+
+– 14 –
+
+Deutscher Bundestag – 21. Wahlperiode
+
+Nachhaltigkeitsaspekte
+
+Der Entwurf steht im Einklang mit den Leitgedanken der Bundesregierung zur nachhaltigen Entwicklung im
+Sinne der Deutschen Nachhaltigkeitsstrategie Weiterentwicklung 2025 (DNS), die der Umsetzung der
+Agenda 2030 für nachhaltige Entwicklung der Vereinten Nationen dient.
+Indem der Entwurf das Einkommenssteuerrecht aktualisiert und an veränderte Rahmen-bedingungen anpasst, leistet er einen Beitrag zur Erreichung von Nachhaltigkeitsziel 8 „Dauerhaftes, inklusives und nachhaltiges Wirtschaftswachstum, produktive Vollbeschäftigung und menschenwürdige Arbeit für alle fördern“.
+Die Bundesregierung misst den Erfolg ihrer Bemühungen um eine nachhaltige Entwicklung anhand von bestimmten Indikatoren und darauf bezogenen Zielen, die sich in ihrer Systematik an den globalen Zielen für nachhaltige
+Entwicklung der Vereinten Nationen orientieren. Das Vorhaben zahlt auf folgende Indikatorenbereiche der DNS
+ein:
+8.2.a
+
+Staatsverschuldung
+
+Staatsdefizit
+
+Jährliches Staatsdefizit kleiner als 3
+Prozent des Bruttoinlandsprodukts
+(BIP); Beibehaltung bis 2030
+
+Strukturelles Defizit
+
+Strukturell ausgeglichener Staatshaushalt, gesamtstaatliches strukturelles Defizit von maximal 0,5 Prozent des Bruttoinlandsprodukts
+(BIP); Beibehaltung bis 2030
+
+Schuldenstand
+
+Schuldenstandsquote maximal 60
+Prozent des Bruttoinlandsprodukts
+(BIP); Beibehaltung bis 2030
+
+Staatsfinanzen konsolidieren – Generationengerechtigkeit schaffen
+8.2.b
+
+Staatsverschuldung
+Staatsfinanzen konsolidieren – Generationengerechtigkeit schaffen
+
+8.2.c
+
+Staatsverschuldung
+Staatsfinanzen konsolidieren – Generationengerechtigkeit schaffen
+
+Dies gilt insbesondere für die Reduzierung des Prozentsatzes der abzugsfähigen Aufwendungen und des Höchstbetrages der Steuerermäßigung für Handwerkerleistungen (§ 35a Absatz 3 Satz 1 EStG) und für die Anhebung
+des einheitlichen Pauschsteuersatzes bei sog. Mini-Jobs von 2 Prozent auf 5 Prozent (§ 40a Absatz 2 EStG).
+Die Umsetzung der Reformbestrebungen beim Einkommensteuertarif, einschließlich der Freistellung des Existenzminimums von Erwachsenen und Kindern sowie die Anhebung des Kindergeldes (§§ 32, 32a, 39b und 66
+EStG, § 6 BKGG), eröffnen Perspektiven für Familien (Vereinbarkeit Familie und Beruf).
+Der Entwurf folgt damit den Prinzipien der DNS
+–
+
+„(II. 2. a) Nachhaltige Entwicklung als Leitprinzip konsequent in allen Bereichen und bei allen Entscheidungen anwenden“,
+
+–
+
+„(II. 2. d)
+
+Nachhaltiges Wirtschaften stärken“ und
+
+–
+
+„(II. 2. e)
+
+Sozialen Zusammenhalt in einer offenen Gesellschaft wahren und verbessern“.
+
+2
+
+1
+
+lfd.
+Nr.
+
+3.
+
+- 11
+- 11
+
+Gem.
+LSt
+
+- 486
++ 344
+- 820
+
+Bund
+ESt
+LSt
+
+- 829
+
++ 346
+
+- 493
+
+- 10
+
+- 1.950
+
+- 10
+
+- 1.930
+
+- 839
+
++ 351
+
+- 498
+
+- 10
+
+- 1.975
+
++ 825
+
+- 1.160
+
+- 11
+
+- 11
+
+- 29
+
+- 29
+
+.
+
+- 30
+
+- 30
+
+.
+
+- 70
+
+- 70
+
+2029
+
+- 854
+
++ 355
+
+- 514
+
+- 15
+
+- 2.010
+
++ 835
+
+- 1.190
+
+- 11
+
+- 11
+
+- 29
+
+- 29
+
+.
+
+- 30
+
+- 30
+
+.
+
+- 70
+
+- 70
+
+2030
+
+- 867
+
++ 361
+
+- 521
+
+- 15
+
+- 2.040
+
++ 850
+
+- 1.205
+
+- 11
+
+- 11
+
+- 29
+
+- 29
+
+.
+
+- 30
+
+- 30
+
+.
+
+- 70
+
+- 70
+
+2031
+
+- 754
+
+.
+
+- 764
+
+- 10
+
+- 1.775
+
+.
+
+- 1.785
+
+- 10
+
+- 10
+
+- 27
+
+- 27
+
+.
+
+- 28
+
+- 28
+
+.
+
+- 65
+
+- 65
+
+2027
+
+- 829
+
++ 276
+
+- 563
+
+- 10
+
+- 1.950
+
++ 650
+
+- 1.310
+
+- 11
+
+- 11
+
+- 29
+
+- 29
+
+.
+
+- 30
+
+- 30
+
+.
+
+- 70
+
+- 70
+
+2028
+
+- 839
+
++ 346
+
+- 503
+
+- 10
+
+- 1.975
+
++ 815
+
+- 1.170
+
+- 11
+
+- 11
+
+- 29
+
+- 29
+
+.
+
+- 30
+
+- 30
+
+.
+
+- 70
+
+- 70
+
+2029
+
+Kassenjahr
+
+- 852
+
++ 351
+
+- 516
+
+- 15
+
+- 2.005
+
++ 825
+
+- 1.195
+
+- 11
+
+- 11
+
+- 29
+
+- 29
+
+.
+
+- 30
+
+- 30
+
+.
+
+- 70
+
+- 70
+
+2030
+
+- 867
+
++ 355
+
+- 527
+
+- 15
+
+- 2.040
+
++ 835
+
+- 1.220
+
+- 11
+
+- 11
+
+- 29
+
+- 29
+
+.
+
+- 30
+
+- 30
+
+.
+
+- 70
+
+- 70
+
+2031
+
+– 15 –
+
+SolZ
+
++ 815
+
+- 1.145
+
+- 11
+
+- 11
+
+- 29
+
+- 29
+
+.
+
+- 30
+
++ 810
+
+- 1.130
+
+- 29
+
+LSt
+
+Insg.
+
+- 29
+
+Länder
+
+Anhebung des Arbeitnehmer-Pauschbetrags um 200 Euro ESt
+von 1.230 Euro auf 1.430 Euro ab 1.1.2027
+LSt
+
+§ 9a Satz 1 Nr. 1a EStG
+
+- 30
+
+LSt
+.
+
+- 30
+
+Bund
+
+SolZ
+
+.
+
+.
+
+- 30
+
+- 70
+
+- 70
+
+- 70
+
+2028
+
+- 70
+
+2027
+
+Volle Jahreswirkung*
+
+Insg.
+
+Steuerart /
+Gebietskörperschaft
+
+(Steuermehr- / -mindereinnahmen (-) in Mio. Euro)
+
+Anhebung Höchstbetrag bei steuerlich begünstigten LSt
+Sonn- und Feiertagszuschlägen von 50 Euro auf 75 Euro
+SolZ
+ab 1.1.2027
+
+§ 3b EStG
+
+Maßnahme
+
+Haushaltsausgaben ohne Erfüllungsaufwand
+
+Deutscher Bundestag – 21. Wahlperiode
+
+Drucksache 21/8235
+
+3
+
+lfd.
+Nr.
+
+- 15
+
+- 15
+
+- 238
+- 223
+- 15
+
+- 223
+- 223
+
+- 79
+- 79
+
+Bund
+ESt
+SolZ
+
+Länder
+ESt
+
+Gem.
+ESt
+
+- 82
+
+- 82
+
+- 231
+
+- 231
+
+- 15
+
+- 85
+
+- 85
+
+- 240
+
+- 240
+
+- 20
+
+- 240
+
+- 260
+
+- 20
+
+- 565
+
+- 585
+
+- 296
+
++ 124
+
+- 172
+
+- 840
+
++ 350
+
+- 490
+
+- 10
+
+2029
+
+- 89
+
+- 89
+
+- 253
+
+- 253
+
+- 20
+
+- 253
+
+- 273
+
+- 20
+
+- 595
+
+- 615
+
+- 302
+
++ 125
+
+- 177
+
+- 854
+
++ 355
+
+- 499
+
+- 15
+
+2030
+
+- 94
+
+- 94
+
+- 265
+
+- 265
+
+- 20
+
+- 266
+
+- 286
+
+- 20
+
+- 625
+
+- 645
+
+- 306
+
++ 128
+
+- 178
+
+- 867
+
++ 361
+
+- 506
+
+- 15
+
+2031
+
+.
+
+.
+
+.
+
+.
+
+- 15
+
+.
+
+- 15
+
+- 15
+
+.
+
+- 15
+
+- 266
+
+.
+
+- 266
+
+- 755
+
+.
+
+- 755
+
+- 10
+
+2027
+
+- 63
+
+- 63
+
+- 178
+
+- 178
+
+- 15
+
+- 179
+
+- 194
+
+- 15
+
+- 420
+
+- 435
+
+- 293
+
++ 98
+
+- 195
+
+- 828
+
++ 276
+
+- 552
+
+- 10
+
+2028
+
+- 81
+
+- 81
+
+- 229
+
+- 229
+
+- 20
+
+- 230
+
+- 250
+
+- 20
+
+- 540
+
+- 560
+
+- 296
+
++ 122
+
+- 174
+
+- 840
+
++ 347
+
+- 493
+
+- 10
+
+2029
+
+Kassenjahr
+
+- 84
+
+- 84
+
+- 238
+
+- 238
+
+- 20
+
+- 238
+
+- 258
+
+- 20
+
+- 560
+
+- 580
+
+- 301
+
++ 124
+
+- 177
+
+- 852
+
++ 350
+
+- 502
+
+- 15
+
+2030
+
+- 89
+
+- 89
+
+- 250
+
+- 250
+
+- 20
+
+- 251
+
+- 271
+
+- 20
+
+- 590
+
+- 610
+
+- 306
+
++ 125
+
+- 181
+
+- 867
+
++ 355
+
+- 512
+
+- 15
+
+2031
+
+– 16 –
+
+- 232
+
+- 247
+
+- 545
+
+- 525
+
+- 560
+
+- 293
+
+Anhebung der Freibeträge für Kinder um 300 Euro von ESt
+9.756 Euro auf 10.056 Euro ab 1.1.2027
+SolZ
+
+- 290
+
+LSt
+
++ 122
+
+- 171
+
+- 828
+
++ 347
+
+- 481
+
+- 10
+
+2028
+
+Volle Jahreswirkung*
+
+- 540
+
+- 168
+
+- 820
+
+LSt
+
++ 122
+
++ 344
+
+ESt
+
+ESt
+
+- 476
+
+Länder
+
+Gem.
+
+- 10
+
+2027
+SolZ
+
+Steuerart /
+Gebietskörperschaft
+
+Insg.
+
+§ 32 EStG (2027)
+
+Maßnahme
+
+Drucksache 21/8235
+Deutscher Bundestag – 21. Wahlperiode
+
+5
+
+4
+
+lfd.
+Nr.
+
+Insg.
+
+Steuerart /
+Gebietskörperschaft
+
+- 15
+
+- 835
+- 170
+- 650
+- 15
+
+Bund
+ESt
+LSt
+SolZ
+
+- 520
+
+- 15
+
+- 655
+
+- 179
+
+- 849
+
+- 15
+
+- 1.540
+
+- 420
+
+- 1.975
+
+- 254
+
++ 71
+
+- 183
+
+- 721
+
++ 199
+
+- 522
+
+- 720
+
++ 200
+
+- 15
+
+- 661
+
+- 187
+
+- 863
+
+- 15
+
+- 1.555
+
+- 440
+
+- 2.010
+
+- 253
+
++ 74
+
+- 179
+
+- 716
+
++ 208
+
+- 508
+
+- 716
+
++ 208
+
+- 508
+
+- 1.685
+
++ 490
+
+- 1.195
+
+2029
+
+- 20
+
+- 665
+
+- 193
+
+- 878
+
+- 20
+
+- 1.565
+
+- 455
+
+- 2.040
+
+- 251
+
++ 77
+
+- 174
+
+- 712
+
++ 219
+
+- 493
+
+- 712
+
++ 219
+
+- 493
+
+- 1.675
+
++ 515
+
+- 1.160
+
+2030
+
+- 20
+
+- 669
+
+- 200
+
+- 889
+
+- 20
+
+- 1.575
+
+- 470
+
+- 2.065
+
+- 250
+
++ 81
+
+- 169
+
+- 707
+
++ 229
+
+- 478
+
+- 708
+
++ 230
+
+- 478
+
+- 1.665
+
++ 540
+
+- 1.125
+
+2031
+
+- 15
+
+- 584
+
+- 153
+
+- 752
+
+- 15
+
+- 1.375
+
+- 360
+
+- 1.750
+
+- 256
+
+.
+
+- 256
+
+- 724
+
+.
+
+- 724
+
+- 725
+
+.
+
+- 725
+
+- 1.705
+
+.
+
+- 1.705
+
+2027
+
+- 15
+
+- 655
+
+- 179
+
+- 849
+
+- 15
+
+- 1.540
+
+- 420
+
+- 1.975
+
+- 254
+
++ 56
+
+- 198
+
+- 721
+
++ 157
+
+- 564
+
+- 720
+
++ 157
+
+- 563
+
+- 1.695
+
++ 370
+
+- 1.325
+
+2028
+
+- 15
+
+- 661
+
+- 187
+
+- 863
+
+- 15
+
+- 1.555
+
+- 440
+
+- 2.010
+
+- 253
+
++ 71
+
+- 182
+
+- 716
+
++ 199
+
+- 517
+
+- 716
+
++ 200
+
+- 516
+
+- 1.685
+
++ 470
+
+- 1.215
+
+2029
+
+Kassenjahr
+
+- 20
+
+- 665
+
+- 193
+
+- 878
+
+- 20
+
+- 1.565
+
+- 455
+
+- 2.040
+
+- 251
+
++ 73
+
+- 178
+
+- 712
+
++ 206
+
+- 506
+
+- 712
+
++ 206
+
+- 506
+
+- 1.675
+
++ 485
+
+- 1.190
+
+2030
+
+- 20
+
+- 669
+
+- 200
+
+- 889
+
+- 20
+
+- 1.575
+
+- 470
+
+- 2.065
+
+- 250
+
++ 77
+
+- 173
+
+- 707
+
++ 216
+
+- 491
+
+- 708
+
++ 217
+
+- 491
+
+- 1.665
+
++ 510
+
+- 1.155
+
+2031
+
+– 17 –
+
+SolZ
+
+- 400
+
+- 256
+
+LSt
+
+- 1.530
+
++ 69
+
+ESt
+
+LSt
+
+- 187
+
+Gem.
+
+ESt
+
+- 724
+
+LSt
+
+Anhebung des Grundfreibetrags um 216 Euro von
+12.348 Euro auf 12.564 Euro ab 1.1.2027
+
++ 195
+
+ESt
+
+- 1.945
+
+- 529
+
+Länder
+
+Insg.
+
+- 725
+
+LSt
+
+§ 32a EStG (GFB 2027)
+
+- 529
++ 196
+
+ESt
+
++ 470
+- 1.695
+
++ 460
+
+- 1.225
+
+2028
+
+Volle Jahreswirkung*
+
+- 1.705
+
+- 1.245
+
+2027
+
+Bund
+
+Anhebung des Kindergeldes um 8 Euro von 259 Euro auf ESt
+267 Euro je Kind und Monat ab 1.1.2027
+LSt
+
+§ 66 EStG (2027)
+
+Maßnahme
+
+Deutscher Bundestag – 21. Wahlperiode
+
+Drucksache 21/8235
+
+6
+
+lfd.
+Nr.
+
+- 650
+
+- 290
+- 60
+- 230
+
+LSt
+
+Gem.
+ESt
+LSt
+
+- 32
+- 253
+- 20
+
+- 285
+- 32
+- 253
+
+- 100
+- 11
+- 89
+
+LSt
+SolZ
+
+Länder
+ESt
+LSt
+
+Gem.
+ESt
+LSt
+
+- 305
+
+Bund
+ESt
+
+- 20
+
+SolZ
+
+- 93
+
+- 12
+
+- 105
+
+- 263
+
+- 34
+
+- 297
+
+- 25
+
+- 98
+
+- 14
+
+- 112
+
+- 276
+
+- 38
+
+- 314
+
+- 25
+
+- 276
+
+- 38
+
+- 339
+
+- 25
+
+- 650
+
+- 90
+
+- 765
+
+- 233
+
+- 66
+
+- 299
+
+- 661
+
+- 187
+
+- 848
+
+2029
+
+- 104
+
+- 14
+
+- 118
+
+- 293
+
+- 41
+
+- 334
+
+- 25
+
+- 293
+
+- 40
+
+- 358
+
+- 25
+
+- 690
+
+- 95
+
+- 810
+
+- 235
+
+- 68
+
+- 303
+
+- 665
+
+- 194
+
+- 859
+
+2030
+
+- 110
+
+- 16
+
+- 126
+
+- 310
+
+- 44
+
+- 354
+
+- 30
+
+- 310
+
+- 45
+
+- 385
+
+- 30
+
+- 730
+
+- 105
+
+- 865
+
+- 236
+
+- 71
+
+- 307
+
+- 670
+
+- 199
+
+- 869
+
+2031
+
+- 80
+
+- 11
+
+- 91
+
+- 228
+
+- 29
+
+- 257
+
+- 20
+
+- 227
+
+- 30
+
+- 277
+
+- 20
+
+- 535
+
+- 70
+
+- 625
+
+- 206
+
+- 54
+
+- 260
+
+- 585
+
+- 153
+
+- 738
+
+2027
+
+- 93
+
+- 12
+
+- 105
+
+- 263
+
+- 34
+
+- 297
+
+- 25
+
+- 264
+
+- 34
+
+- 323
+
+- 25
+
+- 620
+
+- 80
+
+- 725
+
+- 231
+
+- 63
+
+- 294
+
+- 654
+
+- 178
+
+- 832
+
+2028
+
+- 97
+
+- 14
+
+- 111
+
+- 274
+
+- 38
+
+- 312
+
+- 25
+
+- 274
+
+- 38
+
+- 337
+
+- 25
+
+- 645
+
+- 90
+
+- 760
+
+- 233
+
+- 66
+
+- 299
+
+- 661
+
+- 187
+
+- 848
+
+2029
+
+Kassenjahr
+
+- 103
+
+- 14
+
+- 117
+
+- 291
+
+- 41
+
+- 332
+
+- 25
+
+- 291
+
+- 40
+
+- 356
+
+- 25
+
+- 685
+
+- 95
+
+- 805
+
+- 235
+
+- 68
+
+- 303
+
+- 665
+
+- 194
+
+- 859
+
+2030
+
+- 109
+
+- 16
+
+- 125
+
+- 308
+
+- 44
+
+- 352
+
+- 30
+
+- 308
+
+- 45
+
+- 383
+
+- 30
+
+- 725
+
+- 105
+
+- 860
+
+- 236
+
+- 71
+
+- 307
+
+- 670
+
+- 199
+
+- 869
+
+2031
+
+– 18 –
+
+- 264
+
+- 34
+
+- 323
+
+- 25
+
+- 80
+- 620
+
+- 75
+
+- 725
+
+- 231
+
+- 63
+
+- 294
+
+- 654
+
+- 178
+
+- 832
+
+2028
+
+Volle Jahreswirkung*
+
+- 595
+
+- 690
+
+- 170
+
+ESt
+
+Insg.
+
+- 820
+
+2027
+Länder
+
+Steuerart /
+Gebietskörperschaft
+
+Abklappen der 2. Progressionszone bis 70.600 Euro ab ESt
+1.1.2027
+LSt
+
+§ 32a EStG (ESt Tarif 2027)
+
+Maßnahme
+
+Drucksache 21/8235
+Deutscher Bundestag – 21. Wahlperiode
+
+8
+
+7
+
+lfd.
+Nr.
+
+Insg.
+
+Steuerart /
+Gebietskörperschaft
+
++ 15
+
++ 99
++ 55
++ 44
+
++ 36
++ 20
++ 16
+
+SolZ
+
+Länder
+ESt
+LSt
+
+Gem.
+ESt
+LSt
+
++ 1.075
++ 729
++ 221
+
+Bund
+ESt
+LSt
+
++ 234
+
++ 776
+
++ 1.140
+
++ 130
+
++ 550
+
++ 125
+
++ 520
+
+SolZ
+
++ 1.825
+
++ 2.505
+
++ 17
+
++ 20
+
++ 37
+
++ 46
+
++ 58
+
++ 104
+
++ 15
+
++ 47
+
++ 57
+
++ 1.715
+
++ 2.360
+
++ 45
+
+LSt
+
+Insg.
+
++ 55
+
+ESt
+
++ 119
+
++ 249
+
++ 820
+
++ 1.209
+
++ 140
+
++ 585
+
++ 1.930
+
++ 2.655
+
++ 18
+
++ 21
+
++ 39
+
++ 51
+
++ 59
+
++ 110
+
++ 15
+
++ 51
+
++ 60
+
++ 126
+
++ 15
+
++ 120
+
++ 140
+
++ 275
+
+2029
+
++ 268
+
++ 871
+
++ 1.284
+
++ 145
+
++ 630
+
++ 2.050
+
++ 2.825
+
++ 19
+
++ 23
+
++ 42
+
++ 53
+
++ 63
+
++ 116
+
++ 15
+
++ 53
+
++ 64
+
++ 132
+
++ 15
+
++ 125
+
++ 150
+
++ 290
+
+2030
+
++ 285
+
++ 933
+
++ 1.378
+
++ 160
+
++ 670
+
++ 2.195
+
++ 3.025
+
++ 20
+
++ 23
+
++ 43
+
++ 58
+
++ 66
+
++ 124
+
++ 15
+
++ 57
+
++ 66
+
++ 138
+
++ 15
+
++ 135
+
++ 155
+
++ 305
+
+2031
+
++ 204
+
+.
+
++ 229
+
++ 25
+
++ 480
+
+.
+
++ 505
+
++ 14
+
+.
+
++ 14
+
++ 41
+
+.
+
++ 41
+
++5
+
++ 40
+
+.
+
++ 45
+
++5
+
++ 95
+
+.
+
++ 100
+
+2027
+
++ 234
+
++ 582
+
++ 921
+
++ 105
+
++ 550
+
++ 1.370
+
++ 2.025
+
++ 17
+
++ 16
+
++ 33
+
++ 46
+
++ 44
+
++ 90
+
++ 15
+
++ 47
+
++ 45
+
++ 107
+
++ 15
+
++ 110
+
++ 105
+
++ 230
+
+2028
+
++ 247
+
++ 767
+
++ 1.144
+
++ 130
+
++ 580
+
++ 1.805
+
++ 2.515
+
++ 18
+
++ 20
+
++ 38
+
++ 51
+
++ 58
+
++ 109
+
++ 15
+
++ 51
+
++ 57
+
++ 123
+
++ 15
+
++ 120
+
++ 135
+
++ 270
+
+2029
+
+Kassenjahr
+
++ 266
+
++ 812
+
++ 1.218
+
++ 140
+
++ 625
+
++ 1.910
+
++ 2.675
+
++ 19
+
++ 21
+
++ 40
+
++ 53
+
++ 59
+
++ 112
+
++ 15
+
++ 53
+
++ 60
+
++ 128
+
++ 15
+
++ 125
+
++ 140
+
++ 280
+
+2030
+
++ 283
+
++ 861
+
++ 1.289
+
++ 145
+
++ 665
+
++ 2.025
+
++ 2.835
+
++ 20
+
++ 23
+
++ 43
+
++ 58
+
++ 63
+
++ 121
+
++ 15
+
++ 57
+
++ 64
+
++ 136
+
++ 15
+
++ 135
+
++ 150
+
++ 300
+
+2031
+
+– 19 –
+
+Einführung einer 2. Reichensteuer mit 47 % ab ESt
+280.000 Euro ab 1.1.2027
+LSt
+
+§ 32a EStG (Reichensteuer II 2027)
+
++ 115
+
+Bund
+
++ 15
+
++ 110
+
++ 15
+
++ 135
+
++ 105
+
++ 260
+
+2028
+
+Volle Jahreswirkung*
+
++ 130
+
++ 250
+
+2027
+
+SolZ
+
+Vorziehen der Reichensteuer von 277.826 Euro auf ESt
+250.000 Euro mit 45 % ab 1.1.2027
+LSt
+
+§ 32a EStG (Reichensteuer I 2027)
+
+Maßnahme
+
+Deutscher Bundestag – 21. Wahlperiode
+
+Drucksache 21/8235
+
+9
+
+lfd.
+Nr.
+
++ 297
++ 297
+
++ 105
++ 105
+
+ESt
+
+Gem.
+ESt
+
++ 10
+
+SolZ
+
++ 109
+
++ 109
+
++ 308
+
++ 308
+
++ 10
+
++ 308
+
++ 112
+
++ 112
+
++ 316
+
++ 316
+
++ 10
+
++ 317
+
++ 327
+
++ 10
+
++ 745
+
++ 755
+
++ 88
+
++ 290
+
++ 378
+
++ 248
+
++ 820
+
++ 1.068
+
++ 140
+
+2029
+
++ 115
+
++ 115
+
++ 325
+
++ 325
+
++ 15
+
++ 325
+
++ 340
+
++ 15
+
++ 765
+
++ 780
+
++ 95
+
++ 308
+
++ 403
+
++ 267
+
++ 871
+
++ 1.138
+
++ 145
+
+2030
+
++ 119
+
++ 119
+
++ 335
+
++ 335
+
++ 15
+
++ 336
+
++ 351
+
++ 15
+
++ 790
+
++ 805
+
++ 101
+
++ 329
+
++ 430
+
++ 284
+
++ 933
+
++ 1.217
+
++ 160
+
+2031
+
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
++ 72
+
+.
+
++ 72
+
++ 204
+
+.
+
++ 204
+
++ 25
+
+2027
+
++ 84
+
++ 84
+
++ 238
+
++ 238
+
++ 10
+
++ 238
+
++ 248
+
++ 10
+
++ 560
+
++ 570
+
++ 83
+
++ 206
+
++ 289
+
++ 233
+
++ 582
+
++ 815
+
++ 105
+
+2028
+
++ 108
+
++ 108
+
++ 306
+
++ 306
+
++ 10
+
++ 306
+
++ 316
+
++ 10
+
++ 720
+
++ 730
+
++ 87
+
++ 271
+
++ 358
+
++ 246
+
++ 767
+
++ 1.013
+
++ 130
+
+2029
+
+Kassenjahr
+
++ 111
+
++ 111
+
++ 314
+
++ 314
+
++ 10
+
++ 315
+
++ 325
+
++ 10
+
++ 740
+
++ 750
+
++ 94
+
++ 287
+
++ 381
+
++ 265
+
++ 811
+
++ 1.076
+
++ 140
+
+2030
+
++ 114
+
++ 114
+
++ 323
+
++ 323
+
++ 15
+
++ 323
+
++ 338
+
++ 15
+
++ 760
+
++ 775
+
++ 100
+
++ 304
+
++ 404
+
++ 282
+
++ 860
+
++ 1.142
+
++ 145
+
+2031
+
+– 20 –
+
+Länder
+
++ 298
+
++ 318
+
++ 308
+
+ESt
+
++ 735
+
++ 83
+
+Bund
+
++ 78
+
+LSt
+
++ 274
+
++ 357
+
++ 10
+
++ 257
+
+ESt
+
++ 10
+
++ 335
+
+Gem.
+
++ 233
+
++ 725
+
++ 221
+
+LSt
+
++ 775
+
++ 700
+
++ 729
+
+ESt
+
++ 1.008
+
+Reduzierung des Prozentsatzes der abzugsfähigen Auf­ ESt
+wendungen auf 15 % und des Höchstsatzes der Steuerermäßigung für Handwerkerleistungen auf 900 Euro ab SolZ
+1.1.2027
+
++ 950
+
+Länder
+
++ 130
+
+2028
+
+Volle Jahreswirkung*
+
++ 710
+
++ 125
+
+2027
+SolZ
+
+Steuerart /
+Gebietskörperschaft
+
+Insg.
+
+§ 35a Abs. 3 EStG
+
+Maßnahme
+
+Drucksache 21/8235
+Deutscher Bundestag – 21. Wahlperiode
+
+10
+
+lfd.
+Nr.
+
+Insg.
+
+Steuerart /
+Gebietskörperschaft
+
+- 69
+
+GewSt
+-8
+
++ 54
+
+Gem.
+
++ 131
+
+- 22
+
+KSt
+
+LSt
+
++ 372
+
+LSt
+
++ 131
+
+-8
+
+- 69
+
++ 54
+
+- 20
+
++ 372
+
+- 21
+
+-3
+
++ 328
+
++ 45
+
+- 20
+
++ 372
+
+- 21
+
+-3
+
++ 373
+
++ 45
+
+- 40
+
++ 875
+
++ 131
+
+-8
+
+- 69
+
++ 54
+
+- 20
+
++ 372
+
+- 21
+
+-3
+
++ 328
+
++ 45
+
+- 20
+
++ 372
+
+- 21
+
+-3
+
++ 373
+
++ 45
+
+- 40
+
++ 875
+
+- 50
+
+- 75
+
++ 755
+
+2029
+
++ 131
+
+-8
+
+- 69
+
++ 54
+
+- 17
+
++ 372
+
+- 21
+
+-3
+
++ 331
+
++ 45
+
+- 18
+
++ 372
+
+- 21
+
+-3
+
++ 375
+
++ 45
+
+- 35
+
++ 875
+
+- 50
+
+- 75
+
++ 760
+
+2030
+
++ 131
+
+-8
+
+- 69
+
++ 54
+
+- 15
+
++ 372
+
+- 21
+
+-3
+
++ 333
+
++ 45
+
+- 15
+
++ 372
+
+- 21
+
+-3
+
++ 378
+
++ 45
+
+- 30
+
++ 875
+
+- 50
+
+- 75
+
++ 765
+
+2031
+
++ 121
+
+-1
+
+-9
+
++ 111
+
+-2
+
++ 342
+
+-2
+
+-1
+
++ 337
+
++ 40
+
+-3
+
++ 342
+
+-2
+
+.
+
++ 377
+
++ 40
+
+-5
+
++ 805
+
+-5
+
+- 10
+
++ 825
+
+2027
+
++ 131
+
+-5
+
+- 41
+
++ 85
+
+- 12
+
++ 372
+
+- 12
+
+-2
+
++ 346
+
++ 45
+
+- 13
+
++ 372
+
+- 13
+
+-2
+
++ 389
+
++ 45
+
+- 25
+
++ 875
+
+- 30
+
+- 45
+
++ 820
+
+2028
+
++ 131
+
+-8
+
+- 69
+
++ 54
+
+- 20
+
++ 372
+
+- 21
+
+-3
+
++ 328
+
++ 45
+
+- 20
+
++ 372
+
+- 21
+
+-3
+
++ 373
+
++ 45
+
+- 40
+
++ 875
+
+- 50
+
+- 75
+
++ 755
+
+2029
+
+Kassenjahr
+
++ 131
+
+-8
+
+- 69
+
++ 54
+
+- 20
+
++ 372
+
+- 21
+
+-3
+
++ 328
+
++ 45
+
+- 20
+
++ 372
+
+- 21
+
+-3
+
++ 373
+
++ 45
+
+- 40
+
++ 875
+
+- 50
+
+- 75
+
++ 755
+
+2030
+
++ 131
+
+-8
+
+- 69
+
++ 54
+
+- 17
+
++ 372
+
+- 21
+
+-3
+
++ 331
+
++ 45
+
+- 18
+
++ 372
+
+- 21
+
+-3
+
++ 375
+
++ 45
+
+- 35
+
++ 875
+
+- 50
+
+- 75
+
++ 760
+
+2031
+
+– 21 –
+
+ESt
+
+- 21
+
+-3
+
+ESt
+
++ 326
+
+GewSt
+
+SolZ
+
+Länder
+
+- 23
++ 45
+
+KSt
+
+-3
+
+GewSt
+- 21
+
++ 370
+
+Bund
+
++ 372
+
++ 45
+
+SolZ
+
+LSt
+
+- 45
+
+ESt
+
++ 875
+
+- 50
+
+KSt
+
+- 75
+
+- 50
+
++ 755
+
+2028
+
+Volle Jahreswirkung*
+
+- 75
+
++ 750
+
+2027
+
+LSt
+
+Anhebung der Pauschsteuer für Mini-Jobs von 2 % auf GewSt
+5 % ab 1.1.2027
+ESt
+
+§ 40a Abs. 2 EStG
+
+Maßnahme
+
+Deutscher Bundestag – 21. Wahlperiode
+
+Drucksache 21/8235
+
+12
+
+11
+
+lfd.
+Nr.
+
+-
+
+-
+
+-
+
+SolZ
+
+Länder
+ESt
+
+Gem.
+ESt
+
+-
+
+-
+
+ESt
+LSt
+
+Länder
+ESt
+LSt
+
+- 450
+
++ 121
+
+- 329
+
+- 451
+
++ 121
+
+- 330
+
+- 1.060
+
+-
+
+Bund
+
++ 285
+
+-
+
+- 775
+
+- 47
+
+- 47
+
+- 134
+
+- 134
+
+- 10
+
+- 134
+
+- 449
+
++ 127
+
+- 322
+
+- 448
+
++ 128
+
+- 320
+
+- 1.055
+
++ 300
+
+- 755
+
+- 50
+
+- 50
+
+- 140
+
+- 140
+
+- 10
+
+- 140
+
+- 150
+
+- 10
+
+- 330
+
+- 340
+
+2029
+
+- 444
+
++ 131
+
+- 313
+
+- 444
+
++ 132
+
+- 312
+
+- 1.045
+
++ 310
+
+- 735
+
+- 52
+
+- 52
+
+- 146
+
+- 146
+
+- 10
+
+- 147
+
+- 157
+
+- 10
+
+- 345
+
+- 355
+
+2030
+
+- 442
+
++ 138
+
+- 304
+
+- 442
+
++ 138
+
+- 304
+
+- 1.040
+
++ 325
+
+- 715
+
+- 55
+
+- 55
+
+- 155
+
+- 155
+
+- 10
+
+- 155
+
+- 165
+
+- 10
+
+- 365
+
+- 375
+
+2031
+
+2027
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+- 450
+
+.
+
+- 450
+
+- 451
+
+.
+
+- 451
+
+- 1.060
+
+.
+
+- 1.060
+
+.
+
+.
+
+.
+
+.
+
+- 10
+
+.
+
+- 10
+
+- 10
+
+.
+
+- 10
+
+2028
+
+- 449
+
++ 97
+
+- 352
+
+- 448
+
++ 98
+
+- 350
+
+- 1.055
+
++ 230
+
+- 825
+
+- 38
+
+- 38
+
+- 106
+
+- 106
+
+- 10
+
+- 106
+
+- 116
+
+- 10
+
+- 250
+
+- 260
+
+2029
+
+Kassenjahr
+
+- 444
+
++ 126
+
+- 318
+
+- 444
+
++ 125
+
+- 319
+
+- 1.045
+
++ 295
+
+- 750
+
+- 49
+
+- 49
+
+- 138
+
+- 138
+
+- 10
+
+- 138
+
+- 148
+
+- 10
+
+- 325
+
+- 335
+
+2030
+
+- 442
+
++ 131
+
+- 311
+
+- 442
+
++ 132
+
+- 310
+
+- 1.040
+
++ 310
+
+- 730
+
+- 51
+
+- 51
+
+- 144
+
+- 144
+
+- 10
+
+- 145
+
+- 155
+
+- 10
+
+- 340
+
+- 350
+
+2031
+
+– 22 –
+
+weitere Anhebung des Kindergeldes um 5 Euro von 267 ESt
+Euro auf 272 Euro je Kind und Monat ab 1.1.2028
+LSt
+
+-
+
+-
+
+ESt
+
+Insg.
+
+-
+
+Bund
+
+§ 66 EStG (2028)
+
+- 10
+
+-
+
+- 144
+
+- 315
+
+-
+
+- 325
+
+2028
+
+Anhebung der Freibeträge für Kinder um weitere ESt
+180 Euro von 10.056 Euro auf 10.236 Euro ab 1.1.2028
+SolZ
+
+2027
+
+Volle Jahreswirkung*
+
+-
+
+Steuerart /
+Gebietskörperschaft
+
+Insg.
+
+§ 32 EStG (2028)
+
+Maßnahme
+
+Drucksache 21/8235
+Deutscher Bundestag – 21. Wahlperiode
+
+13
+
+lfd.
+Nr.
+
+-
+
+LSt
+
+-
+
+-
+
+-
+
+Bund
+ESt
+LSt
+SolZ
+
+Länder
+ESt
+LSt
+
+Gem.
+ESt
+LSt
+
+- 358
+
+- 361
+
+- 101
+
+- 462
+
+- 1.022
+
+- 287
+
+- 1.309
+
+- 25
+
+- 1.022
+
+- 287
+
+- 1.334
+
+- 25
+
+- 2.405
+
+- 675
+
+- 3.105
+
+- 158
+
++ 45
+
+- 113
+
+2029
+
+- 364
+
+- 105
+
+- 469
+
+- 1.030
+
+- 297
+
+- 1.327
+
+- 25
+
+- 1.031
+
+- 298
+
+- 1.354
+
+- 25
+
+- 2.425
+
+- 700
+
+- 3.150
+
+- 157
+
++ 47
+
+- 110
+
+2030
+
+- 366
+
+- 109
+
+- 475
+
+- 1.037
+
+- 308
+
+- 1.345
+
+- 30
+
+- 1.037
+
+- 308
+
+- 1.375
+
+- 30
+
+- 2.440
+
+- 725
+
+- 3.195
+
+- 156
+
++ 49
+
+- 107
+
+2031
+
+2027
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+- 322
+
+- 88
+
+- 410
+
+- 911
+
+- 248
+
+- 1.159
+
+- 25
+
+- 912
+
+- 249
+
+- 1.186
+
+- 25
+
+- 2.145
+
+- 585
+
+- 2.755
+
+- 159
+
+.
+
+- 159
+
+2028
+
+- 361
+
+- 101
+
+- 462
+
+- 1.022
+
+- 287
+
+- 1.309
+
+- 25
+
+- 1.022
+
+- 287
+
+- 1.334
+
+- 25
+
+- 2.405
+
+- 675
+
+- 3.105
+
+- 158
+
++ 35
+
+- 123
+
+2029
+
+Kassenjahr
+
+- 364
+
+- 105
+
+- 469
+
+- 1.030
+
+- 297
+
+- 1.327
+
+- 25
+
+- 1.031
+
+- 298
+
+- 1.354
+
+- 25
+
+- 2.425
+
+- 700
+
+- 3.150
+
+- 157
+
++ 44
+
+- 113
+
+2030
+
+- 366
+
+- 109
+
+- 475
+
+- 1.037
+
+- 308
+
+- 1.345
+
+- 30
+
+- 1.037
+
+- 308
+
+- 1.375
+
+- 30
+
+- 2.440
+
+- 725
+
+- 3.195
+
+- 156
+
++ 47
+
+- 109
+
+2031
+
+– 23 –
+
+- 98
+
+- 456
+
+- 1.013
+
+- 276
+
+- 1.289
+
+- 25
+
+- 1.014
+
+- 276
+
+- 1.315
+
+- 25
+
+- 2.385
+
+-
+
+-
+
+SolZ
+
+- 650
+
+- 3.060
+
+- 159
+
++ 43
+
+- 116
+
+2028
+
+Volle Jahreswirkung*
+
+-
+
+-
+
+-
+
+ESt
+
+Insg.
+
+-
+
+2027
+Gem.
+
+Steuerart /
+Gebietskörperschaft
+
+weitere Anhebung des Grundfreibetrags um 336 Euro von ESt
+12.564 Euro auf 12.900 Euro ab 1.1.2028
+LSt
+
+§ 32a EStG (GFB 2028)
+
+Maßnahme
+
+Deutscher Bundestag – 21. Wahlperiode
+
+Drucksache 21/8235
+
+Finanzielle Auswirkungen insgesamt
+
+Maßnahme
+
+- 555
+-3
+
+Bund
+GewSt
+
+- 651
+
+- 69
+
+GewSt
++ 415
+
+- 305
+
+Gem.
+
+LSt
+
+- 22
+
+ESt
+
+- 1.839
+
+KSt
+
+GewSt
+
+LSt
+
+-3
+
+Länder
+
++ 1.174
+
+- 690
+
+SolZ
+
+ESt
+
+- 23
++ 135
+
+KSt
+
+- 1.840
+
++ 135
+
+SolZ
+
++ 1.176
+
+- 45
+
+KSt
+
+LSt
+
+- 4.330
+
+LSt
+
+ESt
+
++ 2.765
+
+- 75
+
+- 1.550
+
+2027
+
+ESt
+
+GewSt
+
+Insg.
+
+Steuerart /
+Gebietskörperschaft
+
+- 1.168
+
++ 329
+
+- 69
+
+- 908
+
+- 20
+
+- 3.307
+
++ 934
+
+-3
+
+- 2.396
+
++ 100
+
+- 20
+
+- 3.310
+
++ 932
+
+-3
+
+- 2.301
+
++ 100
+
+- 40
+
+- 7.785
+
++ 2.195
+
+- 75
+
+- 5.605
+
+2028
+
+- 1.173
+
++ 342
+
+- 69
+
+- 900
+
+- 20
+
+- 3.322
+
++ 967
+
+-3
+
+- 2.378
+
++ 105
+
+- 20
+
+- 3.320
+
++ 971
+
+-3
+
+- 2.267
+
++ 105
+
+- 40
+
+- 7.815
+
++ 2.280
+
+- 75
+
+- 5.545
+
+2029
+
+- 1.179
+
++ 359
+
+- 69
+
+- 889
+
+- 17
+
+- 3.335
+
++ 1.012
+
+-3
+
+- 2.343
+
++ 105
+
+- 18
+
+- 3.336
+
++ 1.014
+
+-3
+
+- 2.238
+
++ 105
+
+- 35
+
+- 7.850
+
++ 2.385
+
+- 75
+
+- 5.470
+
+2030
+
+Volle Jahreswirkung*
+
+- 1.183
+
++ 376
+
+- 69
+
+- 876
+
+- 15
+
+- 3.348
+
++ 1.070
+
+-3
+
+- 2.296
+
++ 110
+
+- 15
+
+- 3.349
+
++ 1.069
+
+-3
+
+- 2.188
+
++ 110
+
+- 30
+
+- 7.880
+
++ 2.515
+
+- 75
+
+- 5.360
+
+2031
+
+- 611
+
+- 66
+
+-9
+
+- 686
+
+-2
+
+- 1.732
+
+- 184
+
+-1
+
+- 1.919
+
++ 10
+
+-3
+
+- 1.732
+
+- 185
+
+.
+
+- 1.910
+
++ 10
+
+-5
+
+- 4.075
+
+- 435
+
+- 10
+
+- 4.515
+
+2027
+
+- 1.132
+
++ 229
+
+- 41
+
+- 944
+
+- 12
+
+- 3.205
+
++ 647
+
+-2
+
+- 2.572
+
++ 75
+
+- 13
+
+- 3.208
+
++ 644
+
+-2
+
+- 2.504
+
++ 75
+
+- 25
+
+- 7.545
+
++ 1.520
+
+- 45
+
+- 6.020
+
+2028
+
+- 1.173
+
++ 319
+
+- 69
+
+- 923
+
+- 20
+
+- 3.322
+
++ 906
+
+-3
+
+- 2.439
+
++ 95
+
+- 20
+
+- 3.320
+
++ 905
+
+-3
+
+- 2.343
+
++ 95
+
+- 40
+
+- 7.815
+
++ 2.130
+
+- 75
+
+- 5.705
+
+2029
+
+Kassenjahr
+
+- 1.178
+
++ 332
+
+- 69
+
+- 915
+
+- 20
+
+- 3.333
+
++ 937
+
+-3
+
+- 2.419
+
++ 95
+
+- 20
+
+- 3.334
+
++ 941
+
+-3
+
+- 2.321
+
++ 95
+
+- 40
+
+- 7.845
+
++ 2.210
+
+- 75
+
+- 5.655
+
+2030
+
+- 1.183
+
++ 346
+
+- 69
+
+- 906
+
+- 17
+
+- 3.348
+
++ 982
+
+-3
+
+- 2.386
+
++ 95
+
+- 18
+
+- 3.349
+
++ 982
+
+-3
+
+- 2.293
+
++ 95
+
+- 35
+
+- 7.880
+
++ 2.310
+
+- 75
+
+- 5.585
+
+2031
+
+– 24 –
+
+Anmerkungen:
+*
+Wirkung für einen vollen (Veranlagungs-)Zeitraum von 12 Monaten.
+
+14
+
+lfd.
+Nr.
+
+Drucksache 21/8235
+Deutscher Bundestag – 21. Wahlperiode
+
+Deutscher Bundestag – 21. Wahlperiode
+
+Drucksache 21/8235
+
+– 25 –
+
+Durch die Anhebung des Kindergeldes nach dem BKGG ab 1. Januar 2027 um 8 Euro je Kind und Monat entstehen gegenüber der geltenden Rechtslage im Jahr 2026 Mehrausgaben von rund 7 Mio. Euro. Durch die Anhebung
+des Kindergeldes nach dem BKGG gemäß ab 1. Januar 2028 um weitere 5 Euro je Kind und Monat entstehen
+gegenüber der geltenden Rechtslage im Jahr 2026 Mehrausgaben von rund 12 Mio. Euro.
+Aufgrund der Anhebung des Kindergeldes zum 1. Januar 2027 kommt es zu Einsparungen bei den Leistungen zur
+Sicherung des Lebensunterhaltes nach dem Zweiten Buch Sozialgesetzbuch (SGB II) in Höhe von rund
+176 Mio. Euro pro Jahr; davon entfallen rund 173 Mio. Euro auf den Bund und rund 3 Mio. Euro auf die Kommunen. Durch die weitere Anhebung des Kindergeldes zum 1. Januar 2028 kommt es zu Einsparungen in Höhe
+von rund 111 Mio. Euro pro Jahr; davon entfallen rund 109 Mio. Euro auf den Bund und rund 2 Mio. Euro auf
+die Kommunen.
+Aufgrund der Anhebung des Kindergeldes zum 1. Januar 2027 kommt es zu Einsparungen bei der Hilfe zum
+Lebensunterhalt (Drittes Kapitel – SGB XII) in Höhe von rund 2 Mio. Euro pro Jahr; diese entfallen vollständig
+auf die Kommunen. Dazu kommen Einsparungen bei der Grundsicherung im Alter und bei Erwerbsminderung
+(Viertes Kapitel – SGB XII) ab 2027 in Höhe von rund 5 Mio. Euro pro Jahr; diese entfallen vollständig auf den
+Bund. Durch die weitere Anhebung des Kindergeldes zum 1. Januar 2028 kommt es zu weiteren Einsparungen
+bei der Hilfe zum Lebensunterhalt (Drittes Kapitel – SGB XII) in Höhe von rund 2 Mio. Euro pro Jahr; diese
+entfallen vollständig auf die Kommunen. Dazu kommen Einsparungen bei der Grundsicherung im Alter und bei
+Erwerbsminderung (Viertes Kapitel – SGB XII) ab 2028 in Höhe von rund 3 Mio. Euro pro Jahr; diese entfallen
+vollständig auf den Bund.
+Aufgrund der Anhebung des Kindergeldes kommt es zu Einsparungen bei den Leistungen zum Lebensunterhalt
+(Kapitel 11 des Vierzehnten Buches Sozialgesetzbuch – SGB XIV), die wegen der geringen Anzahl der Leistungsbeziehenden nicht bezifferbar sind und auf Bund und Länder entfallen.
+Im Asylbewerberleistungsgesetz (AsylbLG) entstehen durch die Anhebung des Kindergelds keine Einsparungen,
+da Asylbewerberinnen und Asylbewerber grundsätzlich während des laufenden Asylverfahrens keinen Anspruch
+auf Kindergeld haben.
+Die Anpassung des Einkommensteuertarifs und der Freibeträge führt durch Erhöhungen der Entgeltersatzleistungen
+zu Mehrausgaben in geringfügiger, nicht quantifizierbarer Höhe im Haushalt der Bundesagentur für Arbeit.
+Im Bereich der Sozialversicherungen entstehen durch die Änderungen der Berücksichtigung von Sonn- und Feiertagszuschlägen in der Sozialversicherungsentgeltverordnung Mindereinnahmen bei den Sozialversicherungsbeiträgen. Eine exakte Bestimmung der Höhe der Mindereinnahmen ist aufgrund einer fehlenden belastbaren Datengrundlage nicht möglich. Eine grobe Abschätzung der Mindereinnahmen im Bereich der Sozialversicherungen
+ergibt eine Belastung in Höhe von rund 300 Mio. Euro pro Jahr.
+4.
+
+Erfüllungsaufwand
+
+4.1. Erfüllungsaufwand für Bürgerinnen und Bürger
+
+lfd.
+Nr.
+
+Artikel Regelungsentwurf; Norm (§§); Bezeichnung der Vorgabe
+
+1.1
+
+Artikel 1 Nummer 2
+(§ 9a Satz 1 Nummer 1
+Buchstabe a EStG)
+
+Jährliche
+Fallzahl
+und Einheit
+
+Jährlicher
+Aufwand pro
+Fall (in Minuten bzw.
+Euro)
+
+Jährlicher Erfüllungsaufwand (in
+Stunden bzw.
+Tsd. Euro)
+oder „geringfügig“ (Begründung)
+
+1 300 000
+
+- 5 Min.
+
+- 108 333 Std.
+
+Anhebung des Arbeitnehmer-Pauschbetrags auf
+1.430 €
+Summe Zeitaufwand
+(in Stunden)
+Summe Sachaufwand
+(in Tsd. Euro)
+
+- 108 333 Std.
+
+Einmalige
+Fallzahl
+und Einheit
+
+Einmaliger
+Aufwand pro
+Fall (in Minuten bzw.
+Euro)
+
+Einmaliger
+Erfüllungsaufwand (in
+Stunden bzw.
+Tsd. Euro)
+oder „geringfügig“ (Begründung)
+
+Drucksache 21/8235
+
+– 26 –
+
+Deutscher Bundestag – 21. Wahlperiode
+
+Zu Nummer 1.1 (§ 9a Satz 1 Nummer 1 Buchstabe a EStG)
+Geschätzt wird, dass die 1,3 Mio. Arbeitnehmer, die künftig keine Anlage N ausfüllen müssen, dies auch nicht
+tun. Dies erspart beim einzelnen Bürger schätzungsweise 5 Minuten Bearbeitungszeit.
+4.2. Erfüllungsaufwand für die Wirtschaft
+
+lfd.
+Nr.
+
+Artikel Regelungsentwurf; Norm (§§); Bezeichnung der Vorgabe
+
+2.1
+
+Artikel 1 Nummer 3, 4 und 6
+Artikel 2 Nummer 1, 2 und 3
+
+IP
+
+Jährliche
+Fallzahl
+und
+Einheit
+
+Jährlicher
+Aufwand
+pro Fall
+(Minuten
+* Lohnkosten pro
+Stunde
+(Wirtschaftszweig) +
+Sachkosten
+in Euro)
+
+Jährlicher
+Erfüllungsaufwand (in
+Tsd. Euro)
+oder „geringfügig“
+(Begründung)
+
+Einmalige
+Fallzahl
+und
+Einheit
+
+Einmaliger Aufwand pro
+Fall (Minuten *
+Lohnkosten pro
+Stunde
+(Wirtschaftszweig) +
+Sachkosten
+in Euro)
+
+Einmaliger Erfüllungs-aufwand (in
+Tsd. Euro)
+oder „geringfügig“
+(Begründung)
+
+geringfügig
+
+(§ 32 Absatz 6, § 32a Absatz 1, § 39b Absatz 2)
+Anpassung von Lohnsteuerberechnungs/Lohnabrechnungsprogrammen mit Wirkung
+auf den 1. Januar 2027 und ab 1. Januar 2028
+2.2
+
+Artikel 3 Nummer 1
+(§ 29 Absatz 1 Nummer 4 – neu – GewStG)
+Neuer Zerlegungsmaßstab für Rechenzentren
+
+2.3
+
+Artikel 6
+
+1 000
+
+(§ 1 Absatz 1 SvEV)
+Folgeänderung der Sozialversicherungsentgeltverordnung
+Summe (in Tsd. Euro)
+
+1 000
+
+davon aus Informationspflichten (IP)
+
+Zu Nummer 2.1 (§ 32 Absatz 6, § 32a Absatz 1, § 39b Absatz 2)
+Durch die Anpassung des Einkommensteuertarifs und des Kinderfreibetrags entsteht kein laufender Erfüllungsaufwand für die Wirtschaft. Es entsteht geringfügiger, nicht bezifferbarer einmaliger Erfüllungsaufwand infolge
+der Anpassung von Lohnsteuerberechnungs-/Lohnabrechnungsprogrammen. Die Lohnsteuerberechnungs-/Lohnabrechnungsprogrammen wären auch ohne die Änderungen durch dieses Gesetz anzupassen (z. B. wegen geänderter sozialversicherungsrechtlicher Vorgaben, die auch bei der Lohnsteuerberechnung zu berücksichtigen sind).
+Der Einkommensteuertarif und der Kinderfreibetrag sind nur einzelne Bausteine im Rahmen der jährlichen Anpassungen.
+Zu Nummer 2.2 (§ 29 Absatz 1 Nummer 4 – neu – GewStG)
+Jährlich:
+Durch die Einführung des neuen Zerlegungsmaßstabs entsteht für die Wirtschaft kein zusätzlicher jährlicher Erfüllungsaufwand, da lediglich die bereits im Rahmen der Gewerbesteuerveranlagung zu übermittelnden Informationen nach einem geänderten Verteilungsschlüssel berücksichtigt werden und keine neuen Nachweis-, Meldeoder Dokumentationspflichten geschaffen werden.
+Neue Informationspflichten werden durch die Einführung des neuen Zerlegungsmaßstabs nicht begründet.
+
+Deutscher Bundestag – 21. Wahlperiode
+
+Drucksache 21/8235
+
+– 27 –
+
+Einmalig:
+Durch die Einführung des neuen Zerlegungsmaßstabs könnte möglicherweise ein geringer einmaliger Erfüllungsaufwand für die Wirtschaft entstehen, insbesondere infolge der Anpassung interner Prozesse. Dieser Aufwand ist
+jedoch nicht bezifferbar, da die Maßnahme insbesondere darauf abzielt, den künftigen Bau und die Ansiedlung
+von Rechenzentren zu begünstigen und daher weder die Anzahl der betroffenen Unternehmen noch der hieraus
+resultierende Umstellungsaufwand verlässlich abgeschätzt werden können.
+Zu Nummer 2.3 (§ 1 Sozialversicherungsentgeltverordnung)
+Für die Anpassung der Entgeltabrechnungssysteme entsteht einmaliger Aufwand in Höhe von 1 Mio. Euro. Dieser
+bezieht sich, genauso wie die jährlichen Betriebskosten, auf die begrenzte Anzahl der bundesweiten Anbieter
+solcher Systeme. Umgerechnet auf die einzelnen Unternehmen, die diese Kosten im Rahmen ihrer Lizenz- bzw.
+Softwarewartungskosten tragen, ergeben sich sehr geringe Belastungen im Einzelfall. Insofern werden auch
+KMUs nicht unverhältnismäßig belastet.
+Für den Datenabruf ist der Erfüllungsaufwand nicht bezifferbar, da keine Angaben für die Häufigkeit des Abrufs
+vorliegen.
+4.3. Erfüllungsaufwand der Verwaltung
+
+lfd.
+Nr.
+
+Artikel Regelungsentwurf; Norm (§§);
+Bezeichnung der Vorgabe
+
+Artikel 1 Nummer 2
+(§ 9a Satz 1 Nummer 1 Buchstabe a EStG)
+3.1
+
+Länder
+
+1.040.00
+0
+
+Anhebung des Arbeitnehmer-Pauschbetrags
+auf 1.430 €
+
+Artikel 1 Nummer 3, 4, 6, Artikel 2
+Nummer 1, 2 und 3
+3.2
+
+Bund/
+Land
+
+Jährlicher
+Aufwand
+pro Fall
+(Minuten
+Jährliche
+* LohnFallzahl kosten pro
+und EinStunde
+heit
+(Hierarchieebene)
++ Sachkosten
+in Euro)
+- 16,52 €
+(- 30 Min.
+* 33,04
+€/h;
+(Durchschnitt)) +
+Sachkosten 0,00 €
+
+Einmaliger AufJährlicher
+wand pro
+ErfülFall (Milungsaufnuten *
+wand (in Einmalige
+LohnkosTsd.
+Fallzahl
+ten pro
+Euro)
+und EinStunde
+oder „geheit
+(Hierarringfügig“
+chieebene)
+(Begrün+ Sachdung)
+kosten
+in Euro)
+
+Einmaliger Erfüllungsaufwand (in
+Tsd.
+Euro)
+oder „geringfügig“
+(Begründung)
+
+- 17.180,8
+
+Länder
+
+(§ 32 Absatz 6, § 32a Absatz 1, § 39b Absatz 2 EStG)
+Fortlaufende Pflege und Aktualisierung der
+IT-Verfahren der Finanzverwaltung durch eigenes IT-Fachpersonal
+Artikel 1 Nummer 5
+
+3.3
+
+(§ 35a Absatz 3 Satz 1 EStG)
+
+Länder
+
+Reduzierung des Prozentsatzes der abzugsfähigen Aufwendungen und des Höchstbetrags
+Artikel 1 Nummer 7
+3.4
+
+(§ 40a Absatz 2 EStG)
+Anhebung des einheitlichen Pauschsteuer bei
+sog. Mini-Jobs von 2 Prozent auf 5 Prozent
+
+Bund
+
+geringfügig
+
+Drucksache 21/8235
+
+lfd.
+Nr.
+
+3.5
+
+Artikel Regelungsentwurf; Norm (§§);
+Bezeichnung der Vorgabe
+
+Bund/
+Land
+
+Artikel 1 Nummer 9, Artikel 2 Nummer 5,
+Artikel 4 und 5
+
+Bund
+
+– 28 –
+
+Deutscher Bundestag – 21. Wahlperiode
+
+Jährlicher
+Aufwand
+pro Fall
+(Minuten
+Jährliche
+* LohnFallzahl kosten pro
+und EinStunde
+(Hierarheit
+chieebene)
++ Sachkosten
+in Euro)
+
+Einmaliger AufJährlicher
+wand pro
+ErfülFall (Milungsaufnuten *
+wand (in Einmalige
+LohnkosTsd.
+Fallzahl
+ten pro
+Euro)
+und EinStunde
+oder „geheit
+(Hierarringfügig“
+chieebene)
+(Begrün+ Sachdung)
+kosten
+in Euro)
+
+Einmaliger Erfüllungsaufwand (in
+Tsd.
+Euro)
+oder „geringfügig“
+(Begründung)
+
+geringfügig
+
+(§ 66 EStG, § 6 BKGG)
+Anhebung Kindergeld
+Artikel 3 Nummer 1
+
+3.6
+
+(§ 29 Absatz 1 Nummer 4 – neu – GewStG)
+
+Länder
+
+Neuer Zerlegungsmaßstab für Rechenzentren
+Summe (in Tsd. Euro)
+davon Bund
+davon Land (inklusive Kommunen)
+
+- 17 180,
+8
+
+0,0
+- 17 180,
+8
+
+Zu Nummer 3.1 (§ 9a Satz 1 Nummer 1 Buchstabe a EStG)
+Es profitieren voraussichtlich ca. 1,3 Mio. Steuerpflichtige von der Erhöhung des Werbungskostenpauschbetrags
+von 1 230 Euro auf 1 430 Euro. Sie brauchen künftig keine Anlage N mehr auszufüllen, da ihre tatsächlichen
+Aufwendungen unterhalb des neuen Werbungskostenpauschbetrags liegen. Im Finanzamt entfällt unter Berücksichtigung einer durchschnittlichen Autofallquote von 20 Prozent in 1 040 000 Mio. Fällen die Prüfung der Einzelangaben, welche durchschnittlich 30 Min. benötigt. Der personelle Erfüllungsaufwand mindert sich insgesamt
+um 17,2 Mio. Euro.
+Dies entspricht rechnerisch 325 Vollzeitarbeitskräften bundesweit.
+Zu Nummer 3.2 (§ 32 Absatz 6, § 32a Absatz 1, § 39b Absatz 2 EStG)
+Einmalig:
+Durch die fortlaufende Pflege und Aktualisierung der IT-Verfahren der Finanzverwaltung durch eigenes IT-Fachpersonal entsteht einmaliger geringer automationstechnischer Umstellungsaufwand. Die Höhe des Aufwands ist
+nicht quantifizierbar. Der personelle Erfüllungsaufwand der Finanzämter verändert sich nicht.
+Zu Nummer 3.3 (§ 35a Absatz 3 Satz 1 EStG)
+Einmalig:
+Durch die Reduzierung des Prozentsatzes der abzugsfähigen Aufwendungen für die Inanspruchnahme von Handwerkerleistungen von 20 Prozent auf 15 Prozent und des Höchstbetrages von 1.200 Euro auf 900 Euro entsteht
+innerhalb der Finanzverwaltung der Länder ein einmaliger geringer automationstechnischer Umstellungsaufwand
+im Rahmen der Pflege. Dieser Aufwand ist jedoch nicht gesondert bezifferbar, da die Umsetzung der Reduzierung
+des Prozentsatzes und des Höchstbetrages im Rahmen der ohnehin turnusmäßig durchzuführenden Aktualisierungsarbeiten (Pflege) erfolgt. Ein eigenständiger zusätzlicher Arbeitsprozess (Aufwand) wird nicht begründet.
+
+Deutscher Bundestag – 21. Wahlperiode
+
+– 29 –
+
+Drucksache 21/8235
+
+Zu Nummer 3.4 (§ 40a Absatz 2 EStG)
+Einmalig:
+In Abstimmung mit dem Statistischen Bundesamt ergibt sich aus der einfachen Erhöhung des Pauschsteuersatzes
+für die (Bundes)Verwaltung ein geringfügiger einmaliger Erfüllungsaufwand zur Anpassung der Fachverfahren.
+Erfahrungswerte liegen hierzu jedoch nicht vor. Für die Finanzämter entsteht kein zusätzlicher jährlicher personeller Erfüllungsaufwand. Für die Wirtschaft ergibt sich regelmäßig kein Erfüllungsaufwand, da die erforderlichen Anpassungen der Lohnabrechnungssoftware regelmäßig im Rahmen bestehender Lizenz-, Wartungs- oder
+SaaS-Verträge erfolgen und nicht gesondert vergütet werden.
+Zu Nummer 3.5 (§ 66 EStG, § 6 BKGG)
+Einmalig:
+Durch die Anhebung des Kindergeldes entsteht bei der Familienkasse der Bundesagentur für Arbeit aufgrund der
+technischen Umstellung ein einmaliger Erfüllungsaufwand. Dieser Aufwand ist jedoch nicht gesondert bezifferbar, da die Umsetzung der vorgesehenen Anhebung im Rahmen der ohnehin turnusmäßig durchzuführenden Aktualisierungsarbeiten erfolgt. Ein eigenständiger zusätzlicher Arbeitsprozess wird nicht begründet.
+Zu Nummer 3.6 (§ 29 Absatz 1 Nummer 4 – neu – GewStG)
+Jährlich:
+Für die Verwaltung entsteht kein zusätzlicher jährlicher Erfüllungsaufwand, da der neue Zerlegungsmaßstab im
+Rahmen der bestehenden Zerlegungs- und Besteuerungsverfahren umgesetzt wird. Besondere Zerlegungsmaßstäbe bestehen bereits für andere Anlagenarten, sodass keine grundlegenden Änderungen der Verwaltungsabläufe
+erforderlich sind. Die einmalige Schulung des neuen Zerlegungsmaßstabs dürfte in den bereits regelmäßigen
+Amtsbesprechungen und Schulungen stattfinden.
+Einmalig:
+Für die Länder kann aufgrund der erforderlichen Anpassung von Programmen und Vordrucken ein geringfügiger
+einmaliger Umstellungsaufwand entstehen. Da entsprechende Anpassungen regelmäßig im Zuge turnusmäßiger
+Aktualisierungen der IT-Verfahren und Vordrucke erfolgen, ist davon auszugehen, dass die Umstellung im Rahmen dieser Arbeiten vorgenommen werden kann.
+5.
+
+Weitere Kosten
+
+Der Wirtschaft, einschließlich mittelständischer Unternehmen, entstehen keine direkten sonstigen Kosten.
+Auswirkungen auf Einzelpreise und das Preisniveau, insbesondere auf das Verbraucherpreisniveau, sind nicht zu
+erwarten.
+6.
+
+Weitere Gesetzesfolgen
+
+Unter Berücksichtigung der unterschiedlichen Lebenssituation von Frauen und Männern sind keine Auswirkungen erkennbar, die gleichstellungspolitischen Zielen gemäß § 2 der Gemeinsamen Geschäftsordnung der Bundesministerien zuwiderlaufen.
+VIII.
+
+Befristung; Evaluierung
+
+Eine Evaluierung ist für keine Regelung vorgesehen. Wegen der nicht signifikanten Auswirkungen auf den Erfüllungsaufwand ist eine Evaluation der Regelungen nicht erforderlich.
+
+Drucksache 21/8235
+
+– 30 –
+
+Deutscher Bundestag – 21. Wahlperiode
+
+B. Besonderer Teil
+Zu Artikel 1 (Änderung des Einkommensteuergesetzes [1.1.2027])
+Zu Nummer 1 (§ 3b Absatz 2 Satz 1)
+Der für die Berechnung der Zuschläge für Sonntags- und Feiertagsarbeit maximal berücksichtigungsfähige
+Grundlohnbetrag wird ab dem 1. Januar 2027 von 50 Euro auf 75 Euro angehoben. Der maximal berücksichtigungsfähige Grundlohnbetrag für Nachtarbeit bleibt unverändert bei 50 Euro.
+Nach geltendem Recht sind Zuschläge steuerfrei, die für tatsächlich geleistete Sonntags-, Feiertags- oder Nachtarbeit neben dem Grundlohn (d. h. Stundenlohn für die geleistete Arbeit zu diesen Zeiten) gezahlt werden, soweit
+sie gewisse Prozentsätze des Grundlohns nicht übersteigen (§ 3b Absatz 1 EStG). Der maßgebliche Grundlohn/Stundenlohn für die Berechnung der steuerlich begünstigten Zuschläge ist aktuell einheitlich auf 50 Euro
+begrenzt.
+Die Anhebung setzt die Vereinbarung des Koalitionsausschusses vom 2. Juli 2026 um.
+Die Anhebung der Höchstgrenze für den maximal berücksichtigungsfähigen Grundlohnbetrag zur Berechnung
+der begünstigten Sonn- und Feiertagszuschläge ist erstmals für den Veranlagungszeitraum 2027 anzuwenden, vgl.
+§ 52 Absatz 1 EStG in der Fassung des vorliegenden Änderungsgesetzes.
+Zu Nummer 2 (§ 9a Satz 1 Nummer 1 Buchstabe a)
+Der Pauschbetrag für Werbungskosten bei den Einkünften aus nichtselbständiger Arbeit (Arbeitnehmer-Pauschbetrag) wird ab dem Veranlagungszeitraum 2027 von bisher 1 230 Euro auf 1 430 Euro erhöht. Er wird in die
+Programmablaufpläne für den in 2027 vorzunehmenden Lohnsteuerabzug eingearbeitet und wirkt sich damit ab
+dem 1. Januar 2027 unmittelbar lohnsteuermindernd aus.
+Bei Einkünften aus nichtselbständiger Arbeit werden bei aktiv Beschäftigten nach geltendem Recht Werbungskosten in Höhe von 1 230 Euro pauschal anerkannt. Liegen die in der Einkommensteuererklärung geltend gemachten tatsächlichen Werbungskosten höher, wird bei der Veranlagung der höhere ggf. glaubhaftgemachte Betrag berücksichtigt. Der Arbeitnehmer-Pauschbetrag wurde zuletzt durch das Jahressteuergesetz 2022 (BGBl. I
+S. 2300) auf das derzeitige Niveau von 1 230 Euro angehoben.
+Die Anhebung setzt die Vereinbarung des Koalitionsausschusses vom 2. Juli 2026 zur Reform der Einkommensteuer um. Die Anhebung des Arbeitnehmer-Pauschbetrags ist Bestandteil des dort vereinbarten Maßnahmenpakets zur steuerlichen Entlastung insbesondere kleiner und mittlerer Einkommen.
+Der Arbeitnehmer-Pauschbetrag dient der typisierenden Berücksichtigung von Werbungskosten, ohne dass es
+eines Einzelnachweises bedarf. Durch seine Anhebung werden bei einer größeren Zahl von Arbeitnehmerinnen
+und Arbeitnehmern die entstandenen Werbungskosten bereits durch den Pauschbetrag abgegolten. Dies reduziert
+den Nachweis- und Prüfungsaufwand für Steuerpflichtige und Finanzverwaltung und trägt zu einer weiteren Vereinfachung des Besteuerungsverfahrens und zum Bürokratieabbau bei.
+Zu Nummer 3 (§ 32 Absatz 6 Satz 1)
+Der im Herbst 2026 zu erwartende 16. Existenzminimumbericht wird den für die Freistellung des Existenzminimums verfassungsrechtlich notwendigen Erhöhungsbedarf für das Jahr 2027 beim Kinderfreibetrag aufzeigen. In
+Höhe der voraussichtlichen Vorgaben dieses Berichts wird der Freibetrag für das sächliche Existenzminimum des
+Kindes (Kinderfreibetrag) für jeden Elternteil von 3 414 Euro um 150 Euro auf 3 564 Euro erhöht. Der ab dem
+Veranlagungszeitraum 2027 für ein Kind insgesamt zu berücksichtigende Kinderfreibetrag wird somit von
+6 828 Euro um 300 Euro auf 7 128 Euro erhöht.
+Zusammen mit dem Freibetrag für den Betreuungs- und Erziehungs- oder Ausbildungsbedarf (2 928 Euro) ergibt
+sich eine Anhebung des zur steuerlichen Freistellung des Kinderexistenzminimums dienenden Betrags von insgesamt 9 756 Euro um 300 Euro auf insgesamt 10 056 Euro.
+
+Deutscher Bundestag – 21. Wahlperiode
+
+– 31 –
+
+Drucksache 21/8235
+
+Zu Nummer 4 (§ 32a Absatz 1)
+Mit der Neufassung des § 32a Absatz 1 EStG wird der für den Veranlagungszeitraum 2027 geltende Einkommensteuertarif normiert. Dabei wird der steuerliche Grundfreibetrag in Höhe der voraussichtlichen Ergebnisse des im
+Herbst 2026 zu erwartenden 16. Existenzminimumberichts von 12 348 Euro um 216 Euro auf 12 564 Euro erhöht.
+Dadurch wird die Freistellung des Existenzminimums sichergestellt.
+Durch die Anpassung des Spitzen- und Reichensteuersatzes wird die steuerliche Leistungsfähigkeit innerhalb der
+Tarifstruktur stärker berücksichtigt und gleichzeitig die Entlastung kleiner und mittlerer Einkommen unterstützt.
+Zu Nummer 5 (§ 35a Absatz 3 Satz 1)
+Mit der Einführung des § 35a EStG ab dem Veranlagungszeitraum 2003 durch das zweite Gesetz für moderne
+Dienstleistungen am Arbeitsmarkt vom 23. Dezember 2002 (BGBl. I S. 4602) sollte ein Anreiz für legale Beschäftigungen in Privathaushalten geschaffen und die Schwarzarbeit bekämpft werden. Mit dem Gesetz zur steuerlichen Förderung von Wachstum und Beschäftigung vom 26. April 2006 (BGBl. I S. 1091) wurde die Steuerermäßigung u. a. für Aufwendungen für die Inanspruchnahme von Handwerkerleistungen für Renovierungs-, Erhaltungs- und Modernisierungsmaßnahmen erweitert, um auch Wachstum und Beschäftigung zu fördern.
+Danach ermäßigt sich für die Inanspruchnahme von Handwerkerleistungen für Renovierungs-, Erhaltungs- und
+Modernisierungsmaßnahmen die tarifliche Einkommensteuer auf Antrag um 20 Prozent der Aufwendungen,
+höchstens 1 200 Euro, § 35a Absatz 3 Satz 1 EStG.
+§ 35a Absatz 3 EStG zählt zu den 20 größten Subventionsnormen im Einkommensteuerrecht. Durch die Änderung
+soll die Subventionswirkung zurückgefahren und die Steuerermäßigung für Handwerkerleistungen auf 15 Prozent
+der abzugsfähigen Aufwendungen und der Höchstbetrag auf 900 Euro reduziert werden.
+Zu Nummer 6 (§ 39b Absatz 2 Satz 7)
+Durch die Regelung in § 39b Absatz 2 Satz 7 zweiter Halbsatz EStG wird verhindert, dass beim Lohnsteuerabzug
+nach den Steuerklassen V und VI in einzelnen Teilbereichen eine zu niedrige Durchschnittssteuerbelastung bzw.
+eine zu hohe Grenzsteuerbelastung eintritt.
+Die Zahlenwerte hängen mit den Tarifeckwerten in § 32a EStG unmittelbar zusammen und werden für den Lohnsteuerabzug in 2027 angepasst (Folgeänderung zur Tarifänderung).
+Zu Nummer 7 (§ 40a Absatz 2)
+Der einheitliche Pauschsteuersatz für sog. Mini-Jobs wird ab dem 1. Januar 2027 von bisher 2 Prozent auf 5 Prozent erhöht.
+Der Arbeitgeber kann nach geltendem Recht unter Verzicht auf den Abruf von elektronischen Lohnsteuerabzugsmerkmalen (§ 39e Absatz 4 Satz 2 EStG) oder die Vorlage einer Bescheinigung für den Lohnsteuerabzug (§ 39
+Absatz 3 oder § 39e Absatz 7 oder 8 EStG) die Lohnsteuer einschließlich Solidaritätszuschlag und Kirchensteuern
+(einheitliche Pauschsteuer) für das Arbeitsentgelt aus den in Absatz 2 benannten geringfügigen Beschäftigungen
+(sog. Mini-Jobs) mit einem einheitlichen Pauschsteuersatz in Höhe von insgesamt 2 Prozent des Arbeitsentgelts
+erheben. Der einheitliche Pauschsteuersatz wurde mit dem Zweiten Gesetz für moderne Dienstleistungen am Arbeitsmarkt vom 23. Dezember 2002 (BGBl. I S. 4621) eingeführt und ist seither unverändert.
+Die Anhebung setzt die Vereinbarung des Koalitionsausschusses vom 2. Juli 2026 um.
+Zu Nummer 8 (§ 52 Absatz 1)
+Mit der Neufassung wird die allgemeine Anwendungsregelung in § 52 Absatz 1 EStG mit Inkrafttreten 1. Januar 2027 auf den Veranlagungszeitraum 2027 bzw. auf den Lohnsteuerabzug 2027 fortgeschrieben. Die ab dem
+1. Januar 2027 in Kraft tretenden Änderungen des Einkommensteuergesetzes sind damit grundsätzlich erstmals
+ab dem Veranlagungszeitraum 2027 bzw. für den Lohnsteuerabzug 2027 anzuwenden.
+Zu Nummer 9 (§ 66 Absatz 1)
+Mit dem Steuerfortentwicklungsgesetz vom 23. Dezember 2024 (BGBl. 2024 I Nr. 449) wurde in § 66 Absatz 3
+EStG mit Wirkung zum 1. Januar 2026 ein Anpassungsmechanismus eingeführt, der bewirkt, dass das Kindergeld
+entsprechend erhöht wird, wenn die Freibeträge für Kinder angehoben werden.
+
+Drucksache 21/8235
+
+– 32 –
+
+Deutscher Bundestag – 21. Wahlperiode
+
+Aufgrund der Anhebungen der Freibeträge für Kinder (siehe Artikel 1 Nummer 3) wird das Kindergeld daher mit
+Wirkung zum 1. Januar 2027 um 8 Euro auf insgesamt 267 Euro angehoben. Danach steigen Kindergeld und
+Freibeträge für Kinder mit zeitgleicher Wirkung und prozentual gleichmäßig.
+Zu Artikel 2 (Weitere Änderung des Einkommensteuergesetzes [1.1.2028])
+Zu Nummer 1 (§ 32 Absatz 6 Satz 1)
+Der im Herbst 2026 zu erwartende 16. Existenzminimumbericht wird den für die Freistellung des Existenzminimums verfassungsrechtlich notwendigen Erhöhungsbedarf für das Jahr 2028 beim Kinderfreibetrag aufzeigen. In
+Höhe der voraussichtlichen Vorgaben dieses Berichts wird der Freibetrag für das sächliche Existenzminimum des
+Kindes (Kinderfreibetrag) für jeden Elternteil von 3 564 Euro um 90 Euro auf 3 654 Euro erhöht. Der ab dem
+Veranlagungszeitraum 2028 für ein Kind insgesamt zu berücksichtigende Kinderfreibetrag wird somit von
+7 128 Euro um 180 Euro auf 7 308 Euro erhöht. Zusammen mit dem Freibetrag für den Betreuungs- und Erziehungs- oder Ausbildungsbedarf (2 928 Euro) ergibt sich eine Anhebung des zur steuerlichen Freistellung des Kinderexistenzminimums dienenden Betrags von insgesamt 10 056 Euro um 180 Euro auf insgesamt 10 236 Euro.
+Zu Nummer 2 (§ 32a Absatz 1)
+Mit der Neufassung des § 32a Absatz 1 EStG wird der für den Veranlagungszeitraum 2028 geltende Einkommensteuertarif normiert. Dabei wird der steuerliche Grundfreibetrag in Höhe der voraussichtlichen Ergebnisse des im
+Herbst 2026 zu erwartenden 16. Existenzminimumberichts von 12 564 Euro um 336 Euro auf 12 900 Euro erhöht.
+Dadurch wird die Freistellung des Existenzminimums sichergestellt.
+Durch die Anpassung des Spitzen- und Reichensteuersatzes wird die steuerliche Leistungsfähigkeit innerhalb der
+Tarifstruktur stärker berücksichtigt und gleichzeitig die Entlastung kleiner und mittlerer Einkommen unterstützt.
+Zu Nummer 3 (§ 39b Absatz 2 Satz 7)
+Durch die Regelung in § 39b Absatz 2 Satz 7 zweiter Halbsatz EStG wird verhindert, dass beim Lohnsteuerabzug
+nach den Steuerklassen V und VI in einzelnen Teilbereichen eine zu niedrige Durchschnittssteuerbelastung bzw.
+eine zu hohe Grenzsteuerbelastung eintritt.
+Die Zahlenwerte hängen mit den Tarifeckwerten in § 32a EStG unmittelbar zusammen und werden für den Lohnsteuerabzug ab 2028 angepasst (Folgeänderung zur Tarifänderung).
+Zu Nummer 4 (§ 52 Absatz 1)
+Mit der Neufassung wird die allgemeine Anwendungsregelung in § 52 Absatz 1 EStG mit Inkrafttreten 1. Januar 2028 auf den Veranlagungszeitraum 2028 bzw. auf den Lohnsteuerabzug 2028 fortgeschrieben. Die ab dem
+1. Januar 2028 in Kraft tretenden Änderungen des Einkommensteuergesetzes sind damit grundsätzlich erstmals
+ab dem Veranlagungszeitraum 2028 bzw. für den Lohnsteuerabzug 2028 anzuwenden.
+Zu Nummer 5 (§ 66 Absatz 1)
+Mit dem Steuerfortentwicklungsgesetz vom 23. Dezember 2024 (BGBl. 2024 I Nr. 449) wurde in § 66 Absatz 3
+EStG mit Wirkung zum 1. Januar 2026 ein Anpassungsmechanismus eingeführt, der bewirkt, dass das Kindergeld
+entsprechend erhöht wird, wenn die Freibeträge für Kinder angehoben werden.
+Aufgrund der Anhebungen der Freibeträge für Kinder (siehe Artikel 2 Nummer 1) wird das Kindergeld daher mit
+Wirkung zum 1. Januar 2028 um 5 Euro auf insgesamt 272 Euro angehoben. Danach steigen Kindergeld und Freibeträge für Kinder mit zeitgleicher Wirkung und prozentual gleichmäßig.
+Zu Artikel 3 (Änderung des Gewerbesteuergesetzes [1.1.2027])
+Zu Nummer 1 (§ 29 Absatz 1)
+Zu Buchstabe a (§ 29 Absatz 1 Nummer 1)
+Es handelt sich um eine redaktionelle Anpassung, die mit der Einführung eines weiteren besonderen Zerlegungsmaßstabs in § 29 Absatz 1 GewStG erforderlich wird.
+
+Deutscher Bundestag – 21. Wahlperiode
+
+– 33 –
+
+Drucksache 21/8235
+
+Zu Buchstabe b (§ 29 Absatz 1 Nummer 3)
+Es handelt sich um eine redaktionelle Anpassung auf Grund der Einfügung der neuen Nummer 4.
+Zu Buchstabe c (§ 29 Absatz 1 Nummer 4 – neu –)
+Unterhält ein Betrieb in mehreren Gemeinden Betriebstätten oder erstreckt sich eine Betriebstätte auf das Gebiet
+mehrerer Gemeinden, ist der Betrieb in jeder dieser Gemeinden gewerbesteuerpflichtig. Hierfür ist der für den
+Gewerbebetrieb insgesamt ermittelte Gewerbesteuermessbetrag zu zerlegen. Maßstab für die vorzunehmende
+Zerlegung ist dabei grundsätzlich das Verhältnis der in den einzelnen Betriebstätten gezahlten Arbeitslöhne zur
+Summe der im gesamten Betrieb gezahlten Arbeitslöhne.
+Um Standortgemeinden beim ausschließlichen Betrieb von Windkraft- und Solaranlagen sowie beim Betrieb von
+Energiespeicheranlagen stärker und gleichmäßiger am Gewerbesteueraufkommen zu beteiligen, sehen § 29 Absatz 1 Nummer 2 und 3 GewStG bereits besondere Zerlegungsmaßstäbe vor. Diese dienen gleichermaßen dazu,
+die Akzeptanz von Erneuerbare-Energien-Projekten in den jeweiligen Gemeinden zu erhöhen und die energiepolitischen Ziele der Bundesregierung zu unterstützen.
+Mit der Einführung eines besonderen Zerlegungsmaßstabs für Rechenzentren in § 29 Absatz 1 Nummer 4 GewStG werden die Ziele der Nationalen Rechenzentrumsstrategie der Bundesregierung unterstützt. Die Strategie
+verfolgt das Ziel, Deutschland als wettbewerbsfähigen, nachhaltigen und resilienten Rechenzentrumsstandort zu
+stärken und den bedarfsgerechten Ausbau moderner digitaler Infrastrukturen zu fördern. Für die Umsetzung dieser
+Ziele ist die Bereitschaft der Standortkommunen, geeignete Flächen bereitzustellen und die Ansiedlung neuer
+Rechenzentren zu unterstützen, von wesentlicher Bedeutung.
+Der Bau und Betrieb von Rechenzentren geht regelmäßig mit erheblichen Auswirkungen auf die Standortgemeinden einher. Hierzu zählen insbesondere Eingriffe in das Orts- und Landschaftsbild, ein erhöhter Flächenbedarf
+sowie – je nach Ausgestaltung der Anlage – zusätzliche Lärmimmissionen und ein erheblicher Bedarf an Energie
+und Wasser. Diese standortbezogenen Belastungen können die Bereitschaft der betroffenen Kommunen, Flächen
+für Rechenzentren auszuweisen und entsprechende Vorhaben zu begleiten, beeinträchtigen.
+Aufgrund des hohen Automatisierungsgrades von Rechenzentren profitieren die Standortgemeinden häufig nicht
+am Gewerbesteueraufkommen, obwohl sie die wesentlichen standortbezogenen Auswirkungen des Anlagenbetriebs tragen.
+Ein besonderer Zerlegungsmaßstab trägt diesem Spannungsverhältnis Rechnung. Er gewährleistet eine angemessenere Beteiligung der Standortgemeinden am Gewerbesteueraufkommen der Betreiber von Rechenzentren und
+stärkt damit die Akzeptanz für die Ansiedlung und den Ausbau dieser für die digitale Infrastruktur Deutschlands
+unverzichtbaren Einrichtungen.
+Mit § 29 Absatz 1 Nummer 4 GewStG wird – vergleichbar der beim Betrieb von Windkraft- und Solaranlagen
+sowie Energiespeicheranlagen bestehenden Regelung – ergänzend zum Zerlegungsmaßstab Arbeitslöhne für Betreiber von Rechenzentren ein weiterer besonderer Zerlegungsmaßstab eingeführt, der sich im Wesentlichen an
+der nicht redundanten elektrischen Nennanschlussleistung der betreffenden Anlagen ausrichtet.
+Zur Bestimmung der nicht-redundanten elektrischen Nennanschlussleistung ist die zwischen dem Betreiber des
+Rechenzentrums und dem vorgelagerten Stromnetzbetreiber beziehungsweise dem Energieversorgungsunternehmen vertraglich vereinbarte maximale Anschlussleistung maßgeblich (sogenannte Bestellleistung). Maßgeblich
+ist die vertraglich vereinbarte Anschlussleistung unabhängig davon, ob diese zum jeweiligen Zeitpunkt bereits
+vollständig in Anspruch genommen wird. Die Anknüpfung an die vertraglich vereinbarte Anschlussleistung gewährleistet eine eindeutige, objektiv nachprüfbare und praktikable Bestimmung der nicht-redundanten elektrischen Nennanschlussleistung. Für die Anwendung des § 29 Absatz 1 Nummer 4 GewStG richtet sich der Begriff
+des Rechenzentrums nach der Legaldefinition des § 2 Nummer 18 des Energieeffizienzgesetzes (EnEfG). Diese
+Legaldefinition wird durch das Gesetz zur Beschleunigung der Umsetzung der Energieeffizienzrichtlinie neu in
+das Energieeffizienzgesetz aufgenommen und soll noch vor Abschluss des Gesetzgebungsverfahrens zur Änderung des Gewerbesteuergesetzes in Kraft treten.
+
+Drucksache 21/8235
+
+– 34 –
+
+Deutscher Bundestag – 21. Wahlperiode
+
+Ein Rechenzentrum ist eine Struktur oder eine Gruppe von Strukturen, die für die Beherbergung, die Vernetzung
+und den Betrieb von Computersystemen/Servern und zugehöriger Ausrüstung für die Speicherung, Verarbeitung
+und/oder Verbreitung von Daten sowie für verbundene Tätigkeiten genutzt wird mit einer elektrischen Leistung
+der installierten Informationstechnik ab 500 Kilowatt. Durch die Anknüpfung an die neu zu schaffende Definition
+im EnEfG wird ein einheitliches Begriffsverständnis sichergestellt und der Anwendungsbereich der Regelung
+eindeutig bestimmt.
+Mit der Anwendung des Zerlegungsmaßstabs Arbeitslöhne zu 10 Prozent und des Zerlegungsmaßstabs nicht redundante elektrische Nennanschlussleistung zu 90 Prozent wird den Belangen der Gemeinde des Geschäftssitzes
+und der Standortgemeinden der Rechenzentren Rechnung getragen.
+Zu Nummer 2 (§ 36 Absatz 5d Satz 1)
+Die Zerlegungsregelung in § 29 Absatz 1 Nummer 4 GewStG ist erstmals für den Erhebungszeitraum 2027 anzuwenden
+Zu Artikel 4 (Änderung des Bundeskindergeldgesetzes [1.1.2027])
+§ 6 Absatz 1
+Die Änderung vollzieht die Änderung des § 66 Absatz 1 EStG nach (siehe Begründung zu Artikel 1 Nummer 9).
+Zu Artikel 5 (Weitere Änderung des Bundeskindergeldgesetzes [1.1.2028])
+§ 6 Absatz 1
+Die Änderung vollzieht die Änderung des § 66 Absatz 1 EStG nach (siehe Begründung zu Artikel 2 Nummer 5).
+Zu Artikel 6 (Änderung der Sozialversicherungsentgeltverordnung [1.1.2027])
+§ 1 Absatz 1
+Die Regelung knüpft an die Regelung in Artikel 1 Nummer 1 (Änderung zu § 3b Absatz 2 EStG) zur Steuerfreiheit von Zuschlägen für u. a. Sonn- und Feiertagsarbeit an. Dort werden Zuschläge für Sonn- und Feiertagsarbeit
+nach unterschiedlichen Fallgruppen differenziert steuerfrei gestellt. Für die Berechnung der Zuschläge wird ein
+maximaler Stundenlohn von (neu) 75 Euro (bisher 50 Euro) zugrunde gelegt. Die Sozialversicherungsentgeltverordnung (SvEV) legt demgegenüber für die Beitragsfreiheit von Sonn-, Feiertags- und Nachtzuschlägen in der
+Sozialversicherung einen maximalen Stundenlohn von 25 Euro zugrunde. Die Regelungsergänzung verfolgt das
+Ziel, Sonn- und Feiertagszuschläge, die in einem Tarifvertrag geregelt sind, in dessen räumlichen, fachlichen und
+persönlichen Anwendungsbereich das jeweilige Arbeitsverhältnis fällt, und dessen Bestimmungen für das Arbeitsverhältnis gelten, künftig in derselben Höhe wie im Einkommensteuergesetz vorgesehen auch in der Sozialversicherung beitragsfrei zu belassen. Insofern können tarifvertraglich vereinbarte Sonn- und Feiertagszuschläge
+bis zu einem höheren Betrag als bisher auch beitragsfrei sein. Die Bestimmungen eines Tarifvertrags gelten für
+das Arbeitsverhältnis, wenn seine Rechtsnormen das Arbeitsverhältnis entweder unmittelbar nach den §§ 3 und 4
+oder § 5 Absatz 4 des Tarifvertragsgesetzes erfassen oder wenn seine Anwendung zwischen den Arbeitsvertragsparteien vereinbart worden ist; die arbeitsvertragliche Inbezugnahme einzelner Regelungen des Tarifvertrags genügt nicht.
+Für Sonn- und Feiertagszuschläge, die nicht in einem Tarifvertrag geregelt sind, in dessen Geltungsbereich das
+jeweilige Arbeitsverhältnis fällt und dessen Bestimmungen für das Arbeitsverhältnis gelten, und für Nachtarbeitszuschläge verbleibt es bei der bisherigen Grundlohngrenze von 25 Euro.
+Bei in einem Tarifvertrag geregelten Sonn- und Feiertagszuschlägen kann davon ausgegangen werden, dass auch
+das Interesse der Arbeitnehmerinnen und Arbeitnehmer an einer ihrem Verdienst entsprechenden sozialversicherungsrechtlichen Absicherung angemessen Berücksichtigung findet.
+Die vorgenommenen Änderungen haben es erforderlich gemacht, aus Gründen der Übersichtlichkeit die Regelung
+sprachlich teilweise neu zu fassen. Weitere inhaltliche Änderungen sind damit nicht verbunden. Die Änderung
+der Verordnung im Rahmen dieses Gesetzentwurfes ist aufgrund der Bezugnahme auf den ebenfalls neu gefassten
+§ 3b EStG erforderlich und stellt eine einheitliche Umsetzung sicher.
+
+Deutscher Bundestag – 21. Wahlperiode
+
+– 35 –
+
+Drucksache 21/8235
+
+Zu Artikel 6 (Inkrafttreten)
+Zu Absatz 1
+Die Artikel 1, 3, 4 und 6 treten am 1. Januar 2027 in Kraft, da diese ab 2027 wirksam werden sollen.
+Zu Absatz 2
+Die Artikel 2 und 5 treten am 1. Januar 2028 in Kraft, da diese ab 2028 wirksam werden sollen.
+
+Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
+Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
+ISSN 0722-8333
+
+
