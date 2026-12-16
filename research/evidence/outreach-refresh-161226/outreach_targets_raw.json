@@ -1,0 +1,82 @@
+{
+ "oberberg-impressum": {
+  "url": "https://www.oberberg-nachrichten.de/impressum",
+  "status": 200,
+  "len": 8364,
+  "emails": [
+   "anzeigen@oberberg-nachrichten.de",
+   "impressum@arkm-online-verlag.de",
+   "info@medienanstalt-nrw.de",
+   "redaktion@oberberg-nachrichten.de"
+  ],
+  "mailtos": [
+   "anzeigen@oberberg-nachrichten.de",
+   "impressum@arkm-online-verlag.de",
+   "info@medienanstalt-nrw.de",
+   "redaktion@oberberg-nachrichten.de"
+  ],
+  "redaktion": "don Skin umschalten Volltextsuche: Startseite / Impressum Impressum Kontakt zur Redaktion Angaben gemäß § 5 DDG und § 18 Abs. 2 MStV Redaktion Oberberg Nachrichten (ON) E-Mail: redaktion@oberberg-nachrichten.de Telefon: +49 (0) 179 6052100 Redaktionsanschrift: Oberberg -Nachrichten.de Enneststr. 3 D"
+ },
+ "oberberg-home": {
+  "url": "https://www.oberberg-nachrichten.de/",
+  "status": 200,
+  "len": 12598,
+  "emails": [
+   "anzeigen@oberberg-nachrichten.de",
+   "info@presseportal.de"
+  ],
+  "mailtos": [
+   "anzeigen@oberberg-nachrichten.de"
+  ],
+  "redaktion": "Moderne – Wie du dein Wohnzimmer mit Retro-Elementen aufwertest von ARKM Zentralredaktion am 30. Juli 2025 um 10:47 eMobilratgeber.de Elektromobilität auf dem Land: Zwischen Potenzial und Praxisproblemen von admin am 22. Mai 2025 um 10:25 Was ist das E-Kennzeichen? von admin am 25. März 2025 um 08:3"
+ },
+ "senioren-nachrichten-impressum": {
+  "url": "https://senioren-nachrichten.de/impressum/",
+  "status": 200,
+  "len": 3599,
+  "emails": [
+   "kontakt@senioren-nachrichten.de"
+  ],
+  "mailtos": [
+   "kontakt@senioren-nachrichten.de"
+  ],
+  "redaktion": "tschland Kontakt Telefon: 0341 58155745 E-Mail: kontakt@senioren-nachrichten.de Redaktionell verantwortlich Verantwortlich für die journalistisch-redaktionellen Inhalte gemäß § 18 Abs. 2 Medienstaatsvertrag (MStV): Constantin von Tilly Eilenburger Straße 28 04317 Leipzig Deutschland Verbraucherstrei"
+ },
+ "pflege-infoportal": {
+  "url": "https://pflege-infoportal.com/kontakt/",
+  "status": 200,
+  "len": 3631,
+  "emails": [
+   "info@pflege-infoportal.com"
+  ],
+  "mailtos": [
+   "info@pflege-infoportal.com"
+  ]
+ },
+ "bag-ansprechpartner": {
+  "url": "https://www.wohnungsanpassung-bag.de/seite/259750/regionale-ansprechpartner.html",
+  "status": 200,
+  "len": 5511,
+  "emails": [],
+  "mailtos": []
+ },
+ "pressengers": {
+  "url": "https://pressengers.de/",
+  "status": 200,
+  "len": 5293,
+  "emails": [],
+  "mailtos": []
+ },
+ "portal-impressum": {
+  "url": "https://zuhausebleiben-kompass.de/impressum.html",
+  "status": 200,
+  "len": 1423,
+  "emails": [
+   "anfragen@zuhausebleiben-kompass.de"
+  ],
+  "mailtos": [
+   "anfragen@zuhausebleiben-kompass.de"
+  ],
+  "redaktion": "nummer gemäß § 27a UStG: DE305157036 Zum Angebot ZuhauseBleiben Kompass ist ein redaktionelles Ratgeberprojekt von Tobias Batke. Das Portal nimmt an Affiliate-Partnerprogrammen teil; gekennzeichnete Platzierungen (rel-sponsored, Anzeige-Label, Vergütungshinweis) verweisen auf Partner-Angebote — Deta"
+ }
+}

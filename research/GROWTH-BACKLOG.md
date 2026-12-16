@@ -11,8 +11,8 @@ Der stärkste Hebel ist nicht Link-Bitten, sondern **Zitierfähigkeit**: Der off
 
 | # | Maßnahme | Aufwand | Erwartung |
 |---|---|---|---|
-| P0-1 | Pressengers-/Presseport-Monitoring einrichten (Journalistenanfragen zu Treppenlift, Pflegraumbau, KfW 455-B, Hausnotruf abonnieren) und Antwort-Schablone ablegen | 1 h, einmalig | Erste Presse-Zitate möglich; einziger skalierbarer „HARO“-Weg in DE |
-| P0-2 | Lokale Presse ansprechen (Oberberg Nachrichten — Bürgerzeitung, „Jeder kann mitwirken“): Projekt-Story, nicht Link-Bitte | 2 h inkl. Draft | 1 lokaler Backlink + Amtlichkeits-Wirkung; Draft fertig: `operations/outreach-drafts-growth.md` D1 |
+| P0-1 | ~~Pressengers-/Presseport-Monitoring~~ **KORRIGIERT 16.12.: pressengers.de gestorben** (Live-Seite = WordPress-Blog, keine Anfragen-Plattform); pressport.com = Absender-/PM-Empfangsseite, kein Anfragen-Feed; openpr.de 403 von unserem Egress (WAF); **connectively.io (HARO-Revival, aktiv laut Presse Nov./Dez. 2026) — Registrierung = Betreiber-Akt**. Antwort-Schablone liegt vor: `operations/outreach-drafts-growth.md` | 1 h nach Registrierung | Ehrlicher Stand: aktuell kein verifizierter DE-Anfragen-Feed; direkte adressierte Projekt-Story (P0-2) bleibt der Hauptweg |
+| P0-2 | Lokale Presse ansprechen (Oberberg Nachrichten): Projekt-Story, nicht Link-Bitte. **16.12.: redaktion@oberberg-nachrichten.de aus dem Impressum verifiziert; „Mitwirken/Bürgerzeitung"-Prämisse der Oktober-Fassung 0× live → Draft ohne sie neu gebaut (D1, Fassung 16.12.)** | 1 h inkl. Draft (fertig) | 1 lokaler Backlink + Amtlichkeits-Wirkung; Versand = Betreiber-Freigabe |
 | P0-3 | 3–5 gutefrage.net-Antworten in bestehenden, passenden Threads (Pflegegrad-Zuschuss Treppenlift, Bad-Umbau-Zuschuss) — antwortend, nicht werbend, Identität offen | 2 h | Sichtbarkeit + indirekte Brand-Suchen; Threads verifiziert, URLs unten |
 | P0-4 | llms.txt-Generator ablegen (`research/llms-txt.py`) und bei nächstem Build-Branch integrieren (Operator-Entscheidung, keine Codeänderung in dieser Aufgabe) | 30 min | KI-Crawler-Erschließung; Ausgabe verifiziert gegen content-ready-JSONs |
 
@@ -20,8 +20,8 @@ Der stärkste Hebel ist nicht Link-Bitten, sondern **Zitierfähigkeit**: Der off
 
 | # | Maßnahme | Aufwand | Erwartung |
 |---|---|---|---|
-| P1-1 | Fachpublikum-Anschreiben: Landeskoordinierung Wohnberatung NRW / BAG Wohnungsanpassung e.V. — Prüflisten als Beratungs-Handout anbieten (neutral, quellenbelegt, aktuell ohne Affiliate — das ist hier ein Trust-Argument) | 2 h | 1–2 Fach-Links von .de-Verbänden möglich; Draft D2 |
-| P1-2 | Gastbeitrags-Pitches an pflege-infoportal.com und senioren-nachrichten.de (beide live mit Ratgeber-Ressorts verifiziert; Annahme-Bereitschaft UNGEPRÜFT — im Draft als Frage formuliert) | 3 h pro Erfolg | 1 themengleicher Redaktionslink; Drafts D3/D4 |
+| P1-1 | Fachpublikum-Anschreiben: Landeskoordinierung Wohnberatung NRW / BAG Wohnungsanpassung e.V. — Prüflisten als Beratungs-Handout anbieten (neutral, quellenbelegt). **16.12.: mail@lk-wohnberatung.nrw aus der live BAG-RegA-Tabelle verifiziert (Köln, Regentenstr. 42); „aktuell ohne Affiliate"-Prämisse korrigiert — Vertrauensblock v2 trägt die Placement-Transparenz (D2, Fassung 16.12.); hausnotruf-uebernahme als 5. Material ergänzt** | 1 h | 1–2 Fach-Links von .de-Verbänden möglich; Versand = Betreiber-Freigabe |
+| P1-2 | Gastbeitrags-Pitches an pflege-infoportal.com und senioren-nachrichten.de (beide live; Annahme-Bereitschaft UNGEPRÜFT — im Draft als Frage formuliert). **16.12.: Kontakte verifiziert (info@pflege-infoportal.com; kontakt@senioren-nachrichten.de, redaktionell verantw. Constantin von Tilly); D4 auf PNOG-News-Hook umgebaut (BT-Beschluss 11.12., BR 18.12., Kraft 01.01.2027 — Fassung 16.12.)** | 1 h je Mail | 1 themengleicher Redaktionslink; Versand = Betreiber-Freigabe |
 | P1-3 | KfW-455-B-Stop als aktuelles Datum: treppenlift-zuschuss-Artikel in Foren-/Antwort-Kontexten zitierfähig nennen (ohne Spam); Pflegekassen-4.180-€-Pfad bleibt Kern | laufend | Links aus Foren/Communities folgen echten Zitaten |
 | P1-4 | Zweite Broken-Link-Runde gezielt auf Ratgeber-Linklisten (nicht Verzeichnisse); Scan-Historie unten | 1 h/Monat | Ersatz-Links sind die ehrlichste Outreach-Basis |
 | P1-5 | Treppenlift-Forum (treppenlift-forum.net) als sichtbarer, disklosierender Teilnehmer — erst lesen, dann beitragen, Regeln vor Registrierung lesen | 2 h/Monat | Vertrauen + Traffic-Qualität; KEIN Link-Drop vor Beitragshistorie |
@@ -61,10 +61,11 @@ Der stärkste Hebel ist nicht Link-Bitten, sondern **Zitierfähigkeit**: Der off
 - https://www.treppenlift-forum.net/ — dediziertes Treppenlift-Forum (live 200)
 - https://www.amsel.de/multiple-sklerose-forum/t/erfahrung-mit-treppenlift/1328 — Beispiel für Erfahrungs-Threads
 
-**Presse-Anfragen-Kanäle (HARO-Nachfolger/Alternativen)**
-- https://pressengers.de/ — Journalistenanfragen (DE-HARO-Option); WordPress-nah
-- https://www.pressport.com/de/signup/journalist — kostenloses Journalisten-Abo (Anbieterseite)
-- https://www.openpr.de/journalisten/ — kostenloses PM-Abo für Journalisten
+**Presse-Anfragen-Kanäle (HARO-Nachfolger/Alternativen)** — **RE-VERIFIZIERT 16.12.2026:**
+- ~~https://pressengers.de/~~ — **GESTORBEN als Anfragen-Plattform** (Live-Seite 16.12. = WordPress-Blog „pressengers – Wir sprechen WordPress"); Oktober-Eintrag beruhte auf Suchtreffer-Selbstauskunft — gestrichen
+- https://www.pressport.com/de/signup/journalist — kostenloses Journalisten-Abo **= PM-Empfangsseite (Absenderrichtung)**, kein Anfragen-Feed (16.12. live geprüft)
+- https://www.openpr.de/journalisten/ — **403 von unserem Egress (WAF-Verdacht; 16.12.)** — PM-Distribution „erst bei echtem Anlass" unverändert
+- **https://connectively.io/ — HARO-Revival durch Featured, aktiv** (Domain live 16.12., SPA ohne Server-Render; Presseberichte: 100.000 Nutzer Juni 2026, Trust-Report Nov. 2026 mit 59.098 Expertenantworten/Monat). EN-lastig, DE-Anteil unbekannt. Registrierung = Betreiber-Akt.
 - Eigene PM-Distribution: openPR (kostenpflichtige Basisvarianten) erst bei echtem Anlass, kein Budget-Druck
 
 **Broken-Link-Scan (19.10.2026, 8 Seiten, 121+40 externe Links geprüft)**
