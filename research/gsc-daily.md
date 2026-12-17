@@ -1629,3 +1629,7 @@ Daneben **1 Rückkehr** (kein Historien-NEU): „kosten malteser hausnotruf" (1 
 5. **Treppenlift: erstes echtes Null-Fenster — Mess-/Diagnose-Kette weiter ziehen, kein Edit**: „kosten für treppenlift" raus (war 8 Fenster konstant 1/72) und /treppenlift-kosten.html ohne Seiten- UND ohne qp-Zeile = 0 Imp im Fenster (auch anonym) — erstes Null-Fenster seit der 08.12-Rückkehr. → Beim nächsten Lauf die Zählung wiederholen (page-only-Pull mit absoluter URL, Filter-Lektion 08.12); **bei 2. Null-Fenster ist die 07.12-Bedingung zur Hälfte erfüllt** — dann gezielte Diagnose (60d-Pull page-only) und Vorbereitung der Modul-Umplanung auf Wartung/Rückbau-FAQ (60d-Nachfrage dort: 64.5/66/76), Ausführung erst nach der weiterhin offenen GSC-UI-Index-Diagnose. Kündigen-Kopierblock (live 14.12): /hausnotruf-kuendigen.html weiter 0 qp-Imps — Teil-Messung (~1,5 Tage lesbar), voll lesbar im nächsten Fenster; kein Edit.
 
 (Pull-Script: research/gsc_daily_171226.py, Rohdaten research/evidence/gsc-171226/ — uncommitted wie gehabt, nicht Teil dieses Commits.)
+
+## 17.12 Nachtrag (milo): Trigger-Buchung + Treppenlift
+- **Gerätekosten-Spalten-Prüfung fällig** — Kumulativ-Lesart gefeuert (8 Imp/2 Fenster ≥ 6; je-Fenster 4 < 6 nicht). Lesart-Lücke dokumentiert; Prüfung nur mit belegten Anbieter-Zeilen (Subagent dispatched).
+- **Treppenlift 1. echtes Null-Fenster** (auch anonym 0 Zeilen) — 07.12-Bedingung läuft mit 1/2 Wochen; page-only-Zählung im nächsten Lauf.
