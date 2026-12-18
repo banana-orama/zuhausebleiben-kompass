@@ -44,12 +44,12 @@ Pflegekasse übernimmt die pflegebedingten Aufwendungen inkl. Betreuung, medizin
 
 ## Änderung ab 1. Januar 2027 beschlossen (PNOG – Bundestagsbeschluss 11.12.2026, Bundesrat-Zustimmung 18.12.2026)
 
-- Der Gemeinsame Jahresbetrag **entfällt**. Für Kurzzeitpflege samt Akutversorgung ist ein **Überbrückungsbetrag von bis zu 3.539 €/Jahr** vorgesehen.
-- Verhinderungspflege bleibt eigener Anspruch (künftig **§ 39b SGB XI**) mit pflegegrad-gestaffelten Jahresbeträgen: **1.100 € (PG 2), 1.650 € (PG 3), 2.375 € (PG 4), 3.000 € (PG 5)**.
+- Der Gemeinsame Jahresbetrag **entfällt**. An seine Stelle tritt **ein einziger, zweckgebundener Überbrückungsbetrag von bis zu 3.539 €/Jahr** (§ 39 SGB XI neu) für Pflegenotdienst, Verhinderungspflege und Kurzzeitpflege.
+- Die pflegegrad-gestaffelten Verhinderungspflege-Höchstbeträge (künftig **§ 39b SGB XI**) sind **Teil dieses Überbrückungsbetrags, kein Extra-Budget**: je Kalenderjahr anteilig einsetzbar mit **1.100 € (PG 2), 1.650 € (PG 3), 2.375 € (PG 4), 3.000 € (PG 5)**. Beispiel: PG 2 nutzt die vollen 1.100 € für Ersatzpflege → **bis zu 2.439 €** bleiben für Pflegenotdienst/Kurzzeitpflege.
 - Nahe Angehörige ohne Erwerbsmäßigkeit: bisheriger Rahmen (2 Monatspflegegelder + Nachweis-Aufwendungen) bleibt.
-- Tagespflege-Beträge und der Entlastungsbetrag bleiben unverändert.
+- **Entlastungsbetrag neu gefasst:** PG 2–5 erhalten künftig **bis zu 393 € je Kalendervierteljahr** (statt 131 €/Monat) — zweckgebunden jetzt auch für Tages-/Nachtpflege, Kurzzeitpflege und Pflegedienste. **PG 1:** wer am **31.12.2026 bereits eingestuft** war, kann ihn bis **30.06.2028** weiter nutzen (Bestandsschutz); neu Eingestufte erhalten statt dessen die Pflegebegleitung. Tagespflege-Beträge bleiben unverändert.
 - Dynamisierung 2028 entfällt; ab 2029 jährliche Inflationsanpassung. Pflegegeld steigt zum 1.1.2028 auf **356/608/809/999 €** (PG 2–5).
-- Der Bundesrat hat dem Gesetz am 18.12.2026 zugestimmt — in einer begleitenden Entschließung äußert er an einzelnen Regelungen Kritik und unterbreitet Vorschläge, ohne das Gesetz zu ändern. Das Gesetz kann nun ausgefertigt und verkündet werden und tritt zum überwiegenden Teil am 1. Januar 2027 in Kraft.
+- Der Bundesrat hat das Gesetz am 18.12.2026 **passieren lassen**: Er beschloss, **keinen Vermittlungsantrag nach Art. 77 Abs. 2 GG** zu stellen — dem Antrag Thüringens auf Einberufung des Vermittlungsausschusses (BR-Drs 727/2/26) folgte er damit nicht — und fasste eine Entschließung mit Kritik/Vorschlägen ohne Gesetzesänderung (BR-Drs 727/26(B)). Das Gesetz kann ausgefertigt und verkündet werden und tritt zum überwiegenden Teil am 1. Januar 2027 in Kraft.
 
 ## Quellen
 
@@ -58,6 +58,9 @@ Pflegekasse übernimmt die pflegebedingten Aufwendungen inkl. Betreuung, medizin
 - BMG-Bek. Leistungsbeträge ab 01.01.2025 (BAnz AT 12.12.2024 B7): https://www.gesetze-im-internet.de/sgb11_30bek_2025/BJNR634700024.html (Abruf 15.12.2026)
 - Bundestags-Drucksache 21/9687 (PNOG, beschlossen 11.12.2026): https://dip21.bundestag.de/dip21/btd/21/096/2109687.pdf (Abruf 15.12.2026)
 - Bundesrat: „Bundesrat billigt Pflegereform" (BundesratKOMPAKT, 1071. Plenarsitzung, Stand 18.12.2026): https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html (Abruf 18.12.2026)
+- Bundesrat-Beschluss TOP 50 (kein Art.-77-Abs.-2-Antrag + Entschließung, 18.12.2026): https://www.bundesrat.de/drs.html?id=727-26%28B%29 (Abruf 18.12.2026)
+- Bundesrat: Antrag Thüringen auf Vermittlungsausschuss (BR-Drs 727/2/26, 17.12.2026): https://dserver.bundestag.de/brd/2026/0727-2-26.pdf (Abruf 18.12.2026)
+- PNOG-§ 39/39b/45b-Text: BR-Drs 727/26 (Bundestagsbeschluss als Anlage): https://dserver.bundestag.de/brd/2026/0727-26.pdf (Abruf 18.12.2026)
 - Vollständiger Überblick mit Entscheidungsmatrix: https://zuhausebleiben-kompass.de/verhinderungspflege-tagespflege-ueberblick.html
 
 *Erstellt von [zuhausebleiben-kompass.de](https://zuhausebleiben-kompass.de/) — keine individuelle Rechtsberatung.*
