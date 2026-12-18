@@ -1722,3 +1722,8 @@ Wie am Vortag ohne /treppenlift-kosten.html (2. Null-Fenster, s. Diagnose) und o
 
 (Pull-Rohdaten: research/evidence/gsc-181226/ — 7 JSON-Dateien, direkte cURL-Pulls; kein eigenes Pull-Script.)
 
+
+## 18.12 Nachtrag (milo): zwei negative Erst-Messungen ehrlich gebucht
+- **Kündigungs-Kopierblock: 1. voll lesbare Messung negativ** (0 qp-Imps, 60d-Basis 0). Keine weiteren On-Page-Aktionen — der Page-0-Befund stützt jetzt die Index-/Abdeckungs-Hypothese: beide Null-Seiten (Kuendigen + Treppenlift) brauchen dieselbe GSC-UI-Diagnose (Login offen).
+- **Treppenlift: 2. Null-Fenster bestätigt** — Umplanungs-Vorbereitung (Wartung/Intervall/Garantie-SERP) dokumentiert; Ausführung erst nach voller 2-Wochen-Bedingung + Index-Diagnose.
+- Bad-Cluster: 3/35.3 bester Reihenwert, ≤20-Trigger feuert nicht — Bands führen.
