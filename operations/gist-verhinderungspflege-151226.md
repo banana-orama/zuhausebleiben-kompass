@@ -1,6 +1,6 @@
-# Verhinderungspflege 2026 nach Pflegegrad? – amtlich belegte Tabelle (Stand 15.12.2026)
+# Verhinderungspflege 2026 nach Pflegegrad? – amtlich belegte Tabelle (Stand 18.12.2026)
 
-**Letzte Prüfung:** 2026-12-15 (gesetze-im-internet.de §§ 39/41/42a/37 SGB XI, BAnz-Bek. v. 14.11.2024, Bundestags-Drucksache 21/9687)
+**Letzte Prüfung:** 2026-12-18 (gesetze-im-internet.de §§ 39/41/42a/37 SGB XI, BAnz-Bek. v. 14.11.2024, Bundestags-Drucksache 21/9687, Bundesrat-Beschluss 18.12.2026)
 
 ## Wichtig: nicht pflegegrad-gestaffelt
 
@@ -42,14 +42,14 @@ Verhinderungspflege hat **keine Beträge nach Pflegegrad**. Die Höhe hängt dav
 
 Pflegekasse übernimmt die pflegebedingten Aufwendungen inkl. Betreuung, medizinischer Behandlungspflege und Beförderung; Unterkunft, Verpflegung und Investitionskosten trägt die Familie privat.
 
-## Änderung ab 1. Januar 2027 geplant (PNOG – Bundestagsbeschluss 11.12.2026, Bundesrat voraussichtlich 18.12.2026)
+## Änderung ab 1. Januar 2027 beschlossen (PNOG – Bundestagsbeschluss 11.12.2026, Bundesrat-Zustimmung 18.12.2026)
 
 - Der Gemeinsame Jahresbetrag **entfällt**. Für Kurzzeitpflege samt Akutversorgung ist ein **Überbrückungsbetrag von bis zu 3.539 €/Jahr** vorgesehen.
 - Verhinderungspflege bleibt eigener Anspruch (künftig **§ 39b SGB XI**) mit pflegegrad-gestaffelten Jahresbeträgen: **1.100 € (PG 2), 1.650 € (PG 3), 2.375 € (PG 4), 3.000 € (PG 5)**.
 - Nahe Angehörige ohne Erwerbsmäßigkeit: bisheriger Rahmen (2 Monatspflegegelder + Nachweis-Aufwendungen) bleibt.
 - Tagespflege-Beträge und der Entlastungsbetrag bleiben unverändert.
 - Dynamisierung 2028 entfällt; ab 2029 jährliche Inflationsanpassung. Pflegegeld steigt zum 1.1.2028 auf **356/608/809/999 €** (PG 2–5).
-- Bis zum Abschluss des Verfahrens können sich Inhalte und Termine noch ändern.
+- Der Bundesrat hat dem Gesetz am 18.12.2026 zugestimmt — in einer begleitenden Entschließung äußert er an einzelnen Regelungen Kritik und unterbreitet Vorschläge, ohne das Gesetz zu ändern. Das Gesetz kann nun ausgefertigt und verkündet werden und tritt zum überwiegenden Teil am 1. Januar 2027 in Kraft.
 
 ## Quellen
 
@@ -57,6 +57,7 @@ Pflegekasse übernimmt die pflegebedingten Aufwendungen inkl. Betreuung, medizin
 - § 42a SGB XI (Gemeinsamer Jahresbetrag): https://www.gesetze-im-internet.de/sgb_11/__42a.html (Abruf 15.12.2026)
 - BMG-Bek. Leistungsbeträge ab 01.01.2025 (BAnz AT 12.12.2024 B7): https://www.gesetze-im-internet.de/sgb11_30bek_2025/BJNR634700024.html (Abruf 15.12.2026)
 - Bundestags-Drucksache 21/9687 (PNOG, beschlossen 11.12.2026): https://dip21.bundestag.de/dip21/btd/21/096/2109687.pdf (Abruf 15.12.2026)
+- Bundesrat: „Bundesrat billigt Pflegereform" (BundesratKOMPAKT, 1071. Plenarsitzung, Stand 18.12.2026): https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html (Abruf 18.12.2026)
 - Vollständiger Überblick mit Entscheidungsmatrix: https://zuhausebleiben-kompass.de/verhinderungspflege-tagespflege-ueberblick.html
 
 *Erstellt von [zuhausebleiben-kompass.de](https://zuhausebleiben-kompass.de/) — keine individuelle Rechtsberatung.*

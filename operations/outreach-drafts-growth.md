@@ -89,7 +89,7 @@ Sehr geehrte Redaktion,
 
 Ihr Ressort „Pflege im Alter" behandelt genau die Fragen, für die wir einen belegten Ratgeber aufgebaut haben: ZuhauseBleiben Kompass (unabhängig, ohne Produktverkauf, Sie-Form, Quellen mit Abrufdatum, KI-Unterstützung transparent).
 
-Neu und mit Frist: Das Pflegeneuordnungsgesetz (PNOG) wurde am 11.12.2026 vom Bundestag beschlossen (Drucksache 21/9687); die Beratung im Bundesrat ist für den 18.12.2026 vorgesehen, wesentliche Änderungen treten zum 1. Januar 2027 in Kraft — unter anderem entfällt die gesetzliche Vermögensprüfung in der Pflege, und die Verhinderungspflege wird eine eigenständige Leistung mit eigenen Beträgen je Pflegegrad; die Pflegegeld-Anpassung folgt zum 1.1.2028 (Stand unserer Recherche: 16.12.2026, alle Angaben gegen Drucksache und BMG-Belege verifiziert).
+Beschlossen und verabschiedet: Das Pflegeneuordnungsgesetz (PNOG) wurde am 11.12.2026 vom Bundestag beschlossen (Drucksache 21/9687) und am 18.12.2026 vom Bundesrat gebilligt — das Gesetz kann nun ausgefertigt und verkündet werden; es tritt zum überwiegenden Teil am 1. Januar 2027 in Kraft — unter anderem entfällt die gesetzliche Vermögensprüfung in der Pflege, und die Verhinderungspflege wird eine eigenständige Leistung mit eigenen Beträgen je Pflegegrad; die Pflegegeld-Anpassung folgt zum 1.1.2028 (Stand unserer Recherche: 18.12.2026, alle Angaben gegen Drucksache, Bundesrat-Beschluss und BMG-Belege verifiziert).
 
 Wir bieten Ihnen dafür einen exklusiven Gastbeitrag an: „Pflegeneuordnung 2027 — Vermögensprüfung entfällt, Verhinderungspflege wird eigenständig: was Pflegebedürftige und Angehörige jetzt wissen müssen", ca. 1.200 Wörter, vollständig belegt. Alternativ: Sie greifen das Thema redaktionell auf — unsere nach Quelle und Abrufdatum geführte Übersicht zur Verhinderungspflege und Tagespflege liefern wir dazu gerne: https://zuhausebleiben-kompass.de/verhinderungspflege-tagespflege-ueberblick.html
 
@@ -97,7 +97,7 @@ Wir freuen uns über Ihre Einschätzung, ob das zu Ihrem Ressort passt.
 
 (Mit freundlichen Grüßen etc. + Vertrauensblock v2)
 
-Hinweis: Die PNOG-Fakten liegen vollständig belegt aus dem Portal-Update vom 15.12.2026 (Drucksache 21/9687, BMG-PM, gii-Paragrafen) vor; der Artikel-Refresh dazu geht mit dem nächsten Deploy live. Vor Versand prüfen: Hat der Bundesrat am 18.12. zugestimmt? Falls ja, Satzsatz anpassen („beschlossen, tritt zum 1.1.2027 in Kraft") — nie einen nicht verkündeten Rechtsstand als vollzogen darstellen.
+Hinweis: Die PNOG-Fakten liegen vollständig belegt aus dem Portal-Update vom 15.12.2026 (Drucksache 21/9687, BMG-PM, gii-Paragrafen) vor; der Artikel-Refresh dazu geht mit dem nächsten Deploy live. Bundesrat-Beschluss am 18.12.2026 LIVE VERIFIZIERT (bundesrat.de BundesratKOMPAKT, Beschluss-Tab „Bundesrat billigt Pflegereform", Beleg research/evidence/pnog-br-beschluss-181226b/); Satzsatz oben auf verabschiedet-Stand angepasst — verkündet/ausgefertigt ist das Gesetz noch nicht, im Text korrekt als „gebilligt, tritt zum 1.1.2027 in Kraft" formuliert.
 
 ---
 
