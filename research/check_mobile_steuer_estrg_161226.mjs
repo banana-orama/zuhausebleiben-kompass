@@ -27,7 +27,7 @@ const src = await page.locator('section.sources').boundingBox();
 if (src) await page.screenshot({ path: path.join(root, '..', 'research', 'estrg2027-161226-mobile-sources.png'), fullPage: true, clip: { x: 0, y: Math.max(0, src.y - 40), width: 390, height: 844 } });
 
 if (overflow !== 0) { console.error('FAIL: horizontal overflow', overflow); process.exit(1); }
-if (srcCount !== 8) { console.error('FAIL: sources count', srcCount); process.exit(1); }
+if (srcCount !== 10) { console.error('FAIL: sources count', srcCount); process.exit(1); }
 if (sups58 < 4) { console.error('FAIL: sup anchors 5-8', sups58); process.exit(1); }
 console.log('MOBILE PASS');
 await browser.close();

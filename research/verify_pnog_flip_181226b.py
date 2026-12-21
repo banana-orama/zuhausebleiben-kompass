@@ -53,10 +53,11 @@ raw2 = (DIST / A2).read_text(encoding='utf-8')
 j1 = json.load(open(ROOT / 'content-ready/verhinderungspflege-tagespflege-ueberblick.json'))
 j2 = json.load(open(ROOT / 'content-ready/treppenlift-foerderung-ohne-pflegegrad.json'))
 
-# --- 1) Neue Needles Artikel 1
+# --- 1) Neue Needles Artikel 1 (Satzfassung seit Korrektur-Commit 7626a04:
+#        Beschluss-Wortlaut exakt nach BR-Drs 727/26(B), nicht "zugestimmt")
 n1 = [
- 'Der Bundesrat hat dem Gesetz am 18. Dezember 2026 zugestimmt',
- 'in einer begleitenden Entschließung äußert er an einzelnen Regelungen Kritik und unterbreitet Vorschläge, ohne das Gesetz zu ändern',
+ 'Der Bundesrat hat das Gesetz am 18. Dezember 2026 passieren lassen',
+ 'fasste eine begleitende Entschließung, in der er an einzelnen Regelungen Kritik äußert und Vorschläge unterbreitet, ohne das Gesetz zu ändern',
  'die wesentlichen Änderungen treten zum 1. Januar 2027 in Kraft',
  'Was sich zum 1. Januar 2027 ändert – und was heute gilt',
 ]
@@ -113,7 +114,7 @@ check('A2 Abrufstand-Satz-Start unberuehrt', 'Dieser Artikel beschreibt die Rech
 # --- 3) llms-full + robots/canonical
 llms = (DIST / 'llms-full.txt').read_text(encoding='utf-8')
 check('llms-full: neuer Heading A1', 'Was sich zum 1. Januar 2027 ändert' in llms)
-check('llms-full: neuer BR-Satz A1', 'Der Bundesrat hat dem Gesetz am 18. Dezember 2026 zugestimmt' in llms)
+check('llms-full: neuer BR-Satz A1', 'Der Bundesrat hat das Gesetz am 18. Dezember 2026 passieren lassen' in llms)
 check('llms-full: Flip-Satz A2', 'Zustimmung des Bundesrates am 18. Dezember 2026' in llms)
 for f, path in [(A1, A1), (A2, A2)]:
     raw = (DIST / path).read_text(encoding='utf-8')
