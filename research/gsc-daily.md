@@ -1881,3 +1881,79 @@ Keine Zeile für /treppenlift-kosten.html (4. Null-Fenster), /hausnotruf-kuendig
 5. **Stabilitätsbänder: Gerätekosten-Spalte Teil-Messung neutral, alles andere ruhig.** Geräte-Familie 4 Imp exakt konstant (kumuliert 20/5 Fenster) — erste 1–2 Tage post-live ohne Imp-Bewegung, voll lesbar ab den nächsten Fenstern; kein weiterer Edit. „hausnotruf ab pflegegrad 1“ 2/74 (4.), „hausnotruf preis“ 1/18.0 (9.) als exakt-konstante Bänder führen. /hausnotruf-vergleich exakt 14/58.1, /bad-umbau bester Ø der Reihe (42.9) — Gesamtbild weiter über 2–3 Fenster lesen.
 
 (Pull-Rohdaten: research/evidence/gsc-201226/ — q/p/qp + Treppenlift-/Kündigungs-Filter je Fenster+60d, direkte cURL-Pulls; uncommitted wie gehabt, nicht Teil dieses Commits.)
+
+## 2026-12-21 — Fenster 2026-12-11 bis 2026-12-19
+
+Pull: 21.12.2026 12:00 CET, direkte cURL-Pulls (ADC-Token, Quota-Projekt gen-lang-client-0840820042, HTTP 200; CLOUDSDK_PYTHON-Fix aktiv; Token im 1. Versuch). 11 qp-Zeilen (rowLimit 25 NICHT erreicht — Pull vollständig), 11 query+page-Zeilen, 2 Seiten-Zeilen. **21 Imp / 0 Clicks — 21. Null-Click-Fenster in Folge.** Gesamt-Imps im Sliding-Fenster 24 → 21 (18.12 raus, 19.12 rein) — schmalstes Zeilenbild der Messreihe (bisher Minimum 14 Zeilen am 20.12).
+
+### Top-Queries
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| badumbau | 4 | 51.75 | 0 |
+| barrierefreies bad umbau | 3 | 35.3 | 0 |
+| badumbau barrierefrei | 2 | 21.0 | 0 |
+| patronus-uhr kosten | 2 | 64.0 | 0 |
+| hausnotrufknopf kosten | 2 | 71.5 | 0 |
+| barrierefreier badumbau | 2 | 72.0 | 0 |
+| hausnotruf ab pflegegrad 1 | 2 | 74.0 | 0 |
+| hausnotruf paket | 1 | 7.0 | 0 |
+| vergleich hausnotruf | 1 | 50.0 | 0 |
+| kosten malteser hausnotruf | 1 | 85.0 | 0 |
+| hausnotrufdienst kosten | 1 | 90.0 | 0 |
+
+### Top-Seiten
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| /hausnotruf-kosten-anbieter-vergleich.html | 12 | 61.7 | 0 |
+| /bad-umbau-barrierefrei.html | 11 | 45.4 | 0 |
+
+Keine Zeile für /treppenlift-kosten.html (**5. Null-Fenster**), /hausnotruf-kuendigen.html (0 qp/60d) und / (8. Fenster ohne /-Zeile).
+
+### NEUE Queries
+
+**Keine neuen Queries** — alle 11 Zeilen stehen in der Historie (skriptverifiziert, normalisiert (lowercase+NFKD) gegen die Gesamtdatei). Zeilenrechnung vs. 20.12-Fenster: 14 − 3 + 0 = 11 ✓. Rausgefallen (3 Zeilen/3 Imp, alle 1-Imp):
+
+- „barrierefrei umbauen" 1/16.0 — die Verbreiterungs-Query fällt nach 2 Band-Messungen wieder raus (1-Imp-Flackern); **der gebuchte Verbreiterungs-Content-Job wurde zwischen den Runs gezogen** (8aa045f, 20.12 12:12 — Content-JSON /wohnumfeldverbesserung-beantragen: KfW+Pflegekasse-Composite; dist-Änderungen liegen uncommitted im Arbeitsverzeichnis, Wirkungsmessung erst ab Fenstern nach dem Deploy). Die rausgefallene Zeile ist damit die Vorher-Baseline.
+- „hausnotruf preis" 1/18.0 — die Strecke von **9 exakt-konstanten Messungen** endet (als Flackern buchen, keine Aktion).
+- „caritas hausnotruf kosten" 1/55 — letzte Caritas-Zeile; der Verbands-Space ist damit komplett aus dem Fenster.
+
+### Bewegung im Verlauf (Fenster übergreifend)
+
+- **Erstes vollständig statisches Fenster der Messreihe: ALLE 11 Zeilen imp+pos exakt identisch zur Vortags-Teilmenge** (skriptverifiziert; die einzigen Änderungen sind die 3 rausgefallenen 1-Imp-Zeilen). Bei 9-Tage-Basis ohne Neu-/Rückkehr-Zeilen — keine Wirkungs- und keine Absturz-Lektüre möglich; alle Bands führen, kein Wirkungsurteil.
+- „badumbau barrierefrei" exakt 2/21.0 — **5. konsekutive Band-Messung** (Reihe 14.0×4 → 55.5×3 → 97.0 → 59.5 → 46.3×2 → 21.0×5); ≤20-Trigger feuert weiter nicht (21 > 20) → kein Edit; Neu-Bewertungs-Regel (17.12: „stabil ≤ 20 über 2 Fenster") weiter nicht erfüllt.
+- „hausnotruf paket" exakt 1/7.0 — **7. konsekutive Page-1-Messung**; Paket-FAQ-Buchung (3+ Imp) weiter nicht erfüllt; 1-Imp-Regel.
+- Head-Term „badumbau" exakt 4/51.75 — **Kriterium < 50 weiter nicht erfüllt**, Band bleibt geschlossen (12.12-Regel „nicht nachschieben").
+- Geräte-/Knopf-Familie exakt konstant 4 Imp/Fenster („hausnotrufknopf kosten" 2/71.5, „patronus-uhr kosten" 2/64; kumuliert 22 über 6 Fenster). Das Fenster enthält 3 der 9 Tage post-live der Gerätekosten-Spalte (c4581aa, live 17.12) — Teil-Messung ohne Imp-Bewegung; voll lesbar ab den nächsten Fenstern.
+- Exakt stabil außerdem: „barrierefreies bad umbau" 3/35.3 (Bestwert-Messband, außerhalb des Bandes), „barrierefreier badumbau" 2/72, „hausnotruf ab pflegegrad 1" 2/74 (5. konsekutive Messung), „vergleich hausnotruf" 1/50, „hausnotrufdienst kosten" 1/90, „kosten malteser hausnotruf" 1/85.
+- Cluster-Summen: Hausnotruf-Space 7 Zeilen/10 Imp (Vortag 9/12), Bad-Space 4 Zeilen/11 Imp (Vortag 5/12), Treppenlift 0/0 (5. Null-Fenster), Homepage 0 (8. Fenster ohne /-Zeile).
+- Seiten: /hausnotruf-vergleich 14/58.1 → 12/61.7 (Imp-Rückgang, Ø zurück im unteren Band); /bad-umbau 12/42.9 → 11/45.4 (Ø leicht zurück; **Reihen-Bestwert 42.9 vom 20.12 bleibt stehen**). qp-Zuordnung: Bad-Zeilen 11 qp-Imp = 11 Seiten-Imp exakt; Hausnotruf-Zeilen 10 qp-Imp bei 12 Seiten-Imp (2 anonyme Imps).
+
+### Treppenlift-Diagnose (5. Null-Fenster)
+
+- qp-Filter für /treppenlift-kosten.html im Fenster (11.12.–19.12.): **0 Zeilen — 5. Null-Fenster in Folge.** Bedingung (a) der 07.12-Regel (~2 Wochen nahe-0) ist seit dem 20.12-Run vollständig erfüllt (4 Fenster ≈ 16 Tage Messbasis).
+- 60d (22.10.–19.12.): 5 qp-Zeilen/7 Imp — **identisches Bild** zu den Diagnosen 14.–20.12.: „treppenlift kostenrechner" weiterhin nur die alte 1/18.0-Einzelzeile aus dem 21.–26.11.-Band, „treppenlift wartung kosten" 2/66, „treppenlift-wartung kosten" 2/64.5, „treppenlift abbauen kosten" 1/76, „kosten für treppenlift" 1/72. Keine neuen Zeilen, kein Strukturwechsel.
+- „treppenlift kostenrechner" **16. Fenster** ohne eigenen Imp-Nachweis des Rechner-Blocks (30.11.).
+- Restblocker unverändert: **(b) GSC-UI-Index-Diagnose bleibt an das fehlende Vault-Login gebunden** — die vorbereitete Umplanung (Wartung/Rückbau-FAQ, SERP-Struktur vom 18.12 dokumentiert) feuert erst mit (b); kein Edit.
+
+### Kündigungs-Messung (Kopierblock live 14.12, 8f9660f)
+
+- qp-Filter UND page-only für /hausnotruf-kuendigen.html im Fenster: 0 Zeilen; 60d (22.10.–19.12.): **0 Zeilen — 4. voll lesbare negative Messung in Folge**, die Seite bleibt impressionslos. On-Page-Basis unverändert (14.12-Diagnose); weitere On-Page-Aktionen ohne Index-Diagnose blind — offener Posten bleibt die GSC-UI-Diagnose (beide Null-Seiten in derselben Sitzung, Homepage-Abdeckung mitlesen).
+
+### Page-2-Chancen (Impressionen > 5 UND Position 11-30)
+
+**Keine Zeile erfüllt den Filter** (Imp>5 ∧ Pos 11-30) — Grenzfälle (Position im Zielband, Imps ≤ 5):
+
+- Grenzfall: „badumbau barrierefrei" — 2 Imp, Pos 21.0 (5. konsekutive Messung im Band; ≤20-Trigger feuert nicht)
+- Über dem Band (1-Imp-Sample): „hausnotruf paket" 1/7.0 (7. Messung)
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-21 — web_search-Kompositions-Proxys, KEIN Google-Rangbild)
+
+1. **Statisch-fenster = kein Aktionsgrund; beide frischen SERP-Proxys ohne Kompositions-Delta.** „badumbau barrierefrei"-Space: BILD „Kosten, Förderung & Planung" vorn, Kosten-Composites je Umfang (3.000–8.000 € Teilumbau / 8.000–25.000 € komplett, Barrierefrei-Profis: Haltegriffe 200 € → Komplett 15.000 €+) — unverändert zum 18.–20.12-Reading, durch die 02./03.12-Module der /bad-umbau-Seite gedeckt. „hausnotruf paket"-Space: je-Paket-Strukturen mit Kassen-Anker (pflege-panorama Basis 23–30/Komfort 40–60/Premium bis 85 €, hausnotruf-ratgeber DRK 24,50/34,50 €, Patronus-Eigenseite 55–85/37–70 €, BILD 25,50–27,00 € Basis) — das differenzierende Muster trägt die Vergleichsseite bereits. → **Kein Edit in diesem Lauf**; die gebuchten Regeln (Verbreiterung wohnumfeld, Paket-FAQ ab 3+ Imp, Neu-Bewertung badumbau-Compound) bleiben unverändert.
+2. **Treppenlift: Umplanung ruht allein auf der GSC-UI-Diagnose (5. Null-Fenster, 60d identisch).** Kein Edit; im nächsten GSC-UI-Sitzungsfenster Kuendigen + Treppenlift (+ Homepage-Abdeckung, 8. Fenster ohne /-Zeile) mitprüfen. Die Wartungs-/Rückbau-SERP-Struktur vom 18.12 bleibt die vorbereitete Basis.
+3. **„hausnotruf paket" (7. Page-1-Messung, 1/7.0): 1-Imp-Regel — kein Edit**, Band führen. Falls die Zeile in den nächsten Fenstern ausflackert: Band schließen wie bei „hausnotruf preis" (9 Messungen exakt konstant, heute raus) — Buchung ohne Aktion.
+4. **„badumbau barrierefrei" (5. Band-Messung, 2/21.0): Neu-Bewertung weiter nicht ausgelöst — kein Edit.** Der Anchor-/H2-Refresh bleibt an „stabil ≤ 20 über 2 Fenster" gebunden; gegen die 2796d83-Erfahrung (Band schlug ohne messbare Wirkung ein) abwägen, nicht reflexartig. Head-Term „badumbau" 4/51.75: Band geschlossen.
+5. **Verbreiterungs-Messung vorbereiten (8aa045f) + Stabilitätsband**: Der Wohnumfeld-Composite-Abschnitt ist committed (20.12 12:12) — Erfolgsmessung = Rückkehr der Query „barrierefrei umbauen" mit qp-Zuordnung auf /wohnumfeldverbesserung-beantragen.html (Baseline: Zeile im Fenster 11.12–19.12 abwesend, vorher 2 Messungen im Band bei qp /bad-umbau); voll lesbar erst ab Fenstern nach dem Deploy. Gerätekosten-Spalte (c4581aa): erste voll lesbar Messung ab den nächsten Fenstern. /hausnotruf-vergleich Ø 61.7: Index-/Crawl-Verdacht bleibt entkräftet (Ø-Trigger ≥ 64 feuert nicht), Gesamtbild über 2–3 Fenster lesen.
+
+(Pull-Rohdaten: research/evidence/gsc-211226/ — q/p/qp + Treppenlift-/Kündigungs-Filter je Fenster+60d, direkte cURL-Pulls; uncommitted wie gehabt, nicht Teil dieses Commits.)
