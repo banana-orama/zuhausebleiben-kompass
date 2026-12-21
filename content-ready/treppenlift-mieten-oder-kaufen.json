@@ -95,7 +95,7 @@
       "heading": "Förderung: wo Miete und Kauf unterschiedlich behandelt werden",
       "paragraphs": [
         "Was das Gesetz regelt, ist der Höchstbetrag, nicht die Zusagewahrscheinlichkeit: Zuschüsse dürfen „einen Betrag in Höhe von 4 180 Euro je Maßnahme nicht übersteigen“;[1] über Anträge ist „spätestens bis zum Ablauf von drei Wochen nach Antragseingang“ zu entscheiden, bei Beteiligung des Medizinischen Dienstes „innerhalb von fünf Wochen“.[1] Ob der Zuschuss bei einer Miete anrechenbar ist, beantworten treppenlift.io („bis 4.180 € – auch bei Miete“[9]) und pflege.net („oft nicht anrechenbar“[10]) gegenteilig; eine amtliche Quelle zur Anrechnungspraxis gibt es nach unserer Recherche nicht.*",
-        "Beim Kauf kommt KfW-Förderung dazu – mit einem Stopp: Die KfW schreibt zum Investitionszuschuss 455-B wörtlich „Diesen Zuschuss können Sie nicht mehr beantragen“;[2] geprüft am 14.12.2026. Portalangaben, die 455-B als „wieder aktiv“ beschreiben, können veraltet sein.*",
+        "Beim Kauf kommt KfW-Förderung dazu – mit einem Stopp: Die KfW schreibt zum Investitionszuschuss 455-B wörtlich „Diesen Zuschuss können Sie nicht mehr beantragen“;[2] geprüft am 21.12.2026. Portalangaben, die 455-B als „wieder aktiv“ beschreiben, können veraltet sein.*",
         "Der KfW-Kredit 159 bleibt verfügbar: „Treppenlifte, Senkrecht-, Hebe- oder Plattformlifte installieren“ fallen in den Förderbereich 3, die Arbeiten müssen „von einem Fachunternehmen durchgeführt werden“, und die KfW rät, „vor dem Abschluss von Lieferungs- oder Leistungsverträgen oder dem Kaufvertrag“ mit einem Finanzierungspartner zu sprechen – ein Kreditantrag nach dem Unterschreiben kann die Förderung kosten.[3]"
       ]
     },
@@ -165,7 +165,7 @@
         "Ist das Kaufangebot ein Festpreis inklusive Montage, oder ist mit einer Überschreitung bis 20 Prozent zu rechnen?[5]",
         "Welcher Zahlungsweg gilt: Einmalzahlung, Raten oder ein beworbenes Herstellermodell wie 50 % bei Montage?[7]",
         "Welchen Zuschussbetrag bestätigt die Pflegekasse für Miete und für Kauf schriftlich?*",
-        "Welche Förderung ist vor dem Vertrag zu sichern (KfW 159, geprüft am 14.12.2026), und welche ist aktuell gestoppt (455-B)?[3][2]",
+        "Welche Förderung ist vor dem Vertrag zu sichern (KfW 159, geprüft am 21.12.2026), und welche ist aktuell gestoppt (455-B)?[3][2]",
         "Was passiert bei Mietende: Wer demontiert, wer richtet die Treppe wieder her, welche Kosten bleiben?*",
         "Welche Klauseln regeln Widerruf und Rückgabe, und welche Teile gelten als Maßanfertigung ohne Widerruf?[4][5]"
       ]
@@ -208,17 +208,17 @@
     {
       "title": "§ 40 SGB XI – Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen (Abs. 4 und 7)",
       "url": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "title": "KfW 455-B – aktueller Antragstatus: Barrierereduzierung – Investitionszuschuss",
       "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/",
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "title": "KfW 159 – Altersgerecht Umbauen: Kredit (Förderbereich 3, Fachunternehmen, Zeitpunkt vor Vertrag)",
       "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/",
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "title": "§ 312g BGB – Widerrufsrecht bei außerhalb von Geschäftsräumen geschlossenen Verträgen (Abs. 2 Nr. 1)",

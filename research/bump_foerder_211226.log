@@ -1,0 +1,38 @@
+checked_at → 2026-12-21: 49 (in 25 Dateien)
+   4  bad-umbau-barrierefrei.json
+   1  badumbau-angebote-vergleichen.json
+   3  badumbau-kosten.json
+   2  badumbau-mietwohnung.json
+   1  beleuchtung-orientierung-im-alter.json
+   4  bodengleiche-dusche-altbau.json
+   1  hausnotruf-mobil-gps-unterwegs.json
+   1  hausnotruf-uebernahme-pflegekasse.json
+   2  hilfsmittel-dusch-wc-uebernahme.json
+   1  hilfsmittel-pflegekasse-uebernahme.json
+   1  rollator-auswahl-passform-kosten.json
+   1  treppenlift-angebote-vergleichen.json
+   1  treppenlift-finanzierung.json
+   1  treppenlift-foerderung-ohne-pflegegrad.json
+   1  treppenlift-kosten.json
+   1  treppenlift-kurvige-treppe.json
+   3  treppenlift-mieten-oder-kaufen.json
+   1  treppenlift-mieten.json
+   1  treppenlift-mietwohnung.json
+   1  treppenlift-steuerlich-absetzen.json
+   6  treppenlift-zuschuss.json
+   2  tuerbreiten-schwellen-schnellcheck.json
+   4  wanne-zur-dusche.json
+   4  wohnumfeldverbesserung-beantragen.json
+   1  wohnung-anpassen-nach-krankenhausentlassung.json
+
+sichtbare Datums-Bumps: 15
+   2  badumbau-kosten.json: geprüft am 14.12.2026
+   2  treppenlift-mieten-oder-kaufen.json: geprüft am 14.12.2026
+   1  treppenlift-zuschuss.json: Status am 14.12.2026
+   2  bodengleiche-dusche-altbau.json: am 14. Dezember 2026
+   1  wanne-zur-dusche.json: Am 14. Dezember 2026
+   0  wanne-zur-dusche.json: am 14. Dezember 2026
+   6  treppenlift-zuschuss.json: am 14. Dezember 2026
+   1  wohnumfeldverbesserung-beantragen.json: am 14. Dezember 2026
+
+OK — Bumps appliziert.

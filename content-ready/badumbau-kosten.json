@@ -177,7 +177,7 @@
       "heading": "Steuerermäßigung und KfW: Wie ändern sie den Eigenanteil?",
       "bullets": [
         "Steuerermäßigung: Handwerkerleistungen mindern die Einkommensteuer um 20 Prozent der Aufwendungen, höchstens um 1.200 Euro im Jahr.[2] Der Abzug gilt nur für Arbeitskosten; Voraussetzung sind eine Rechnung und die Zahlung auf das Konto des Betriebs.[2] Wichtig und selten im Web zu lesen: „Dies gilt nicht für öffentlich geförderte Maßnahmen, für die zinsverbilligte Darlehen oder steuerfreie Zuschüsse in Anspruch genommen werden.“[2] Kombinationen lassen Sie vorab individuell prüfen — dieser Text kann keine Steuerberatung ersetzen. Rechtsstand der Regelangaben: November 2026. Nur Arbeitskosten zählen; Materialkosten bleiben außen vor.",
-        "KfW: Der Kredit 159 „Altersgerecht Umbauen“ fördert Maßnahmen gegen Barrieren als Darlehen; die Arbeiten müssen von einem Fachunternehmen kommen, Eigenleistungen sind nicht förderfähig.[4] Der Investitionszuschuss 455-B ist ausgesetzt: „Diesen Zuschuss können Sie nicht mehr beantragen“ — so die KfW-Produktseite (Stand 2026), von uns zuletzt direkt geprüft am 14.12.2026.[3] Offen geschrieben ist nur eine mögliche Wiederbelebung, falls 2027 erneut Bundesmittel bereitgestellt werden.[3] Den Förderstand zu Pflegekasse und KfW pflegen wir im Ratgeber Wohnumfeldverbesserung beantragen."
+        "KfW: Der Kredit 159 „Altersgerecht Umbauen“ fördert Maßnahmen gegen Barrieren als Darlehen; die Arbeiten müssen von einem Fachunternehmen kommen, Eigenleistungen sind nicht förderfähig.[4] Der Investitionszuschuss 455-B ist ausgesetzt: „Diesen Zuschuss können Sie nicht mehr beantragen“ — so die KfW-Produktseite (Stand 2026), von uns zuletzt direkt geprüft am 21.12.2026.[3] Offen geschrieben ist nur eine mögliche Wiederbelebung, falls 2027 erneut Bundesmittel bereitgestellt werden.[3] Den Förderstand zu Pflegekasse und KfW pflegen wir im Ratgeber Wohnumfeldverbesserung beantragen."
       ]
     },
     {
@@ -271,7 +271,7 @@
   "faqs": [
     {
       "question": "Was kostet ein Badumbau ohne Pflegegrad?",
-      "answer": "Die Umbaukosten selbst ändern sich nicht — Sie tragen sie nur ohne Pflegekassen-Zuschuss ganz allein. Förderbar bleibt der KfW-Kredit 159 für Barrieren-Abbau, mit Fachunternehmen und ohne Eigenleistungen.[4] Der Investitionszuschuss 455-B ist ausgesetzt — „Diesen Zuschuss können Sie nicht mehr beantragen“ (KfW-Produktseite, geprüft am 14.12.2026).[3] Ob weitere Träger wie Sozialamt oder Eingliederungshilfe in Ihrem Fall einspringen, hängt von deren eigenen Voraussetzungen ab; klären Sie das, bevor Sie Aufträge oder Bauzeiten festlegen."
+      "answer": "Die Umbaukosten selbst ändern sich nicht — Sie tragen sie nur ohne Pflegekassen-Zuschuss ganz allein. Förderbar bleibt der KfW-Kredit 159 für Barrieren-Abbau, mit Fachunternehmen und ohne Eigenleistungen.[4] Der Investitionszuschuss 455-B ist ausgesetzt — „Diesen Zuschuss können Sie nicht mehr beantragen“ (KfW-Produktseite, geprüft am 21.12.2026).[3] Ob weitere Träger wie Sozialamt oder Eingliederungshilfe in Ihrem Fall einspringen, hängt von deren eigenen Voraussetzungen ab; klären Sie das, bevor Sie Aufträge oder Bauzeiten festlegen."
     },
     {
       "question": "Stimmt es, dass die Pflegekasse den Badumbau mit 4.180 Euro bezahlt?",
@@ -298,22 +298,22 @@
     {
       "title": "[1] § 40 SGB XI – Wohnraumanpassung und Pflegehilfsmittel (Abs. 4 und 7)",
       "url": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "title": "[2] § 35a EStG – Steuerermäßigung bei Handwerkerleistungen (Abs. 3 und 5)",
       "url": "https://www.gesetze-im-internet.de/estg/__35a.html",
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "title": "[3] KfW – Barrierereduzierung: Investitionszuschuss (455-B), Produktseite mit Antragstopp",
-      "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/F%C3%B6rderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/",
-      "checked_at": "2026-12-14"
+      "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/",
+      "checked_at": "2026-12-21"
     },
     {
       "title": "[4] KfW – Altersgerecht Umbauen: Kredit (159)",
-      "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/F%C3%B6rderprodukte/Altersgerecht-Umbauen-(159",
-      "checked_at": "2026-11-17"
+      "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/",
+      "checked_at": "2026-12-21"
     },
     {
       "title": "[5] Verbraucherzentrale – Handwerker finden: so vermeiden Sie böse Überraschungen",

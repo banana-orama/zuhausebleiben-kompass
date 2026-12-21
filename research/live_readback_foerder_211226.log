@@ -1,0 +1,15 @@
+--- treppenlift-zuschuss.html: HTTP 200, robots=index,follow
+  PASS  "Status am 14.12.2026": 1 (erwartet >=1)
+  PASS  "14. Dezember 2026": 7 (erwartet >=3)
+  PASS  "9. November 2026": 0 (erwartet 0)
+  PASS  "geprüft 2026-12-14": 6 (erwartet >=1)
+--- badumbau-kosten.html: HTTP 200, robots=index,follow
+  PASS  "geprüft am 14.12.2026": 3 (erwartet >=2)
+  PASS  "geprüft am 21.12.2026": 0 (erwartet 0)
+--- treppenlift-mieten-oder-kaufen.html: HTTP 200, robots=index,follow
+  PASS  "geprüft am 14.12.2026": 2 (erwartet >=2)
+--- wohnumfeldverbesserung-beantragen.html: HTTP 200, robots=index,follow
+  PASS  "14. Dezember 2026": 1 (erwartet >=1)
+--- Homepage: HTTP 200, robots=index,follow
+
+ERGEBNIS: alle Readback-Assertionen PASS — 14.12-Förderdaten sind live.
