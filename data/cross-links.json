@@ -6,6 +6,16 @@
       "verhinderungspflege-tagespflege-ueberblick",
       "tuerbreiten-schwellen-schnellcheck"
     ],
+    "verhinderungspflege-tagespflege-ueberblick": [
+      "ueberbrueckungsbetrag-pflegekasse",
+      "pflegegrad-antrag-ablauf-fristen",
+      "wohnung-anpassen-nach-krankenhausentlassung"
+    ],
+    "ueberbrueckungsbetrag-pflegekasse": [
+      "verhinderungspflege-tagespflege-ueberblick",
+      "wohnung-anpassen-nach-krankenhausentlassung",
+      "pflegegrad-antrag-ablauf-fristen"
+    ],
     "treppenlift-mietwohnung": [
       "tuerbreiten-schwellen-schnellcheck"
     ],
@@ -158,6 +168,8 @@
     "treppenlift-eigentumswohnung-weg": "Wohnsituation-Zwilling fuer Eigentümer: Mieter-Pfad im Schwester-Ratgeber (mietwohnung), Pflegekassen-Antragsstrecke als Care-Cross (wohnumfeldverbesserung, whitelistet) und der Kosten-/Angebots-Pfad (kosten) nach dem Beschluss.",
     "wohnberatung-anlaufstellen": "Beratungs-Journey-Einstieg vor allen Antrags-/Kaufmomenten: die Antragstrecke der Pflegekasse (wohnumfeldverbesserung, care-intern), die Hilfsmittel-Grundlagen (hilfsmittel-pflegekasse-uebernahme) und der Wohnalltag-Schnellcheck (tuerbreiten) als erste Massnahmen-Orientierung — kein Cross in einen Kauf-Funnel.",
     "treppenlift-mieten-oder-kaufen": "Entscheidungs-Ratgeber mit datierten Faustregel-Divergenzen: der Mieten-Ratgeber mit der 23,6-Monats-Break-even-Basis (mieten), der Gebrauchtkauf als dritte Variante (gebraucht-oder-neu) und die Zahlungswege beim Kauf (finanzierung) — lift-intern, Modellwerte konsistent zum Mieten-Ratgeber.",
-    "rollator-versicherung-haftpflicht": "Schaden- und Versicherungs-Follow-up zur Gehhilfe: die Pflicht-Frage mit 6-km/h-Gesetzesgrenze, die Privathaftpflicht als erste Adresse bei Schäden an Dritte (Bedingungsfrage Krankenfahrstühle), die Tariffrage beim geliehenen Kassen-Rollator, Hausrat-Außenversicherung bei Diebstahl und die Kfz-Haftpflicht-Pflicht für Modelle über 6 km/h — care-intern, Schwester-Einstieg ist der Auswahl-/Passform-Ratgeber (rollator-auswahl)."
+    "rollator-versicherung-haftpflicht": "Schaden- und Versicherungs-Follow-up zur Gehhilfe: die Pflicht-Frage mit 6-km/h-Gesetzesgrenze, die Privathaftpflicht als erste Adresse bei Schäden an Dritte (Bedingungsfrage Krankenfahrstühle), die Tariffrage beim geliehenen Kassen-Rollator, Hausrat-Außenversicherung bei Diebstahl und die Kfz-Haftpflicht-Pflicht für Modelle über 6 km/h — care-intern, Schwester-Einstieg ist der Auswahl-/Passform-Ratgeber (rollator-auswahl).",
+    "verhinderungspflege-tagespflege-ueberblick": "NEU 22.12.2026: PNOG-Nachbar-Slot. Der VP-Überblick trägt das PNOG-Summary (Was sich zum 1. Januar 2027 ändert); der neue Überbrückungsbetrag-Ratgeber vertieft die Topf-Struktur ab dem ersten Related-Slot. pflegegrad (Antragsstrecke) und wohnung-anpassen (Kurzzeitpflege-Übergang) bleiben als journeynächste Ziele vorne — care-intern.",
+    "ueberbrueckungsbetrag-pflegekasse": "NEU 22.12.2026: PNOG-Briefing 'Überbrückungsbetrag' (§ 39 SGB XI neu ab 01.01.2027, ersetzt Gemeinsamen Jahresbetrag § 42a; Akut-Notdienst erst ab 01.01.2028). Related: VP-Überblick (Topf-Weg 2 im Detail), Krankenhaus-Entlassung (Kurzzeitpflege-Journey, § 42-Kontext), Pflegegrad-Antrag (Staffel hängt am Pflegegrad) — care-intern."
   }
 }

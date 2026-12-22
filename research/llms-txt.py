@@ -60,6 +60,7 @@ SUMMARIES = {
     "verhinderungspflege-tagespflege-ueberblick": "Verhinderungspflege (§ 39 SGB XI) und Tagespflege (§ 41): Ansprüche, Budgets und Entscheidungsmatrix.",
     "wohnumfeldverbesserung-beantragen": "Wohnumfeld-Zuschuss der Pflegekasse (§ 40 Abs. 4 SGB XI): bis 4.180 Euro je Maßnahme, Antrag vor dem Umbau, 3/5-Wochen-Frist mit Genehmigungsfiktion, Unterlagen-Checkliste und typische Ablehnungsgründe.",
     "wohnung-anpassen-nach-krankenhausentlassung": "Wohnung nach der Krankenhausentlassung: Entlassmanagement (§ 39 Abs. 1a SGB V), Pflegebegutachtung im Krankenhaus binnen fünf Arbeitstagen (§ 18a Abs. 5 SGB XI), Bescheidfrist 25 Arbeitstage (§ 18c), Sozialdienst/Pflegeberatung/EUTB, Überbrückung mit Kurzzeitpflege (§ 42) und die Wohnumfeld-Antragsroute mit 3/5-Wochen-Frist — drei Zeithorizonte mit Checkliste.",
+    "ueberbrueckungsbetrag-pflegekasse": "Überbrückungsbetrag ab 1. Januar 2027 (§ 39 SGB XI neu): 3.539 Euro je Kalenderjahr statt des Gemeinsamen Jahresbetrags, Staffel für Verhinderungspflege je Pflegegrad (1.100/1.650/2.375/3.000 Euro), Kurzzeitpflege bleibt, Akut-Notdienst erst ab 1. Januar 2028, Nachweise und Abrechnungsübersicht.",
     "treppenlift-aufmass-termin": "Treppenlift-Aufmaß-Termin: was beim Vermessen passiert, wie das Festpreis-Angebot danach aufgebaut ist, Vorbereitungs-Checkliste für Unterlagen und Fragen und die Verbraucherschutz-Lage (keine Unterschrift am Termin, 14-tägiges Widerrufsrecht mit Maßanfertigungs-Ausnahme).",
     "hausnotruf-mobil-gps-unterwegs": "Mobiler Hausnotruf mit GPS für unterwegs und ohne Festnetz: Funktionsweise, dokumentierte Kosten-Spannen, Pflegekasse (Basistarif vs. GPS-Aufpreis vs. Hilfsmittel-Weg 52.40.01), Laden-Routine und Zustimmungspflicht bei Ortung.",
     "hausnotruf-schluesselhinterlegung": "Die Schlüsselfrage beim Hausnotruf: vier Wege (Zweitschlüssel, Dienst-Verwahrung, Pflegedienst, Tresor) mit belegten, streuenden Kostenangaben, Notfall-Ablauf ohne Schlüssel (Feuerwehr-Faustregel, Schlüsseldienst-Abzocke, Urteilsberichte) und den Fragen fürs Einrichtungsgespräch.",
@@ -91,6 +92,7 @@ SECTION_MAP = [
     # pflegegrad-beantragen is NOT listed: the thin legacy stub was folded into the
     # Antrag guide on 2026-11-03 (audit #9) — it is a noindex redirect page now.
     ("Pflegegrad, Hilfsmittel und Sicherheit", ["pflegegrad-antrag-ablauf-fristen",
+                                                "ueberbrueckungsbetrag-pflegekasse",
                                                 "hilfsmittel-pflegekasse-uebernahme", "hilfsmittel-dusch-wc-uebernahme",
                                                 "wohnumfeldverbesserung-beantragen",
                                                 "rollator-auswahl-passform-kosten", "rollator-versicherung-haftpflicht",
