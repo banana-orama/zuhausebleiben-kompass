@@ -3,7 +3,7 @@ Vollstaendiger Textkorpus fuer KI-Retrieval. Strukturuebersicht: https://zuhause
 ### https://zuhausebleiben-kompass.de/bad-umbau-barrierefrei.html
 # Barrierefreies Bad umbauen: Was Sie vor dem Auftrag klären sollten
 Barrierefreies Bad umbauen: Bedarf klären, Maße nach DIN 18040-2, Entscheidungsmatrix, Angebotscheckliste, Förderung Pflegekasse (4.180 €) und KfW.
-Quellenstand: 2026-12-14
+Quellenstand: 2026-12-21
 Barrierefreies Bad umbauen beginnt mit dem tatsächlichen Bedarf — und die Pflegekasse unterstützt die Umsetzung mit bis zu 4.180 € je Maßnahme (§ 40 Abs. 4 SGB XI). Ein gutes Badumbau-Konzept beginnt nicht mit einer neuen Dusche, sondern mit den Alltagshürden: Welche Handgriffe fallen schwer, wo wird Hilfe gebraucht und welche Bereiche müssen erreichbar bleiben? Entscheiden Sie erst danach zwischen einzelnen Anpassungen und einer umfassenden Sanierung. Dieser Ratgeber hilft Ihnen und Ihren Angehörigen, den Bedarf zu beschreiben, Angebote vergleichbar zu machen und die Finanzierung vor einem Auftrag zu klären. Er ersetzt kein Aufmaß und keine individuelle Fachberatung.
 Direkt geantwortet: Für ein barrierefreies Bad planen Fachbetriebe nach DIN 18040-2 vor WC, Waschtisch, Dusche und Wanne je eine Bewegungsfläche von 120 × 120 Zentimetern, rollstuhlgerecht 150 × 150 Zentimeter; die Badezimmertür erhält mindestens 80 Zentimeter lichte Durchgangsbreite.[7] Welche Grenzen diese Faustwerte haben und wie Sie sie gegen Ihren Grundriss prüfen, steht im Abschnitt „Wie plane ich ein barrierefreies Badezimmer?“.
 ## Zuerst den Alltag beschreiben, dann Ausstattung auswählen
@@ -102,10 +102,10 @@ KfW 159 nennt verschiedene Maßnahmen als mögliche Ausnahme vom Ausschluss pfle
 ### FAQ: Wie plane ich ein barrierefreies Badezimmer?
 Prüfen Sie drei Fragen, bevor Sie ein Angebot anfordern. Erstens die Türrichtung: Drehflügeltüren dürfen nicht ins Bad hinein schlagen, weil die Tür sonst blockiert werden kann, und sie muss sich im Notfall von außen entriegeln lassen.[11] Zweitens die Flächen: Vor WC, Waschtisch, Dusche und Wanne sind je 120 × 120 Zentimeter Bewegungsfläche geplant, rollstuhlgerecht 150 × 150 Zentimeter; die Bewegungsflächen dürfen sich überlagern, und eine bodengleiche Dusche mit höchstens 2 Prozent Gefälle kann zugleich als Bewegungsfläche für das WC zählen.[7][10][12] Drittens die Nutzung: Welches Hilfsmittel oder welcher Rollstuhl gehört dazu, von welcher Seite setzt die Person um und braucht sie eine helfende Person daneben?[10] Dazu kommt die Türbreite von mindestens 80 Zentimeter, rollstuhlgerecht 90.[7][8] Diese Werte sind eine Planungshilfe, keine Rechtsvorschrift; ob Ihr Bad sie umsetzen kann, zeigt der Fachbetrieb im Grundriss und mit Aufmaß vor Ort.[7]
 ## Quellen
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
--  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/ (geprueft 2026-12-14)
--  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/ (geprueft 2026-12-14)
--  — https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/ (geprueft 2026-12-21)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/ (geprueft 2026-12-21)
+-  — https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung (geprueft 2026-12-21)
 -  — https://www.gesetze-im-internet.de/bgb/__554.html (geprueft 2026-10-19)
 -  — https://www.din.de/de/ueber-normen-und-standards/nutzen-fuer-den-verbraucher/verbraucherrat/ueber-uns/veroeffentlichung-norm-entwuerfe-der-reihe-din-18040-barrierefreies-bauen--892112 (geprueft 2026-12-01)
 -  — https://www.mobil-bleiben.de/mobil-zu-hause/barrierefreies-wohnen/bad-barrierefrei/barrierefreies-oder-barrierearmes-badezimmer-richtig-planen/ (geprueft 2026-12-01)
@@ -934,12 +934,12 @@ Die gesetzliche Verjährung der Mängelansprüche beträgt grundsätzlich zwei J
 -  — https://www.din.de/de/ueber-normen-und-standards/nutzen-fuer-den-verbraucher/verbraucherrat/ueber-uns/din-18534-bauwerksabdichtungen-1231076 (geprueft 2026-10-19)
 -  — https://eu.schluter.com/de-DE/abdichtung-von-innenraeumen-9932.html (geprueft 2026-10-19)
 -  — https://www.einhornwerke.de/wp-content/uploads/2026/10/EW_Merkblatt_Duschen_DIN18534.pdf (geprueft 2026-10-19)
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
 
 ### https://zuhausebleiben-kompass.de/badumbau-kosten.html
 # Badumbau-Kosten: vom Portal-Richtwert zum Eigenanteil
 Badumbau-Kosten verstehen: Warum Portal-Zahlen auseinanderliegen, was in Angebote gehört und wie Pflegekasse, Steuer und KfW den Eigenanteil verändern.
-Quellenstand: 2026-12-14
+Quellenstand: 2026-12-21
 Ein Badumbau hat keinen Festpreis. Die Ratgeber im Web nennen je nach Umfang zwischen rund 8.000 Euro für einen Teilumbau und über 40.000 Euro für hochwertige Komplettlösungen; für komplette Umbauten bewegen sich die meisten veröffentlichten Spannen zwischen 13.000 und 30.000 Euro. Welche Zahl für Ihr Bad gilt, entscheidet ein Angebot mit Einzelpositionen — und danach, welche Förderung Sie nutzen.
 Dieser Ratgeber ordnet die veröffentlichten Spannen ein, zeigt die typischen Kostenbausteine, rechnet ein Beispiel vom Angebotsbetrag zum Eigenanteil und erklärt die drei Geldquellen: Pflegekasse (Ermessensleistung), Steuerermäßigung für Handwerkerleistungen (mit wichtiger Förder-Ausnahme) und KfW (Kredit aktiv, Zuschuss gestoppt). Alle Angaben wurden am 17.11.2026 geprüft; die Quellen nennen teils andere Stichtage.
 ## Warum es keinen Festpreis für den Badumbau gibt
@@ -987,7 +987,7 @@ Vom Angebotsbetrag bis zum Eigenanteil sind drei Wege relevant. Die Regeln unter
 Abgrenzung, die sich auszahlt: Hilfsmittel wie Duschhocker, Duschstuhl oder Badewannenlift gehen nicht vom Wohnumfeld-Zuschuss ab — sie laufen separat über die Krankenkasse.[12] Rechtsstand dieser Regeln: November 2026. Beide Wege setzen voraus, dass Sie Belege sammeln und Fristen einhalten. Welchen Weg Hilfsmittel nehmen, erklärt der Ratgeber Hilfsmittel-Kostenübernahme.
 ## Steuerermäßigung und KfW: Wie ändern sie den Eigenanteil?
 - Steuerermäßigung: Handwerkerleistungen mindern die Einkommensteuer um 20 Prozent der Aufwendungen, höchstens um 1.200 Euro im Jahr.[2] Der Abzug gilt nur für Arbeitskosten; Voraussetzung sind eine Rechnung und die Zahlung auf das Konto des Betriebs.[2] Wichtig und selten im Web zu lesen: „Dies gilt nicht für öffentlich geförderte Maßnahmen, für die zinsverbilligte Darlehen oder steuerfreie Zuschüsse in Anspruch genommen werden.“[2] Kombinationen lassen Sie vorab individuell prüfen — dieser Text kann keine Steuerberatung ersetzen. Rechtsstand der Regelangaben: November 2026. Nur Arbeitskosten zählen; Materialkosten bleiben außen vor.
-- KfW: Der Kredit 159 „Altersgerecht Umbauen“ fördert Maßnahmen gegen Barrieren als Darlehen; die Arbeiten müssen von einem Fachunternehmen kommen, Eigenleistungen sind nicht förderfähig.[4] Der Investitionszuschuss 455-B ist ausgesetzt: „Diesen Zuschuss können Sie nicht mehr beantragen“ — so die KfW-Produktseite (Stand 2026), von uns zuletzt direkt geprüft am 14.12.2026.[3] Offen geschrieben ist nur eine mögliche Wiederbelebung, falls 2027 erneut Bundesmittel bereitgestellt werden.[3] Den Förderstand zu Pflegekasse und KfW pflegen wir im Ratgeber Wohnumfeldverbesserung beantragen.
+- KfW: Der Kredit 159 „Altersgerecht Umbauen“ fördert Maßnahmen gegen Barrieren als Darlehen; die Arbeiten müssen von einem Fachunternehmen kommen, Eigenleistungen sind nicht förderfähig.[4] Der Investitionszuschuss 455-B ist ausgesetzt: „Diesen Zuschuss können Sie nicht mehr beantragen“ — so die KfW-Produktseite (Stand 2026), von uns zuletzt direkt geprüft am 21.12.2026.[3] Offen geschrieben ist nur eine mögliche Wiederbelebung, falls 2027 erneut Bundesmittel bereitgestellt werden.[3] Den Förderstand zu Pflegekasse und KfW pflegen wir im Ratgeber Wohnumfeldverbesserung beantragen.
 ## Beispielrechnung (fiktiv): Wie kommt man vom Angebotsbetrag zum Eigenanteil?
 Die Rechnung ist ein fiktives Beispiel und zeigt nur die Mechanik — keine Markt- oder Durchschnittspreise. Der Angebotsbetrag von 18.000 Euro liegt in der veröffentlichten Komplett-Spanne mehrerer Portale (15.000 bis 25.000 Euro für Bäder mit 6–8 m²).[7][8]
 Schritt | Betrag | Grundlage
@@ -1022,7 +1022,7 @@ Direkt geantwortet: Diese Seite bündelt veröffentlichte Portal-Richtwerte und 
 3) Regeln sind keine Beratung: Die Steuerangaben geben das Gesetz nach Rechtsstand November 2026 wieder; bei öffentlich geförderter Maßnahme entfällt die Steuerermäßigung für diesen Anteil.
 Der KfW-Investitionszuschuss 455-B ist ausgesetzt — zuletzt direkt geprüft Ende November 2026; Geld gibt es aktuell nur als Kredit 159 über ein Fachunternehmen. Verbindlich wird es erst mit dem schriftlichen Festpreis-Angebot nach dem Vor-Ort-Aufmaß. Technische Fragen zum Bestand — Leitungen, Estrich, Asbestverdacht vor 1995 — klärt der Fachbetrieb vor Ort. Diese Grenzen gelten für jede Zahl auf dieser Seite.
 ### FAQ: Was kostet ein Badumbau ohne Pflegegrad?
-Die Umbaukosten selbst ändern sich nicht — Sie tragen sie nur ohne Pflegekassen-Zuschuss ganz allein. Förderbar bleibt der KfW-Kredit 159 für Barrieren-Abbau, mit Fachunternehmen und ohne Eigenleistungen.[4] Der Investitionszuschuss 455-B ist ausgesetzt — „Diesen Zuschuss können Sie nicht mehr beantragen“ (KfW-Produktseite, geprüft am 14.12.2026).[3] Ob weitere Träger wie Sozialamt oder Eingliederungshilfe in Ihrem Fall einspringen, hängt von deren eigenen Voraussetzungen ab; klären Sie das, bevor Sie Aufträge oder Bauzeiten festlegen.
+Die Umbaukosten selbst ändern sich nicht — Sie tragen sie nur ohne Pflegekassen-Zuschuss ganz allein. Förderbar bleibt der KfW-Kredit 159 für Barrieren-Abbau, mit Fachunternehmen und ohne Eigenleistungen.[4] Der Investitionszuschuss 455-B ist ausgesetzt — „Diesen Zuschuss können Sie nicht mehr beantragen“ (KfW-Produktseite, geprüft am 21.12.2026).[3] Ob weitere Träger wie Sozialamt oder Eingliederungshilfe in Ihrem Fall einspringen, hängt von deren eigenen Voraussetzungen ab; klären Sie das, bevor Sie Aufträge oder Bauzeiten festlegen.
 ### FAQ: Stimmt es, dass die Pflegekasse den Badumbau mit 4.180 Euro bezahlt?
 Nein, so pauschal ist es falsch. Der Zuschuss ist eine Ermessensleistung („können subsidiär“) mit Voraussetzungen; 4.180 Euro ist der Höchstbetrag je Maßnahme, kein fester Anspruch.[1] Liegt das Angebot darunter, zahlt die Kasse den tatsächlichen Betrag.[12] Werbeversprechen, den Zuschuss vorab zu „sichern“, können das Verfahren nicht ersetzen: Die Kasse entscheidet erst über Ihren Antrag.
 ### FAQ: Kann ich Pflegekassen-Zuschuss, KfW und Steuerermäßigung kombinieren?
@@ -1034,10 +1034,10 @@ Kostenvoranschläge sind unverbindlich — es kann teurer werden. Steigt der Pre
 ### FAQ: Was zählt zum Eigenanteil, wenn das Angebot unter 4.180 Euro liegt?
 Die Kasse zahlt dann den tatsächlichen Betrag, nicht den Höchstbetrag; der Eigenanteil ergibt sich als Angebots-Summe minus bewilligter Zuschüsse.[12] Auch bei der Steuerermäßigung zählen nur Arbeitskosten — Materialkosten sind ausgenommen.[2]
 ## Quellen
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
--  — https://www.gesetze-im-internet.de/estg/__35a.html (geprueft 2026-12-14)
--  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/F%C3%B6rderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/ (geprueft 2026-12-14)
--  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/F%C3%B6rderprodukte/Altersgerecht-Umbauen-(159 (geprueft 2026-11-17)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
+-  — https://www.gesetze-im-internet.de/estg/__35a.html (geprueft 2026-12-21)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/ (geprueft 2026-12-21)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/ (geprueft 2026-12-21)
 -  — https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/handwerker-finden-so-vermeiden-sie-boese-ueberraschungen-13664 (geprueft 2026-11-17)
 -  — https://www.badumbau-ratgeber.de/barrierefreies-bad-kosten/ (geprueft 2026-11-17)
 -  — https://konstruktionsfuhrer.de/haushaltsplane/barrierefreies-bad-kosten/ (geprueft 2026-11-17)
@@ -1117,8 +1117,8 @@ Für behindertengerechte Umbauten nennt das Gesetz keine ausdrückliche Rückbau
 -  — https://www.gesetze-im-internet.de/bgb/__555c.html (geprueft 2026-12-11)
 -  — https://www.gesetze-im-internet.de/bgb/__555d.html (geprueft 2026-12-11)
 -  — https://www.gesetze-im-internet.de/bgb/__555f.html (geprueft 2026-12-11)
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
--  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/F%C3%B6rderprodukte/Altersgerecht-Umbauen-(159)/ (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/ (geprueft 2026-12-21)
 
 ### https://zuhausebleiben-kompass.de/beleuchtung-orientierung-im-alter.html
 # Beleuchtung und Orientierung im Alter: kleine Änderungen, große Wirkung
@@ -1887,12 +1887,12 @@ Für reine Leuchtmittel oder Lampen ist uns keine Förderung bekannt; Pflegekass
 -  — https://www.licht.de/fileadmin/Publikationen_Downloads/licht-wissen/1912_lw14_Licht_fuer_Wohnraeume_WEB.pdf (geprueft 2026-10-15)
 -  — https://din18040.de/eingang-tueren-fenster.htm (geprueft 2026-10-15)
 -  — https://nullbarriere.de/beleuchtung-demenz.htm (geprueft 2026-10-15)
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
 
 ### https://zuhausebleiben-kompass.de/bodengleiche-dusche-altbau.html
 # Bodengleiche Dusche im Altbau: Was vor dem Angebot geprüft wird
 Ob die bodengleiche Dusche im Altbau möglich ist, entscheidet die Prüfung vor Ort: Aufbauhöhe, Fallrohr, Decke. Mit Prüffahrplan und Fragenliste.
-Quellenstand: 2026-12-14
+Quellenstand: 2026-12-21
 E
 i
 n
@@ -2518,7 +2518,7 @@ Die sinnvolle Abfolge schützt vor doppelter Planung und abgelehnten Anträgen. 
 - KfW-Status separat prüfen: 455-B hat zurzeit Antragstopp (siehe unten), Kredit 159 läuft über ein Fachunternehmen.
 - Mietwohnung: Erlaubnis nach § 554 BGB schriftlich klären, bevor Beauftragung oder Förderantrag folgen.[9]
 Zur Förderung durch die Pflegekasse: § 40 Absatz 4 SGB XI nennt subsidiäre Zuschüsse für Maßnahmen zur Verbesserung des individuellen Wohnumfeldes, wenn dadurch häusliche Pflege ermöglicht oder erheblich erleichtert wird oder eine möglichst selbständige Lebensführung wiederhergestellt wird — die Formulierung „können … gewähren“ macht es zur Ermessensleistung.[1] Der Zuschuss darf 4.180 Euro je Maßnahme nicht überschreiten; bei Maßnahmen für mehrere Pflegebedürftige in einer gemeinsamen Wohnung gilt der Betrag je Person bei einem Gesamtbetrag von bis zu 16.720 Euro je Maßnahme.[1] Das Bundesgesundheitsministerium beschreibt die Zuschüsse für Pflegegrade 1 bis 5.[2] Ein rein optischer Duschersatz ist damit nicht automatisch förderfähig — beschreiben Sie die konkrete Hürde, nicht das Wunschprodukt.
-KfW 455-B (Investitionszuschuss Barrierereduzierung) ist nach direkter Prüfung der KfW-Seite am 14. Dezember 2026 wegen ausgeschöpfter Mittel gesperrt; neue Anträge sind nicht möglich, laufende Anträge und erteilte Zusagen bleiben unberührt reserviert.[3] Die KfW verweist für Barrierenabbau auf den zinsverbilligten Kredit 159: bis zu 50.000 Euro je Wohneinheit, unter Vorbehalt verfügbarer Haushaltsmittel, Ausführung durch ein Fachunternehmen mit Bestätigung der fachgerechten Durchführung.[3][4] Für dieselbe Maßnahme lassen sich Pflegekassen-Zuschuss und KfW-Kredit nicht kombinieren: „eine Kombination der Förderungen für die gleiche Maßnahme ist nicht möglich“; als Ausnahme nennt die KfW verschiedene Maßnahmen — gefördert der Badumbau durch die Pflegeversicherung, kann etwa ein Treppenlift zusätzlich über den KfW-Kredit laufen.[4] Lassen Sie Ihre konkrete Zuordnung vor der Antragstellung schriftlich bestätigen.
+KfW 455-B (Investitionszuschuss Barrierereduzierung) ist nach direkter Prüfung der KfW-Seite am 21. Dezember 2026 wegen ausgeschöpfter Mittel gesperrt; neue Anträge sind nicht möglich, laufende Anträge und erteilte Zusagen bleiben unberührt reserviert.[3] Die KfW verweist für Barrierenabbau auf den zinsverbilligten Kredit 159: bis zu 50.000 Euro je Wohneinheit, unter Vorbehalt verfügbarer Haushaltsmittel, Ausführung durch ein Fachunternehmen mit Bestätigung der fachgerechten Durchführung.[3][4] Für dieselbe Maßnahme lassen sich Pflegekassen-Zuschuss und KfW-Kredit nicht kombinieren: „eine Kombination der Förderungen für die gleiche Maßnahme ist nicht möglich“; als Ausnahme nennt die KfW verschiedene Maßnahmen — gefördert der Badumbau durch die Pflegeversicherung, kann etwa ein Treppenlift zusätzlich über den KfW-Kredit laufen.[4] Lassen Sie Ihre konkrete Zuordnung vor der Antragstellung schriftlich bestätigen.
 ## Fragenliste für den Vor-Ort-Termin
 Diese Liste fasst die Prüfpunkte als konkrete Fragen zusammen. Drucken Sie sie aus und halten Sie die Antworten schriftlich fest — daraus wird später die Vergleichsgrundlage für Angebote und die Antragsunterlage für die Förderstelle.
 - „Wie hoch ist die verfügbare Aufbauhöhe in meinem Bad, und welches System folgt daraus?“
@@ -2539,16 +2539,16 @@ Pauschalwerte sind unseriös, weil Rückbau, Entwässerung, Abdichtung und Oberf
 ### FAQ: Zahlt die Pflegekasse den Umbau auch ohne Pflegegrad?
 Die Wohnraumanpassung nach § 40 Absatz 4 SGB XI setzt voraus, dass häusliche Pflege ermöglicht oder erheblich erleichtert wird; das BMG beschreibt die Zuschüsse für Pflegegrade 1 bis 5.[1][2] Ob und in welcher Höhe Ihr Vorhaben berücksichtigt wird, entscheidet die Pflegekasse im Ermessen — klären Sie das mit einem konkreten, geprüften Vorhaben, nicht mit einem Produktkatalog.
 ### FAQ: Ist der KfW-Zuschuss 455-B noch verfügbar?
-Nein. Nach direkter Prüfung am 14. Dezember 2026 sind die Mittel ausgeschöpft; neue Anträge sind nicht mehr möglich. Laufende Anträge werden bearbeitet, erteilte Zusagen bleiben reserviert. Als Alternative nennt die KfW den Kredit 159 (bis zu 50.000 Euro je Wohneinheit, Fachunternehmen, Haushaltsmittelvorbehalt).[3][4]
+Nein. Nach direkter Prüfung am 21. Dezember 2026 sind die Mittel ausgeschöpft; neue Anträge sind nicht mehr möglich. Laufende Anträge werden bearbeitet, erteilte Zusagen bleiben reserviert. Als Alternative nennt die KfW den Kredit 159 (bis zu 50.000 Euro je Wohneinheit, Fachunternehmen, Haushaltsmittelvorbehalt).[3][4]
 ### FAQ: Brauche ich als Mieter die Zustimmung des Vermieters?
 Ja. § 554 BGB gibt Menschen mit Behinderungen einen Anspruch auf Erlaubnis baulicher Veränderungen, die dem behinderungsgerechten Gebrauch dienen — der Anspruch entfällt aber, wenn die Maßnahme dem Vermieter nicht zumutbar ist.[9] Klären Sie Erlaubnis, Kostenverantwortung und Rückbau schriftlich; Details, auch zur Eigentumswohnung, behandelt unser Ratgeber zur Mietwohnung.
 ### FAQ: Reicht ein Höhenwert am Telefon für ein Angebot?
 Nein. Aufbauhöhe, Fallrohrlage und Deckensituation zusammen entscheiden — ein einzelner Messwert am Telefon kann keine davon beurteilen. Wenn ein Betrieb ohne Vor-Ort-Termin bodengleich zusagt, ist das ein Warnsignal, nicht ein Service.
 ## Quellen
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
--  — https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung (geprueft 2026-12-14)
--  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/ (geprueft 2026-12-14)
--  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/ (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
+-  — https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung (geprueft 2026-12-21)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/ (geprueft 2026-12-21)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/ (geprueft 2026-12-21)
 -  — https://nullbarriere.de/din18040-2-bad.htm (geprueft 2026-10-19)
 -  — https://barrierefreies-bad.de/bodengleiche-dusche (geprueft 2026-10-19)
 -  — https://www.zvshk.de/fileadmin/migratedNewsAssets/Files/Zusammenfassung_Studie_final.pdf (geprueft 2026-10-19)
@@ -5347,7 +5347,7 @@ Sie ist ein sinnvolles Baustein-Extra, kein Muss: Der Sensor erkennt einen harte
 -  — https://www.pflege-panorama.de/ratgeber/mobiler-hausnotruf/ (geprueft 2026-11-04)
 -  — https://pflegekompass.de/magazin/ratgeber/hausnotruf-mobil-gps (geprueft 2026-11-04)
 -  — https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/hausnotrufsysteme-erklaert-so-helfen-sie-im-notfall-funktionen-vorteile-kosten-10566 (geprueft 2026-11-04)
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
 -  — https://www.rehadat-gkv.de/produkt/index.html?prod=notruf&s3f=s3f&reloaded (geprueft 2026-11-04)
 -  — https://sanivia.de/ratgeber/notrufsysteme-fuer-senioren/ (geprueft 2026-11-04)
 -  — https://www.hausnotruf-kosten.de/hausnotruf-ohne-festnetz/ (geprueft 2026-11-04)
@@ -6500,7 +6500,7 @@ Der Antrag läuft in vier Schritten. Erstens: Wählen Sie einen Anbieter, der Ve
 ## Was gilt ohne Pflegegrad?
 Ohne Pflegegrad übernimmt die Pflegekasse nichts: „Liegen diese Voraussetzungen nicht vor, müssen Sie die Kosten selbst tragen.“[1] Die AOK fasst den Stand ebenfalls zusammen: „Menschen ohne Pflegegrad zahlen die Kosten für den Hausnotruf komplett selbst.“[10] Ein privater Basistarif kostet laut Verbraucherzentrale meist zwischen 27 und 40 Euro monatlich; Zusatzleistungen erhöhen den Preis, und auch Kosten durch Fehlalarme können entstehen.[1][10] Zwei Wege können die Situation ändern. Der erste ist der Pflegegrad selbst: Sobald Pflegebedürftigkeit festgestellt ist, steht die Hausnotruf-Kostenübernahme nach den Regeln oben offen — den Weg dahin beschreibt unser Ratgeber zum Pflegegrad-Antrag mit Fristen und Widerspruch. Der zweite ist das Sozialamt: „Eventuell ist Unterstützung durch das Sozialamt möglich.“[1] Beide Wege prüfen Ihre persönliche Situation — eine Bewilligung ist in keinem der beiden Fälle garantiert.
 ## Wo steht das rechtlich?
-Die rechtliche Grundlage ist der Pflegehilfsmittel-Anspruch nach § 40 Absatz 1 SGB XI: Pflegebedürftige haben Anspruch auf Versorgung mit Pflegehilfsmitteln, die zur Erleichterung der Pflege beitragen oder eine selbständigere Lebensführung ermöglichen — der Hausnotruf dient genau dieser selbständigeren Lebensführung.[7] Die Pflegekasse kann die Notwendigkeit dabei in geeigneten Fällen unter Beteiligung einer Pflegefachperson oder des Medizinischen Dienstes überprüfen lassen — die Prüfung selbst ist damit ausdrücklich im Gesetz vorgesehen.[7] Die organisatorische Seite regelt § 78 SGB XI: Der Spitzenverband Bund der Pflegekassen schließt mit den Leistungserbringern Verträge über die Versorgung mit Pflegehilfsmitteln, und die Kassen versorgen über diese Verträge.[5][8] Kauft oder leihen Sie außerhalb einer Leihversorgung, greift das Zuzahlungsregime des § 40: zehn vom Hundert, höchstens 25 Euro je Pflegehilfsmittel.[7] Nicht zu verwechseln ist der Basistarif-Zuschuss mit dem Entlastungsbetrag nach § 45b SGB XI von bis zu 131 Euro monatlich: Dieser Betrag ist zweckgebunden und listet den Hausnotruf in der aktuellen Fassung nicht als Verwendung — er ersetzt den Pflegekassen-Zuschuss nicht.[9]
+Die rechtliche Grundlage ist der Pflegehilfsmittel-Anspruch nach § 40 Absatz 1 SGB XI: Pflegebedürftige haben Anspruch auf Versorgung mit Pflegehilfsmitteln, die zur Erleichterung der Pflege beitragen oder eine selbständigere Lebensführung ermöglichen — der Hausnotruf dient genau dieser selbständigeren Lebensführung.[7] Die Pflegekasse kann die Notwendigkeit dabei in geeigneten Fällen unter Beteiligung einer Pflegefachperson oder des Medizinischen Dienstes überprüfen lassen — die Prüfung selbst ist damit ausdrücklich im Gesetz vorgesehen.[7] Die organisatorische Seite regelt § 78 SGB XI: Der Spitzenverband Bund der Pflegekassen schließt mit den Leistungserbringern Verträge über die Versorgung mit Pflegehilfsmitteln, und die Kassen versorgen über diese Verträge.[5][8] Kauft oder leihen Sie außerhalb einer Leihversorgung, greift das Zuzahlungsregime des § 40: zehn vom Hundert, höchstens 25 Euro je Pflegehilfsmittel.[7] Nicht zu verwechseln ist der Basistarif-Zuschuss mit dem Entlastungsbetrag nach § 45b SGB XI: Bis zum 31. Dezember 2026 beträgt er bis zu 131 Euro monatlich und steht allen Pflegebedürftigen in häuslicher Pflege zu. Der Entlastungsbetrag ist zweckgebunden und listet den Hausnotruf weder in der geltenden noch in der künftigen Fassung als Verwendung — er ersetzt den Pflegekassen-Zuschuss nicht.[9] Ab dem 1. Januar 2027 fasst das Pflegeneuordnungsgesetz den Entlastungsbetrag neu: bis zu 393 Euro je Kalendervierteljahr, aber nur noch für Pflegegrade 2 bis 5 — die Jahresobergrenze von 1.572 Euro bleibt gleich.[11][12] Wer am 31. Dezember 2026 bereits Pflegegrad 1 eingestuft war, kann den Entlastungsbetrag übergangsweise bis zum 30. Juni 2028 weiter nutzen (Übergangsregelung nach § 144 Absatz 8 SGB XI), innerhalb dieser Zeit auch für Pflegedienstleistungen im Bereich der Selbstversorgung; neu eingestufte Pflegegrad-1-Personen gehen ab 2027 ohne Entlastungsbetrag aus — die Pflegebegleitung startet erst am 1. Juli 2028; bis dahin erhalten sie im Übergangszeitraum zusätzliche Beratungsbesuche.[11][13]
 ## Welche Fehler kosten Geld oder Zeit?
 Drei Fehler treten am häufigsten auf. Erstens: Einige schließen den Vertrag ab, bevor der Bescheid da ist. „Erst wenn eine Bewilligung auf Kostenübernahme vorliegt, werden die Kosten erstattet“ — Aufwendungen vorher können Sie selbst tragen.[6] Zweitens: Einige wählen einen Anbieter ohne Vertragspartner-Stellung bei der eigenen Pflegekasse; die Kasse kann dann nicht zahlen.[1][2] Die Anbieterliste Ihrer Pflegekasse oder der AOK-Hilfsmittelsuche löst das vor dem Antrag.[2] Drittens: Einige rechnen mit einem Komplettpaket zum Zuschusspreis. Der Zuschuss gilt für den Basistarif; Sturzsensor, GPS oder Rauchmelder bleiben privat.[3] Aus den Quellenwerten folgt eine einfache Rechnung für die Planung: Bei einem Tarif an der Obergrenze der üblichen Spanne bleiben 40 minus 27 gleich 13 Euro monatlich Eigenanteil — bei Tarifen am unteren Rand dagegen null.[1] Fragen Sie im Angebot danach, welche Positionen die Pflegekasse übernimmt und welche monatlich bei Ihnen landen — die Aufteilung steht im Bewilligungsbescheid und im Anbietervertrag.
 ### FAQ: Werden die 27 Euro direkt mit dem Anbieter abgerechnet?
@@ -6513,6 +6513,8 @@ Ja, wenn die Voraussetzungen nicht erfüllt sind — dann tragen Sie die Kosten 
 Bei Leihgaben entfällt die Zuzahlung nach TK-Angabe: „Dann brauchen Sie keine Zuzahlung zu leisten.“[4] Das passt zur Praxis, dass technische Pflegehilfsmittel vorrangig leihweise überlassen werden und der Basistarif in der Vertragsversorgung mehrkostenfrei bleibt.[5] Bei einer eigenen Anschaffung außerhalb der Leihversorgung greift dagegen das gesetzliche Zuzahlungsregime: zehn vom Hundert, höchstens 25 Euro je Pflegehilfsmittel.[7] Fragen Sie vor der Bestellung, ob Ihre Versorgung als Leihgabe oder Anschaffung läuft.
 ### FAQ: Was kostet ein Hausnotruf ohne Pflegegrad?
 Ohne Zuschuss zahlen Sie die Tarifkosten selbst: meist zwischen 27 und 40 Euro monatlich im Basistarif, mit Zusatzleistungen mehr.[1] Zur Erinnerung: Mit Pflegegrad übernimmt die Pflegekasse bis zu 27 Euro davon.[1] Wenn Sie einen Pflegegrad beantragen wollen, ist der Hausnotruf-Antrag der zweite Schritt — erst der Bescheid, dann die Versorgung.[6] Eventuell ist Unterstützung durch das Sozialamt möglich.[1]
+### FAQ: Gilt der Entlastungsbetrag ab 2027 für Pflegegrad 1?
+Ab dem 1. Januar 2027 richtet sich der Entlastungsbetrag nach § 45b SGB XI nur noch an Pflegegrade 2 bis 5, dann mit bis zu 393 Euro je Kalendervierteljahr.[11] Wer am 31. Dezember 2026 bereits Pflegegrad 1 eingestuft war, kann den Betrag übergangsweise bis zum 30. Juni 2028 weiter nutzen; neu eingestufte Pflegegrad-1-Personen gehen ab 2027 ohne Entlastungsbetrag aus — die Pflegebegleitung startet erst am 1. Juli 2028; bis dahin erhalten sie im Übergangszeitraum zusätzliche Beratungsbesuche.[11][13] Den Hausnotruf nennt die Zweckbindung auch künftig nicht — der direkte Weg bleibt der 27-Euro-Zuschuss Ihrer Pflegekasse aus den Abschnitten oben.
 ## Quellen
 -  — https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/hausnotrufsysteme-erklaert-so-helfen-sie-im-notfall-funktionen-vorteile-kosten-10566 (geprueft 2026-12-15)
 -  — https://gesund.bund.de/hausnotruf (geprueft 2026-12-15)
@@ -6520,15 +6522,18 @@ Ohne Zuschuss zahlen Sie die Tarifkosten selbst: meist zwischen 27 und 40 Euro m
 -  — https://www.tk.de/techniker/pflegeversicherung/ueberblick-pflegeleistungen-pflegegrade/zu-hause-gepflegt/pflegehilfsmittel/hausnotruf-antrag-stellen-2174938 (geprueft 2026-12-15)
 -  — https://www.gkv-spitzenverband.de/service/hausnotruf-37424.html (geprueft 2026-12-15)
 -  — https://www.ruv.de/vorsorge/pflegeberater/finanzierung-pflege/hausnotruf-kosten (geprueft 2026-12-15)
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-15)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
 -  — https://www.gesetze-im-internet.de/sgb_11/__78.html (geprueft 2026-12-15)
--  — https://www.gesetze-im-internet.de/sgb_11/__45b.html (geprueft 2026-12-15)
+-  — https://www.gesetze-im-internet.de/sgb_11/__45b.html (geprueft 2026-12-21)
 -  — https://www.aok.de/pk/pflegeleistungen/hausnotruf/ (geprueft 2026-12-15)
+-  — https://dip21.bundestag.de/dip21/btd/21/096/2109687.pdf (geprueft 2026-12-21)
+-  — https://www.bundesrat.de/drs.html?id=727-26%28B%29 (geprueft 2026-12-21)
+-  — https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog (geprueft 2026-12-22)
 
 ### https://zuhausebleiben-kompass.de/hilfsmittel-dusch-wc-uebernahme.html
 # Dusch-WC: Was Krankenkasse und Pflegekasse tatsächlich übernehmen
 Dusch-WC: Toilettenaufsätze mit Wascheinrichtung sind als Hilfsmittel gelistet (PG 33.40.05) — mit enger Indikation. Kriterien für Antrag und Selbstkauf.
-Quellenstand: 2026-12-14
+Quellenstand: 2026-12-21
 D
 i
 e
@@ -7318,13 +7323,13 @@ An der Abgabestelle zahlen Volljährige 10 Prozent des Abgabepreises – mindest
 ### FAQ: Was tun, wenn die Kasse ablehnt?
 Lassen Sie sich die Ablehnung schriftlich mit Begründung geben und prüfen Sie zwei Dinge: War das Produkt überhaupt gelistet, und wurde die Indikation geprüft oder nur unterstellt? Gegen den Bescheid können Sie Widerspruch einlegen – er ist binnen eines Monats nach Bekanntgabe schriftlich oder zur Niederschrift bei der entscheidenden Stelle einzureichen.[8] Hilfestellung leisten Pflegestützpunkte und die Verbraucherzentralen.
 ## Quellen
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
 -  — https://www.gesetze-im-internet.de/sgb_5/__33.html (geprueft 2026-10-21)
 -  — https://www.gesetze-im-internet.de/sgb_5/__61.html (geprueft 2026-11-23)
 -  — https://www.gkv-spitzenverband.de/media/dokumente/krankenversicherung_1/hilfsmittel/fortschreibungen_aktuell/12_2025/2025_12_11_Produktgruppe_33_Toilettenhilfen.pdf (geprueft 2026-10-21)
 -  — https://www.rehadat-gkv.de/produkt/index.html?prod=bidet&s3f=s3f&reloaded&produktId=33.40.05.0006 (geprueft 2026-10-29)
 -  — https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/zuzahlungen-zu-medikamenten-oder-hilfsmitteln-11107 (geprueft 2026-10-21)
--  — https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung (geprueft 2026-12-14)
+-  — https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung (geprueft 2026-12-21)
 -  — https://www.gesetze-im-internet.de/sgg/__84.html (geprueft 2026-10-21)
 -  — https://www.recht.bund.de/bgbl/1/2026/228/VO.html (geprueft 2026-11-23)
 
@@ -8146,7 +8151,7 @@ Prüfen Sie die Begründung und das Gutachten, ob über beide Ansprüche – Pfl
 ## Quellen
 -  — https://www.gesetze-im-internet.de/sgb_11/__33.html (geprueft 2026-11-23)
 -  — https://www.gesetze-im-internet.de/sgg/__84.html (geprueft 2026-10-19)
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
 -  — https://www.bundesgesundheitsministerium.de/pflege-zu-hause/pflegehilfsmittel (geprueft 2026-10-19)
 -  — https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-im-heim/pflegehilfsmittel-wer-bekommt-sie-wer-muss-zahlen-62315 (geprueft 2026-10-19)
 -  — https://www.gkv-spitzenverband.de/service/hmv/phm/p_himi.jsp (geprueft 2026-10-19)
@@ -8910,7 +8915,7 @@ Nein. Die Verbraucherzentrale warnt davor, Antragsdienste im Internet zu nutzen:
 ### https://zuhausebleiben-kompass.de/rollator-auswahl-passform-kosten.html
 # Rollator richtig auswählen: Typen, Passform und Kosten
 Rollator richtig auswählen: Typen für drinnen und draußen, Griffhöhe messen, Bremsen verstehen, Kosten über Kassen, Checkliste fürs Fachgeschäft.
-Quellenstand: 2026-12-14
+Quellenstand: 2026-12-21
 E
 i
 n
@@ -9594,7 +9599,7 @@ Rezeptfreie Artikel sind online teils günstiger.[10] Für medizinische Hilfsmit
 ### FAQ: Reicht ein Rollator für drinnen und draußen?
 Es gibt Innen- und Außenmodelle mit unterschiedlichen Stärken: Wendigkeit und schmale Breite drinnen, große Räder und kräftige Bremsen draußen.[7] Fachportale beschreiben als Lösung zwei Geräte, deren Einstellungen getrennt auf Wohnraum und Außenbereich passen.[7] Ihre alltäglichen Wege zeigen, welcher Typ zuerst angeschafft werden sollte.
 ## Quellen
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
 -  — https://www.bundesgesundheitsministerium.de/pflege-zu-hause/pflegehilfsmittel (geprueft 2026-10-19)
 -  — https://www.gesetze-im-internet.de/sgb_5/__61.html (geprueft 2026-11-23)
 -  — https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/mobilitaetshilfen-welche-hilfsmittel-fuer-mehr-mobilitaet-gibt-es-67798 (geprueft 2026-10-16)
@@ -9700,7 +9705,7 @@ Den Schaden unverzüglich Ihrer Versicherung melden, den Ablauf dokumentieren un
 ### https://zuhausebleiben-kompass.de/treppenlift-angebote-vergleichen.html
 # Treppenlift-Angebote vergleichen: So erkennen Sie, was wirklich drinsteckt
 Welche Positionen ein Treppenlift-Angebot enthalten muss und wie Sie zwei Angebote wirklich vergleichbar machen — mit Beispielaufstellung und Fallen.
-Quellenstand: 2026-12-14
+Quellenstand: 2026-12-21
 V
 e
 r
@@ -10184,7 +10189,7 @@ Nach einem Urteil des Bundesgerichtshofs vom 20.10.2021 (Az. I ZR 96/20) ist der
 ### FAQ: Was kostet die Wartung eines Treppenlifts?
 Das hängt vom Betrieb, vom Umfang und von den Intervallen ab. Die Verbraucherzentrale empfiehlt, Wartungsintervalle und mögliche Zusatzkosten im Vertrag klar zu regeln und auf versteckte Kosten im Wartungsvertrag zu achten.[2] Lassen Sie sich den Preis je Einsatz oder die Jahrespauschale direkt ins Angebot schreiben. Die Wartungsbeträge in unserer Beispielgrafik sind erfunden.
 ## Quellen
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
 -  — https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/treppenlifte-das-muessen-sie-ueber-planung-und-umsetzung-wissen-10711 (geprueft 2026-10-23)
 -  — https://www.verbraucherzentrale.de/urteile/bei-treppenliften-widerruf-moeglich-da-es-sich-um-werkvertraege-handelt-67073 (geprueft 2026-10-23)
 
@@ -11154,7 +11159,7 @@ Die neuen Verbraucherkredit-Regeln „gelten in Deutschland ab dem 20. November 
 -  — https://www.gesetze-im-internet.de/bgb/__502.html (geprueft 2026-11-09)
 -  — https://www.gesetze-im-internet.de/bgb/__312g.html (geprueft 2026-11-09)
 -  — https://www.gesetze-im-internet.de/bgb/__356b.html (geprueft 2026-11-09)
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
 
 ### https://zuhausebleiben-kompass.de/treppenlift-firmen-vergleich.html
 # Treppenlift-Firmen vergleichen: Wer passt zu Ihrer Planung?
@@ -11750,7 +11755,7 @@ Die drei Wege trennen sich nach der Ursache Ihrer Einschränkung und nach Ihrer 
 Was in keinem der Fälle gilt: eine feste Zuschusshöhe. Die Pflegekassen-Summen, die Treppenlift-Seiten überall nennen, gehören ausschließlich zum Pflegegrad-Weg und werden hier bewusst nicht wiederholt — den passenden Ratgeber finden Sie verlinkt am Ende. Alle drei Wege hier entscheiden nach Einzelfall-Ermessen; die Eingliederungshilfe verlangt zusätzlich einen Beitrag aus Einkommen, sobald bestimmte Schwellen überschritten sind.[6][15]
 ## Warum das Thema 2027 wichtiger wird: die Pflegegrad-Schwelle im Pflegeneuordnungsgesetz
 Der Bundestag hat das Gesetz zur Neuordnung der Pflegeversicherung (Pflegeneuordnungsgesetz) am 11. Dezember 2026 beschlossen — 305 Abgeordnete stimmten dafür, 269 dagegen, eine Enthaltung; die Beschlussempfehlung des Gesundheitsausschusses ist die Drucksache 21/9687.[29] Das Gesetz hebt die Punktschwellen für die Pflegegrade 1 bis 3 an: Pflegegrad 1 soll ab dem 1. Januar 2027 erst ab „15 bis unter 30 Gesamtpunkten“ vergeben werden.[27] Das Bundesministerium für Gesundheit begründet die Anpassung damit, dass „die Pflegegrade 1 bis 3 zielgenauer vergeben werden“ sollen.[28] Je mehr Menschen an der Schwelle hängen bleiben, desto wichtiger werden die Wege, die ohne Pflegegrad funktionieren.
-Drei Sachstände dazu, sauber getrennt: Erstens ist das Gesetz beschlossen — Bundestag 11. Dezember 2026, Zustimmung des Bundesrates am 18. Dezember 2026 —, tritt aber erst zum 1. Januar 2027 in Kraft.[30][27] Zweitens sieht das Gesetz einen Bestandsschutz vor: Die Zuordnung zu den Pflegegraden nach dem bis zum 31. Dezember 2026 geltenden Recht „bleibt bis zur Vornahme einer Neubegutachtung und der nachfolgenden Einstufung durch die Pflegekasse bestehen“ — allein die Schwellen-Anpassung darf niemanden herabstufen.[27] Drittens stellt die Übergangsregelung auf das Recht zum Zeitpunkt der Antragstellung ab: Wer 2026 beantragt, wird nach der heute geltenden Systematik eingestuft.[27]
+Drei Sachstände dazu, sauber getrennt: Erstens ist das Gesetz beschlossen — Bundestag 11. Dezember 2026, Zustimmung des Bundesrates am 18. Dezember 2026 —, tritt aber erst zum 1. Januar 2027 in Kraft.[30][27][31] Zweitens sieht das Gesetz einen Bestandsschutz vor: Die Zuordnung zu den Pflegegraden nach dem bis zum 31. Dezember 2026 geltenden Recht „bleibt bis zur Vornahme einer Neubegutachtung und der nachfolgenden Einstufung durch die Pflegekasse bestehen“ — allein die Schwellen-Anpassung darf niemanden herabstufen.[27] Drittens stellt die Übergangsregelung auf das Recht zum Zeitpunkt der Antragstellung ab: Wer 2026 beantragt, wird nach der heute geltenden Systematik eingestuft.[27]
 Dieser Artikel beschreibt die Rechtslage zum Abrufdatum (11.11.2026) und trennt scharf zwischen geltendem Recht und Reform. Den Gesetzgebungsstand des Pflegeneuordnungsgesetzes haben wir am 18.12.2026 geprüft und aktualisiert — der Bundesrat hat dem Gesetz am 18.12.2026 zugestimmt; wie sich die Leistungsregeln zum 1. Januar 2027 konkret ändern, beschreiben die pflegebezogenen Ratgeber, sobald das Gesetz in Kraft getreten ist.
 ## Weg 1: Eingliederungshilfe — der Weg für Menschen mit Behinderung
 Die Eingliederungshilfe ist der rechtlich am besten ausgearbeitete Weg ohne Pflegegrad. Ihre Aufgabe beschreibt das Gesetz so: „Leistungsberechtigten eine individuelle Lebensführung zu ermöglichen, die der Würde des Menschen entspricht, und die volle, wirksame und gleichberechtigte Teilhabe am Leben in der Gesellschaft zu fördern“.[3] Leistungen zur Sozialen Teilhabe werden erbracht, „um eine gleichberechtigte Teilhabe am Leben in der Gemeinschaft zu ermöglichen oder zu erleichtern“ — und der Leistungskatalog nennt an erster Stelle „Leistungen für Wohnraum“.[1] Konkret gehören dazu „Leistungen für die Beschaffung, den Umbau, die Ausstattung und die Erhaltung von Wohnraum, der den besonderen Bedürfnissen von Menschen mit Behinderungen entspricht“ — der Einbau eines Treppenlifts ist der klassische Fall eines solchen Umbaus.[2]
@@ -11818,7 +11823,7 @@ Eine Ausführungsform statt einer Sachleistung: Auf Wunsch erhalten Sie die bewi
 -  — https://www.gesetze-im-internet.de/sgb_9_2018/__140.html (geprueft 2026-11-11)
 -  — https://www.gesetze-im-internet.de/sgb_7/__26.html (geprueft 2026-11-11)
 -  — https://www.gesetze-im-internet.de/sgb_6/__9.html (geprueft 2026-11-11)
--  — https://www.deutsche-rentenversicherung.de/DRV/DE/Reha/Berufliche-Reha/berufliche-reha.html (geprueft 2026-12-14)
+-  — https://www.deutsche-rentenversicherung.de/DRV/DE/Reha/Berufliche-Reha/berufliche-reha.html (geprueft 2026-12-21)
 -  — https://www.dguv.de/de/reha_leistung/teilhabe/index.jsp (geprueft 2026-11-30)
 -  — https://www.gesetze-im-internet.de/sgb_14/__66.html (geprueft 2026-11-11)
 -  — https://www.gesetze-im-internet.de/sgb_12/__61.html (geprueft 2026-11-11)
@@ -11829,6 +11834,7 @@ Eine Ausführungsform statt einer Sachleistung: Auf Wunsch erhalten Sie die bewi
 -  — https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz (geprueft 2026-11-11)
 -  — https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524 (geprueft 2026-12-15)
 -  — https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html (geprueft 2026-12-18)
+-  — https://dserver.bundestag.de/brd/2026/0727-26B.pdf (geprueft 2026-12-21)
 
 ### https://zuhausebleiben-kompass.de/treppenlift-gebraucht-oder-neu.html
 # Treppenlift gebraucht oder neu: Was Sie vor dem Kauf prüfen sollten
@@ -13176,7 +13182,7 @@ Nein. 4.180 Euro ist der gesetzliche Höchstbetrag je Maßnahme (§ 40 Absatz 4 
 Weil die angenommenen Wartungen bei B weniger kosten: A 8.000 Euro Anschaffung plus 1.300 Euro für fünf Wartungen, B 8.300 plus 900 Euro. Die Differenz beträgt 100 Euro zugunsten von B. Daraus folgt keine Anbieterempfehlung.
 ## Quellen
 -  — https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/treppenlifte-das-muessen-sie-ueber-planung-und-umsetzung-wissen-10711 (geprueft 2026-10-14)
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
 -  — https://www.tke-homesolutions.de/ (geprueft 2026-10-14)
 
 ### https://zuhausebleiben-kompass.de/treppenlift-kurvige-treppe.html
@@ -14165,7 +14171,7 @@ Der Einbautag selbst ist kurz: Lifta nennt für den Einbau in der Regel nur weni
 -  — https://hiro.de/treppenlift-mieten/ (geprueft 2026-12-09)
 -  — https://hiro.de/gebrauchte-treppenlifte-jahreslifte/ (geprueft 2026-12-09)
 -  — https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/treppenlifte-das-muessen-sie-ueber-planung-und-umsetzung-wissen-10711 (geprueft 2026-12-09)
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
 
 ### https://zuhausebleiben-kompass.de/treppenlift-maximalgewicht.html
 # Treppenlift Maximalgewicht: welche Tragkraft trägt Sie sicher?
@@ -14984,7 +14990,7 @@ Verbindliche Marktpreise gibt es nicht, und wir erfinden keine. Ein Fachportal n
 ### https://zuhausebleiben-kompass.de/treppenlift-mieten-oder-kaufen.html
 # Treppenlift mieten oder kaufen? Die Entscheidung mit Zahlen
 Mieten oder kaufen? Die Faustregeln der Anbieter widersprechen sich. Modellrechnung mit Break-even 23,6 Monate, Zuschuss-Anrechnung, KfW-Stand und Prüfpfad.
-Quellenstand: 2026-12-14
+Quellenstand: 2026-12-21
 Mieten und Kauf trennen in jeder Rechnung dieselben zwei Größen: die voraussichtliche Nutzungsdauer und die Form Ihrer Treppe. In unserer Modellrechnung mit offen ausgewiesenen, erfundenen Beispielwerten liegt der rechnerische Gleichstand zwischen Miete und Kauf bei 23,6 Monaten Nutzung – die Faustregeln der Anbieter im Suchverlauf nennen dagegen Grenzen von „2 bis 3“ und „drei bis vier“ Jahren bis hin zu einem Break-even von „rund 44 Monaten“.[12][10][11]
 Diese Ratgeber-Seite zeigt beide Wege mit den belegten Zahlen, dokumentiert, wo die Portale sich widersprechen, und führt in vier Schritten zu einer Entscheidung auf Basis Ihrer eigenen Angebote. Alle Modellwerte sind erfundene Rechenwerte; für Ihre Treppe zählt nur ein verbindliches Angebot nach dem Aufmaß.*
 ## Die kurze Antwort
@@ -15009,7 +15015,7 @@ Genutzte Dauer (angenommen) | Miete gesamt (Beispiel) | Kauf gesamt (Beispiel) |
 Der rechnerische Gleichstand liegt bei rund 24 Monaten, genauer bei 23,6.* Warum diese Zahl von den Faustregeln der Konkurrenz abweicht: Die anderen Rechnungen setzen andere Mieten, Kaufpreise und Wartungskosten an.* Bereits 10 Euro mehr oder weniger Monatsmiete verschieben den Gleichstand um mehrere Monate.* Rechnen Sie mit Ihren eigenen Angebotszahlen, nicht mit dieser Tabelle.*
 ## Förderung: wo Miete und Kauf unterschiedlich behandelt werden
 Was das Gesetz regelt, ist der Höchstbetrag, nicht die Zusagewahrscheinlichkeit: Zuschüsse dürfen „einen Betrag in Höhe von 4 180 Euro je Maßnahme nicht übersteigen“;[1] über Anträge ist „spätestens bis zum Ablauf von drei Wochen nach Antragseingang“ zu entscheiden, bei Beteiligung des Medizinischen Dienstes „innerhalb von fünf Wochen“.[1] Ob der Zuschuss bei einer Miete anrechenbar ist, beantworten treppenlift.io („bis 4.180 € – auch bei Miete“[9]) und pflege.net („oft nicht anrechenbar“[10]) gegenteilig; eine amtliche Quelle zur Anrechnungspraxis gibt es nach unserer Recherche nicht.*
-Beim Kauf kommt KfW-Förderung dazu – mit einem Stopp: Die KfW schreibt zum Investitionszuschuss 455-B wörtlich „Diesen Zuschuss können Sie nicht mehr beantragen“;[2] geprüft am 14.12.2026. Portalangaben, die 455-B als „wieder aktiv“ beschreiben, können veraltet sein.*
+Beim Kauf kommt KfW-Förderung dazu – mit einem Stopp: Die KfW schreibt zum Investitionszuschuss 455-B wörtlich „Diesen Zuschuss können Sie nicht mehr beantragen“;[2] geprüft am 21.12.2026. Portalangaben, die 455-B als „wieder aktiv“ beschreiben, können veraltet sein.*
 Der KfW-Kredit 159 bleibt verfügbar: „Treppenlifte, Senkrecht-, Hebe- oder Plattformlifte installieren“ fallen in den Förderbereich 3, die Arbeiten müssen „von einem Fachunternehmen durchgeführt werden“, und die KfW rät, „vor dem Abschluss von Lieferungs- oder Leistungsverträgen oder dem Kaufvertrag“ mit einem Finanzierungspartner zu sprechen – ein Kreditantrag nach dem Unterschreiben kann die Förderung kosten.[3]
 ## Mieten prüfen: drei Kostenblöcke und die Mindestlaufzeit
 Was beim Mieten zuerst auffällt, sind drei getrennte Kostenblöcke: Einmalzahlung, monatliche Rate und Rückbau.* Der Händler Siemer benennt „drei verschiedene Kostenblöcke“ und warnt davor, die Miete „nur auf die monatliche Rate zu reduzieren“;[12] der Hersteller HIRO beschreibt die einmalige „Bereitstellungssumme oder Teilzahlung“ neben der Mietrate.[8] treppenlift.io nennt Monatsmieten von meist 50 bis 300 Euro und Einmalzahlungen, die „je nach Anbieter bis zu 50% des Kaufpreises“ betragen können;[9] pflege.net nennt „ca. 80 bis 200 Euro monatlich plus Einmalkosten“.[10] Wir wiederholen diese Zahlen als Portalangaben, nicht als eigene Marktaussage.*
@@ -15035,7 +15041,7 @@ Was Sie mitnehmen: Nehmen Sie diese Fragen zu Terminen für beide Varianten mit 
 - Ist das Kaufangebot ein Festpreis inklusive Montage, oder ist mit einer Überschreitung bis 20 Prozent zu rechnen?[5]
 - Welcher Zahlungsweg gilt: Einmalzahlung, Raten oder ein beworbenes Herstellermodell wie 50 % bei Montage?[7]
 - Welchen Zuschussbetrag bestätigt die Pflegekasse für Miete und für Kauf schriftlich?*
-- Welche Förderung ist vor dem Vertrag zu sichern (KfW 159, geprüft am 14.12.2026), und welche ist aktuell gestoppt (455-B)?[3][2]
+- Welche Förderung ist vor dem Vertrag zu sichern (KfW 159, geprüft am 21.12.2026), und welche ist aktuell gestoppt (455-B)?[3][2]
 - Was passiert bei Mietende: Wer demontiert, wer richtet die Treppe wieder her, welche Kosten bleiben?*
 - Welche Klauseln regeln Widerruf und Rückgabe, und welche Teile gelten als Maßanfertigung ohne Widerruf?[4][5]
 ## Transparenz und Grenzen
@@ -15054,9 +15060,9 @@ Der Investitionszuschuss 455-B ist nach aktuellem KfW-Wortlaut gestoppt: „Dies
 ### FAQ: Gibt es eine Alternative zwischen Miete und Neukauf?
 Zwei: der Gebrauchtkauf und die Finanzierung des Kaufs.* Den Gebrauchtkauf nennt pflege.net „ab ca. 1.500 Euro“ mit dem Hinweis, er birgt „jedoch Risiken“ und sollte „ausschließlich über den zertifizierten Fachhandel“ erfolgen;[10] wie die Schiene dabei entscheidet, erklärt unser Gebraucht-Ratgeber.* Beim Kauf bewirbt TK Home Solutions „Nur 50 % des Kaufpreises bei Montage“ mit dem Rest „innerhalb eines Jahres – ohne Zinsen“;[7] das ist eine Herstellerangabe, keine Empfehlung.*
 ## Quellen
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
--  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/ (geprueft 2026-12-14)
--  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/ (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/ (geprueft 2026-12-21)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/ (geprueft 2026-12-21)
 -  — https://www.gesetze-im-internet.de/bgb/__312g.html (geprueft 2026-11-30)
 -  — https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/treppenlifte-das-muessen-sie-ueber-planung-und-umsetzung-wissen-10711 (geprueft 2026-11-30)
 -  — https://www.tke-homesolutions.de/ (geprueft 2026-11-30)
@@ -15947,7 +15953,7 @@ Das hängt vom Vertrag ab. Vergleichsportale warnen: Wird der Lift vor Ablauf de
 Nein, es bleibt ein Vertrag mit Pflichten auf beiden Seiten. Die Verbraucherzentrale klagt derzeit (Stand Oktober 2026) beim OLG Hamm gegen 18 Treppenlift-AGB-Klauseln eines Anbieters, unter anderem zu Lieferfristen, Gewährleistung und Haftung – ein Hinweis darauf, wie wichtig das genaue Lesen der Klauseln ist.[5] Zum Vertragsschluss außerhalb von Geschäftsräumen gehört ein Widerrufsrecht; dessen Verweigerung nennt die Verbraucherzentrale als typisches Problemfeld.[1] Diese Seite leistet keine Rechtsberatung im Einzelfall.*
 ## Quellen
 -  — https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/treppenlifte-das-muessen-sie-ueber-planung-und-umsetzung-wissen-10711 (geprueft 2026-10-15)
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
 -  — https://www.pflege.net/ratgeber/treppenlift-mieten-oder-kaufen/ (geprueft 2026-10-15)
 -  — https://hiro.de/treppenlift-mieten/ (geprueft 2026-10-15)
 -  — https://www.verbraucherzentrale.de/verbandsklagen/klage-gegen-mobilae-126325 (geprueft 2026-10-15)
@@ -16135,31 +16141,40 @@ c
 h
  
 d
-a
-s
- 
-E
 i
-n
-v
 e
-r
+ 
+Z
+u
 s
 t
-ä
-n
-d
-n
 i
-s
+m
+m
+u
+n
+g
  
 d
 e
 r
  
-M
+ü
+b
+r
 i
-t
+g
+e
+n
+ 
+W
+o
+h
+n
+u
+n
+g
+s
 e
 i
 g
@@ -16170,29 +16185,9 @@ t
 m
 e
 r
- 
-o
-d
-e
-r
- 
-a
-n
-d
-e
-r
-e
-n
- 
-M
-i
-e
-t
-e
-r
 .
 [
-5
+2
 ]
  
 D
@@ -16565,40 +16560,40 @@ g
 Welche Zustimmungen Sie brauchen, hängt allein davon ab, wem Treppe und Wohnung gehören – nicht vom Liftmodell.* Prüfen Sie zuerst, welche Ihrer drei Situationen zutrifft, und sammeln Sie die richtigen Ansprechpartner, bevor Sie irgendjemanden anfragen.*
 Zur Miete: Der Vermieter muss dem Einbau nicht aktiv helfen, aber er muss ihn dulden. Mieter haben nach § 554 Abs. 1 Satz 1 BGB einen Anspruch darauf, dass der Vermieter bauliche Veränderungen erlaubt, „die dem Gebrauch durch Menschen mit Behinderungen […] dienen“; der Anspruch entfällt nur, wenn die Veränderung dem Vermieter „auch unter Würdigung der Interessen des Mieters nicht zugemutet werden kann“.[1] Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam – eine Klausel im Mietvertrag, die bauliche Veränderungen pauschal ausschließt, trägt also nicht.[1]
 Eigentumswohnung: Hier gilt nicht das Mietrecht, sondern das Wohnungseigentumsgesetz. Bauliche Veränderungen über die gewöhnliche Erhaltung hinaus beschließt die Eigentümergemeinschaft;[2] nach § 20 Abs. 2 WEG kann jeder Wohnungseigentümer angemessene bauliche Veränderungen verlangen, die dem Gebrauch durch Menschen mit Behinderungen dienen.[2] Der Weg läuft über die Hausverwaltung als Tagesordnungspunkt der Eigentümerversammlung.*
-Gemeinschaftliches Treppenhaus (Miete oder Eigentum): Die Verbraucherzentrale hält fest, dass in einem gemeinschaftlichen Treppenhaus „die Miteigentümer oder andere Mieter vor Einbau ebenfalls zustimmen“ müssen.[5] Die Treppe ist bei Mehrfamilienhäusern meist Gemeinschaftseigentum – der eigene Wohnungsmietvertrag deckt den Einbau in die Treppe dann nicht ab.*
+Gemeinschaftliches Treppenhaus (Miete oder Eigentum): Die Treppe ist bei Mehrfamilienhäusern meist Gemeinschaftseigentum. Bauliche Veränderungen daran brauchen die Zustimmung der übrigen Wohnungseigentümer (§ 20 Abs. 2 WEG); die Erlaubnis des Vermieters kommt zusätzlich hinzu – der eigene Wohnungsmietvertrag deckt den Einbau in die Treppe dann nicht ab.[1][2]*
 Zusätzlich lohnt ein Blick auf das Bundesland: Je nach Bundesland kann für den Einbau auch eine Baugenehmigung nötig sein.[4] Diese Prüfung übernimmt in der Regel der Fachbetrieb – fragen Sie im Erstgespräch aktiv danach.*
 ## Brandschutz und Fluchtwege: der häufigste Ablehnungsgrund
-Bevor Sie den Vermieter anschreiben, sollte klar sein, ob der Einbau an Ihrer Treppe baulich überhaupt in Betracht kommt. Der häufigste und wichtigste Ablehnungsgrund ist der Brandschutz: Wird das Treppenhaus durch Schiene oder hochgeklappten Liftsitz so verengt, dass die gesetzliche Mindestlaufbreite für Flucht- und Rettungswege unterschritten wird, darf der Lift nicht eingebaut werden – die Sicherheit aller Hausbewohner geht vor.[6]
+Bevor Sie den Vermieter anschreiben, sollte klar sein, ob der Einbau an Ihrer Treppe baulich überhaupt in Betracht kommt. Der häufigste und wichtigste Ablehnungsgrund ist der Brandschutz: Wird das Treppenhaus durch Schiene oder hochgeklappten Liftsitz so verengt, dass die gesetzliche Mindestlaufbreite für Flucht- und Rettungswege unterschritten wird, darf der Lift nicht eingebaut werden – die Sicherheit aller Hausbewohner geht vor.[5]
 Die Verbraucherzentrale empfiehlt, vorab dieselben Punkte zu prüfen: Reicht der Platz zum Ein- und Aussteigen? Können Pflegekräfte und andere Hausbewohner weiterhin sicher passieren, gegebenenfalls mit einem Rollator? Stimmt die Statik? Werden Brandschutzvorschriften eingehalten, wie sieht es mit Fluchtwegen aus?[4]
 Diese Prüfung können und wollen wir nicht aus der Ferne leisten.* Ein Fachbetrieb kann im Vor-Ort-Termin einschätzen, ob Schienenführung und Sitzposition die Fluchtwege freihalten. Lassen Sie sich das Ergebnis schriftlich geben – es ist das stärkste Argument in der Anfrage an den Vermieter.*
 ## Der Antrag an den Vermieter: was hineingehört
-Stellen Sie den Antrag konkret und schriftlich – nicht als mündliche Frage am Treppenabsatz.* Vergleichsportal-Empfehlung: Reichen Sie einen Antrag ein, der Details zum Liftmodell, zur ausführenden Fachfirma und zur geplanten Stromversorgung enthält; bauen Sie niemals ohne vorherige schriftliche Zustimmung.[6]
+Stellen Sie den Antrag konkret und schriftlich – nicht als mündliche Frage am Treppenabsatz.* Vergleichsportal-Empfehlung: Reichen Sie einen Antrag ein, der Details zum Liftmodell, zur ausführenden Fachfirma und zur geplanten Stromversorgung enthält; bauen Sie niemals ohne vorherige schriftliche Zustimmung.[5]
 Der Anspruch aus § 554 BGB hat zwei weiterer Bausteine, die Sie für Ihre Planung kennen sollten:[1]
-Erstens kann sich der Mieter im Zusammenhang mit der baulichen Veränderung zur Leistung einer besonderen Sicherheit verpflichten.[1] Der Hintergrund: Der Vermieter darf seine Zustimmung von einer angemessenen zusätzlichen Sicherheit für den späteren Rückbau abhängig machen; diese Sicherheit ist getrennt von der normalen Mietkaution zu sehen.[7] Diese Einordnung ist keine Rechtsberatung – ob und in welcher Höhe eine Sicherheit im Einzelfall angemessen ist, entscheidet der Einzelfall.*
+Erstens kann sich der Mieter im Zusammenhang mit der baulichen Veränderung zur Leistung einer besonderen Sicherheit verpflichten.[1] Der Hintergrund: Der Vermieter darf seine Zustimmung von einer angemessenen zusätzlichen Sicherheit für den späteren Rückbau abhängig machen; diese Sicherheit ist getrennt von der normalen Mietkaution zu sehen.[6] Diese Einordnung ist keine Rechtsberatung – ob und in welcher Höhe eine Sicherheit im Einzelfall angemessen ist, entscheidet der Einzelfall.*
 Zweitens schützt das Gesetz den Mieter bei der Kostenverteilung: Die Kosten trägt der Mieter, nicht der Vermieter.* Der Duldungsanspruch gibt Ihnen kein Recht auf Beteiligung des Vermieters an den Umbaukosten – er verpflichtet ihn nur zum Geltenlassen.*
 Gegenstand der Anfrage | Was Sie konkret benennen | Warum es die Zustimmung wahrscheinlicher macht
 Liftmodell und Schienenführung | Geplante Bauart, Sitz, Platzbedarf an der Treppe | Zeigt, dass Fluchtwege und Mitbewohner bedacht sind.*
 Fachfirma und Aufmaß | Benannter Betrieb, Vor-Ort-Termin, Verbindlichkeit | Seriöse Ausführung statt Baustelle im Treppenhaus.*
-Brandschutz-Ergebnis | Schriftliche Einschätzung zu Flucht- und Rettungswegen | Nimmt dem häufigsten Ablehnungsgrund den Boden.[6]
-Rückbauzusage | Wer demontiert, wer richtet die Treppe wieder her, zu welchem Zeitpunkt | Beantwortet die Sorge des Vermieters um die Substanz.[6]
+Brandschutz-Ergebnis | Schriftliche Einschätzung zu Flucht- und Rettungswegen | Nimmt dem häufigsten Ablehnungsgrund den Boden.[5]
+Rückbauzusage | Wer demontiert, wer richtet die Treppe wieder her, zu welchem Zeitpunkt | Beantwortet die Sorge des Vermieters um die Substanz.[5]
 Sicherheitsleistung | Bereitschaft zu einer angemessenen Sicherheit für den Rückbau[1] | Erfüllt eine gesetzlich ausdrücklich vorgesehene Bedingung.[1]
-Stromversorgung | Anschluss, Zähler, wer die Betriebskosten trägt[6] | Klärt den laufenden Betrieb, bevor er zum Streitpunkt wird.*
+Stromversorgung | Anschluss, Zähler, wer die Betriebskosten trägt[5] | Klärt den laufenden Betrieb, bevor er zum Streitpunkt wird.*
 ## Rückbau beim Auszug: die oft unterschätzte Zeile
-Treppenlifte sind beim Auszug in der Regel wieder weg: Der Mieter ist bei Beendigung des Mietverhältnisses grundsätzlich verpflichtet, den Treppenlift auf eigene Kosten wieder zu entfernen und den ursprünglichen Zustand des Treppenhauses wiederherzustellen.[6] Diese Rückbaupflicht ergibt sich daraus, dass der Einbau lediglich geduldet wurde.[6]
-Wie ernst Vermieter die Absicherung nehmen, zeigt ein viel zitiertes Urteil des Amtsgerichts Pankow/Weißensee von 2012: Der bloße Hinweis, die Lift-Firma baue kostenlos zurück, wenn ihr der Lift zufällt, genügte dem Gericht nicht – der Vermieter müsse nicht das Insolvenzrisiko eines Dritten tragen.[7] Wir haben das Urteil nicht selbst im Volltext geprüft und geben die Rechtsprechung nur als Fachportal-Angabe wieder.*
-Eine Ausnahme besteht nur dann, wenn das Rückbauverlangen des Vermieters ausnahmsweise treuwidrig wäre oder wenn sich Mieter, Vermieter und eventuell ein Nachmieter darauf einigen, dass der Lift im Haus verbleibt.[6] Für Ihre Planung heißt das: Rechnen Sie die Rückbaukosten von Anfang an mit ein – auch beim Mieten des Lifts entfällt diese Pflicht nicht, weil auch die Mietanlage in die Bausubstanz eingreift.*
+Treppenlifte sind beim Auszug in der Regel wieder weg: Der Mieter ist bei Beendigung des Mietverhältnisses grundsätzlich verpflichtet, den Treppenlift auf eigene Kosten wieder zu entfernen und den ursprünglichen Zustand des Treppenhauses wiederherzustellen.[5] Diese Rückbaupflicht ergibt sich daraus, dass der Einbau lediglich geduldet wurde.[5]
+Wie ernst Vermieter die Absicherung nehmen, zeigt ein viel zitiertes Urteil des Amtsgerichts Pankow/Weißensee von 2012: Der bloße Hinweis, die Lift-Firma baue kostenlos zurück, wenn ihr der Lift zufällt, genügte dem Gericht nicht – der Vermieter müsse nicht das Insolvenzrisiko eines Dritten tragen.[6] Wir haben das Urteil nicht selbst im Volltext geprüft und geben die Rechtsprechung nur als Fachportal-Angabe wieder.*
+Eine Ausnahme besteht nur dann, wenn das Rückbauverlangen des Vermieters ausnahmsweise treuwidrig wäre oder wenn sich Mieter, Vermieter und eventuell ein Nachmieter darauf einigen, dass der Lift im Haus verbleibt.[5] Für Ihre Planung heißt das: Rechnen Sie die Rückbaukosten von Anfang an mit ein – auch beim Mieten des Lifts entfällt diese Pflicht nicht, weil auch die Mietanlage in die Bausubstanz eingreift.*
 ## Kosten und Förderung: wer was bezahlt
 Die Kosten für Einbau, Betrieb und Rückbau trägt der Mieter.* Förderfähig ist der Einbau trotzdem: Pflegt die Pflegekasse einen Pflegegrad, kann sie einen Zuschuss für die Verbesserung des Wohnumfelds gewähren – subsidiär und nach Ermessen, höchstens 4.180 Euro je Maßnahme.[3] Voraussetzung ist unter anderem, dass die häusliche Pflege ermöglicht oder erheblich erleichtert oder eine möglichst selbständige Lebensführung wiederhergestellt wird.[3]
-Ein praktischer Hinweis aus der Praxis: Die Vermietererlaubnis ist Voraussetzung für die Förderung – holen Sie sie ein, bevor Sie den Förderantrag stellen, und beauftragen Sie erst recht erst danach.[7] Anträge auf solche Zuschüsse muss die Pflegekasse zügig entscheiden, spätestens nach drei Wochen; wenn der Medizinische Dienst beteiligt wird, innerhalb von fünf Wochen.[3] Erfolgt keine Mitteilung eines hinreichenden Grundes, gilt die Leistung nach Ablauf der Frist als genehmigt.[3]
+Ein praktischer Hinweis aus der Praxis: Die Vermietererlaubnis ist Voraussetzung für die Förderung – holen Sie sie ein, bevor Sie den Förderantrag stellen, und beauftragen Sie erst recht erst danach.[6] Anträge auf solche Zuschüsse muss die Pflegekasse zügig entscheiden, spätestens nach drei Wochen; wenn der Medizinische Dienst beteiligt wird, innerhalb von fünf Wochen.[3] Erfolgt keine Mitteilung eines hinreichenden Grundes, gilt die Leistung nach Ablauf der Frist als genehmigt.[3]
 Bauherren brauchen für die Antragstellung keine Rechtskennntnisse: Die Pflegekasse berät zu Unterlagen und Verfahren.* Diese Seite nennt bewusst keine KfW-Programmdetails – der dortige Stand ändert sich mehrfach im Jahr; prüfen Sie ihn direkt vor einer Antragstellung.*
 ## Ihre Checkliste: in dieser Reihenfolge vorgehen
 Die Schritte bauen aufeinander auf. Wer bei Schritt 4 mit dem Aufmaß beginnt, muss die Anfrage später oft zurückrollen – das kostet Zeit und Vertrauen beim Vermieter.*
-- Wohnsituation feststellen: Miete, Eigentumswohnung oder gemeinsames Treppenhaus – daraus folgt, wer zustimmen muss.[1][2][5]
-- Brandschutz und Fluchtwege vom Fachbetrieb schriftlich einschätzen lassen, bevor Sie formal anfragen.[6]
-- Schriftlichen Antrag stellen: Liftmodell, Fachfirma, Stromversorgung, Rückbauzusage, Bereitschaft zu einer angemessenen Sicherheit.[6][1]
+- Wohnsituation feststellen: Miete, Eigentumswohnung oder gemeinsames Treppenhaus – daraus folgt, wer zustimmen muss.[1][2][4]
+- Brandschutz und Fluchtwege vom Fachbetrieb schriftlich einschätzen lassen, bevor Sie formal anfragen.[5]
+- Schriftlichen Antrag stellen: Liftmodell, Fachfirma, Stromversorgung, Rückbauzusage, Bereitschaft zu einer angemessenen Sicherheit.[5][1]
 - Auf Landesebene prüfen lassen, ob eine Baugenehmigung nötig ist.[4]
-- Erst nach schriftlicher Zustimmung: Aufmaßtermin, verbindliches Angebot und Förderantrag bei der Pflegekasse.[7][3]
-- Rückbaukosten von Anfang an mitplanen – die Pflicht zum Rückbau trifft in der Regel den Mieter.[6]
+- Erst nach schriftlicher Zustimmung: Aufmaßtermin, verbindliches Angebot und Förderantrag bei der Pflegekasse.[6][3]
+- Rückbaukosten von Anfang an mitplanen – die Pflicht zum Rückbau trifft in der Regel den Mieter.[5]
 ## Vertragsprüfung: was auch hier gilt
 Die Zustimmung des Vermieters ersetzt nicht die eigene Vertragsprüfung. Die Verbraucherzentrale benennt die häufigsten Barrieren rund um Treppenlift-Anschaffungen: untergeschobene Verträge, Verweigerung des Verbraucher-Widerrufsrechts, Planungsfehler beim Einbau, Sicherheitsmängel, schludrige Wartung und nachlässiger Service.[4] Vereinbaren Sie möglichst einen Festpreis für den Einbau – bei einem Kostenvoranschlag ist eine Überschreitung bis zu 20 Prozent ohne Anzeige möglich.[4]
 Lassen Sie sich alle Zusagen – Zustimmung des Vermieters, Rückbau, Wartung, Festpreis – schriftlich geben und nehmen Sie die Unterlagen mit nach Hause, bevor Sie unterschreiben.[4] Die Anfragefunktion dieses Portals ist deaktiviert; es werden keine Angebote vermittelt.*
@@ -16608,21 +16603,20 @@ Mit * markierte Sätze sind redaktionelle Ergänzungen oder eigene Einordnungen 
 ### FAQ: Muss mein Vermieter einem Treppenlift zustimmen?
 Er muss es nicht von sich aus tun – aber Sie können es verlangen. Nach § 554 Abs. 1 Satz 1 BGB können Mieter verlangen, dass der Vermieter bauliche Veränderungen erlaubt, die dem Gebrauch durch Menschen mit Behinderungen dienen. Der Anspruch besteht nicht, wenn die Veränderung dem Vermieter auch unter Würdigung Ihrer Interessen nicht zumutbar ist.[1] Eine Klausel im Mietvertrag, die dies zum Nachteil des Mieters ausschließt, ist unwirksam.[1]
 ### FAQ: Wann darf der Vermieter ablehnen?
-Wenn die Maßnahme ihm unzumutbar ist.[1] In der Praxis ist der häufigste Ablehnungsgrund der Brandschutz: Verengt Schiene oder Sitz die Flucht- und Rettungswege unter die gesetzliche Mindestbreite, darf nicht eingebaut werden.[6] Weitere denkbare Gründe betreffen erhebliche Eingriffe in die Bausubstanz oder Vorgaben wie Denkmalschutz – im Einzelfall entscheidet die Abwägung, keine pauschale Ablehnung.*
+Wenn die Maßnahme ihm unzumutbar ist.[1] In der Praxis ist der häufigste Ablehnungsgrund der Brandschutz: Verengt Schiene oder Sitz die Flucht- und Rettungswege unter die gesetzliche Mindestbreite, darf nicht eingebaut werden.[5] Weitere denkbare Gründe betreffen erhebliche Eingriffe in die Bausubstanz oder Vorgaben wie Denkmalschutz – im Einzelfall entscheidet die Abwägung, keine pauschale Ablehnung.*
 ### FAQ: Ich wohne in einer Eigentumswohnung – gilt das auch für mich?
 Nein, dann gilt das Wohnungseigentumsgesetz. Bauliche Veränderungen beschließt die Eigentümergemeinschaft;[2] nach § 20 Abs. 2 WEG kann jeder Wohnungseigentümer angemessene bauliche Veränderungen verlangen, die dem Gebrauch durch Menschen mit Behinderungen dienen.[2] Beantragen Sie den Punkt über die Verwaltung für die nächste Eigentümerversammlung.*
 ### FAQ: Muss ich den Treppenlift beim Auszug zurückbauen?
-In der Regel ja, auf eigene Kosten – der Lift wurde nur geduldet, und der ursprüngliche Zustand ist wiederherzustellen.[6] Darum darf der Vermieter eine angemessene zusätzliche Sicherheit für den Rückbau verlangen, getrennt von der Mietkaution.[7][1] Nur wenn das Rückbauverlangen treuwidrig wäre oder alle sich auf einen Verbleib einigen, entfällt es – das ist Einzelfall.*
+In der Regel ja, auf eigene Kosten – der Lift wurde nur geduldet, und der ursprüngliche Zustand ist wiederherzustellen.[5] Darum darf der Vermieter eine angemessene zusätzliche Sicherheit für den Rückbau verlangen, getrennt von der Mietkaution.[6][1] Nur wenn das Rückbauverlangen treuwidrig wäre oder alle sich auf einen Verbleib einigen, entfällt es – das ist Einzelfall.*
 ### FAQ: Wer zahlt den Einbau in der Mietwohnung – und gibt es Zuschuss?
-Der Mieter trägt die Kosten.* Bei Pflegebedürftigkeit kann die Pflegekasse subsidiär einen Zuschuss zur Verbesserung des Wohnumfelds gewähren, höchstens 4.180 Euro je Maßnahme, im Ermessen der Kasse.[3] Holen Sie zuerst die Vermietererlaubnis ein – sie ist praktisch Voraussetzung für den Förderantrag.[7] Über den Antrag entscheidet die Kasse in der Regel nach drei Wochen, mit Medizinischem Dienst nach fünf; ohne begründete Mitteilung gilt er als genehmigt.[3]
+Der Mieter trägt die Kosten.* Bei Pflegebedürftigkeit kann die Pflegekasse subsidiär einen Zuschuss zur Verbesserung des Wohnumfelds gewähren, höchstens 4.180 Euro je Maßnahme, im Ermessen der Kasse.[3] Holen Sie zuerst die Vermietererlaubnis ein – sie ist praktisch Voraussetzung für den Förderantrag.[6] Über den Antrag entscheidet die Kasse in der Regel nach drei Wochen, mit Medizinischem Dienst nach fünf; ohne begründete Mitteilung gilt er als genehmigt.[3]
 ### FAQ: Darf ich zuerst bauen und den Vermieter danach informieren?
-Nein. Ohne vorherige schriftliche Zustimmung riskieren Sie eine Abmahnung und die Pflicht zum sofortigen Rückbau auf eigene Kosten.* Der Antrag sollte Liftmodell, Fachfirma und Stromversorgung benennen;[6] erst danach folgen Aufmaß und Beauftragung.*
+Nein. Ohne vorherige schriftliche Zustimmung riskieren Sie eine Abmahnung und die Pflicht zum sofortigen Rückbau auf eigene Kosten.* Der Antrag sollte Liftmodell, Fachfirma und Stromversorgung benennen;[5] erst danach folgen Aufmaß und Beauftragung.*
 ## Quellen
 -  — https://www.gesetze-im-internet.de/bgb/__554.html (geprueft 2026-10-19)
 -  — https://www.gesetze-im-internet.de/woeigg/__20.html (geprueft 2026-10-29)
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
--  — https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/treppenlifte-das-muessen-sie-ueber-planung-und-umsetzung-wissen-10711 (geprueft 2026-10-16)
--  — https://www.verbraucherzentrale.de/sites/default/files/2024-09/entscheidungshilfe-fur-den-erwerb-von-treppenlifte.pdf (geprueft 2026-10-16)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
+-  — https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/treppenlifte-das-muessen-sie-ueber-planung-und-umsetzung-wissen-10711 (geprueft 2026-12-21)
 -  — https://www.pflege.net/ratgeber/treppenlift-in-der-mietwohnung/ (geprueft 2026-10-16)
 -  — https://www.treppenliftwissen.de/ratgeber/treppenlift-mietwohnung/ (geprueft 2026-10-16)
 
@@ -18255,7 +18249,7 @@ Ja, grundsätzlich: Die Verbraucherzentrale erklärt, dass Ihnen bei Abschluss i
 ### https://zuhausebleiben-kompass.de/treppenlift-steuerlich-absetzen.html
 # Treppenlift und Badumbau steuerlich absetzen: die zwei Wege
 Handwerkerleistungen: 20 Prozent der Arbeitskosten, max. 1.200 Euro. Welche Route für Treppenlift und Badumbau gilt — mit Nachweis-Checkliste.
-Quellenstand: 2026-12-16
+Quellenstand: 2026-12-21
 E
 i
 n
@@ -18926,7 +18920,7 @@ Erstattungen mindern die Aufwendungen: Nur die Kosten gelten als aufgewendet, di
 Für Leserinnen und Leser dieses Portals ist das konkret relevant: Wer für denselben Umbau einen Zuschuss der Pflegekasse nach § 40 SGB XI erhalten hat oder ein zinsverbilligtes Darlehen nutzt, sollte die steuerliche Behandlung vor Abgabe der Steuererklärung mit dem Finanzamt klären, statt sich auf eine allgemeine Regel zu verlassen. Wir interpretieren diese Klausel hier bewusst nicht für Einzelfälle – wie das Finanzamt Zuschüsse nach § 40 SGB XI im Einzelnen einordnet, entscheidet es selbst. Die Förderwege selbst – Pflegekasse, KfW, Landesmittel – erklärt unser Ratgeber zum Treppenlift-Zuschuss.
 ## Im Blick: Die geplante Reform 2027
 Die Werte in diesem Ratgeber gelten für die Steuererklärungen zum Veranlagungszeitraum 2026: 20 Prozent der Arbeitskosten, höchstens 1.200 Euro.[1] Für 2027 plant die Bundesregierung eine Absenkung auf 15 Prozent und einen Höchstbetrag von 900 Euro. Der Gesetzentwurf des Einkommensteuerreformgesetzes 2027 sagt dazu wörtlich: „… auf Antrag um 15 Prozent der Aufwendungen des Steuerpflichtigen, höchstens jedoch um 900 Euro.“ [5] Danach wären von Kosten bis zu maximal 6.000 Euro nur noch 900 Euro abzugsfähig.[5]
-Verabschiedet ist das Gesetz damit noch nicht (Stand: 16. Dezember 2026): Der Gesetzentwurf der Bundesregierung (Drucksache 21/8235) hat die erste Beratung im Bundestag am 8. Oktober 2026 und eine Anhörung im Finanzausschuss am 4. November 2026 hinter sich.[6][8] Danach liegen weder eine Beschlussempfehlung des Ausschusses noch die zweite und dritte Lesung vor; die Parlamentssuche des Bundestags führt das Vorhaben weiter als „überwiesen“.[6] Weil das Vorhaben laut Gesetzentwurf zustimmungsbedürftig ist, müsste nach dem Bundestag auch der Bundesrat zustimmen – am 16. Oktober 2026 hat er zunächst seine Stellungnahme abgegeben.[7] Rechnen Sie deshalb bei Ihrer Steuererklärung für 2026 mit den heute gültigen Werten und prüfen Sie für spätere Jahre den aktuellen Gesetzestext. Wir halten diesen Ratgeber nach einer Verabschiedung mit einem eigenen Quellencheck auf den neuen Stand.
+Verabschiedet ist das Gesetz damit noch nicht (Stand: 22. Dezember 2026): Der Gesetzentwurf der Bundesregierung (Drucksache 21/8235) hat die erste Beratung im Bundestag am 8. Oktober 2026 und eine Anhörung im Finanzausschuss am 4. November 2026 hinter sich.[6][8] Danach liegen weder eine Beschlussempfehlung des Ausschusses noch die zweite und dritte Lesung vor; die Parlamentssuche des Bundestags führt das Vorhaben weiter als „überwiesen“.[6] Auch in der letzten Sitzungswoche des Jahres (Sitzungen am 16., 17. und 18. Dezember 2026) hat der Bundestag das Gesetz nicht beraten – in den Plenarprotokollen der 117. bis 119. Sitzung ist das Einkommensteuerreformgesetz 2027 nicht als Beratungspunkt enthalten; damit steht der Beschluss frühestens im Januar 2027 an.[9][10] Auch die amtliche Tagesordnung der ersten Januar-Sitzungswoche (Sitzungen 120 bis 122 am 13., 14. und 15. Januar 2027; Stand 17. Dezember 2026) führt das Einkommensteuerreformgesetz 2027 nicht als Beratungspunkt.[11] Weil das Vorhaben laut Gesetzentwurf zustimmungsbedürftig ist, müsste nach dem Bundestag auch der Bundesrat zustimmen – am 16. Oktober 2026 hat er zunächst seine Stellungnahme abgegeben.[7] Rechnen Sie deshalb bei Ihrer Steuererklärung für 2026 mit den heute gültigen Werten und prüfen Sie für spätere Jahre den aktuellen Gesetzestext. Wir halten diesen Ratgeber nach einer Verabschiedung mit einem eigenen Quellencheck auf den neuen Stand.
 ## Checkliste: Unterlagen für die Steuererklärung
 - Rechnung des Betriebs, in der Arbeitskosten (und Fahrtkosten) getrennt von Materialkosten ausgewiesen sind – nur dieser Anteil ist nach § 35a begünstigt.[1]
 - Nachweis der unbaren Zahlung auf das Konto des Betriebs (Kontoauszug oder Überweisungsbeleg).[1]
@@ -18942,9 +18936,9 @@ Zwei Grenzen: Vermieterinnen und Vermieter setzen Handwerkerkosten nicht nach §
 - Alle Beispielbeträge (Gerät, Schiene, Montage, 560 Euro Steuerermäßigung) sind erfundene Rechenwerte, keine Marktdaten und keine Zusage, dass Ihnen dieser Betrag zusteht.
 - Ob ein Treppenlift oder Badumbau im Einzelfall als Renovierungs-, Erhaltungs- oder Modernisierungsmaßnahme und mit welchen Arbeitskosten anerkannt wird, prüft das Finanzamt anhand Ihrer Rechnung.[1]
 - Die Öffentliche-Förderungs-Ausnahme interpretieren wir nicht für Einzelfälle; Zuschüsse nach § 40 SGB XI sind Ermessensleistungen, es gibt keinen automatischen Anspruch.
-- Die Werte gelten für den Veranlagungszeitraum 2026; für 2027 liegt ein noch nicht verabschiedeter Gesetzentwurf vor (Stand: 16. Dezember 2026).[6]
+- Die Werte gelten für den Veranlagungszeitraum 2026; für 2027 liegt ein noch nicht verabschiedeter Gesetzentwurf vor (Stand: 22. Dezember 2026).[6]
 ## Transparenz
-Betreiber dieses Ratgeberprojekts ist Tobias Batke. Der Text ist redaktionell mit Unterstützung von KI-Werkzeugen erstellt und zuletzt am 16. Dezember 2026 gegen die unten genannten Quellen geprüft – die Gesetzeszitate stammen aus dem an diesem Tag abgerufenen Originaltext auf gesetze-im-internet.de. Wir sind keine Steuerberater, verkaufen keine Treppenlifte und erhalten von den genannten Quellen keine Vergütung.
+Betreiber dieses Ratgeberprojekts ist Tobias Batke. Der Text ist redaktionell mit Unterstützung von KI-Werkzeugen erstellt und zuletzt am 22. Dezember 2026 gegen die unten genannten Quellen geprüft – die Gesetzeszitate stammen aus dem am 21. Dezember 2026 abgerufenen Originaltext auf gesetze-im-internet.de. Wir sind keine Steuerberater, verkaufen keine Treppenlifte und erhalten von den genannten Quellen keine Vergütung.
 ### FAQ: Wie viel kann ich beim Treppenlift maximal steuerlich zurückbekommen?
 Über Weg 1 (§ 35a EStG) sind es 20 Prozent der Arbeitskosten, höchstens 1.200 Euro pro Haushalt und Jahr – das entspricht begünstigten Arbeitskosten von bis zu 6.000 Euro.[1] Material zählt nicht.[1] Über Weg 2 (§ 33 EStG) hängt der Betrag von Ihrer zumutbaren Belastung ab, also von Ihren Einkünften.[2] Ein konkreter Anspruch lässt sich nicht versprechen; das Finanzamt entscheidet im Einzelfall.
 ### FAQ: Zählen beim Treppenlift auch die Materialkosten?
@@ -18956,16 +18950,19 @@ Ja – entscheidend ist der eigene Haushalt, nicht das Eigentum.[1] Auch Kosten 
 ### FAQ: Geht beides zusammen – § 33 und § 35a für dieselbe Rechnung?
 Nein. § 35a EStG verlangt, dass die Aufwendungen nicht bereits als Sonderausgaben oder außergewöhnliche Belastungen berücksichtigt worden sind.[1] Prüfen Sie also beide Wege und wählen Sie den für Ihre Situation besseren – doppelte Begünstigung für dieselben Kosten gibt es nicht.
 ### FAQ: Was ändert sich 2027 für Handwerkerleistungen?
-Der Gesetzentwurf des Einkommensteuerreformgesetzes 2027 sieht vor, den Satz von 20 auf 15 Prozent zu senken – der Höchstbetrag fiele damit von 1.200 auf 900 Euro.[5] Verabschiedet ist das Gesetz damit noch nicht (Stand: 16. Dezember 2026); nach der Anhörung im Finanzausschuss am 4. November 2026 liegen weder Beschlussempfehlung noch Lesungen vor.[6] Für die Steuererklärung 2026 gelten die heute gültigen Werte aus dem Gesetz.[1]
+Der Gesetzentwurf des Einkommensteuerreformgesetzes 2027 sieht vor, den Satz von 20 auf 15 Prozent zu senken – der Höchstbetrag fiele damit von 1.200 auf 900 Euro.[5] Verabschiedet ist das Gesetz damit noch nicht (Stand: 22. Dezember 2026); nach der Anhörung im Finanzausschuss am 4. November 2026 liegen weder Beschlussempfehlung noch Lesungen vor.[6] Für die Steuererklärung 2026 gelten die heute gültigen Werte aus dem Gesetz.[1]
 ## Quellen
--  — https://www.gesetze-im-internet.de/estg/__35a.html (geprueft 2026-12-16)
--  — https://www.gesetze-im-internet.de/estg/__33.html (geprueft 2026-12-16)
+-  — https://www.gesetze-im-internet.de/estg/__35a.html (geprueft 2026-12-21)
+-  — https://www.gesetze-im-internet.de/estg/__33.html (geprueft 2026-12-21)
 -  — https://www.finanztip.de/handwerkerkosten/ (geprueft 2026-12-16)
 -  — https://www.finanztip.de/aussergewoehnliche-belastungen/ (geprueft 2026-12-16)
 -  — https://dserver.bundestag.de/btd/21/082/2108235.pdf (geprueft 2026-12-16)
 -  — https://dip.bundestag.de/vorgang/einkommensteuerreformgesetz-2027/338787 (geprueft 2026-12-16)
 -  — https://www.bundesrat.de/SharedDocs/beratungsvorgaenge/2026/0501-0600/0507-26.html (geprueft 2026-12-16)
 -  — https://www.bundestag.de/ausschuesse/a07_finanzen/wp21_a07_Anhoerungen/1225284-1225284 (geprueft 2026-12-16)
+-  — https://dserver.bundestag.de/btp/21/21119.pdf (geprueft 2026-12-21)
+-  — https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html (geprueft 2026-12-21)
+-  — https://www.bundestag.de/resource/blob/473450/cb35f696e9e3fb77d8e8f123508e4aa4/tagesordnung-komplett-kommende-woche-data.pdf (geprueft 2026-12-22)
 
 ### https://zuhausebleiben-kompass.de/treppenlift-unserioese-anbieter.html
 # Unseriöse Treppenlift-Anbieter erkennen: Warnsignale und Ihre Rechte
@@ -19054,7 +19051,7 @@ Sie kommt in Verträgen vor — entscheidend ist der Zeitpunkt. „Sollte die Fi
 ### https://zuhausebleiben-kompass.de/treppenlift-zuschuss.html
 # Treppenlift-Zuschuss: Welche Förderung kommt in Betracht?
 Bis zu 4.180 Euro je Maßnahme sind keine automatische Zusage. Voraussetzungen, KfW-Status und Unterlagen prüfen. Mit Förder-Entscheidungshilfe.
-Quellenstand: 2026-12-14
+Quellenstand: 2026-12-21
 D
 i
 e
@@ -19627,8 +19624,8 @@ Was die Pflegekasse vor einer Entscheidung prüft, lässt sich an zwei Stellen f
 Die Pflegekassen können subsidiäre Zuschüsse gewähren. Die gesetzliche Obergrenze beträgt 4.180 Euro je Maßnahme; der Betrag ist keine garantierte Pauschale.[1] Beschreiben Sie in Ihrem Antrag zwei Dinge: 1) welche notwendige Nutzung der Wohnung ohne Veränderung erschwert ist, 2) wie der geplante Lift diese Situation verbessern soll. Anders als beim laufenden Anspruch von 42 Euro pro Monat für Hilfsmittel zum Verbrauch[1] ist dieser Zuschuss einmalig. Eine Werbeaussage des Anbieters ersetzt weder diese Begründung noch die Entscheidung der Pflegekasse.
 Legen Sie der Kasse das konkret geplante Vorhaben vor und fragen Sie nach benötigten Unterlagen, anerkanntem Kostenumfang und zuständigen Leistungsträgern. Aus dem Wort subsidiär leiten wir keine Zuständigkeitsentscheidung ab.
 ## Förderstatus heute: Was ist beantragbar?
-Förderstatus ist zeitgebunden. Diese Übersicht zeigt, was beim direkten Abruf der verlinkten offiziellen Seiten am 14. Dezember 2026 dort stand. Neben den drei Bundeswegen haben einzelne Bundesländer eigene Programme für die Wohnraumanpassung; für Nordrhein-Westfalen [NRW-Ratgeber ansehen](/region/nordrhein-westfalen.html) und Bayern [Bayern-Ratgeber ansehen](/region/bayern.html) haben wir vertiefte Ratgeber recherchiert, weitere Bundesländer folgen.
-Weg | Status am 14.12.2026 | Was das für Ihre Planung bedeutet
+Förderstatus ist zeitgebunden. Diese Übersicht zeigt, was beim direkten Abruf der verlinkten offiziellen Seiten am 21. Dezember 2026 dort stand. Neben den drei Bundeswegen haben einzelne Bundesländer eigene Programme für die Wohnraumanpassung; für Nordrhein-Westfalen [NRW-Ratgeber ansehen](/region/nordrhein-westfalen.html) und Bayern [Bayern-Ratgeber ansehen](/region/bayern.html) haben wir vertiefte Ratgeber recherchiert, weitere Bundesländer folgen.
+Weg | Status am 21.12.2026 | Was das für Ihre Planung bedeutet
 Pflegekasse (§ 40 Abs. 4 SGB XI) | Offen: Anträge sind jederzeit möglich | Ermessensleistung: Höchstbetrag 4.180 Euro je Maßnahme, kein automatischer Anspruch. Besprechen Sie das Vorhaben vor dem Auftrag.[1]
 KfW 455-B Investitionszuschuss | Gestoppt: keine neuen Anträge | KfW-Wortlaut: „Diesen Zuschuss können Sie nicht mehr beantragen“. Laufende Anträge und erteilte Zusagen bleiben unberührt; ein Neustart 2027 ist nicht zugesagt.[2]
 KfW 159 Kredit | Offen: Kredit über einen Finanzierungspartner | Kein Zuschuss: Rückzahlung, Fachunternehmen, Antrag vor dem Abschluss von Lieferungs- oder Leistungsverträgen, Vorbehalt verfügbarer Haushaltsmittel.[3]
@@ -19646,14 +19643,14 @@ Mietwohnung oder gemeinschaftlich betroffene Bereiche | Vermieter beziehungsweis
 ## Mehrere Pflegebedürftige: Kein Zuschuss pro Treppenabschnitt
 Was der Höchstbetrag bei mehreren Pflegebedürftigen bedeutet, regelt das Gesetz über die Zahl der Anspruchsberechtigten: Leben mehrere Pflegebedürftige in einer gemeinsamen Wohnung, dürfen Zuschüsse für eine gemeinsame Wohnumfeldverbesserung 4.180 Euro je Pflegebedürftigem nicht übersteigen. Insgesamt gilt eine Grenze von 16.720 Euro je gemeinsamer Maßnahme. Bei mehr als vier Anspruchsberechtigten sieht das Gesetz eine anteilige Aufteilung auf die Versicherungsträger vor.[1] Es kommt also auf Anspruchsberechtigung und gemeinsame Wohnsituation an, nicht allein auf die Zahl der Bewohner.
 Lassen Sie bei mehreren Beteiligten zwei Dinge erklären: 1) welche Person welchen Antrag stellt, 2) wie der gemeinsame Zweck nachgewiesen werden soll. Teilen Sie eine geplante Gesamtveränderung nicht gedanklich in einzelne Geräte oder Treppenabschnitte auf, um jeweils einen weiteren Höchstbetrag anzunehmen. Die Pflegekasse muss den Umfang in Ihrem Fall beurteilen.
-Das BMG beschreibt einen erneuten Zuschuss, wenn eine veränderte Pflegesituation neue Maßnahmen erforderlich macht;[4] der Ratgeber wurde zuletzt am 14. Dezember 2026 geprüft. Daraus folgt kein jährliches Zuschussbudget. Legen Sie bei verändertem Bedarf die neue Situation und die vorhandene Förderung offen dar.
+Das BMG beschreibt einen erneuten Zuschuss, wenn eine veränderte Pflegesituation neue Maßnahmen erforderlich macht;[4] der Ratgeber wurde zuletzt am 21. Dezember 2026 geprüft. Daraus folgt kein jährliches Zuschussbudget. Legen Sie bei verändertem Bedarf die neue Situation und die vorhandene Förderung offen dar.
 ## KfW 455-B: Neue Anträge derzeit nicht möglich
-Was der Antragstopp für Ihre Planung bedeutet, wurde am 14. Dezember 2026 direkt auf der KfW-Produktseite geprüft: Die Fördermittel für Barrierereduzierung sind ausgeschöpft, neue Anträge sind nicht mehr möglich.[2] Wir übernehmen keinen unbelegten Stichtag für den Beginn des Stopps. Maßgeblich ist der beim Abruf sichtbare aktuelle Status, nicht eine ältere Suchbeschreibung.
+Was der Antragstopp für Ihre Planung bedeutet, wurde am 21. Dezember 2026 direkt auf der KfW-Produktseite geprüft: Die Fördermittel für Barrierereduzierung sind ausgeschöpft, neue Anträge sind nicht mehr möglich.[2] Wir übernehmen keinen unbelegten Stichtag für den Beginn des Stopps. Maßgeblich ist der beim Abruf sichtbare aktuelle Status, nicht eine ältere Suchbeschreibung.
 Bereits eingereichte Anträge werden laut KfW weiter bearbeitet. Wer die Voraussetzungen erfüllt, erhält eine Zusage; mit einer erteilten Zusage ist der Zuschuss reserviert und wird nach Nachweis der Fördervoraussetzungen ausgezahlt.[2] Ein vorhandener Antrag ist deshalb anders zu behandeln als die Absicht, heute erstmals einen Antrag zu stellen.
 Eine neue Antragstellung wäre laut KfW wieder möglich, falls 2027 erneut Bundesmittel bereitgestellt werden.[2] Das ist keine bestätigte Wiederöffnung. Planen Sie den unbewilligten Zuschuss nicht fest ein, warten Sie nicht auf Grundlage dieser Hoffnung und prüfen Sie den Status vor dem Handeln erneut.
 ## KfW 159: Ein Kredit ist kein zusätzlicher Zuschuss
 Was ein Kredit zusätzlich zum Zuschuss leisten kann, grenzt KfW 159 klar ein: Der Kredit läuft bis zu 50.000 Euro je Wohneinheit zur Barrierereduzierung, muss zurückgezahlt werden und steht unter dem Vorbehalt verfügbarer Haushaltsmittel.[3] Der Antrag läuft über einen Finanzierungspartner; es besteht grundsätzlich kein Rechtsanspruch. Vergleichen Sie deshalb die tatsächlichen Konditionen und die laufende Belastung, nicht nur den möglichen Kreditbetrag.
-Die KfW verlangt Fachunternehmen und die Einhaltung ihrer technischen Mindestanforderungen. Eigenleistungen sowie Nachfinanzierungen bereits begonnener oder abgeschlossener Vorhaben sind ausgeschlossen.[3] Der reguläre Ablauf lautet: vor Abschluss von Lieferungs- oder Leistungsverträgen mit einem Finanzierungspartner sprechen, Kredit beantragen, Zusage erhalten, dann Verträge schließen und starten.[3] Diese Angaben wurden am 14. Dezember 2026 auf der KfW-Produktseite geprüft.[3]
+Die KfW verlangt Fachunternehmen und die Einhaltung ihrer technischen Mindestanforderungen. Eigenleistungen sowie Nachfinanzierungen bereits begonnener oder abgeschlossener Vorhaben sind ausgeschlossen.[3] Der reguläre Ablauf lautet: vor Abschluss von Lieferungs- oder Leistungsverträgen mit einem Finanzierungspartner sprechen, Kredit beantragen, Zusage erhalten, dann Verträge schließen und starten.[3] Diese Angaben wurden am 21. Dezember 2026 auf der KfW-Produktseite geprüft.[3]
 Maßnahmen, die über die soziale Pflegeversicherung oder private Pflege-Pflichtversicherung gefördert werden, sind bei 159 ausgeschlossen. Die KfW nennt als Ausnahme verschiedene Maßnahmen, etwa Pflegeversicherungszuschuss für den Badumbau und KfW-Kredit für den Treppenlift.[3] Ein Kredit für den Eigenanteil derselben bereits geförderten Maßnahme ist damit nicht automatisch erlaubt; lassen Sie Ausnahmen vor einem Vertrag schriftlich prüfen.
 ## Unterlagencheckliste für Ihr Fördergespräch
 Was Sie für das Fördergespräch vorbereiten, ist in der Tabelle eine redaktionelle Vorbereitungshilfe, keine verbindliche Liste aller Antragspflichten. Fragen Sie den jeweiligen Fördergeber nach dem konkreten Verfahren. Halten Sie Bedarf, Angebot und Finanzierungsfragen getrennt; unnötige Gesundheitsangaben gehören nicht in öffentliche Formulare oder ungesicherte Nachrichten.
@@ -19677,7 +19674,7 @@ Lesen Sie nach der Förderentscheidung den bewilligten Umfang und die Nachweisan
 - Zur Abrechnung: Nur nachgewiesene, zum bewilligten Vorhaben gehörende Kosten einreichen.
 ## Eigenanteil planen und Grenzen dieses Ratgebers beachten
 Was am Ende übrig bleibt, zeigt erst die Gegenüberstellung: Stellen Sie drei Posten gegenüber, nämlich 1) die vertraglich vereinbarten Kosten, 2) gesonderte Wahlleistungen und 3) die tatsächlich bewilligte Förderung. Berücksichtigen Sie auch Ausgaben, die nicht Teil des Zuschusses sind. Ziehen Sie den gesetzlichen Höchstbetrag von 4.180 Euro nicht ab, bevor er für Ihr Vorhaben bewilligt wurde. Für diesen Artikel wurden keine Marktpreise oder individuellen Finanzierungsrechnungen erfunden. Der Förderstatus der KfW und der Landesprogramme ist zeitgebunden und vor jeder Entscheidung erneut zu prüfen.
-Das Portal bietet derzeit keine Weiterleitung an Partnerbetriebe und keine garantierte Antragsunterstützung. Nutzen Sie die Entscheidungshilfe für eigene Gespräche mit Pflegekasse, Wohnberatung und Finanzierungspartner; den KfW-Status prüfen Sie vor einer Entscheidung erneut, hier zuletzt am 14. Dezember 2026. Der Text wurde mit KI-Unterstützung erstellt; technische, redaktionelle und fachliche Prüfung bleiben vor Veröffentlichung offen. Es gab keine eigenen Hardwaretests und keine individuelle medizinische, rechtliche oder versicherungsbezogene Beratung.
+Das Portal bietet derzeit keine Weiterleitung an Partnerbetriebe und keine garantierte Antragsunterstützung. Nutzen Sie die Entscheidungshilfe für eigene Gespräche mit Pflegekasse, Wohnberatung und Finanzierungspartner; den KfW-Status prüfen Sie vor einer Entscheidung erneut, hier zuletzt am 21. Dezember 2026. Der Text wurde mit KI-Unterstützung erstellt; technische, redaktionelle und fachliche Prüfung bleiben vor Veröffentlichung offen. Es gab keine eigenen Hardwaretests und keine individuelle medizinische, rechtliche oder versicherungsbezogene Beratung.
 ### FAQ: Erhalte ich ab Pflegegrad 1 automatisch einen Treppenlift-Zuschuss?
 Nein. Das BMG beschreibt die Möglichkeit für Pflegegrade 1 bis 5.[4] Entscheidend bleibt der individuelle Zweck nach § 40 Absatz 4 SGB XI: häusliche Pflege ermöglichen oder erheblich erleichtern oder eine möglichst selbständige Lebensführung wiederherstellen.[1]
 ### FAQ: Ist 4.180 Euro der Zuschuss pro Person oder pro Lift?
@@ -19685,19 +19682,19 @@ Für den individuellen Zuschuss gilt die Obergrenze von 4.180 Euro je Maßnahme.
 ### FAQ: Gibt es jedes Jahr einen neuen Zuschuss?
 Ein jährliches Budget lässt sich aus § 40 Absatz 4 SGB XI nicht ableiten.[1] Das BMG nennt einen erneuten Zuschuss, wenn eine veränderte Pflegesituation neue Maßnahmen erforderlich macht.[4] Ob Ihr neues Vorhaben diese Voraussetzungen erfüllt, muss gesondert geprüft werden.
 ### FAQ: Kann ich 455-B jetzt neu beantragen?
-Beim direkten Abruf am 14. Dezember 2026 lautete die KfW-Aussage: keine neuen Anträge wegen ausgeschöpfter Fördermittel. Laufende Anträge und erteilte Zusagen sind nicht vom Antragstopp betroffen; ein möglicher Neustart 2027 hängt von neuen Bundesmitteln ab.[2]
+Beim direkten Abruf am 21. Dezember 2026 lautete die KfW-Aussage: keine neuen Anträge wegen ausgeschöpfter Fördermittel. Laufende Anträge und erteilte Zusagen sind nicht vom Antragstopp betroffen; ein möglicher Neustart 2027 hängt von neuen Bundesmitteln ab.[2]
 ### FAQ: Kann ich Pflegekassenzuschuss und KfW-159-Kredit für denselben Lift kombinieren?
 KfW 159 schließt pflegeversicherungsgeförderte Maßnahmen aus. Die genannte Ausnahme betrifft verschiedene Maßnahmen, etwa Badumbau und Treppenlift.[3] Nehmen Sie daher keine Kombination für dieselbe Liftmaßnahme an; lassen Sie die konkrete Zuordnung vor einem Auftrag schriftlich klären.
 ### FAQ: Übernimmt das Portal Antrag oder Vermittlung?
 Nein. Eine Partnerweiterleitung ist derzeit nicht eingerichtet. Die Checklisten helfen Ihnen, Ihre eigenen Gespräche vorzubereiten; sie ersetzen weder eine Antragsprüfung noch eine individuelle Bewilligungsentscheidung.
 ## Quellen
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
--  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/ (geprueft 2026-12-14)
--  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/ (geprueft 2026-12-14)
--  — https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/ (geprueft 2026-12-21)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/ (geprueft 2026-12-21)
+-  — https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung (geprueft 2026-12-21)
 -  — https://www.gesetze-im-internet.de/bgb/__554.html (geprueft 2026-10-19)
--  — https://www.nrwbank.de/de/privatpersonen/wohneigentum-gestalten/barrierefrei-umbauen (geprueft 2026-12-14)
--  — https://www.stmb.bayern.de/wohnen/wohnraum_nutzen/barrierefreieswohnen/ (geprueft 2026-12-14)
+-  — https://www.nrwbank.de/de/privatpersonen/wohneigentum-gestalten/barrierefrei-umbauen (geprueft 2026-12-21)
+-  — https://www.stmb.bayern.de/wohnen/wohnraum_nutzen/barrierefreieswohnen/ (geprueft 2026-12-21)
 
 ### https://zuhausebleiben-kompass.de/tuerbreiten-schwellen-schnellcheck.html
 # Türbreiten und Schwellen: schnelle Checks für leichteres Wohnen
@@ -20458,9 +20455,80 @@ Selbst machbar: Messen, dokumentieren, Angebote einholen und einfache, rückstan
 ## Quellen
 -  — https://nullbarriere.de/din18040-2-tueren.htm (geprueft 2026-10-15)
 -  — https://din18040.de/eingang-tueren-fenster.htm (geprueft 2026-10-15)
--  — https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung (geprueft 2026-12-14)
+-  — https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung (geprueft 2026-12-21)
 -  — https://www.gesetze-im-internet.de/bgb/__554.html (geprueft 2026-10-19)
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
+
+### https://zuhausebleiben-kompass.de/ueberbrueckungsbetrag-pflegekasse.html
+# Überbrückungsbetrag 2027: 3.539 Euro von der Pflegekasse
+Der Überbrückungsbetrag ab 2027: 3.539 Euro im Jahr für Verhinderungspflege und Kurzzeitpflege, Staffel je Pflegegrad, Akut-Notdienst erst ab 2028.
+Quellenstand: 2026-12-22
+Ab dem 1. Januar 2027 ersetzt der Überbrückungsbetrag den Gemeinsamen Jahresbetrag der Pflegekasse. Pflegebedürftige der Pflegegrade 2 bis 5, die zu Hause gepflegt werden, haben dann Anspruch auf einen Gesamtleistungsbetrag von bis zu 3.539 Euro je Kalenderjahr (§ 39 SGB XI in der Fassung des Pflegeneuordnungsgesetzes). Aus diesem Topf werden Verhinderungspflege und Kurzzeitpflege bezahlt; die pflegerische Akutversorgung durch einen Notdienst der ambulanten Pflege kommt als dritter Weg am 1. Januar 2028 dazu.[1]
+Der Betrag ist kein neues Geld: Die Höhe entspricht dem heutigen Gemeinsamen Jahresbetrag. Geändert wird die Struktur, und die unterscheidet sich in drei Punkten: eine Staffel nach Pflegegraden für die Verhinderungspflege, der Wegfall des § 42a und der neue Akut-Weg. Dieser Ratgeber erklärt die Wege aus dem Topf, was gleich bleibt und welche Nachweise wichtig sind. Rechtsstand: Das Gesetz ist beschlossen (Bundestag 11. Dezember 2026, Bundesrat 18. Dezember 2026 ohne Vermittlungsantrag); die amtliche Verkündung im Bundesgesetzblatt stand bei unserer Prüfung am 22. Dezember 2026 noch aus.[1][2]
+## Kurz beantwortet: Was ist der Überbrückungsbetrag?
+Der Überbrückungsbetrag ist die neue Leistung der Pflegekasse für pflegebedürftige Menschen der Pflegegrade 2 bis 5 in häuslicher Pflege. Der amtliche Wortlaut des beschlossenen Gesetzes: „Pflegebedürftige der Pflegegrade 2 bis 5, die in häuslicher Umgebung gepflegt werden, haben in pflegerischen Akutsituationen sowie in sonstigen Überbrückungssituationen Anspruch auf einen Überbrückungsbetrag.“ Der Topf „umfasst je Kalenderjahr einen Gesamtleistungsbetrag in Höhe von bis zu 3 539 Euro“.[1]
+Zweckgebunden ist der Betrag für Pflegesachleistungen in pflegerischen Akutsituationen durch einen Notdienst der ambulanten Pflege (§ 39a) und für die Versorgung in einer vollstationären Pflegeeinrichtung mit Kurzzeitpflege (§ 42). Für die Verhinderungspflege (§ 39b) kann er anteilig genutzt werden, mit einer Staffel je Pflegegrad: bis zu 1.100 Euro bei Pflegegrad 2, 1.650 Euro bei Pflegegrad 3, 2.375 Euro bei Pflegegrad 4 und 3.000 Euro bei Pflegegrad 5.[1]
+Der Überbrückungsbetrag tritt am 1. Januar 2027 in Kraft und ersetzt den heutigen Gemeinsamen Jahresbetrag (§ 42a SGB XI), der Verhinderungspflege und Kurzzeitpflege bisher aus einem gemeinsamen Topf von ebenfalls bis zu 3.539 Euro finanziert.[1][5]
+## Drei Wege aus dem Topf: die Übersicht
+Der Gesetzestext zählt die Wege ausdrücklich auf: „Leistungen der pflegerischen Überbrückungsversorgung sind: 1. Pflegesachleistungen in pflegerischen Akutsituationen durch einen Notdienst in der ambulanten Pflege nach § 39a, 2. Leistungen der Verhinderungspflege nach § 39b und 3. die Versorgung in einer vollstationären Pflegeeinrichtung mit Kurzzeitpflege nach § 42.“[1] Die Tabelle ordnet die Wege mit ihren Grenzen:
+Weg | Was dahintersteht | Grenze ab 2027
+1. Akut-Notdienst (§ 39a) | Pflegesachleistungen durch einen Notdienst der ambulanten Pflege, wenn die häusliche Pflege in einer Akutsituation zeitweise nicht sichergestellt werden kann | Anspruch erst ab 1. Januar 2028; Aufwendungen bis zur Höhe des Überbrückungsbetrags[1]
+2. Verhinderungspflege (§ 39b) | Ersatzpflege, wenn die Pflegeperson ausfällt; kein Vorab-Antrag, Erstattung mit Nachweisen bis Ende des Folgejahres | Staffel je Pflegegrad: 1.100 / 1.650 / 2.375 / 3.000 Euro[1]
+3. Kurzzeitpflege (§ 42) | Vollstationäre Versorgung auf Zeit, weiter auf acht Wochen je Kalenderjahr beschränkt | pflegebedingte Aufwendungen laufen über den Topf[1][4]
+Hinweis: Wortlaute nach dem Gesetzesbeschluss (Bundesrats-Drucksache 727/26, geprüft am 22.12.2026).
+## Was bleibt gleich, was ändert sich gegenüber 2026?
+Die Topf-Höhe bleibt bei bis zu 3.539 Euro je Kalenderjahr. Heute gilt der Gemeinsame Jahresbetrag nach § 42a: „Pflegebedürftige mit mindestens Pflegegrad 2 haben Anspruch auf Leistungen der Verhinderungspflege nach Maßgabe des § 39 sowie Leistungen der Kurzzeitpflege nach Maßgabe des § 42 in Höhe eines Gesamtleistungsbetrages von insgesamt bis zu 3 539 Euro je Kalenderjahr (Gemeinsamer Jahresbetrag).“[5]
+Neu ist die Staffel für die Verhinderungspflege: Statt der bisherigen Obergrenze „in Höhe des Gemeinsamen Jahresbetrags nach § 42a“[3] dürfen sich die Aufwendungen der Pflegekasse für Ersatzpflege durch Fremde ab 2027 höchstens auf den pflegegradspezifischen Wert aus § 39 belaufen. Bei Pflegegrad 2 sind das 1.100 statt bis zu 3.539 Euro. Wer die Verhinderungspflege durch Verwandte oder mit dem Pflegebedürftigen zusammenlebende Personen organisiert, bleibt bei der bekannten Regelung: erwerbsmäßig wie bei fremden Personen, nicht erwerbsmäßig mit dem Pflegegeld-Betrag für bis zu zwei Monate.[1]
+Dazu kommen zwei praktische Änderungen. Erstens müssen Pflegeeinrichtungen die Leistungserbringung gegenüber der Pflegekasse bis zum Ende des Folgemonats anzeigen und Ihnen eine schriftliche Übersicht aushändigen, in der ausgewiesen ist, welcher Betrag über den Überbrückungsbetrag abgerechnet wird.[1] Zweitens wird das Pflegegeld während der Inanspruchnahme in halber Höhe fortgewährt, künftig ausdrücklich für alle drei Wege aus dem Topf.[1]
+## Was eine pflegerische Akutsituation ist
+Der Gesetzestext definiert die Akutsituation: „Eine pflegerische Akutsituation liegt vor, wenn aufgrund eines unvorhersehbaren Ereignisses ein zeitlich nicht aufschiebbarer Unterstützungsbedarf in der häuslichen Pflege besteht und in sonstigen Krisensituationen, wenn vorübergehend häusliche Pflege nicht möglich oder ausreichend ist oder eine akute Überforderung der Pflegeperson vorliegt oder einzutreten droht.“[1]
+Als Beispiel nennt das Gesetz einen ungeplanten Ausfall der Pflegeperson, „wenn aufgrund eines ungeplanten Ausfalls der Pflegeperson der Eintritt eines gesundheitlichen Schadens bei der pflegebedürftigen Person oder eine Krankenhauseinweisung zu befürchten ist“.[1] Die Bewertung einer konkreten Situation macht die Pflegekasse; dieser Ratgeber kann sie nicht ersetzen.
+Der Anspruch auf Pflegesachleistungen in Akutsituationen beginnt laut Gesetz erst „ab dem 1. Januar 2028“[1]; 2027 läuft der Weg also noch nicht. Er umfasst „körperbezogene Pflegemaßnahmen sowie pflegerische Betreuungsmaßnahmen“ und ist „in der Regel auf die Dauer des Vorliegens der Akutsituation beschränkt“. Dauert die Inanspruchnahme länger als drei Kalendertage, holt der Notdienst eine Einschätzung der Pflegebegleitung über die weitere Erforderlichkeit ein; im Zeitraum vom 1. Januar bis zum 30. Juni 2028 holt er statt dessen die Zustimmung der Pflegekasse ein.[1]
+Auch die Paragraphen-Nummer ist neu: Der heutige § 39a SGB XI trägt die „Ergänzende Unterstützung bei Nutzung von digitalen Pflegeanwendungen“,[6] das Gesetz ersetzt die heutigen §§ 39 und 39a durch die neuen §§ 39 bis 39b. Akutsachleistungen und digitale-Anwendungen-Unterstützung tauschen damit ihre Nummern.[1]
+## Verhinderungspflege aus dem Topf: Antrag und Nachweise
+An der Verfahrensweise ändert sich nichts Grundlegend: „Eine vorherige Antragstellung vor Durchführung der Ersatzpflege ist nicht erforderlich; die Übernahme der Ersatzpflegekosten setzt voraus, dass ein Antrag auf Erstattung unter Nachweis der Kosten bis zum Ablauf des Kalenderjahres gestellt wird, das auf die jeweilige Durchführung der Ersatzpflege folgt.“[1]
+Für die Höchstgrenzen zählt der Pflegegrad: Ersatzpflege durch fremde Personen oder durch erwerbsmäßig tätige Verwandte und mit dem Pflegebedürftigen zusammenlebende Personen kann der Überbrückungsbetrag bis zu den Werten 1.100 / 1.650 / 2.375 / 3.000 Euro je Pflegegrad abdecken.[1] Wird die Ersatzpflege durch Verwandte oder hausgenossene Personen nicht erwerbsmäßig ausgeübt, darf die Kasse „regelmäßig den für den Pflegegrad des Pflegebedürftigen geltenden Betrag des Pflegegeldes nach § 37 Absatz 1 Satz 3 für bis zu zwei Monate“ übernehmen; auf Nachweis sind darüber hinaus notwendige Aufwendungen möglich.[1]
+Praktisch heißt das: Rechnungen und Verträge der Ersatzpflegeperson vollständig aufbewahren und die Erstattung rechtzeitig beantragen. Die Einrichtungen sind verpflichtet, Ihnen eine Aufwendungsübersicht zu übermitteln, die ausweist, welcher Betrag über den Überbrückungsbetrag abgerechnet wird; heben Sie diese Übersicht zu Ihren Nachweisen.[1]
+## Kurzzeitpflege: acht Wochen bleiben
+Die Kurzzeitpflege bleibt unverändert „auf acht Wochen pro Kalenderjahr beschränkt“; die pflegebedingten Aufwendungen einschließlich Betreuung und medizinischer Behandlungspflege übernimmt die Pflegekasse über den Topf.[1][4] Neu gefasst ist der Anlass: Kurzzeitpflege besteht künftig ausdrücklich auch „in pflegerischen Akutsituationen oder sonstigen Überbrückungssituationen, in denen vorübergehend häusliche oder teilstationäre Pflege nicht möglich oder nicht ausreichend ist“.[1] Kurzzeitpflege und Verhinderungspflege werden also auch 2027 aus demselben Kalenderjahrs-Topf finanziert.
+Während einer Kurzzeitpflege, einer Verhinderungspflege oder der Akutversorgung wird das Pflegegeld in Höhe der Hälfte weitergewährt; das gilt in der neuen Fassung ausdrücklich für alle drei Wege aus dem Topf.[1]
+## Pflegegrad 1 und der Übergang für Bestehende
+Der Überbrückungsbetrag steht Pflegegrade 2 bis 5 zu; für Pflegegrad 1 gibt es ihn nicht.[1] Das betrifft auch die Verhinderungspflege, die mindestens Pflegegrad 2 voraussetzt.
+Wer Pflegegrad 1 hat und bisher den Entlastungsbetrag von 131 Euro monatlich erhält, ist von einer anderen Umstellung betroffen: Der Entlastungsbetrag wird ab 2027 neu geregelt (393 Euro je Kalendervierteljahr, nur Pflegegrade 2 bis 5), und Bestandsberechtigte können die alte Leistung nach den bisherigen Regeln bis zum 30. Juni 2028 weiter nutzen. Diese Übergangsfrage behandeln wir im Ratgeber zur Kostenübernahme eines Hausnotrufs, der dieselbe Reform betrifft: [Hausnotruf-Kostenübernahme durch die Pflegekasse](/hausnotruf-uebernahme-pflegekasse.html)[1]
+## Checkliste für die ersten Wochen 2027
+- Aktuellen Pflegegradbescheid griffbereit halten: die Staffel des Überbrückungsbetrags hängt am Pflegegrad.
+- Prüfen, was 2026 aus dem Gemeinsamen Jahresbetrag verbraucht wurde; der neue Topf wird je Kalenderjahr bemessen.
+- Bei geplanter Verhinderungspflege 2027 den Höchstbetrag nach Pflegegrad (1.100 / 1.650 / 2.375 / 3.000 Euro) vorab gegen das geplante Pensum rechnen.
+- Verträge und Rechnungen der Ersatzpflegeperson vollständig aufbewahren: sie sind der Erstattungsnachweis.
+- Erstattungsantrag bis Ende des Kalenderjahres stellen, das auf die Ersatzpflege folgt; ein Vorab-Antrag ist nicht nötig.
+- Aufwendungsübersichten der Pflegeeinrichtungen mit dem ausgewiesenen Überbrückungsbetrag-Anteil aufbewahren.
+- Bei kurzfristigem Ausfall der Pflegeperson die Pflegekasse kontaktieren und die Situation schildern; der Akut-Notdienst-Anspruch beginnt erst am 1. Januar 2028.
+- Während Kurzzeitpflege, Verhinderungspflege oder Akutversorgung mit halbem Pflegegeld rechnen.
+- Bei Ablehnung oder Kürzung den Bescheid prüfen; Widerspruch ist binnen eines Monats nach Zustellung möglich.
+- Angaben aus dem amtlichen Gesetzestext übernehmen: Portalzusammenfassungen, auch diese hier, ersetzen den Wortlaut nicht.
+## Grenzen und Stand dieser Seite
+Rechtsstand: Das Pflegeneuordnungsgesetz ist beschlossen, Bundestag 11. Dezember 2026 und Bundesrat ohne Vermittlungsantrag am 18. Dezember 2026.[1][2] Die amtliche Verkündung im Bundesgesetzblatt stand bei Prüfung am 22. Dezember 2026 noch aus; die zitierten Wortlaute folgen dem Gesetzesbeschluss (Bundesrats-Drucksache 727/26). Falls die Verkündung Abweichungen zeigt, aktualisieren wir diese Seite.
+Wir leisten keine Rechts- oder Versicherungsberatung und prüfen keine Ansprüche im Einzelfall. Wie die Pflegekassen den Überbrückungsbetrag im Antrags- und Abrechnungsalltag handhaben, zeigt sich erst mit der Umsetzung; bei konkreten Fragen ist Ihre Pflegekasse die erste Adresse.
+### FAQ: Ist der Überbrückungsbetrag eine neue Leistung der Pflegekasse?
+Die Topf-Höhe ist es nicht: bis zu 3.539 Euro je Kalenderjahr entsprechen dem heutigen Gemeinsamen Jahresbetrag.[5] Neu ist die Struktur: die Staffel je Pflegegrad für die Verhinderungspflege, der Wegfall des § 42a und die Aufnahme der Akutversorgung in den Topf. Der Akut-Notdienst selbst beginnt erst am 1. Januar 2028.[1]
+### FAQ: Ab wann gilt der Überbrückungsbetrag?
+Die Struktur tritt am 1. Januar 2027 in Kraft; das Gesetz nennt das Datum im Artikel 15: „Dieses Gesetz tritt vorbehaltlich der Absätze 2 bis 4 am 1. Januar 2027 in Kraft.“[1] Der Anspruch auf Pflegesachleistungen in Akutsituationen beginnt ab dem 1. Januar 2028, mit einer Übergangsregel bis zum 30. Juni 2028, in der die Pflegekasse statt der Pflegebegleitung zustimmt.[1]
+### FAQ: Muss ich den Überbrückungsbetrag beantragen?
+Für die Verhinderungspflege ist kein vorheriger Antrag nötig; beantragt wird die Erstattung mit Kosten-Nachweisen bis zum Ende des Kalenderjahres, das auf die Ersatzpflege folgt.[1] Für Kurzzeitpflege und Akutversorgung laufen Antrag und Abrechnung über die Pflegekasse und die Einrichtungen; die Aufwendungsübersicht erhalten Sie nach der Leistung.[1]
+### FAQ: Gilt der Überbrückungsbetrag bei Pflegegrad 1?
+Nein. Der Anspruch richtet sich an Pflegegrade 2 bis 5 in häuslicher Pflege.[1] Für Pflegegrad 1 gilt auch der neue Entlastungsbetrag nicht; Bestandsberechtigte können die bisherige 131-Euro-Leistung bis zum 30. Juni 2028 weiter nutzen.
+### FAQ: Was passiert mit dem heutigen Gemeinsamen Jahresbetrag?
+Er entfällt: Das Gesetz streicht den Dritten Titel des Dritten Abschnitts des Vierten Kapitels und damit auch § 42a SGB XI; der Überbrückungsbetrag nach § 39 tritt an seine Stelle.[1] Der Betrag ist je Kalenderjahr bemessen, wie der heutige Gemeinsame Jahresbetrag auch.[5]
+### FAQ: Wo steht der amtliche Wortlaut?
+Im beschlossenen Gesetzestext: Bundesrats-Drucksache 727/26 (Gesetzesbeschluss des Bundestages) und die Beschlussempfehlung des Gesundheitsausschusses (BT-Drs 21/9687).[1][7] Die konsolidierte Fassung des § 39 SGB XI erscheint nach der Verkündung im Bundesgesetzblatt; gesetze-im-internet übernimmt sie danach. Wir aktualisieren die Quellenliste bei der Verkündung.
+## Quellen
+-  — https://bundesrat.de/drs.html?id=727-26 (geprueft 2026-12-22)
+-  — https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html (geprueft 2026-12-21)
+-  — https://www.gesetze-im-internet.de/sgb_11/__39.html (geprueft 2026-12-22)
+-  — https://www.gesetze-im-internet.de/sgb_11/__42.html (geprueft 2026-12-22)
+-  — https://www.gesetze-im-internet.de/sgb_11/__42a.html (geprueft 2026-12-22)
+-  — https://www.gesetze-im-internet.de/sgb_11/__39a.html (geprueft 2026-12-22)
+-  — https://dserver.bundestag.de/btd/21/096/2109687.pdf (geprueft 2026-12-21)
 
 ### https://zuhausebleiben-kompass.de/verhinderungspflege-tagespflege-ueberblick.html
 # Verhinderungspflege und Tagespflege: Überblick ohne Beratung
@@ -21175,7 +21243,7 @@ Kombination: tagsüber Tagespflege, im Urlaub Ersatz zu Hause | Beides parallel 
 Beide Leistungen setzen einen pflegerischen Grundanspruch über den Pflegegrad voraus; der Weg dorthin ist im Ratgeber zum Pflegegrad-Antrag beschrieben. Für die Tagespflege wählen Sie eine Einrichtung in Ihrer Nähe und klären vor dem ersten Tag den Vertrag: Welche Leistungen fallen in den Höchstbetrag, was rechnet die Einrichtung als Unterkunft, Verpflegung und Investitionskosten ab, wie läuft der Transport?[3][2] Die Pflegekasse bestätigt Ihnen die Inanspruchnahme und Ihren verbleibenden Rahmen.
 Bei der Verhinderungspflege dokumentieren Sie Zeitraum, Person oder Dienst und die nachgewiesenen Kosten und reichen die Unterlagen bis zum Ablauf des Folgejahres ein.[1] Für nahe Angehörige, die unentgeltlich einspringen, lohnt vorab eine kurze Rücksprache mit der Pflegekasse: Wie der Pflegegeld-Obergrenzenrahmen im konkreten Pflegegrad aussieht und welche Belege die Kasse für notwendige Aufwendungen akzeptiert, teilt sie Ihnen fallbezogen mit.[1] Diese Klärung ist keine Formalie, sondern verhindert Rückforderungen.
 ## Was sich zum 1. Januar 2027 ändert – und was heute gilt
-Der Bundestag hat das Pflegeneuordnungsgesetz (PNOG) am 11. Dezember 2026 beschlossen – 305 Abgeordnete stimmten dafür, 269 dagegen, eine Enthaltung.[11] Der Bundesrat hat das Gesetz am 18. Dezember 2026 passieren lassen: Er beschloss, keinen Vermittlungsantrag gemäß Artikel 77 Absatz 2 GG zu stellen — dem Antrag Thüringens auf Einberufung des Vermittlungsausschusses (Drucksache 727/2/26) folgte er damit nicht — und fasste eine begleitende Entschließung, in der er an einzelnen Regelungen Kritik äußert und Vorschläge unterbreitet, ohne das Gesetz zu ändern; die wesentlichen Änderungen treten zum 1. Januar 2027 in Kraft.[12][13][14] Danach entfällt der Gemeinsame Jahresbetrag. An seine Stelle tritt ein einziger, zweckgebundener Überbrückungsbetrag von bis zu 3.539 Euro je Kalenderjahr (§ 39 SGB XI neu) für den Pflegenotdienst, die Verhinderungspflege und die Kurzzeitpflege. Die pflegegrad-gestaffelten Höchstbeträge der Verhinderungspflege (künftig § 39b SGB XI) sind Teil dieses Betrags, kein zusätzliches Budget: je Kalenderjahr anteilig einsetzbar sind bis zu 1.100 Euro (Pflegegrad 2), 1.650 Euro (Pflegegrad 3), 2.375 Euro (Pflegegrad 4) und 3.000 Euro (Pflegegrad 5). Wer etwa bei Pflegegrad 2 die vollen 1.100 Euro für Ersatzpflege nutzt, hat noch bis zu 2.439 Euro für Pflegenotdienst und Kurzzeitpflege übrig.[10][13] Bei nahen Angehörigen ohne Erwerbsmäßigkeit gilt der bisherige Rahmen fort: der Pflegegeldbetrag des jeweiligen Pflegegrads für bis zu zwei Monate, notwendige Aufwendungen auf Nachweis darüber hinaus.[10] Die monatlichen Höchstbeträge der Tagespflege bleiben unverändert. Der Entlastungsbetrag wird dagegen neu gefasst: Pflegebedürftige mit Pflegegrad 2 bis 5 erhalten künftig bis zu 393 Euro je Kalendervierteljahr statt der bisherigen 131 Euro je Monat — zweckgebunden jetzt auch für Tages- oder Nachtpflege, Kurzzeitpflege und Leistungen ambulanter Pflegedienste. Wer am 31. Dezember 2026 bereits Pflegegrad 1 eingestuft war, kann den Entlastungsbetrag bis zum 30. Juni 2028 weiter nutzen (Bestandsschutz); neu eingestufte Pflegegrad-1-Personen erhalten statt dessen die Pflegebegleitung als Beratungs- und Koordinierungsleistung.[13]
+Der Bundestag hat das Pflegeneuordnungsgesetz (PNOG) am 11. Dezember 2026 beschlossen – 305 Abgeordnete stimmten dafür, 269 dagegen, eine Enthaltung.[11] Der Bundesrat hat das Gesetz am 18. Dezember 2026 passieren lassen: Er beschloss, keinen Vermittlungsantrag gemäß Artikel 77 Absatz 2 GG zu stellen — dem Antrag Thüringens auf Einberufung des Vermittlungsausschusses (Drucksache 727/2/26) folgte er damit nicht — und fasste eine begleitende Entschließung, in der er an einzelnen Regelungen Kritik äußert und Vorschläge unterbreitet, ohne das Gesetz zu ändern; die wesentlichen Änderungen treten zum 1. Januar 2027 in Kraft.[12][13][14] Danach entfällt der Gemeinsame Jahresbetrag. An seine Stelle tritt ein einziger, zweckgebundener Überbrückungsbetrag von bis zu 3.539 Euro je Kalenderjahr (§ 39 SGB XI neu) für die Verhinderungspflege und die Kurzzeitpflege. Bei pflegerischen Akutsituationen kann der Betrag im Jahr 2027 abweichend auch für zugelassene ambulante Pflege- oder Betreuungsdienste eingesetzt werden (§ 39 Abs. 6) — der Pflegenotdienst nach § 39a startet erst am 1. Januar 2028.[10][13][15] Die pflegegrad-gestaffelten Höchstbeträge der Verhinderungspflege (künftig § 39b SGB XI) sind Teil dieses Betrags, kein zusätzliches Budget: je Kalenderjahr anteilig einsetzbar sind bis zu 1.100 Euro (Pflegegrad 2), 1.650 Euro (Pflegegrad 3), 2.375 Euro (Pflegegrad 4) und 3.000 Euro (Pflegegrad 5). Wer etwa bei Pflegegrad 2 die vollen 1.100 Euro für Ersatzpflege nutzt, hat noch bis zu 2.439 Euro für Pflegenotdienst und Kurzzeitpflege übrig.[10][13] Bei nahen Angehörigen ohne Erwerbsmäßigkeit gilt der bisherige Rahmen fort: der Pflegegeldbetrag des jeweiligen Pflegegrads für bis zu zwei Monate, notwendige Aufwendungen auf Nachweis darüber hinaus.[10] Die monatlichen Höchstbeträge der Tagespflege bleiben unverändert. Der Entlastungsbetrag wird dagegen neu gefasst: Pflegebedürftige mit Pflegegrad 2 bis 5 erhalten künftig bis zu 393 Euro je Kalendervierteljahr statt der bisherigen 131 Euro je Monat — zweckgebunden jetzt auch für Tages- oder Nachtpflege, Kurzzeitpflege und Leistungen ambulanter Pflegedienste. Wer am 31. Dezember 2026 bereits Pflegegrad 1 eingestuft war, kann den Entlastungsbetrag bis zum 30. Juni 2028 weiter nutzen (Bestandsschutz); neu eingestufte Pflegegrad-1-Personen gehen ab 2027 ohne Entlastungsbetrag aus — die Pflegebegleitung (§ 7c SGB XI neu) startet erst am 1. Juli 2028; im Übergangszeitraum erhalten sie zu Beginn der Pflegebedürftigkeit zusätzliche Beratungsbesuche.[13][15]
 Für Ihre heutige Planung zählt die geltende Rechtslage mit den hier zitierten Beträgen. Die Leistungs- und Unterstützungsbeträge der Pflegeversicherung sind dynamisiert: Sie steigen nach § 30 SGB XI in festgelegten Abständen, und das Bundesministerium für Gesundheit veröffentlicht die neuen Beträge im Bundesanzeiger.[7] Das PNOG setzt die für 2028 vorgesehene Dynamisierung aus; ab 2029 sind jährliche Anpassungen um die Inflation vorgesehen, und ab dem 1. Januar 2028 gelten erhöhte Pflegegeldbeträge von 356 Euro bei Pflegegrad 2, 608 Euro bei Pflegegrad 3, 809 Euro bei Pflegegrad 4 und 999 Euro bei Pflegegrad 5.[10] Prüfen Sie deshalb Beträge vor einer Entscheidung erneut gegen den aktuellen Stand.
 ## Transparenz und Grenzen
 Dieser Ratgeber wurde mit KI-Unterstützung aus öffentlich zugänglichen Quellen erarbeitet; Betreiber des Portals ist Tobias Batke. Alle Beträge und Paragraphen entsprechen den Abrufständen vom 15./18. Dezember 2026, Quellen mit Prüftag in der Quellenliste. Wir leisten keine Versicherungsberatung, prüfen keine Leistungsansprüche im Einzelfall und beraten nicht zur Auswahl eines Pflegedienstes oder einer Tagespflegeeinrichtung.
@@ -21205,13 +21273,14 @@ Nein. Eine vorherige Antragstellung vor Durchführung der Ersatzpflege ist nach 
 -  — https://dip21.bundestag.de/dip21/btd/21/096/2109687.pdf (geprueft 2026-12-15)
 -  — https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524 (geprueft 2026-12-15)
 -  — https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html (geprueft 2026-12-18)
--  — https://www.bundesrat.de/drs.html?id=727-26%28B%29 (geprueft 2026-12-18)
+-  — https://dserver.bundestag.de/brd/2026/0727-26B.pdf (geprueft 2026-12-21)
 -  — https://dserver.bundestag.de/brd/2026/0727-2-26.pdf (geprueft 2026-12-18)
+-  — https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog (geprueft 2026-12-22)
 
 ### https://zuhausebleiben-kompass.de/wanne-zur-dusche.html
 # Wanne zur Dusche umbauen: So prüfen Sie Lösung und Angebot
 Wannentausch verständlich planen: Varianten vergleichen, offene Baufragen klären und Angebote prüfen. Mit Förderorientierung aus SGB XI, BMG und KfW.
-Quellenstand: 2026-12-14
+Quellenstand: 2026-12-21
 W
 e
 n
@@ -21756,7 +21825,7 @@ Als vorsichtige Planungsempfehlung sollten Sie Kostenvoranschlag und Bedarf vor 
 - Förderentscheidung und bewilligten Umfang vor der Finanzierungsplanung lesen.
 - Auch nicht bezuschusste Wahlleistungen und mögliche Zusatzkosten berücksichtigen.
 ## KfW und Mietwohnung vor dem Auftrag klären
-Am 14. Dezember 2026 zeigt die direkt geprüfte KfW-Seite zu 455-B einen Antragstopp wegen ausgeschöpfter Mittel. Bereits gestellte Anträge werden bearbeitet und erteilte Zusagen bleiben reserviert. Eine neue Antragstellung 2027 wäre von erneuten Bundesmitteln abhängig.[2] Ein älterer Ratgeber oder Suchtreffer mit offener Förderung ist deshalb keine verlässliche Zusage.
+Am 21. Dezember 2026 zeigt die direkt geprüfte KfW-Seite zu 455-B einen Antragstopp wegen ausgeschöpfter Mittel. Bereits gestellte Anträge werden bearbeitet und erteilte Zusagen bleiben reserviert. Eine neue Antragstellung 2027 wäre von erneuten Bundesmitteln abhängig.[2] Ein älterer Ratgeber oder Suchtreffer mit offener Förderung ist deshalb keine verlässliche Zusage.
 KfW 159 bietet einen rückzahlbaren Kredit bis zu 50.000 Euro je Wohneinheit über einen Finanzierungspartner. Im regulären Ablauf sprechen Sie vor Lieferungs- oder Leistungsverträgen mit diesem Partner und starten nach Zusage.[3] Dieselbe Maßnahme darf nach den Produktbedingungen nicht bereits über die Pflegeversicherung gefördert werden; für verschiedene Maßnahmen nennt die KfW eine Ausnahme.[3] Lassen Sie sich eine geplante Zuordnung bestätigen, statt Zuschuss und Kredit für denselben Wannentausch einfach zusammenzurechnen.
 In einer Mietwohnung sollten Sie den geplanten Eingriff und die Zustimmung schriftlich klären. § 554 BGB enthält einen Anspruch auf Erlaubnis bestimmter Veränderungen für Menschen mit Behinderungen, aber auch eine Zumutbarkeitsgrenze.[5] Wir beurteilen Ihren Einzelfall nicht rechtlich. Besprechen Sie zudem Kostenverantwortung und einen möglichen späteren Rückbau.
 ## Abnahmecheck: Bleibt die neue Dusche im Alltag nutzbar?
@@ -21778,10 +21847,10 @@ Eine vollständige Kostenübernahme ist nicht zugesichert. § 40 Absatz 4 SGB XI
 ### FAQ: Soll ich mit dem Antrag bis nach dem Einbau warten?
 Unser vorsichtiger Rat ist, Pflegekasse und Finanzierungspartner vor dem Auftrag einzubeziehen. Bei KfW 159 beschreibt der reguläre Ablauf das Gespräch vor Vertragsabschluss und den Start nach Zusage.[3] Das Verfahren der Pflegekasse klären Sie dort gesondert; die KfW-Regel ist keine allgemeine Regel für alle Fördergeber.
 ## Quellen
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
--  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/ (geprueft 2026-12-14)
--  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/ (geprueft 2026-12-14)
--  — https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/ (geprueft 2026-12-21)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/ (geprueft 2026-12-21)
+-  — https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung (geprueft 2026-12-21)
 -  — https://www.gesetze-im-internet.de/bgb/__554.html (geprueft 2026-10-19)
 
 ### https://zuhausebleiben-kompass.de/wohnberatung-anlaufstellen.html
@@ -21855,7 +21924,7 @@ Ja. Die Bundesfachstelle Barrierefreiheit nennt den Verein Barrierefrei Leben, d
 ### https://zuhausebleiben-kompass.de/wohnumfeldverbesserung-beantragen.html
 # Zuschuss für wohnumfeldverbessernde Maßnahmen beantragen
 Pflegekassen-Zuschuss für Wohnraumanpassung beantragen: 4.180 Euro je Maßnahme, Fristen, Unterlagen-Checkliste und typische Ablehnungsgründe.
-Quellenstand: 2026-12-14
+Quellenstand: 2026-12-21
 D
 i
 e
@@ -22383,6 +22452,10 @@ Fiktives Beispiel, kein Marktpreis: Angenommen, zwei Fachbetriebe kalkulieren de
 Für Wohngruppen rechnet das Bundesgesundheitsministerium vor: Wohnen acht pflegebedürftige Personen zusammen, kann der Zuschuss bis zu viermal 4.180 Euro, also bis zu 16.720 Euro, betragen — verteilt auf acht Personen wären das bis zu 2.090 Euro je Person.[2]
 Vom Steuerweg abgesehen, den der Ratgeber „Treppenlift steuerlich absetzen“ für Badumbau und Treppenlift beschreibt, bleibt der Pflegekassen-Zuschuss der wichtigste Eigenheim-Topf für die Wohnraumanpassung. Beachten Sie die Wechselwirkung: Öffentlich geförderte Maßnahmen sind von der Handwerkerleistung nach § 35a EStG ausgeschlossen — dieser Zusammenhang ist im Steuer-Ratgeber mit Gesetzeszitat dokumentiert.
 Ob Ihr Vorhaben als Badumbau bewilligt wird, hängt von der beschriebenen Alltagshürde ab. Wie Sie Bedarf, Planungsmaße und Angebote strukturieren, bevor Sie einen Auftrag vergeben, zeigt der Ratgeber [barrierefreies Bad umbauen](/bad-umbau-barrierefrei.html).
+## Barrierefrei umbauen — KfW und Pflegekasse zusammen nutzen
+Wer die gesamte Wohnung altersgerecht und ohne Barrieren umbauen will, rechnet typischerweise mit zwei Töpfen: dem Wohnumfeld-Zuschuss der Pflegekasse und der KfW-Förderung. Der Pflegekassen-Zuschuss bleibt der Kern — bis zu 4.180 Euro je Maßnahme als Ermessensleistung für die Pflegegrade 1 bis 5, subsidiär und begrenzt auf die tatsächlichen Kosten.[1][2] Den Rest finanzieren Sie privat; dafür steht KfW 159 bereit: ein rückzahlbarer Kredit von bis zu 50.000 Euro je Wohneinheit zur Barrierereduzierung, beantragt über einen Finanzierungspartner und unter dem Vorbehalt verfügbarer Haushaltsmittel.[12]
+Der Investitionszuschuss 455-B ist daneben kein verfügbarer Topf: Die KfW-Produktseite meldete bei direktem Abruf am 21. Dezember 2026, dass neue Anträge wegen ausgeschöpfter Fördermittel nicht mehr möglich sind. Bereits gestellte Anträge werden weiter bearbeitet, erteilte Zusagen bleiben reserviert; ein möglicher Neustart 2027 steht unter der Voraussetzung neuer Bundesmittel.[11] Planen Sie den unbewilligten Zuschuss nicht fest ein.
+Beide Wege lassen sich nicht beliebig stapeln: KfW 159 schließt Maßnahmen aus, die über die soziale Pflegeversicherung oder private Pflege-Pflichtversicherung gefördert werden; als Ausnahme nennt die KfW verschiedene Maßnahmen, etwa den Badumbau über die Pflegeversicherung und den Treppenlift über den Kredit.[12] Die sichere Lesart: verschiedene Maßnahmen auf verschiedene Töpfe verteilen — nicht dieselbe Maßnahme doppelt fördern lassen. KfW 159 verlangt zudem die Ausführung durch ein Fachunternehmen, Eigenleistungen sind nicht förderfähig, und der Ablauf sieht vor, mit dem Finanzierungspartner erst vor Abschluss von Lieferungs- oder Leistungsverträgen zu sprechen und Verträge nach der Zusage zu schließen.[12] Den Förderstatus im Detail beschreibt der Ratgeber [Treppenlift-Zuschuss: Pflegekasse & KfW](/treppenlift-zuschuss.html).
 ## Transparenz und Grenzen
 Dieser Ratgeber gibt eine allgemeine Orientierung nach dem Gesetzestext, dem Bundesgesundheitsministerium, der Verbraucherzentrale und publicly verfügbaren Kassenunterlagen (Stand: 2. November 2026). Er ist keine Rechts-, Steuer- oder Pflegeberatung und kann keine Bewilligung zusagen: Der Zuschuss ist eine Ermessensleistung, und Kassen können im Einzelfall abweichende Formulare und Verfahren nutzen — die zitierten Formularauszüge stammen von einer konkreten Ersatzkasse als Beispiel.
 Herausgegeben von Tobias Batke (Betreiber), erstellt mit KI-Unterstützung und redaktionell geprüft. Wir vermitteln keine Angebote und sammeln keine Antragsdaten. Alle Belege mit Abrufdatum finden Sie im Quellenverzeichnis.
@@ -22399,8 +22472,8 @@ Lassen Sie sich die Gründe schriftlich geben und prüfen Sie den Bescheid. Gege
 ### FAQ: Zählt die 4.180-Euro-Grenze pro Handwerkerrechnung?
 Nein, die Grenze gilt je Maßnahme, nicht je Rechnung.[1] Ein Duschumbau mit mehreren Gewerken ist eine Maßnahme. Parallel auf Basis desselben Hilfebedarfs genehmigte Maßnahmen werden ebenfalls als eine Maßnahme gewertet.[4] Bei mehreren Pflegebedürftigen in einer Wohnung greift der Gesamtbetrag von 16.720 Euro mit anteiliger Aufteilung.[1]
 ## Quellen
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
--  — https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
+-  — https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung (geprueft 2026-12-21)
 -  — https://www.verbraucherzentrale.de/sites/default/files/2021-09/wohnumfeldverbessernde_massnahmen_bevollmaechtigter.pdf (geprueft 2026-11-02)
 -  — https://www.meine-pflegekasse.de/fileadmin/Dokumente/Formulare/Pflege/antrag-pflege-wohnumfeldmassnahme-mkk.pdf (geprueft 2026-11-02)
 -  — https://www.gkv-spitzenverband.de/media/dokumente/krankenversicherung_1/hilfsmittel/fortschreibungen_aktuell/12_2025/2025_12_11_Produktgruppe_33_Toilettenhilfen.pdf (geprueft 2026-11-02)
@@ -22409,6 +22482,8 @@ Nein, die Grenze gilt je Maßnahme, nicht je Rechnung.[1] Ein Duschumbau mit meh
 -  — https://www.dak.de/dak/ihr-anliegen/pflege/wohnraumanpassung/wie-stelle-ich-einen-antrag-auf-wohnraumanpassung_21390 (geprueft 2026-11-02)
 -  — https://www.aok.de/pk/pflegeleistungen/wohnraumanpassungen-und-barrierefreiheit/ (geprueft 2026-11-02)
 -  — https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99106013080001 (geprueft 2026-11-02)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/ (geprueft 2026-12-21)
+-  — https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/ (geprueft 2026-12-21)
 
 ### https://zuhausebleiben-kompass.de/wohnung-anpassen-nach-krankenhausentlassung.html
 # Wohnung nach der Krankenhausentlassung anpassen: die drei Zeithorizonte
@@ -22479,7 +22554,7 @@ Kurzzeitpflege steht Pflegegraden 2 bis 5 zu [9]. Ohne Pflegegrad laufen Wohnrau
 -  — https://www.gesetze-im-internet.de/sgb_11/__18c.html (geprueft 2026-11-12)
 -  — https://www.gesetze-im-internet.de/sgb_11/__18.html (geprueft 2026-11-12)
 -  — https://www.gesetze-im-internet.de/sgb_11/__7a.html (geprueft 2026-11-12)
--  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-14)
+-  — https://www.gesetze-im-internet.de/sgb_11/__40.html (geprueft 2026-12-21)
 -  — https://www.gesetze-im-internet.de/sgb_11/__42.html (geprueft 2026-11-12)
 -  — https://gesund.bund.de/entlassung-aus-dem-krankenhaus (geprueft 2026-11-12)
 -  — https://verbraucherzentrale.de/wissen/gesundheit-pflege/aerztinnen-und-kliniken/krankenhaus-was-kommt-danach-entlassmanagement-unterstuetzt-101021 (geprueft 2026-11-12)

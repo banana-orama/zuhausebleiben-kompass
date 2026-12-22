@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" role="img" aria-label="Diagramm: der Überbrückungsbetrag ist ein gemeinsamer Jahres-Topf von bis zu 3.539 Euro für Pflegegrade 2 bis 5. Drei Wege führen aus dem Topf: Akut-Notdienst ab 2028, Verhinderungspflege mit Staffel je Pflegegrad und Kurzzeitpflege mit acht Wochen pro Jahr.">
+  <defs>
+    <style>
+      .hdr { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; fill: #1e2a24; }
+      .muted { fill: #5a6b60; }
+      .accent { fill: #2e6b4f; }
+    </style>
+  </defs>
+
+  <!-- Kopfbereich -->
+  <rect x="20" y="16" width="940" height="66" rx="10" fill="#f5f7f4" stroke="#d8ded6"/>
+  <text class="hdr" x="40" y="46" font-size="21" font-weight="700">Überbrückungsbetrag ab 2027: die Topf-Struktur</text>
+  <text class="hdr muted" x="40" y="70" font-size="14">§ 39 SGB XI in der Fassung des Pflegeneuordnungsgesetzes (beschlossen am 18.12.2026)</text>
+
+  <!-- Topf-Band -->
+  <rect x="40" y="106" width="900" height="92" rx="12" fill="#eef4ef" stroke="#2e6b4f" stroke-width="2"/>
+  <text class="hdr accent" x="60" y="138" font-size="14" font-weight="600" letter-spacing="1">DER TOPF</text>
+  <text class="hdr" x="60" y="176" font-size="26" font-weight="700">bis zu 3.539 Euro je Kalenderjahr</text>
+  <text class="hdr muted" x="920" y="176" font-size="15" text-anchor="end">Pflegegrade 2 bis 5, häusliche Pflege</text>
+
+  <!-- Weg 1: Akut-Notdienst -->
+  <rect x="40" y="228" width="290" height="212" rx="10" fill="#ffffff" stroke="#c9d3ca"/>
+  <circle cx="66" cy="256" r="15" fill="#2e6b4f"/>
+  <text x="66" y="262" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="system-ui, sans-serif">1</text>
+  <text class="hdr" x="90" y="262" font-size="16" font-weight="700">Akut-Notdienst (§ 39a)</text>
+  <text class="hdr" x="60" y="292" font-size="13.5">Notdienst der ambulanten Pflege,</text>
+  <text class="hdr" x="60" y="311" font-size="13.5">wenn häusliche Pflege zeitweise</text>
+  <text class="hdr" x="60" y="330" font-size="13.5">nicht sichergestellt werden kann</text>
+  <line x1="60" y1="346" x2="310" y2="346" stroke="#e3e9e3"/>
+  <text class="hdr" x="60" y="372" font-size="13.5" font-weight="600">Anspruch ab 1. Januar 2028</text>
+  <text class="hdr" x="60" y="391" font-size="13.5">Übergang bis 30.06.2028:</text>
+  <text class="hdr" x="60" y="410" font-size="13.5">Zustimmung der Pflegekasse</text>
+
+  <!-- Weg 2: Verhinderungspflege -->
+  <rect x="345" y="228" width="290" height="212" rx="10" fill="#ffffff" stroke="#c9d3ca"/>
+  <circle cx="371" cy="256" r="15" fill="#2e6b4f"/>
+  <text x="371" y="262" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="system-ui, sans-serif">2</text>
+  <text class="hdr" x="395" y="262" font-size="16" font-weight="700">Verhinderungspflege (§ 39b)</text>
+  <text class="hdr" x="365" y="292" font-size="13.5">Ersatzpflege ohne Vorab-Antrag,</text>
+  <text class="hdr" x="365" y="311" font-size="13.5">Erstattung bis Ende des Folgejahres</text>
+  <line x1="365" y1="346" x2="615" y2="346" stroke="#e3e9e3"/>
+  <text class="hdr" x="365" y="372" font-size="13.5" font-weight="600">Staffel je Pflegegrad:</text>
+  <text class="hdr" x="365" y="391" font-size="13.5">PG 2: 1.100 · PG 3: 1.650</text>
+  <text class="hdr" x="365" y="410" font-size="13.5">PG 4: 2.375 · PG 5: 3.000 Euro</text>
+
+  <!-- Weg 3: Kurzzeitpflege -->
+  <rect x="650" y="228" width="290" height="212" rx="10" fill="#ffffff" stroke="#c9d3ca"/>
+  <circle cx="676" cy="256" r="15" fill="#2e6b4f"/>
+  <text x="676" y="262" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="system-ui, sans-serif">3</text>
+  <text class="hdr" x="700" y="262" font-size="16" font-weight="700">Kurzzeitpflege (§ 42)</text>
+  <text class="hdr" x="670" y="292" font-size="13.5">Vollstationäre Versorgung auf Zeit,</text>
+  <text class="hdr" x="670" y="311" font-size="13.5">acht Wochen je Kalenderjahr</text>
+  <line x1="670" y1="346" x2="920" y2="346" stroke="#e3e9e3"/>
+  <text class="hdr" x="670" y="372" font-size="13.5" font-weight="600">pflegebedingte Aufwendungen</text>
+  <text class="hdr" x="670" y="391" font-size="13.5">über den Topf; das Pflegegeld</text>
+  <text class="hdr" x="670" y="410" font-size="13.5">wird in halber Höhe weitergewährt</text>
+
+  <!-- Status-Band -->
+  <rect x="20" y="464" width="940" height="76" rx="10" fill="#f5f7f4" stroke="#d8ded6"/>
+  <text class="hdr" x="40" y="494" font-size="13.5" font-weight="600">Status: beschlossen — Bundestag 11.12.2026, Bundesrat 18.12.2026 (kein Vermittlungsantrag)</text>
+  <text class="hdr muted" x="40" y="518" font-size="13">Amtliche BGBl-Verkündung ausstehend (Stand 22.12.2026); Wortlaut nach Drucksache 727/26. Schematische Redaktionsgrafik, keine Rechtsberatung.</text>
+</svg>

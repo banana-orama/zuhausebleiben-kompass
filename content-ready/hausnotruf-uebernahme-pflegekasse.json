@@ -25,12 +25,32 @@
         "Die folgende Zuordnung zeigt, was im Basistarif steckt und was Zusatzleistung bleibt:"
       ],
       "table": {
-        "headers": ["Leistung", "Basistarif (Zuschuss bis 27 €)", "Zusatzpaket"],
+        "headers": [
+          "Leistung",
+          "Basistarif (Zuschuss bis 27 €)",
+          "Zusatzpaket"
+        ],
         "rows": [
-          ["Bereitstellung des Geräts mit Funksender", "enthalten[1]", "—"],
-          ["Installation und Einweisung", "enthalten[1]", "—"],
-          ["24-Stunden-Erreichbarkeit der Notrufzentrale", "enthalten[1]", "—"],
-          ["Sturzsensor, GPS, Rauchmelder, Erinnerungsservice", "nicht enthalten", "privat zu zahlen[3]"]
+          [
+            "Bereitstellung des Geräts mit Funksender",
+            "enthalten[1]",
+            "—"
+          ],
+          [
+            "Installation und Einweisung",
+            "enthalten[1]",
+            "—"
+          ],
+          [
+            "24-Stunden-Erreichbarkeit der Notrufzentrale",
+            "enthalten[1]",
+            "—"
+          ],
+          [
+            "Sturzsensor, GPS, Rauchmelder, Erinnerungsservice",
+            "nicht enthalten",
+            "privat zu zahlen[3]"
+          ]
         ],
         "note": "Zuordnung nach Verbraucherzentrale-Basistarifliste und mkk-Komfortangabe, abgerufen 15.12.2026. Die Zusatzfunktionen eines konkreten Anbieters weichen ab — prüfen Sie die Aufteilung im Angebot, bevor Sie unterschreiben."
       }
@@ -56,7 +76,7 @@
     {
       "heading": "Wo steht das rechtlich?",
       "paragraphs": [
-        "Die rechtliche Grundlage ist der Pflegehilfsmittel-Anspruch nach § 40 Absatz 1 SGB XI: Pflegebedürftige haben Anspruch auf Versorgung mit Pflegehilfsmitteln, die zur Erleichterung der Pflege beitragen oder eine selbständigere Lebensführung ermöglichen — der Hausnotruf dient genau dieser selbständigeren Lebensführung.[7] Die Pflegekasse kann die Notwendigkeit dabei in geeigneten Fällen unter Beteiligung einer Pflegefachperson oder des Medizinischen Dienstes überprüfen lassen — die Prüfung selbst ist damit ausdrücklich im Gesetz vorgesehen.[7] Die organisatorische Seite regelt § 78 SGB XI: Der Spitzenverband Bund der Pflegekassen schließt mit den Leistungserbringern Verträge über die Versorgung mit Pflegehilfsmitteln, und die Kassen versorgen über diese Verträge.[5][8] Kauft oder leihen Sie außerhalb einer Leihversorgung, greift das Zuzahlungsregime des § 40: zehn vom Hundert, höchstens 25 Euro je Pflegehilfsmittel.[7] Nicht zu verwechseln ist der Basistarif-Zuschuss mit dem Entlastungsbetrag nach § 45b SGB XI: Bis zum 31. Dezember 2026 beträgt er bis zu 131 Euro monatlich und steht allen Pflegebedürftigen in häuslicher Pflege zu. Der Entlastungsbetrag ist zweckgebunden und listet den Hausnotruf weder in der geltenden noch in der künftigen Fassung als Verwendung — er ersetzt den Pflegekassen-Zuschuss nicht.[9] Ab dem 1. Januar 2027 fasst das Pflegeneuordnungsgesetz den Entlastungsbetrag neu: bis zu 393 Euro je Kalendervierteljahr, aber nur noch für Pflegegrade 2 bis 5 — die Jahresobergrenze von 1.572 Euro bleibt gleich.[11][12] Wer am 31. Dezember 2026 bereits Pflegegrad 1 eingestuft war, kann den Entlastungsbetrag übergangsweise bis zum 30. Juni 2028 weiter nutzen (Übergangsregelung nach § 144 Absatz 8 SGB XI), innerhalb dieser Zeit auch für Pflegedienstleistungen im Bereich der Selbstversorgung; neu eingestufte Pflegegrad-1-Personen erhalten stattdessen die Pflegebegleitung als Beratungs- und Koordinierungsleistung.[11]"
+        "Die rechtliche Grundlage ist der Pflegehilfsmittel-Anspruch nach § 40 Absatz 1 SGB XI: Pflegebedürftige haben Anspruch auf Versorgung mit Pflegehilfsmitteln, die zur Erleichterung der Pflege beitragen oder eine selbständigere Lebensführung ermöglichen — der Hausnotruf dient genau dieser selbständigeren Lebensführung.[7] Die Pflegekasse kann die Notwendigkeit dabei in geeigneten Fällen unter Beteiligung einer Pflegefachperson oder des Medizinischen Dienstes überprüfen lassen — die Prüfung selbst ist damit ausdrücklich im Gesetz vorgesehen.[7] Die organisatorische Seite regelt § 78 SGB XI: Der Spitzenverband Bund der Pflegekassen schließt mit den Leistungserbringern Verträge über die Versorgung mit Pflegehilfsmitteln, und die Kassen versorgen über diese Verträge.[5][8] Kauft oder leihen Sie außerhalb einer Leihversorgung, greift das Zuzahlungsregime des § 40: zehn vom Hundert, höchstens 25 Euro je Pflegehilfsmittel.[7] Nicht zu verwechseln ist der Basistarif-Zuschuss mit dem Entlastungsbetrag nach § 45b SGB XI: Bis zum 31. Dezember 2026 beträgt er bis zu 131 Euro monatlich und steht allen Pflegebedürftigen in häuslicher Pflege zu. Der Entlastungsbetrag ist zweckgebunden und listet den Hausnotruf weder in der geltenden noch in der künftigen Fassung als Verwendung — er ersetzt den Pflegekassen-Zuschuss nicht.[9] Ab dem 1. Januar 2027 fasst das Pflegeneuordnungsgesetz den Entlastungsbetrag neu: bis zu 393 Euro je Kalendervierteljahr, aber nur noch für Pflegegrade 2 bis 5 — die Jahresobergrenze von 1.572 Euro bleibt gleich.[11][12] Wer am 31. Dezember 2026 bereits Pflegegrad 1 eingestuft war, kann den Entlastungsbetrag übergangsweise bis zum 30. Juni 2028 weiter nutzen (Übergangsregelung nach § 144 Absatz 8 SGB XI), innerhalb dieser Zeit auch für Pflegedienstleistungen im Bereich der Selbstversorgung; neu eingestufte Pflegegrad-1-Personen gehen ab 2027 ohne Entlastungsbetrag aus — die Pflegebegleitung startet erst am 1. Juli 2028; bis dahin erhalten sie im Übergangszeitraum zusätzliche Beratungsbesuche.[11][13]"
       ]
     },
     {
@@ -89,7 +109,7 @@
     },
     {
       "question": "Gilt der Entlastungsbetrag ab 2027 für Pflegegrad 1?",
-      "answer": "Ab dem 1. Januar 2027 richtet sich der Entlastungsbetrag nach § 45b SGB XI nur noch an Pflegegrade 2 bis 5, dann mit bis zu 393 Euro je Kalendervierteljahr.[11] Wer am 31. Dezember 2026 bereits Pflegegrad 1 eingestuft war, kann den Betrag übergangsweise bis zum 30. Juni 2028 weiter nutzen; neu eingestufte Pflegegrad-1-Personen erhalten stattdessen die Pflegebegleitung als Beratungs- und Koordinierungsleistung.[11] Den Hausnotruf nennt die Zweckbindung auch künftig nicht — der direkte Weg bleibt der 27-Euro-Zuschuss Ihrer Pflegekasse aus den Abschnitten oben."
+      "answer": "Ab dem 1. Januar 2027 richtet sich der Entlastungsbetrag nach § 45b SGB XI nur noch an Pflegegrade 2 bis 5, dann mit bis zu 393 Euro je Kalendervierteljahr.[11] Wer am 31. Dezember 2026 bereits Pflegegrad 1 eingestuft war, kann den Betrag übergangsweise bis zum 30. Juni 2028 weiter nutzen; neu eingestufte Pflegegrad-1-Personen gehen ab 2027 ohne Entlastungsbetrag aus — die Pflegebegleitung startet erst am 1. Juli 2028; bis dahin erhalten sie im Übergangszeitraum zusätzliche Beratungsbesuche.[11][13] Den Hausnotruf nennt die Zweckbindung auch künftig nicht — der direkte Weg bleibt der 27-Euro-Zuschuss Ihrer Pflegekasse aus den Abschnitten oben."
     }
   ],
   "sources": [
@@ -152,6 +172,11 @@
       "title": "Deutscher Bundesrat: Beschluss zu TOP 50, 1071. Sitzung am 18. Dezember 2026 — kein Vermittlungsantrag zum Pflegeneuordnungsgesetz (Drucksache 727/26(B))",
       "url": "https://www.bundesrat.de/drs.html?id=727-26%28B%29",
       "checked_at": "2026-12-21"
+    },
+    {
+      "title": "BMG: FAQ zum Pflegeneuordnungsgesetz (Pflegebegleitung ab 1. Juli 2028, zusätzliche Beratungsbesuche für Pflegegrad 1 im Übergangszeitraum)",
+      "url": "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog",
+      "checked_at": "2026-12-22"
     }
   ],
   "image": {
