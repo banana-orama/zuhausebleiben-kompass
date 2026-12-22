@@ -20,9 +20,9 @@ FOE = "/treppenlift-foerderung-ohne-pflegegrad.html"
 
 POSITIVE = {
     VP: [
-        "Der Bundesrat hat dem Gesetz am 18. Dezember 2026 zugestimmt",
+        "Der Bundesrat hat das Gesetz am 18. Dezember 2026 passieren lassen",
         "Was sich zum 1. Januar 2027 ändert",
-        "begleitenden Entschließung",
+        "begleitende Entschließung",
     ],
     FOE: [
         "Zustimmung des Bundesrates am 18. Dezember 2026",
@@ -40,7 +40,7 @@ ABSENCE = {
     ],
 }
 SOURCE_URL = "bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html"
-LLMS_NEEDLE = "Der Bundesrat hat dem Gesetz am 18. Dezember 2026 zugestimmt"
+LLMS_NEEDLE = "Der Bundesrat hat das Gesetz am 18. Dezember 2026 passieren lassen"
 SITEMAP_LOCS_MIN = 69  # Flip fuegt keine Seiten hinzu; nur Gleichstand erzwingen
 
 fails = []
