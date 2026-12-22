@@ -2030,3 +2030,9 @@ Keine Zeile für /treppenlift-kosten.html (**6. Null-Fenster**), /hausnotruf-kue
 5. **Datenbild-Posten für die nächste Woche: 4 konsekutive Null-Tage am Fenstertail (17.12–20.12), letzte Imp 16.12.** Folge: die Gerätekosten-Spalte (c4581aa, live 17.12) und die Verbreiterung (8aa045f, committed 20.12) sind im Datenbild noch gar nicht lesbar — Erfolgsmessung erst ab Fenstern mit Imp-Tagen ab 21.12 (wenn die Null-Serie kein Datenliefer-Problem ist: bei nächster Gelegenheit 1–2 Tage rückwärts in der GSC-UI gegenprüfen, zusammen mit (b)). /bad-umbau Bestwert-Ø 39.86 bei Imp-Rückgang 11 → 7: über 2–3 Fenster lesen, kein Edit.
 
 (Pull-Rohdaten: research/evidence/gsc-221226/ — q/p/qp + Treppenlift-/Kündigungs-Filter je Fenster+60d + Datum-Dimension, direkte cURL-Pulls; uncommitted wie gehabt, nicht Teil dieses Commits.)
+
+## 22.12 Nachtrag (milo): Null-Tail-Diagnose abgeschlossen — API-Daily-Probe
+- Date-Dimension-Pull 09.12–21.12 (quota gen-lang-client-0840820042): **17.–20.12 sind echte Null-Tage** (Zeilen vorhanden mit imp:0 — kein Delivery-Lag, bei Lag wären die Tage abwesend). 12.12–16.12: 2–7 Imp/Tag; 09.–11.12: 2/3/5.
+- Deutung: eigentumsweite Null-Serie ab exakt dem 17.12-Deploy-Tag — entweder saisonales Demand-Tief (Vorweihnachten, Senior-Care-Nische plausibel) oder Serving-Rückzug. Positionen der verbliebenen Zeilen stabil (paket 7.0, bad-umbau 14.5) → kein Positions-Crash.
+- 21.12 fehlt in der Antwort (üblicher 1–2-Tage-Lag für den jüngsten Tag) — Re-Check morgen.
+- Konsequenz für Gate 1 (15.01): Trend bestätigt Fail-Kurs, außer die Serie erholt sich oder die GSC-UI-Diagnose findet einen Index-Defekt.
