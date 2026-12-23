@@ -2036,3 +2036,85 @@ Keine Zeile für /treppenlift-kosten.html (**6. Null-Fenster**), /hausnotruf-kue
 - Deutung: eigentumsweite Null-Serie ab exakt dem 17.12-Deploy-Tag — entweder saisonales Demand-Tief (Vorweihnachten, Senior-Care-Nische plausibel) oder Serving-Rückzug. Positionen der verbliebenen Zeilen stabil (paket 7.0, bad-umbau 14.5) → kein Positions-Crash.
 - 21.12 fehlt in der Antwort (üblicher 1–2-Tage-Lag für den jüngsten Tag) — Re-Check morgen.
 - Konsequenz für Gate 1 (15.01): Trend bestätigt Fail-Kurs, außer die Serie erholt sich oder die GSC-UI-Diagnose findet einen Index-Defekt.
+
+---
+
+## 2026-12-23 — Fenster 2026-12-13 bis 2026-12-21
+
+Pull: 23.12.2026 12:00 CET, direkte cURL-Pulls (ADC-Token, Quota-Projekt gen-lang-client-0840820042, HTTP 200; CLOUDSDK_PYTHON-Fix aktiv; Token im 1. Versuch). 10 Query-Zeilen (rowLimit 25 NICHT erreicht — Pull vollständig), 10 query+page-Zeilen, 2 Seiten-Zeilen. **14 Imp (Query-Summe) / 16 Imp (Seiten-Summe) / 0 Clicks — 23. Null-Click-Fenster in Folge.** Date-Dimension 13.12–21.12: 16 Imp gesamt (Differenz 2 wie gehabt — anonyme/Long-Tail-Zeilen unterhalb der Top-25-Kante); Sliding-Fenster (Date-Dimension) 18 → 16 (12.12 raus mit 3 Imp, 21.12 rein mit 1 Imp).
+
+### Re-Check Null-Tail (Nachtrag 22.12 abgeschlossen)
+
+- **21.12 ist zurück im Datenbild: 1 Imp / 0 Clicks** — die API-Daily-Probe vom 22.12 bestätigt sich: kein Delivery-Lag (Tage sind mit Zeilen vorhanden), die Null-Serie 17.–20.12 bleibt auf exakt 4 Tage begrenzt. 22.12 fehlt wie üblich (1–2-Tage-Lag).
+- Die 1 Imp des 21.12 ist **query-anonym** (date+query-Pull für 21.12: 0 Zeilen — unterhalb der Listing-Schwelle): Attribution auf die Gerätekosten-Spalte (c4581aa) oder die Verbreiterung (8aa045f) nicht möglich.
+- Deutung vom 22.12 (saisonales Demand-Tief ODER Serving-Rückzug) bleibt offen — aber die Serie hat sich am 21.12 teilweise erholt; Positionen der verbliebenen Zeilen unverändert stabil (paket 7.0, bad-umbau 14.5) → kein Positions-Crash. Messbänder der frischen Deploys bleiben erst ab Imp-Tagen ≥ 21.12 lesbar; bei fortgesetzten 0–1-Imp-Tagen steht der Gate-1-Fail-Kurs (15.01).
+
+### Top-Queries
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| barrierefreier badumbau | 2 | 72.0 | 0 |
+| barrierefreies bad umbau | 2 | 14.5 | 0 |
+| hausnotrufknopf kosten | 2 | 71.5 | 0 |
+| patronus-uhr kosten | 2 | 64.0 | 0 |
+| badumbau | 1 | 64.0 | 0 |
+| badumbau barrierefrei | 1 | 20.0 | 0 |
+| hausnotruf paket | 1 | 7.0 | 0 |
+| hausnotrufdienst kosten | 1 | 90.0 | 0 |
+| kosten malteser hausnotruf | 1 | 85.0 | 0 |
+| vergleich hausnotruf | 1 | 50.0 | 0 |
+
+### Top-Seiten
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| /hausnotruf-kosten-anbieter-vergleich.html | 10 | 59.20 | 0 |
+| /bad-umbau-barrierefrei.html | 6 | 42.83 | 0 |
+
+Keine Zeile für /treppenlift-kosten.html (**7. Null-Fenster**), /hausnotruf-kuendigen.html (0 qp/page, Fenster+60d) und / (10. Fenster ohne /-Zeile).
+
+### NEUE Queries
+
+**Keine neuen Queries** — alle 10 Zeilen stehen in der Historie (skriptverifiziert, normalisiert (lowercase+NFKD) gegen die Gesamtdatei). Zeilenrechnung vs. 22.12-Fenster: 11 − 1 + 0 = 10 ✓. Rausgefallen (1 Zeile/2 Imp): **„hausnotruf ab pflegegrad 1"** (war 6 konsekutive Messungen exakt 2/74) — die PG-Familie ist damit komplett aus dem Fenster (PG2 bereits 3 Fenster abwesend, „kostenübernahme hausnotruf" 2 Fenster).
+
+### Bewegung im Verlauf (Fenster übergreifend)
+
+- **„barrierefreies bad umbau" exakt 2/14.5 — 2. konsekutive Band-Messung: die 22.12-Bestätigungsregel FEUERT** („bei Bestätigung in der 2. Messung H2-/Anchor-Check gegen das ADAC-Muster, dann Neu-Bewertung nach der 17.12-Regel"). Erste Abfolge zweier ≤-20-Messungen einer Bad-Query seit der 14.0-Ära des Compounds. Der H2-/Anchor-Check ist als **Content-Slot-Eingriff gebucht — NICHT in diesem Job** (siehe Empf. 1); bei der Abwägung gilt die 2796d83-Erfahrung (Band schlug ohne messbare Wirkung ein).
+- **„badumbau barrierefrei" 2/21.0 → 1/20.0 — erste Messung ≤ 20 seit der 14.0-Ära** (Positions-Reihe 14.0×4 → 55.5×3 → 97.0 → 59.5 → 46.3×2 → 21.0×6 → 20.0). Die 17.12-Neu-Bewertungs-Regel („stabil ≤ 20 über 2 Fenster") steht jetzt bei **Messung 1 von 2** → kein Edit heute; Band führen. 1-Imp-Sample — Extremvolatilität auf schrumpfender Basis bleibt möglich (16./17.12-Muster).
+- „hausnotruf paket" exakt 1/7.0 — **9. konsekutive Page-1-Messung**; Paket-FAQ-Buchung (3+ Imp) weiter nicht erfüllt; 1-Imp-Regel.
+- Head-Term „badumbau" exakt 1/64.0 — <50-Kriterium weiter nicht erfüllt, Band bleibt geschlossen (12.12-Regel).
+- Geräte-/Knopf-Familie exakt konstant 4 Imp/Fenster („hausnotrufknopf kosten" 2/71.5, „patronus-uhr kosten" 2/64; kumuliert 24 über 7 Fenster). Lesbar post-live (c4581aa) weiterhin nicht: das Fenster enthält nur Null-Tage (17.–20.12) plus 21.12 mit 1 query-anonymen Imp — keine Gerätekosten-Attribution möglich.
+- **9 von 10 Zeilen exakt konstant (imp+pos, skriptverifiziert)**, einzige Bewegung „badumbau barrierefrei" — drittes quasi-statisches Fenster in Folge bei noch kleinerer Basis.
+- Cluster-Summen: Hausnotruf-Space 6 Zeilen/8 Imp (Vortag 7/10), Bad-Space 4 Zeilen/6 Imp (Vortag 4/7), Treppenlift 0/0 (7. Null-Fenster), Homepage 0 (10. Fenster ohne /-Zeile).
+- Seiten: /hausnotruf-vergleich 11/60.18 → 10/59.20 (Imp-Rückgang, Ø weiter im unteren Band); /bad-umbau 7/39.86 → 6/42.83 — **Reihen-Bestwert-Ø 39.86 vom 22.12 bleibt stehen**, Imp-Fundament schrumpft weiter (11 → 7 → 6). qp-Zuordnung sauber: alle 4 Bad-Zeilen 6 qp-Imp = 6 Seiten-Imp exakt; 6 Hausnotruf-Zeilen 8 qp-Imp bei 10 Seiten-Imp (2 anonyme Imps, konsistent mit der Date-Dimension-Differenz).
+
+### Treppenlift-Diagnose (7. Null-Fenster)
+
+- qp-Filter UND page-only-Filter für /treppenlift-kosten.html im Fenster (13.12.–21.12.): **0 Zeilen — 7. Null-Fenster in Folge.** Bedingung (a) der 07.12-Regel (~2 Wochen nahe-0) seit dem 20.12-Run vollständig erfüllt.
+- 60d (24.10.–21.12.): 5 qp-Zeilen/7 Imp — **identisches Bild** zu den Diagnosen 14.–22.12.: „treppenlift kostenrechner" weiter nur die alte 1/18.0-Einzelzeile aus dem 21.–26.11.-Band, „treppenlift wartung kosten" 2/66, „treppenlift-wartung kosten" 2/64.5, „treppenlift abbauen kosten" 1/76, „kosten für treppenlift" 1/72. Keine neuen Zeilen, kein Strukturwechsel.
+- „treppenlift kostenrechner" **18. Fenster** ohne eigenen Imp-Nachweis des Rechner-Blocks (30.11.).
+- Restblocker unverändert: **(b) GSC-UI-Index-Diagnose bleibt an das fehlende Vault-Login gebunden** — die vorbereitete Umplanung (Wartung/Rückbau-FAQ, SERP-Struktur vom 18.12 dokumentiert) feuert erst mit (b); kein Edit.
+
+### Kündigungs-Messung (Kopierblock live 14.12, 8f9660f)
+
+- qp-Filter UND page-only-Filter für /hausnotruf-kuendigen.html im Fenster UND je 60d (24.10.–21.12.): **jeweils 0 Zeilen — 6. voll lesbare negative Messung in Folge**, die Seite bleibt impressionslos. On-Page-Basis unverändert (14.12-Diagnose); weitere On-Page-Aktionen ohne Index-Diagnose blind — offener Posten bleibt die GSC-UI-Diagnose (beide Null-Seiten in derselben Sitzung, Homepage-Abdeckung mitlesen).
+
+### Page-2-Chancen (Impressionen > 5 UND Position 11-30)
+
+**Keine Zeile erfüllt den Filter** (Imp>5 ∧ Pos 11-30) — Grenzfälle (Position im Zielband, Imps ≤ 5):
+
+- Grenzfall: **„barrierefreies bad umbau"** — 2 Imp, Pos 14.5 (2. konsekutive Band-Messung — Bestätigungsregel gefeuert, siehe Empf. 1)
+- Grenzfall: „badumbau barrierefrei" — 1 Imp, Pos 20.0 (1. Messung im ≤20-Band seit der 14.0-Ära; Neu-Bewertung erst bei Bestätigung)
+- Über dem Band (1-Imp-Sample): „hausnotruf paket" 1/7.0 (9. Messung)
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-23 — web_search-Kompositions-Proxys, KEIN Google-Rangbild)
+
+1. **„barrierefreies bad umbau" (2/14.5, Bestätigungsmessung): H2-/Anchor-Check gegen das ADAC-/Förder-Muster als nächsten Content-Slot buchen — NICHT in diesem Job.** SERP-Proxy: die SERP bleibt Ads-dominant (pflegehilfe.org mit 4.180-€-Claim, pflegehelfer24, aroundhome), dahinter ADAC „Tipps und Förderungen" (Mai 2026) + HEWI („Die meisten Zuschüsse müssen beantragt werden, bevor der Umbau beginnt") + konstruktionsfuhrer („welche Förderung 2026 noch möglich"). Das Differenzial ist das **Antrag-vor-Umbaubeginn-Framing im Förder-Funnel** — die /bad-umbau-Seite trägt das Kosten-/Zuschuss-Modul (02./03.12) inkl. Antrag-vor-Auftragserteilung-Hinweis; der Check prüft, ob H2-/Anchor-Wortformen diesen Funnel spiegeln (kleiner kalibrierter Edit, keine neuen Zahlen, 2796d83-Vorsicht).
+2. **„badumbau barrierefrei" (1/20.0, Messung 1 von 2 im ≤20-Band): kein Edit, Band führen.** SERP-Proxy unverändert zum 08./13./18.–22.12-Muster (HEWI „9 Planungsfehler" vorn, Seniovo, BILD „Kosten, Förderung & Planung", Maße/Kosten/Förderung-Composites, Regionalbetriebe) — kein Kompositions-Delta. Erst bei 2. konsekutiver ≤-20-Messung die 17.12-Neu-Bewertung (kleiner Anchor-/H2-Refresh) gegen die 2796d83-Erfahrung abwägen — dann als eigener Content-Slot.
+3. **„hausnotruf paket" (1/7.0, 9. Page-1-Messung): 1-Imp-Regel — kein Edit**, Band führen. SERP-Proxy heute geringer Qualität (Firecrawl-Keyless-Rescue, gemischtes Set) — nutzbare Zeilen: DRK-RV Ravensburg mit je-Paket-Struktur + „Kostenübernahme von 27,00 € durch die Pflegekasse möglich" + einmaliger Servicegebühr (40 €) und hausnotruf-vergleichen.com („welche Pakete und Leistungen an Ihrem Wohnort verfügbar sind") — je-Paket-Strukturen + Kassen-Anker bleiben das Space-Muster, das die Vergleichsseite trägt. Paket-FAQ-Buchung (3+ Imp) weiter offen.
+4. **Treppenlift (7. Null-Fenster) + Kündigung (6. negative Messung): Umplanung/Diagnose ruht weiter allein auf der GSC-UI-Index-Diagnose (Vault-Login).** Kein Edit; im nächsten GSC-UI-Sitzungsfenster Kuendigen + Treppenlift (+ Homepage-Abdeckung, 10. Fenster ohne /-Zeile) mitprüfen. Die Wartungs-/Rückbau-SERP-Struktur vom 18.12 bleibt die vorbereitete Basis.
+5. **Null-Tail-Konsequenz (Re-Check abgeschlossen): bei fortgesetzten 0–1-Imp-Tagen bleiben die Messbänder der frischen Deploys (c4581aa Gerätekosten-Spalte, 8aa045f Verbreiterung wohnumfeld) unlesbar und der Gate-1-Fail-Kurs (15.01) steht.** Erfolgsmessungen beider Edits verschieben sich auf Fenstern mit Imp-Tagen ab 21.12; keine Content-Aktion kann das Datenbild vor der Wiederkehr von Imp-Tagen lesen.
+
+(Pull-Rohdaten: research/evidence/gsc-231226/ — 10 JSON-Dateien (q/p/qp/dates + date+query-Attribution 21.12 + Treppenlift-/Kündigungs-Filter je Fenster+60d + Treppenlift page-only), direkte cURL-Pulls; uncommitted wie gehabt, nicht Teil dieses Commits.)
+
+- Hinweis an Miner-Läufe (Widget-Report-Schema): summary `kind: brief` verlangt zwingend `tldr` (≤ 160 Zeichen); `kind: standup` verlangt `people` statt `points` (points: false — invalides Shape crasht den Validator intern mit TypeError); `points[].emphasis` muss exakter Präfix von `text` sein (inkl. führendem „); Delta braucht `good` zwingend, `period` ≤ 40 Zeichen. Schemas lokal: plugins/hermes-app-widgets/spec/schemas/input/.
