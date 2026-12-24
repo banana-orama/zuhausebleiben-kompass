@@ -2117,4 +2117,76 @@ Keine Zeile für /treppenlift-kosten.html (**7. Null-Fenster**), /hausnotruf-kue
 
 (Pull-Rohdaten: research/evidence/gsc-231226/ — 10 JSON-Dateien (q/p/qp/dates + date+query-Attribution 21.12 + Treppenlift-/Kündigungs-Filter je Fenster+60d + Treppenlift page-only), direkte cURL-Pulls; uncommitted wie gehabt, nicht Teil dieses Commits.)
 
+---
+
+## 2026-12-24 — Fenster 2026-12-14 bis 2026-12-22
+
+Pull: 24.12.2026 12:00 CET, direkte cURL-Pulls (ADC-Token, Quota-Projekt gen-lang-client-0840820042, HTTP 200; CLOUDSDK_PYTHON-Fix aktiv; Token im 1. Versuch). **7 Query-Zeilen** (rowLimit 25 NICHT erreicht — Pull vollständig), 7 qp-Zeilen, 2 Seiten-Zeilen. **10 Imp (Query-Summe) / 12 Imp (Seiten-Summe) / 0 Clicks — 24. Null-Click-Fenster in Folge.** Date-Dimension 13.12–22.12: Sliding-Fenster 16 → **12** (13.12 raus mit 4 Imp, 22.12 rein mit 0). Kombinierter Shell-Block erneut vom Lifecycle-Guard abgewiesen → Pulls/Analyse in Einzelschritten (20.12-Muster). **Filter-Lektion: die dimensionFilter-Parameter der qp-Pulls wurden von der API stillschweigend ignoriert** (Antworten enthielten alle Zeilen ungefiltert) — Treppenlift-/Kündigungs-Diagnose dieses Mal über ungefilterte qp-Pulls (rowLimit 250) mit lokaler Filterung, Ergebnis skriptverifiziert.
+
+### Re-Check Null-Tail: 22.12 im Datenbild
+
+- **22.12 ist heute als 0-Imp-Zeile im Datenbild** (gestern noch „fehlt wie üblich, 1–2-Tage-Lag") — **die Null-Serie hält am 22.12 an: 5 der letzten 6 Tage mit 0–1 Imp** (17.–20.12 = 0, 21.12 = 1 query-anonym, 22.12 = 0). Kein Hinweis auf Delivery-Lag mehr; die Deutung vom 22.12 (saisonales Demand-Tief ODER Serving-Rückzug) bleibt offen. Positionen der verbliebenen Zeilen stabil (bad-umbau 14.5) → kein Positions-Crash. **Gate-1-Fail-Kurs (15.01) unverändert.**
+
+### Top-Queries
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| barrierefreies bad umbau | 2 | 14.5 | 0 |
+| hausnotrufknopf kosten | 2 | 71.5 | 0 |
+| patronus-uhr kosten | 2 | 64.0 | 0 |
+| badumbau | 1 | 64.0 | 0 |
+| hausnotrufdienst kosten | 1 | 90.0 | 0 |
+| kosten malteser hausnotruf | 1 | 85.0 | 0 |
+| vergleich hausnotruf | 1 | 50.0 | 0 |
+
+### Top-Seiten
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| /hausnotruf-kosten-anbieter-vergleich.html | 9 | 65.00 | 0 |
+| /bad-umbau-barrierefrei.html | 3 | 31.00 | 0 |
+
+Keine Zeile für /treppenlift-kosten.html (**8. Null-Fenster**), /hausnotruf-kuendigen.html (**7. negative Messung**, qp-Fenster+60d je 0) und / (11. Fenster ohne /-Zeile).
+
+### NEUE Queries
+
+**Keine neuen Queries** — alle 7 Zeilen stehen in der Historie (skriptverifiziert, normalisiert (lowercase+NFKD), Tabellen- UND Ganzdatei-Abgleich). Zeilenrechnung vs. 23.12-Fenster: 10 − 3 + 0 = 7 ✓. Rausgefallen (3 Zeilen/4 Imp): **„hausnotruf paket"** (1/7.0 — **Page-1-Reihe nach 9 konsekutiven Messungen abgerissen**), **„badumbau barrierefrei"** (1/20.0 — ≤20-Bestätigung verfällt: blieb bei Messung 1 von 2), „barrierefreier badumbau" (2/72.0).
+
+### Bewegung im Verlauf (Fenster übergreifend)
+
+- **„barrierefreies bad umbau" exakt 2/14.5 — 3. konsekutive identische Band-Messung** nach dem gefeuerten 22.12-Bestätigungs-Signal. Der gebuchte H2-/Anchor-Check (Content-Slot-Eingriff, NICHT in diesem Job) bleibt der nächste Schritt; der Antrag-vor-Umbaubeginn-Absatz aus derselben Regel ist zwischenzeitlich in content-ready gebucht (dc5d399, 23.12 12:17 — nur Ledger-JSON, kein H2-/Anchor-Touch im HTML); 2796d83-Vorsicht gilt weiter.
+- Geräte-/Knopf-Familie exakt konstant 4 Imp/Fenster („hausnotrufknopf kosten" 2/71.5, „patronus-uhr kosten" 2/64; kumuliert 28 über 8 Fenster). Messband der Gerätekosten-Spalte (c4581aa) weiterhin unlesbar — der Fenster-Imp-Bestand enthält nur Null-Tage (17.–20.12), 1 query-anonymen Imp (21.12) und 0 (22.12).
+- Head-Term „badumbau" exakt 1/64.0 — <50-Kriterium weiter nicht erfüllt, Band bleibt geschlossen (12.12-Regel).
+- 1-Imp-Zeilen: „hausnotrufdienst kosten" 1/90, „kosten malteser hausnotruf" 1/85, „vergleich hausnotruf" 1/50 (nächstliegende Zeile unterhalb des Bands).
+- Cluster-Summen: Hausnotruf-Space 5 Zeilen/7 Imp (Vortag 6/8), Bad-Space 2 Zeilen/3 Imp (Vortag 4/6), Treppenlift 0/0 (8. Null-Fenster), Homepage 0 (11. Fenster ohne /-Zeile).
+- Seiten: /hausnotruf-vergleich 10/59.20 → 9/65.00 (Ø weiter im unteren Band); /bad-umbau 6/42.83 → 3/**31.00** — neuer Reihen-Bestwert-Ø (übertrifft 39.86 vom 22.12), aber auf 2-Query-/3-Imp-Basis — kein Wirkungsurteil. qp-Zuordnung sauber: beide Bad-Zeilen 3 qp-Imp = 3 Seiten-Imp exakt; 5 Hausnotruf-Zeilen 7 qp-Imp bei 9 Seiten-Imp (2 anonyme Imps, konsistent mit der Query-Dimension-Differenz).
+
+### Treppenlift-Diagnose (8. Null-Fenster)
+
+- qp-, page- UND query-Dimension für /treppenlift-kosten.html im Fenster (14.12.–22.12.): **0 Zeilen — 8. Null-Fenster in Folge.** Bedingung (a) der 07.12-Regel bleibt seit dem 20.12-Run vollständig erfüllt.
+- 60d (23.10.–22.12., ungefilterter qp-Pull lokal gefiltert): 5 qp-Zeilen/7 Imp — **exakt das unveränderte Bild**: „treppenlift kostenrechner" 1/18, „treppenlift wartung kosten" 2/66, „treppenlift-wartung kosten" 2/64.5, „treppenlift abbauen kosten" 1/76, „kosten für treppenlift" 1/72. Keine neuen Zeilen, kein Strukturwechsel.
+- „treppenlift kostenrechner" **19. Fenster** ohne eigenen Imp-Nachweis des Rechner-Blocks (30.11.).
+- Restblocker unverändert: **(b) GSC-UI-Index-Diagnose bleibt an das fehlende Vault-Login gebunden** — die vorbereitete Umplanung (Wartung/Rückbau-FAQ, SERP-Struktur vom 18.12) feuert erst mit (b); kein Edit.
+
+### Kündigungs-Messung (Kopierblock live 14.12, 8f9660f)
+
+- qp-Fenster UND Seiten-Zeile UND 60d (23.10.–22.12., lokal gefiltert) für /hausnotruf-kuendigen.html: **jeweils 0 Zeilen — 7. voll lesbare negative Messung in Folge**, die Seite bleibt impressionslos. On-Page-Basis unverändert (14.12-Diagnose); weitere On-Page-Aktionen ohne Index-Diagnose blind — offener Posten bleibt die GSC-UI-Diagnose (beide Null-Seiten in derselben Sitzung, Homepage-Abdeckung mitlesen).
+
+### Page-2-Chancen (Impressionen > 5 UND Position 11-30)
+
+**Keine Zeile erfüllt den Filter** (Imp>5 ∧ Pos 11-30) — Grenzfälle (Position im Zielband, Imps ≤ 5):
+
+- Grenzfall: **„barrierefreies bad umbau"** — 2 Imp, Pos 14.5 (3. konsekutive identische Band-Messung; gebuchter Content-Slot, siehe Empf. 1)
+- Über dem Band (1-Imp-Sample): „vergleich hausnotruf" 1/50.0
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-24 — web_search-Kompositions-Proxys, KEIN Google-Rangbild)
+
+1. **„barrierefreies bad umbau" (2/14.5, 3. identische Band-Messung): der gebuchte Content-Slot (H2-/Anchor-Check gegen das ADAC-/Förder-Muster) bleibt der nächste Eingriff — NICHT in diesem Job.** SERP-Delta seit 22.12: die Lead-Gen-Schicht (pflegehilfe.org, pflegehelfer24, aroundhome, my-hammer) ist aus dem Proxy-Bild gedrängt; jetzt ADAC auf 1, dahinter überwiegend Handwerksbetriebe (artdesignbau, gsl-koblenz, ms-design-bad, haustechnik-resch) + badklar + nullbarriere. Drei Wettbewerber tragen explizit das **„Antrag vor Beginn/Auftragsvergabe"-Framing**; Kostenanker überall Teilumbau 3.000–8.000 € / Wanne→Dusche 5.000–10.000 € / Komplett 15.000–25.000 € + 4.180 € § 40 Abs. 4 + KfW 159; „barrierearm" als Nicht-Norm-Begriff bei 3 Wettbewerbern. Das Funnel-Muster (Planung → Zuschuss, Antrag vor Auftragserteilung), das die /bad-umbau-Seite trägt, spiegelt das SERP-Bild damit noch genauer als bei Buchung — der Check prüft H2-/Anchor-Wortformen dagegen (keine neuen Zahlen; der Absatz aus der Regel ist als dc5d399 bereits in content-ready gebucht — kein doppelter Einbau).
+2. **Datenbild: 22.12 als 0-Imp-Zeile bestätigt — 5 der letzten 6 Tage mit 0–1 Imp, Sliding 16 → 12.** Kein Edit möglich oder nötig; Gate-1-Fail-Kurs (15.01) unverändert, Erfolgsmessung der frischen Deploys (c4581aa Gerätekosten-Spalte, 8aa045f Verbreiterung wohnumfeld) weiter auf Imp-Tag-Rückkehr verschoben. Die 0-Imp-Zeile (statt fehlendem Tag) schließt Delivery-Lag als Erklärung endgültig aus — es bleibt Demand-Tief oder Serving-Rückzug; bei nächster GSC-UI-Sitzung 1–2 Tage rückwärts gegenprüfen (zusammen mit (b)).
+3. **Geräte-/Knopf-Familie (2/71.5 + 2/64, konstant 4 Imp/Fenster, kumuliert 28/8 Fenster): kein Edit, Band führen.** SERP-Proxy „hausnotrufknopf kosten": es rangiert KEINE dedizierte Geräte-Kosten-Seite — die SERP löst in allgemeine Hausnotruf-Kosten-Seiten auf (Verbraucherzentrale: Basis 27–40 €, Zusatzbausteine 30–80 €). Der Differenzial-Layer sind die **Einmalgeräte-/Servicegebühren** (ASB 40 € Anschluss, BRK 59 € Organisationspauschale, DRK Frankfurt 25 € Servicepauschale, DRK-NR 19,90 € einmalig, Malteser 0 € Servicegebühr) — genau der Layer, den die c4581aa-Gerätekosten-Spalte trägt; Attributionsprüfung, sobald Geräte-Imps wieder einzeln lesbar sind.
+4. **Treppenlift (8. Null-Fenster, 60d exakt unverändert) + Kündigung (7. negative Messung): Umplanung/Diagnose ruht weiter allein auf der GSC-UI-Index-Diagnose (Vault-Login).** Kein Edit; im nächsten GSC-UI-Sitzungsfenster Kuendigen + Treppenlift (+ Homepage-Abdeckung, 11. Fenster ohne /-Zeile) mitprüfen. Die Wartungs-/Rückbau-SERP-Struktur vom 18.12 bleibt die vorbereitete Basis.
+5. **Reihen-Enden ohne Ersatz: „hausnotruf paket" Page-1-Reihe nach 9 Messungen abgerissen, „badumbau barrierefrei" ≤20-Bestätigung verfällt (Messung 1 von 2 ohne Fortsetzung).** Beide Phänomene auf 1-Imp-Basis — 1-Imp-Regel: kein Edit; Bänder führen (Paket-FAQ-Buchung 3+ Imp weiter offen; 17.12-Neu-Bewertung für badumbau-barrierefrei erst bei neuer ≤20-Messung gegen die 2796d83-Erfahrung abwägen).
+
+(Pull-Rohdaten: research/evidence/gsc-241226/ — 5 JSON-Dateien (q/p/qp/dates + 60d-qp, dimensionFilter ignoriert → lokal gefiltert), direkte cURL-Pulls; uncommitted wie gehabt, nicht Teil dieses Commits.)
+
 - Hinweis an Miner-Läufe (Widget-Report-Schema): summary `kind: brief` verlangt zwingend `tldr` (≤ 160 Zeichen); `kind: standup` verlangt `people` statt `points` (points: false — invalides Shape crasht den Validator intern mit TypeError); `points[].emphasis` muss exakter Präfix von `text` sein (inkl. führendem „); Delta braucht `good` zwingend, `period` ≤ 40 Zeichen. Schemas lokal: plugins/hermes-app-widgets/spec/schemas/input/.
