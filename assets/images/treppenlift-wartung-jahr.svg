@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="980" height="640" role="img" aria-labelledby="gtitle gdesc">
+  <title id="gtitle">Das Wartungsjahr eines Treppenlifts: Intervall, Termin, Rechnung und Nachweis</title>
+  <desc id="gdesc">Vier nummerierte Bloecke. Block 1 Intervall: Innen-Sitzlift einmal im Jahr, Aussen oder viel Betrieb zweimal, verbindlich ist der Garantie- oder Wartungsvertrag. Block 2 Termin: Funktions- und Sicherheitscheck, Reinigung und Schmierung, Akkutest, Pruefprotokoll, Dauer laut Portal 1 bis 2 Stunden. Block 3 Rechnung: Wartung meist 150 bis 300 Euro im Jahr, Strom etwa 10 bis 30 Euro im Jahr, Akku als Verschleissteil 100 bis 400 Euro. Block 4 Nachweis und Steuer: Pruefprotokoll fuer den Garantiefall, Arbeitskostenanteil fuer Paragraph 35a EStG mit 20 Prozent und hoechstens 1200 Euro. Fussnote: Portal- und Haendlerangaben, Abruf 25.12.2026, kein Angebot und keine Rechtsberatung.</desc>
+  <style>
+    .t{font-family:-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#243b35}
+    .h{font-size:26px;font-weight:700;fill:#194533}
+    .sub{font-size:14px;fill:#53655e}
+    .boxhead{font-size:17px;font-weight:700;fill:#194533}
+    .item{font-size:14.5px;fill:#243b35}
+    .badge{font-size:16px;font-weight:700;fill:#ffffff}
+    .fine{font-size:12.5px;fill:#53655e}
+  </style>
+  <rect x="0" y="0" width="980" height="640" fill="#f4f1ea"/>
+  <text class="t h" x="40" y="46">Das Wartungsjahr eines Treppenlifts</text>
+  <text class="t sub" x="40" y="74">Vier Blöcke von der Intervallvorgabe bis zur abgelegten Rechnung</text>
+
+  <g>
+    <rect x="40" y="100" width="440" height="220" rx="8" fill="#ffffff" stroke="#cfd8d2" stroke-width="1.5"/>
+    <circle cx="72" cy="132" r="16" fill="#194533"/>
+    <text class="t badge" x="72" y="137" text-anchor="middle">1</text>
+    <text class="t boxhead" x="98" y="138">Intervall</text>
+    <text class="t item" x="60" y="176">Innen-Sitzlift: in der Regel 1× im Jahr</text>
+    <text class="t item" x="60" y="202">Außenlift, viel Betrieb, MFH: eher 2× im Jahr</text>
+    <text class="t item" x="60" y="228">Bei exponierten Lagen: 2 Termine empfohlen</text>
+    <text class="t item" x="60" y="254">Verbindlich: Intervall aus Garantie- oder</text>
+    <text class="t item" x="60" y="278">Wartungsvertrag; Nachweis aufbewahren</text>
+  </g>
+
+  <g>
+    <rect x="500" y="100" width="440" height="220" rx="8" fill="#ffffff" stroke="#cfd8d2" stroke-width="1.5"/>
+    <circle cx="532" cy="132" r="16" fill="#194533"/>
+    <text class="t badge" x="532" y="137" text-anchor="middle">2</text>
+    <text class="t boxhead" x="558" y="138">Der Termin</text>
+    <text class="t item" x="520" y="176">Funktions- und Sicherheitscheck der Anlage</text>
+    <text class="t item" x="520" y="202">Reinigung, Schmierung, Akkutest</text>
+    <text class="t item" x="520" y="228">Prüfprotokoll und Zustandsbericht</text>
+    <text class="t item" x="520" y="254">Dauer: laut Portalangabe 1 bis 2 Stunden</text>
+    <text class="t item" x="520" y="278">Protokoll aushändigen lassen und ablegen</text>
+  </g>
+
+  <g>
+    <rect x="40" y="340" width="440" height="220" rx="8" fill="#ffffff" stroke="#cfd8d2" stroke-width="1.5"/>
+    <circle cx="72" cy="372" r="16" fill="#194533"/>
+    <text class="t badge" x="72" y="377" text-anchor="middle">3</text>
+    <text class="t boxhead" x="98" y="378">Die Rechnung (Portal-Richtwerte)</text>
+    <text class="t item" x="60" y="416">Wartung: meist 150 bis 300 € im Jahr</text>
+    <text class="t item" x="60" y="442">Spanne der Portale: 100 bis 400 € im Jahr</text>
+    <text class="t item" x="60" y="468">Strom: etwa 10 bis 30 € im Jahr</text>
+    <text class="t item" x="60" y="494">Akku (Verschleiß): 100 bis 400 €</text>
+    <text class="t item" x="60" y="520">Reparatur: eigener Posten außerhalb</text>
+    <text class="t item" x="60" y="544">Garantie und Wartungsvertrag</text>
+  </g>
+
+  <g>
+    <rect x="500" y="340" width="440" height="220" rx="8" fill="#ffffff" stroke="#cfd8d2" stroke-width="1.5"/>
+    <circle cx="532" cy="372" r="16" fill="#194533"/>
+    <text class="t badge" x="532" y="377" text-anchor="middle">4</text>
+    <text class="t boxhead" x="558" y="378">Nachweis &amp; Steuer</text>
+    <text class="t item" x="520" y="416">Prüfprotokoll = Nachweis für den Garantiefall</text>
+    <text class="t item" x="520" y="442">Fehlt der Nachweis, kann die Garantie</text>
+    <text class="t item" x="520" y="468">abgelehnt werden</text>
+    <text class="t item" x="520" y="494">Rechnung mit Arbeitskostenanteil, Zahlung</text>
+    <text class="t item" x="520" y="518">per Überweisung (§ 35a EStG)</text>
+    <text class="t item" x="520" y="544">20 % der Arbeitskosten, max. 1.200 €/Jahr</text>
+  </g>
+
+  <text class="t fine" x="40" y="606">Portal- und Händlerangaben, Abruf 25.12.2026; Richtwerte ohne Gewähr — kein Angebot und keine Rechts- oder Steuerberatung.</text>
+</svg>

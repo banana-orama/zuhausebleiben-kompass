@@ -1,0 +1,222 @@
+{
+  "slug": "treppenlift-wartung-kosten",
+  "title": "Treppenlift-Wartung: Kosten, Intervall",
+  "description": "Was eine Treppenlift-Wartung kostet, wie oft sie fällig wird und wann die Garantie sie zur Bedingung macht — mit Prüfliste für Wartungsvertrag und Rechnung.",
+  "h1": "Treppenlift-Wartung: Kosten, Intervall und Pflichten",
+  "status": "editorial-reviewed-preview",
+  "intro": [
+    "Für die jährliche Wartung eines Treppenlifts nennen Fachportale und ein Händler Richtwerte zwischen etwa 100 und 300 Euro im Jahr, je Termin meist 150 bis 300 Euro.[2][3][7] Der übliche Rhythmus ist einmal im Jahr; Außenlifte, viel genutzte Plattformlifte und Anlagen im Mehrfamilienhaus gehen eher zweimal pro Jahr.[1] Eine gesetzliche Wartungspflicht für den Lift im eigenen Haus nennen die Portale in unserem Vergleich nicht — üblich ist die Wartung trotzdem, weil Hersteller sie meist zur Bedingung ihrer Garantie machen.[1][2]",
+    "Alle Beträge in diesem Ratgeber sind Portal- und Händlerangaben ohne offengelegte Methodik, keine Marktmittelwerte und kein Angebot; den verbindlichen Wert nennt nur das Angebot Ihres Fachbetriebs. Wir zeigen, wo die Angaben auseinanderliegen, prüfen Wartungsverträge auf die Punktliste, trennen Akku, Strom und Reparatur von der Inspektion und erklären, wie die Wartung unter die Handwerkerleistungen des § 35a EStG fallen kann. Prüfstand: 25. Dezember 2026."
+  ],
+  "sections": [
+    {
+      "heading": "Kurz beantwortet: Was kostet die Wartung eines Treppenlifts?",
+      "paragraphs": [
+        "Die Portale und Händler liefern mit ihren Richtwerten eine Bandbreite, aber kein einheitliches Bild: Ein Händler und mehrere Fachportale nennen je Termin meist 150 bis 300 Euro; im Jahr reicht die Spanne von 100 bis 400 Euro.[2][3][5][7] Die Verbraucherzentrale nennt jährliche Wartungs- und Servicekosten von 200 bis 300 Euro,[6] der Händler ts-treppenlifte schreibt „am Markt üblich sind 150 – 300 € im Jahr“,[7] Heimsicher fasst zusammen: „Marktübersichten meist 150 – 300 € im Jahr“.[3] Der Ratgeber des Treppenliftvergleichsportals nennt für die Einzelwartung „einzeln etwa 100 bis 300 €“,[2] Pflegeanteil nennt 100 bis 400 Euro und zieht „häufig um 200 €“ zusammen.[5] Für Außenanlagen nennt das Magazin treppenlifte-preise.de laufende Kosten von 100 bis 250 Euro.[8]"
+      ],
+      "table": {
+        "headers": ["Quelle", "Angabe im Wortlaut der Seite"],
+        "rows": [
+          ["Verbraucherzentrale [6]", "„jährliche Wartungs- und Servicekosten von 200 bis 300 Euro“"],
+          ["ts-treppenlifte (Händler) [7]", "„am Markt üblich sind 150 – 300 € im Jahr“"],
+          ["Heimsicher (Nov. 2026) [3]", "„Marktübersichten meist 150 – 300 € im Jahr“"],
+          ["Treppenliftvergleichsportal (Dez. 2026) [2]", "„einzeln etwa 100 bis 300 €“"],
+          ["Pflegeanteil [5]", "„100 bis 400 €, häufig um 200 €“"],
+          ["Treppenlifte-preise.de (Außenlift-Magazin) [8]", "„laufende Kosten 100–250 €“"]
+        ],
+        "note": "Portal- und Händlerangaben, jeweils am 25.12.2026 im Wortlaut der zitierten Seite abgerufen. Die Werte sind keine Marktmittelwerte und kein Angebot; Umfang, Anfahrt, Region und Treppe ändern den Preis."
+      }
+    },
+    {
+      "heading": "Warum liegen die Wartungsangaben so weit auseinander?",
+      "paragraphs": [
+        "Keine der zitierten Seiten offenlegt, welche Anlagen, Regionen oder Vertragsarten in die Zahl eingeflossen sind — das ist der Grund, warum wir die Werte als Portalangabe und nicht als Marktdaten ausweisen. Klar trennen lassen sich drei Posten: die planmäßige Inspektion selbst,[4] Verbrauchsposten wie Akku und Strom[3] und Reparaturen außerhalb von Garantie und Wartungsvertrag.[7]"
+      ],
+      "table": {
+        "headers": ["Posten", "Was die Quellen sagen", "Quelle"],
+        "rows": [
+          ["Inspektion", "Funktionsprüfung, Sicherheitscheck, Reinigung, Schmierung, Akkutest, Prüfprotokoll; Dauer typischerweise 1 bis 2 Stunden", "[4]"],
+          ["Strom", "„Der Strom kostet nur etwa 15 – 30 € im Jahr“; der Händler nennt „etwa 10 – 25 € im Jahr“", "[3][7]"],
+          ["Akku", "Verschleißteil: „ein neuer kostet 100 bis 400 €“", "[5]"],
+          ["Reparatur", "„Reparaturen außerhalb von Gewährleistung und Wartungsvertrag“ als eigener Posten", "[7]"]
+        ],
+        "note": "Wortlaut-Auszüge der zitierten Seiten (Abruf 25.12.2026); die Dauerangabe stammt von pflege-panorama, die Posten-Splitting-Logik von heimsicher und ts-treppenlifte."
+      }
+    },
+    {
+      "heading": "Im Kostenmodell unseres Kosten-Ratgebers",
+      "paragraphs": [
+        "Unser eigener [Kosten-Ratgeber](/treppenlift-kosten.html) rechnet mit 260 beziehungsweise 180 Euro Wartungskosten je Jahr — bewusst als Rechenannahmen für einen Fünfjahresvergleich zweier fiktiver Angebote, nicht als Marktwert. Gegenüber den Portal-Richtwerten von 100 bis 300 Euro liegen beide Annahmen in der Bandbreite. Die Folgekosten-Wahrheit des Modells bleibt: Schon fünf bezahlte Wartungen verschieben die Gesamtvergleichsrechnung um mehrere hundert Euro, deshalb gehört der Wartungspreis in jedes Angebot.[6]"
+      ]
+    },
+    {
+      "heading": "Wie oft muss ein Treppenlift gewartet werden?",
+      "paragraphs": [
+        "Der übliche Rhythmus ist ein Termin pro Jahr: „Ein Sitzlift im Haus wird in der Regel einmal im Jahr gewartet. Außenlifte, viel genutzte Plattformlifte und Anlagen im Mehrfamilienhaus eher zweimal.“[1] Für Außenanlagen nennt das Fachportal Treppenliftwissen die jährliche Inspektion Pflichtprogramm und empfiehlt bei exponierten Lagen zwei Termine pro Jahr.[9]",
+        "Verbindlich ist der Intervall, den Ihr Garantie- oder Wartungsvertrag setzt: „Viele Hersteller knüpfen ihre Garantie an eine jährliche Wartung durch einen autorisierten Betrieb. Fehlt der Nachweis, kann ein Garantiefall abgelehnt werden.“[1] Heimsicher rät deshalb, den Wartungspreis schon im Angebot abzufragen,[3] und die Verbraucherzentrale, bei Wartungsverträgen auf klare Regelungen zu Häufigkeit und Kosten der Inspektionen zu achten.[6] Heben Sie die Wartungsprotokolle auf — sie sind der Nachweis für den Garantiefall.[1]"
+      ]
+    },
+    {
+      "heading": "Ist eine Treppenlift-Wartung gesetzlich vorgeschrieben?",
+      "paragraphs": [
+        "Für den privat genutzten Lift im eigenen Haus finden wir in den zitierten Quellen keine gesetzliche Wartungspflicht: Der Treppenliftvergleichsportal-Ratgeber schreibt wörtlich, gesetzlich vorgeschrieben sei die Wartung im privat genutzten Eigenheim nicht, wohl aber sei sie meist Bedingung für die Herstellergarantie.[2] Heimsicher ergänzt: „Für einen Treppenlift im eigenen Haus gibt es in der Regel keine gesetzliche Prüfung durch TÜV oder DEKRA.“[3] Pflegeanteil formuliert dieselbe Linie: vorgeschrieben für den Lift im eigenen Haus nicht, „viele Hersteller knüpfen ihre Garantie aber daran“.[5]",
+        "Anders beim Betrieb: Sobald der Lift vermietet, gewerblich oder in öffentlich zugänglichen Gebäuden betrieben wird, greifen laut Vergleichsportal Betreiberpflichten,[2] und pflege-panorama nennt für öffentliche Anlagen die Betriebssicherheitsverordnung.[4] In Mietwohnung und Eigentumswohnung hängt die Kostenorganisation vom Eigentum und vom Vertrag ab — die Ratgeber [Treppenlift in der Mietwohnung](/treppenlift-mietwohnung.html) und [Treppenlift in der Eigentumswohnung](/treppenlift-eigentumswohnung-weg.html) erklären die Aufteilung. Welche Pflichten in Ihrem Fall gelten, prüfen Sie im Vertrag und im Zweifel fachlich; dieser Ratgeber ersetzt keine Rechtsberatung."
+      ]
+    },
+    {
+      "heading": "Was gehört in einen Wartungsvertrag — und worauf achten Sie?",
+      "paragraphs": [
+        "Heimsicher formuliert die Kernfrage beim Abschluss: „Achten Sie darauf, was er enthält: nur die jährliche Prüfung oder auch Anfahrt, Verschleißteile und einen Notdienst.“[3] Die Verbraucherzentrale ergänzt die zweite Prüffrage: klare Regelungen zu Häufigkeit und Kosten der Inspektionen.[6] Beides gehört vor der Unterschrift auf Papier, nicht in eine mündliche Zusage.",
+        "Der Grund für die Vorsicht steht in der Auswertung der Verbraucherzentralen-Umfrage „Treppauf oder Treppab“: Der Kundendienst sei nicht oder schlecht erreichbar, „Wartungsverträge wurden als „Abzocke“ und Ersatzteile als überteuert bezeichnet“.[13] Der Händler ts-treppenlifte listet Reparaturen deshalb als eigenen Posten „außerhalb von Gewährleistung und Wartungsvertrag“.[7] Klären Sie also vier Punkte schriftlich: Leistungsumfang je Termin, Anfahrt, Verschleißteile und die Kündigungsfrist des Vertrags.[3][6]"
+      ]
+    },
+    {
+      "heading": "Akku, Strom und Reparatur: die Posten neben der Inspektion",
+      "paragraphs": [
+        "Der Akku ist der typische Verschleißteil: „Der häufigste Verschleiß ist der Akku, ein neuer kostet 100 bis 400 €“,[5] laut Heimsicher fallen neue Akkus nach einigen Jahren an und der Preis gehört ins Angebot.[3] Die Alltagsgewohnheit schützt den Akku: Das Fachportal Treppenliftwissen rät, den Lift nach jeder Fahrt an die Ladestation zu stellen, damit die Erhaltungsladung durchläuft, weil tiefentladene Akkus der häufigste vermeidbare Schaden sind.[9] Wie Winter, Kälte und Ladegewohnheiten bei Außenanlagen zusammenwirken, steht im [Außenlift-Ratgeber](/treppenlift-aussentreppen-aussenlift.html).",
+        "Der Stromanteil ist klein: Heimsicher nennt „etwa 15 – 30 € im Jahr“,[3] der Händler ts-treppenlifte „etwa 10 – 25 € im Jahr“.[7] Reparaturen behandeln die Quellen als eigenständigen Posten außerhalb von Garantie und Wartungsvertrag;[7] die gesetzliche Gewährleistung des Verkäufers hängt zwar nicht an einem Wartungsvertrag, „fehlende Pflege macht die Klärung eines Mangels aber schwerer“.[1]"
+      ]
+    },
+    {
+      "heading": "Kann ich die Treppenlift-Wartung steuerlich absetzen?",
+      "paragraphs": [
+        "Die gesetzliche Grundlage ist § 35a EStG: Für Handwerkerleistungen für Renovierungs-, Erhaltungs- und Modernisierungsmaßnahmen ermäßigt sich die Einkommensteuer um 20 Prozent der Aufwendungen, höchstens um 1 200 Euro im Jahr.[10] Der Abzug gilt nur für Arbeitskosten, und es braucht eine Rechnung sowie eine Zahlung auf das Konto des Erbringers der Leistung.[10] Pflegeanteil bringt es auf die praktische Formel: „Die Rechnung muss den Arbeitslohn zeigen, bezahlt wird per Überweisung.“[5] Ob Ihr Handwerksbetrieb die Wartung als begünstigte Handwerkerleistung ausweist, zeigt die Rechnung — wir geben keine individuelle Steuerberatung.",
+        "Zwei Grenzen aus dem Gesetzestext: Für öffentlich geförderte Maßnahmen mit zinsverbilligten Darlehen oder steuerfreien Zuschüssen greift die Steuerermäßigung nicht,[10] und die geplante Reform der Handwerkerpauschale (15 Prozent, höchstens 900 Euro) war bei unserer Prüfung am 25. Dezember 2026 noch nicht beschlossen.[11] Den aktuellen Beratungsstand pflegt unser Ratgeber [Treppenlift steuerlich absetzen](/treppenlift-steuerlich-absetzen.html)."
+      ]
+    },
+    {
+      "heading": "Übernimmt die Pflegekasse die Wartungskosten?",
+      "paragraphs": [
+        "Die zitierten Portale antworten übereinstimmend mit nein: „Die Wartung zahlst du selbst, die Pflegekasse übernimmt sie nicht“,[5] und der Zuschuss sei für den Einbau gedacht, die jährliche Wartung trage die Kasse üblicherweise nicht.[5] Unser eigener Quellencheck passt dazu: Der Zuschuss der Pflegekasse richtet sich auf wohnumfeldverbessernde Maßnahmen mit einer Grenze von 4 180 Euro je Maßnahme (§ 40 SGB XI);[12] eine Regelung, die die laufende Wartung des Einbaus bezuschusst, haben wir in § 40 SGB XI nicht gefunden.",
+        "Unser Kostenmodell im [Kosten-Ratgeber](/treppenlift-kosten.html) rechnet die Wartungen deshalb durchgängig als Eigenanteil und weist die bezuschussten Anschaffungspositionen getrennt aus. Wie der Zuschuss für den Einbau beantragt wird, erklärt der Ratgeber [Wohnumfeldverbesserung beantragen](/wohnumfeldverbesserung-beantragen.html); ob eine Miete mit Wartung inklusive für Sie passt, ordnet der Ratgeber [Treppenlift mieten oder kaufen](/treppenlift-mieten-oder-kaufen.html) ein."
+      ]
+    },
+    {
+      "heading": "Checkliste: So bereiten Sie den Wartungstermin vor",
+      "paragraphs": [
+        "Die Liste bündelt die Prüffragen der zitierten Quellen in die Reihenfolge eines Wartungsjahres. Sie ersetzt kein Angebot und keine Beratung — sie macht den Termin und die Rechnung vergleichbar."
+      ],
+      "bullets": [
+        "Garantie- und Wartungsvertrag bereitlegen: geschuldeter Intervall, autorisierter Betrieb, Nachweispflicht.[1]",
+        "Letzte Wartungsprotokolle und eine Störungsliste der letzten Monate (Geräusche, Aussetzer, Anomalien) bereithalten.[1]",
+        "Vor einem Vertragsabschluss prüfen: nur die jährliche Prüfung — oder auch Anfahrt, Verschleißteile und ein Notdienst?[3]",
+        "Häufigkeit und Kosten der Inspektionen schriftlich festhalten lassen.[6]",
+        "Rechnung mit ausgewiesenem Arbeitskostenanteil aufbewahren und per Überweisung zahlen — Grundlage für § 35a EStG.[10]",
+        "Akkuzustand ansprechen und die Ladestation als Alltagsgewohnheit festhalten.[9]",
+        "Prüfprotokoll aushändigen lassen und ablegen — es ist der Nachweis für einen späteren Garantiefall.[1]",
+        "Wartungspreis schon im Angebot abfragen und Angebote nur mit gleichem Leistungsumfang vergleichen.[3]"
+      ]
+    },
+    {
+      "heading": "Wartung, Reparatur oder Gewährleistung: wer trägt was?",
+      "paragraphs": [
+        "Die Wartung ist die planmäßige Inspektion nach Vertrag oder Garantievorgabe; die Reparatur beseitigt eine Störung und ist in den zitierten Quellen ein eigener Posten „außerhalb von Gewährleistung und Wartungsvertrag“.[7] Übernimmt ein Wartungsvertrag Reparaturen teilweise, steht das im Vertragstext — deshalb die Punktliste vor dem Abschluss.[3]",
+        "Bei einem Mangel trennen die Quellen zwei Ebenen: die Herstellergarantie mit ihrer Wartungsbedingung[1] und die gesetzliche Gewährleistung des Verkäufers, die laut Regional-Treppenlift nicht an einem Wartungsvertrag hängt, wobei „fehlende Pflege die Klärung eines Mangels aber schwerer“ macht.[1] Wie Anbieter-Verträge im Detail aussehen und welche Vertragsklauseln schon gerichtlich bemängelt wurden, ordnet der Ratgeber [unseriöse Anbieter erkennen](/treppenlift-unserioese-anbieter.html) ein."
+      ]
+    },
+    {
+      "heading": "Grenzen dieses Ratgebers",
+      "paragraphs": [
+        "Alle Beträge sind Portal- und Händlerangaben mit Abrufdatum 25. Dezember 2026, zitiert im Wortlaut der Quellseiten und ohne offengelegte Methodik der Zahlenbildung. Wir vermarkten keine Wartungsverträge, beraten nicht individuell zu Recht oder Steuern und stellen keine technische Diagnose; maßgeblich für Ihren Fall sind Herstellerangaben und Ihr Vertrag — wie es auch das zitierte Fachportal selbst formuliert.[1] Rechnungsbeispiele in unseren Ratgebern sind Modellrechnungen und keine Angebote. Wo Quellen im Detail auseinanderliegen, zeigen wir die Spanne statt eines Durchschnitts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Muss ein Treppenlift gewartet werden?",
+      "answer": "Für den privat genutzten Lift im eigenen Haus nennen die zitierten Portale keine gesetzliche Wartungspflicht.[2][3][5] Üblich ist die jährliche Wartung trotzdem, weil Hersteller sie meist zur Bedingung der Garantie machen und ein fehlender Nachweis einen Garantiefall gefährden kann.[1][2] Vermietete, gewerblich oder öffentlich genutzte Anlagen unterliegen eigenen Betreiberpflichten.[2][4]"
+    },
+    {
+      "question": "Was kostet eine Treppenlift-Wartung pro Jahr?",
+      "answer": "Die zitierten Portal- und Händlerangaben reichen von 100 bis 400 Euro im Jahr; die Mitte der Angaben liegt bei 150 bis 300 Euro.[2][3][5][6][7] Es sind Portalangaben ohne offengelegte Methodik — der verbindliche Preis steht nur in Ihrem Angebot. Unser Kostenmodell rechnet als Beispiel mit 260 beziehungsweise 180 Euro je Jahr."
+    },
+    {
+      "question": "Wie oft sollte der Treppenlift gewartet werden?",
+      "answer": "In der Regel einmal im Jahr; Außenlifte, viel genutzte Plattformlifte und Anlagen im Mehrfamilienhaus eher zweimal.[1] Bei exponierten Lagen empfehlen Fachbetriebe laut Treppenliftwissen zwei Termine pro Jahr.[9] Verbindlich ist der Intervall, den Ihr Garantie- oder Wartungsvertrag setzt.[1]"
+    },
+    {
+      "question": "Ist die Wartung steuerlich absetzbar?",
+      "answer": "Handwerkerleistungen für Renovierungs-, Erhaltungs- und Modernisierungsmaßnahmen ermäßigen die Einkommensteuer um 20 Prozent der Aufwendungen, höchstens um 1 200 Euro im Jahr; der Abzug gilt nur für Arbeitskosten mit Rechnung und Kontozahlung.[10] Die geplante Absenkung auf 15 Prozent mit 900 Euro Höchstgrenze war am 25. Dezember 2026 noch nicht beschlossen.[11]"
+    },
+    {
+      "question": "Übernimmt die Pflegekasse die Wartungskosten?",
+      "answer": "Die zitierten Portale sagen nein.[5] Unser Quellencheck passt dazu: § 40 SGB XI regelt den Zuschuss für wohnumfeldverbessernde Maßnahmen bis 4 180 Euro je Maßnahme — eine Bezuschussregelung für die laufende Wartung haben wir dort nicht gefunden.[12] Unser Kostenmodell rechnet Wartungen deshalb als Eigenanteil."
+    },
+    {
+      "question": "Kann auch eine fremde Firma meinen Treppenlift warten?",
+      "answer": "Pflegeanteil schreibt, dass freie Servicebetriebe viele Marken übernehmen, und rät, vor dem Termin nach Fahrtkosten und Stundensatz zu fragen.[5] Achten Sie darauf, dass Ihr Garantie- oder Wartungsvertrag keinen autorisierten Betrieb vorschreibt — sonst kann der Nachweis fehlen und ein Garantiefall gefährdet sein.[1]"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Regional-Treppenlift: Treppenlift Wartung — Kosten, Intervall, Pflicht und Checkliste (Stand November 2026)",
+      "url": "https://www.regional-treppenlift.de/treppenlift-wartung/",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "title": "Treppenliftvergleichsportal: Treppenlift Wartung — Kosten, Intervall und Pflicht (Stand Dezember 2026)",
+      "url": "https://treppenliftvergleichsportal.de/ratgeber/treppenlift-wartung",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "title": "Heimsicher: Treppenlift-Wartung — Pflicht, Kosten und laufende Ausgaben (Stand 28.11.2026)",
+      "url": "https://www.heimsicher.de/ratgeber/treppenlift-wartung",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "title": "Pflege-panorama: Treppenlift Wartung & Service — Kosten, Intervalle, Pflicht",
+      "url": "https://www.pflege-panorama.de/ratgeber/treppenlift-wartung-service-kosten-intervalle-pflicht/",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "title": "Pflegeanteil: Wartung und Reparatur beim Treppenlift — was es jedes Jahr kostet",
+      "url": "https://pflegeanteil.de/treppenlift/wartung/",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "title": "Verbraucherzentrale: Treppenlifte — das müssen Sie über Planung und Umsetzung wissen (Stand 20. Januar 2026)",
+      "url": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/treppenlifte-das-muessen-sie-ueber-planung-und-umsetzung-wissen-10711",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "title": "ts-treppenlifte.de: Treppenlift Kosten & Preise inkl. Aufmaß- und Angebotsbeschreibung (Händlerangabe)",
+      "url": "https://ts-treppenlifte.de/preise-kosten/",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "title": "Treppenlifte-preise.de (Magazin): Treppenlift außen — Kosten, Wetterschutz & Modelle",
+      "url": "https://treppenlifte-preise.de/magazin/treppenlift-aussen/",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "title": "Treppenliftwissen: Außenlift — Kosten, Wetterschutz, Winter-Praxis",
+      "url": "https://www.treppenliftwissen.de/treppenlift/aussenlift/",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "title": "§ 35a EStG — Steuerermäßigung bei Aufwendungen für haushaltsnahe Beschäftigungsverhältnisse, haushaltsnahe Dienstleistungen und Handwerkerleistungen (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/estg/__35a.html",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "title": "tagesschau.de: Steuererleichterung und Arbeitsrecht — Regierung vertagt Reformen (15.12.2026)",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "title": "§ 40 SGB XI — Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "title": "Verbraucherzentralen: Auswertung der Treppenlift-Umfrage „Treppauf oder Treppab“ (10.12.2020, 125 Bögen)",
+      "url": "https://www.verbraucherzentrale.de/sites/default/files/2021-01/Auswertung_Treppenlift_Umfrage_online_0.pdf",
+      "checked_at": "2026-12-25"
+    }
+  ],
+  "image": {
+    "src": "assets/images/treppenlift-wartung-jahr.svg",
+    "alt": "Diagramm: Das Wartungsjahr eines Treppenlifts in vier Schritten — Intervall je Nutzung (einmal im Jahr innen, zweimal außen oder viel Betrieb), Termin mit Funktionsprüfung, Sicherheitscheck, Akkutest und Protokoll, Rechnung mit Wartung, Strom und Akku als getrennten Posten sowie Nachweis mit Wartungsprotokoll für die Garantie und Arbeitskostenanteil für § 35a EStG.",
+    "caption": "Schematische Redaktionsgrafik (KI-Illustration); Richtwerte sind Portal- und Händlerangaben (Abruf 25.12.2026), kein Angebot und keine Rechtsberatung."
+  }
+}

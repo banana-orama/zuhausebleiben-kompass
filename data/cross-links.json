@@ -119,9 +119,9 @@
       "badumbau-mietwohnung"
     ],
     "treppenlift-kosten": [
+      "treppenlift-wartung-kosten",
       "treppenlift-kurvige-treppe",
-      "treppenlift-maximalgewicht",
-      "treppenlift-mieten-oder-kaufen"
+      "treppenlift-maximalgewicht"
     ],
     "treppenlift-gebraucht-oder-neu": [
       "treppenlift-kurvige-treppe"
@@ -146,6 +146,7 @@
     "hausnotruf-uebernahme-pflegekasse": "NEU 15.12.2026: Hausnotruf-Kostenübernahme-Briefing (GSC-Intent-Familie 'kostenübernahme hausnotruf' 7. Messung im 27er-Band + 'hausnotruf ab pflegegrad 1' + 'hausnotruf kosten pflegegrad 2' — alle mappen aktuell auf die Vergleichsseite, die nur Kompaktabdeckung trägt). Inbound auf 2 natürlichen Hosts: Vergleichsseite (28 Imp, Front-Slot 2 — GSC-Query-Leser kommen genau dort an) und Kuendigungsseite (Wechsler brauchen die Zuschuss-Frage für den neuen Vertrag; Front-Slot). smartwatch verliert hierbei einen Inbound (verbleibt über mobil-gps + Homepage + Pool). Alle 9 Quellen verbatim (research/hausnotruf-uebernahme-151226-ledger.json, 48/48 PASS); Echo-Korrektur auf der Vergleichsseite: Übernahme ab Pflegegrad 1 (Kassen-Konsensus), nicht 'PG2 oder höher'.",
     "hausnotruf-alarm-ablauf": "FIX 11.12.2026 (cap-3-Invariante): a04fb63 machte angehoerige-einrichten 4 Ziele tief — der lokale Gate (test_cross_links: genau 3 + alle Ziele) war bei HEAD strukturell rot, CI führt den Gate nicht. mobil-gps (dort geschnitten) haette nur 1 Inbound behalten -> zweiter Front-Slot hier (2 Eintraege, cap-3-safe, care-intern). kuendigen-Anchor bleibt Front auf beiden Hosts (GSC-Trigger d8d9519 unveraendert).",
     "treppenlift-kurvige-treppe": "NEU 09.12.2026: Kurvenlift-Briefing. Inbound auf 3 natürlichen Hosts: treppenlift-kosten (GSC-gelistete Treppenlift-Seite, Front-Position), treppenlift-gebraucht-oder-neu und treppenlift-mieten (beide diskutieren kurvige Fahrbahn-Grenzen — Leser landen im Entscheidungs-Ratgeber).",
+    "treppenlift-wartung-kosten": "NEU 25.12.2026: Wartungs-Briefing (GSC-Trigger 'treppenlift wartung kosten', 60d 64-66 Imp, keine dedizierte URL; SERP-Quadrupel 25.12 verifiziert). Inbound: treppenlift-kosten (Front-Position, Kostenmodell-Konsistenz), specialMap Early-CTA auf firmen-vergleich; Prosa-Inline-Links aus steuerlich-absetzen-nahen Sektionen des Artikels selbst.",
     "pflegegrad-antrag-ablauf-fristen": "Entlastungs-Pfad nach Bescheid (verhinderungspflege-ueberblick) + Wohnraumanpassung nach Pflegegrad (tuerbreiten): natürliche Anschlussfragen",
     "badumbau-mietwohnung": "NEU 11.12.2026: Mietwohnungs-Badumbau-Briefing (SERP-geführte Cluster-Erweiterung; Badumbau-Head-Term mit erstem Imp-Plus 2->4 im 11.12-Fenster). Alle 6 Quellen verbatim gegen Gesetzestexte geprüft (gii §§ 554/555c/555d/555f, SGB XI §40, KfW 159) — Echo-Korrektur: keine Zustimmungsfiktion im BGB, KfW 159 fördert Mieter ausdrücklich. Cross-Slots: wanne-zur-dusche und bad-umbau-barrierefrei (Front-Position, cap-3-safe, je 2 Front-Einträge), Artikel interner Pfad: angebote-vergleichen + wanne-zur-dusche; Early-CTA über specialMap auf wohnumfeldverbesserung-beantragen (Pflegekasse-Route, Cluster-Regel: bad→zuschuss erlaubt wohnumfeld als bewussten Care-Cross über specialMap-Vorbild bodengleiche→treppenlift-mietwohnung).",
     "treppenlift-mietwohnung": "Zustimmungs- plus Mess-Thema, § 554 BGB Kontext; Cross-Cluster care↔lift bewusst whitelistet",

@@ -1,0 +1,163 @@
+{
+  "slug": "treppenlift-wartung-kosten",
+  "created": "2026-12-25",
+  "checked_at": "2026-12-25",
+  "method": "Live-Abruf aller 12 Quellen am 25.12.2026 (urllib, Bereinigung: Entities unescape, Tags strip, U+00AD strip, Whitespace collapse); verbatim-Zitate gegen die bereinigten Texte geprueft. Evidenz-HTML: research/evidence/wartung-251226/. Alle Kostenangaben sind Portal-/Haendlerangaben mit Attribution, keine Marktmittelwerte.",
+  "evidence_dir": "research/evidence/wartung-251226/",
+  "sources": [
+    {
+      "n": 1,
+      "title": "Regional-Treppenlift: Treppenlift Wartung — Kosten, Intervall, Pflicht und Checkliste (Stand November 2026)",
+      "url": "https://www.regional-treppenlift.de/treppenlift-wartung/",
+      "checked_at": "2026-12-25",
+      "evidence": "regional-treppenlift.html",
+      "quotes": [
+        "Ein Sitzlift im Haus wird in der Regel einmal im Jahr gewartet. Außenlifte, viel genutzte Plattformlifte und Anlagen im Mehrfamilienhaus eher zweimal.",
+        "Ein Termin kostet als Richtwert 150 bis 300 €, Teile wie Akkus extra.",
+        "Für private Lifte gibt es meist keine gesetzliche Prüfpflicht, aber der Hersteller verlangt die Wartung, und davon hängt oft die Garantie ab.",
+        "Viele Hersteller knüpfen ihre Garantie an eine jährliche Wartung durch einen autorisierten Betrieb. Fehlt der Nachweis, kann ein Garantiefall abgelehnt werden.",
+        "Die gesetzliche Gewährleistung des Verkäufers hängt zwar nicht an einem Wartungsvertrag, fehlende Pflege macht die Klärung eines Mangels aber schwerer."
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Treppenliftvergleichsportal: Treppenlift Wartung — Kosten, Intervall und Pflicht (Stand Dezember 2026)",
+      "url": "https://treppenliftvergleichsportal.de/ratgeber/treppenlift-wartung",
+      "checked_at": "2026-12-25",
+      "evidence": "vergleichsportal.html",
+      "quotes": [
+        "Eine Treppenlift-Wartung kostet einzeln etwa 100 bis 300 € und ist einmal im Jahr sinnvoll.",
+        "Gesetzlich vorgeschrieben ist sie im privat genutzten Eigenheim nicht, wohl aber ist sie meist Bedingung für die Herstellergarantie.",
+        "Anders sieht es aus, sobald der Lift vermietet, gewerblich oder in öffentlich zugänglichen Gebäuden betrieben wird: Dann greifen Betreiberpflichten."
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Heimsicher: Treppenlift-Wartung — Pflicht, Kosten und laufende Ausgaben (Stand 28.11.2026)",
+      "url": "https://www.heimsicher.de/ratgeber/treppenlift-wartung",
+      "checked_at": "2026-12-25",
+      "evidence": "heimsicher.html",
+      "quotes": [
+        "Für die Wartung nennen Marktübersichten meist 150 – 300 € im Jahr.",
+        "Der Strom kostet nur etwa 15 – 30 € im Jahr.",
+        "Viele Anbieter verkaufen dafür einen Wartungsvertrag. Achten Sie darauf, was er enthält: nur die jährliche Prüfung oder auch Anfahrt, Verschleißteile und einen Notdienst.",
+        "Für einen Treppenlift im eigenen Haus gibt es in der Regel keine gesetzliche Prüfung durch TÜV oder DEKRA."
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Pflege-panorama: Treppenlift Wartung & Service — Kosten, Intervalle, Pflicht",
+      "url": "https://www.pflege-panorama.de/ratgeber/treppenlift-wartung-service-kosten-intervalle-pflicht/",
+      "checked_at": "2026-12-25",
+      "evidence": "pflege-panorama.html",
+      "quotes": [
+        "Bei privat genutzten Treppenliften genügt in der Regel eine jährliche Wartung, die zwischen 150 und 300 Euro kostet und alle sicherheitsrelevanten Komponenten überprüft.",
+        "Die Dauer einer Wartung beträgt typischerweise 1 bis 2 Stunden"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Pflegeanteil: Wartung und Reparatur beim Treppenlift — was es jedes Jahr kostet",
+      "url": "https://pflegeanteil.de/treppenlift/wartung/",
+      "checked_at": "2026-12-25",
+      "evidence": "pflegeanteil.html",
+      "quotes": [
+        "Die jährliche Wartung eines Sitzlifts kostet 100 bis 400 €, häufig um 200 €.",
+        "Der häufigste Verschleiß ist der Akku, ein neuer kostet 100 bis 400 €.",
+        "Die Wartung zahlst du selbst, die Pflegekasse übernimmt sie nicht.",
+        "Die Rechnung muss den Arbeitslohn zeigen, bezahlt wird per Überweisung.",
+        "viele Hersteller knüpfen ihre Garantie aber daran",
+        "Frag nach Fahrtkosten und Stundensatz, bevor jemand kommt."
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Verbraucherzentrale: Treppenlifte — das müssen Sie über Planung und Umsetzung wissen (Stand 20. Januar 2026)",
+      "url": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/treppenlifte-das-muessen-sie-ueber-planung-und-umsetzung-wissen-10711",
+      "checked_at": "2026-12-25",
+      "evidence": "www.verbraucherzentrale.de_wissen_gesund.html",
+      "quotes": [
+        "Hinzu kommen jährliche Wartungs- und Servicekosten von 200 bis 300 Euro.",
+        "Achten Sie bei Wartungsverträgen auf klare Regelungen zu Häufigkeit und Kosten der Inspektionen.",
+        "Vereinbaren Sie möglichst einen Festpreis für den Einbau."
+      ]
+    },
+    {
+      "n": 7,
+      "title": "ts-treppenlifte.de: Treppenlift Kosten & Preise inkl. Aufmaß- und Angebotsbeschreibung (Händlerangabe)",
+      "url": "https://ts-treppenlifte.de/preise-kosten/",
+      "checked_at": "2026-12-25",
+      "evidence": "ts-treppenlifte.de_preise-kosten_.html",
+      "quotes": [
+        "Wartung: am Markt üblich sind 150 – 300 € im Jahr",
+        "Strom: etwa 10 – 25 € im Jahr",
+        "Reparaturen außerhalb von Gewährleistung und Wartungsvertrag"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Treppenlifte-preise.de (Magazin): Treppenlift außen — Kosten, Wetterschutz & Modelle",
+      "url": "https://treppenlifte-preise.de/magazin/treppenlift-aussen/",
+      "checked_at": "2026-12-25",
+      "evidence": "treppenlifte-preise.de_magazin_treppenli.html",
+      "quotes": [
+        "Wartung jährlich, laufende Kosten 100–250 €"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Treppenliftwissen: Außenlift — Kosten, Wetterschutz, Winter-Praxis",
+      "url": "https://www.treppenliftwissen.de/treppenlift/aussenlift/",
+      "checked_at": "2026-12-25",
+      "evidence": "www.treppenliftwissen.de_treppenlift_aus.html",
+      "quotes": [
+        "Die jährliche Inspektion ist Pflichtprogramm, bei exponierten Lagen empfehlen Fachbetriebe 2 Termine pro Jahr.",
+        "Tiefentladene Akkus sind der häufigste vermeidbare Winterschaden.",
+        "Beides greift Metall und Beschichtung an und kann die Garantie kosten."
+      ]
+    },
+    {
+      "n": 10,
+      "title": "§ 35a EStG — Steuerermäßigung bei Aufwendungen für haushaltsnahe Beschäftigungsverhältnisse, haushaltsnahe Dienstleistungen und Handwerkerleistungen (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/estg/__35a.html",
+      "checked_at": "2026-12-25",
+      "evidence": "www.gesetze-im-internet.de_estg___35a.ht.html",
+      "quotes": [
+        "Für die Inanspruchnahme von Handwerkerleistungen für Renovierungs-, Erhaltungs- und Modernisierungsmaßnahmen ermäßigt sich die tarifliche Einkommensteuer, vermindert um die sonstigen Steuerermäßigungen, auf Antrag um 20 Prozent der Aufwendungen des Steuerpflichtigen, höchstens jedoch um 1 200 Euro.",
+        "Der Abzug von der tariflichen Einkommensteuer nach den Absätzen 2 und 3 gilt nur für Arbeitskosten.",
+        "ist, dass der Steuerpflichtige für die Aufwendungen eine Rechnung erhalten hat und die Zahlung auf das Konto des Erbringers der Leistung erfolgt ist.",
+        "Dies gilt nicht für öffentlich geförderte Maßnahmen, für die zinsverbilligte Darlehen oder steuerfreie Zuschüsse in Anspruch genommen werden."
+      ]
+    },
+    {
+      "n": 11,
+      "title": "tagesschau.de: Steuererleichterung und Arbeitsrecht — Regierung vertagt Reformen (15.12.2026)",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html",
+      "checked_at": "2026-12-25",
+      "evidence": "www.tagesschau.de_inland_innenpolitik_st.html",
+      "quotes": [
+        "Die geplante Einkommensteuerreform wird nach Angaben aus der Union aller Wahrscheinlichkeit nach nicht mehr in diesem Jahr beschlossen."
+      ]
+    },
+    {
+      "n": 12,
+      "title": "§ 40 SGB XI — Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
+      "checked_at": "2026-12-25",
+      "evidence": "gii-__40.html",
+      "quotes": [
+        "Die Zuschüsse dürfen einen Betrag in Höhe von 4 180 Euro je Maßnahme nicht übersteigen."
+      ]
+    },
+    {
+      "n": 13,
+      "title": "Verbraucherzentralen: Auswertung der Treppenlift-Umfrage „Treppauf oder Treppab“ (10.12.2020, 125 Bögen)",
+      "url": "https://www.verbraucherzentrale.de/sites/default/files/2021-01/Auswertung_Treppenlift_Umfrage_online_0.pdf",
+      "checked_at": "2026-12-25",
+      "evidence": "vz-umfrage-auswertung.txt",
+      "quotes": [
+        "Der Kundendienst ist nicht oder schlecht erreichbar, Wartungsverträge wurden als „Abzocke“ und Ersatzteile als überteuert bezeichnet."
+      ]
+    }
+  ]
+}

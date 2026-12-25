@@ -1,0 +1,53 @@
+{
+ "https://www.treppenliftwissen.de/treppenlift/aussenlift/": {
+  "http": 200,
+  "hits": {
+   "150–300": 0,
+   "2 Termine pro Jahr": 1,
+   "Austausch etwa 150–300": 0,
+   "Pflichtprogramm": 1
+  }
+ },
+ "https://treppenlifte-preise.de/magazin/treppenlift-aussen/": {
+  "http": 200,
+  "hits": {
+   "100–250": 1,
+   "Wartung jährlich": 1,
+   "laufende Kosten": 1
+  }
+ },
+ "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflege-zu-hause/treppenlifte-das-muessen-sie-ueber-planung-und-umsetzung-wissen-10711": {
+  "http": 200,
+  "hits": {
+   "200 bis 300 Euro": 1,
+   "Wartungsverträge": 1,
+   "Abzocke": 1,
+   "Häufigkeit und Kosten der Inspektionen": 1,
+   "laufende Wartungs- und Servicekosten": 0
+  }
+ },
+ "https://www.gesetze-im-internet.de/estg/__35a.html": {
+  "http": 200,
+  "hits": {
+   "Handwerkerleistungen": 2,
+   "Instandhaltung": 0,
+   "20 Prozent": 3,
+   "1 200": 1,
+   "Arbeitskosten": 1
+  }
+ },
+ "https://ts-treppenlifte.de/preise-kosten/": {
+  "http": 200,
+  "hits": {
+   "Wartungskosten": 0,
+   "Gewährleistung": 2
+  }
+ },
+ "https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html": {
+  "http": 200,
+  "hits": {
+   "nicht mehr in diesem Jahr": 1,
+   "beschlossen": 1
+  }
+ }
+}
