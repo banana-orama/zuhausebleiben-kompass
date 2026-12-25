@@ -45,6 +45,8 @@ Betroffene Sätze: Geltungsjahr-FAQ („tritt … am 31. Dezember 2026 außer Kr
 
 ## 5. KfW-455-B-2027-Check
 
+**25.12-Signal (Readback #6-Fenster, Beleg `research/evidence/pnog-bgbl-readback-251226/notes.md`): Fall a BESTÄTIGT** — KfW-Programmseite verbatim: „Antragstellung ist auch in 2027 wieder möglich … Im Rahmen der Aufstellung des Bundeshaushalts 2027 wurden wieder Bundesmittel für das Programm bereitgestellt." **Konkrete 2027-Konditionen (Beträge/„4.000 €/WE") sind NOCH NICHT auf der Seite** → beim Sweep erst Konditionen-Seite/Merkblatt live prüfen; fehlen Beträge, nur Stopp-Sätze gegen die belegte Wiederöffnungs-Aussage tauschen und Mengen offen lassen (kein „bis zu 4.000 €/WE" ohne Live-Beleg). Gist `e74e6705` beim Sweep mitziehen.
+
 KfW-Programmseite live (UTF-8; **erst `html.unescape`, dann U+00AD-Strip** — `&shy;`-Entity-Trap dokumentiert; needles auf gereinigtem Text; Differenz zur Seite diffen statt Needle-Abwesenheit als Beweis).
 
 - **Fall a (2027-Tranche offen):** Sweep über **18 Dateien** mit 455-B-Claims — `data/content.json` (6), Region-Dateien: baden-wuerttemberg/bayern/brandenburg/hamburg/hessen/mecklenburg-vorpommern/niedersachsen/nrw/saarland/sachsen; Ratgeber: bad-umbau-barrierefrei, badumbau-kosten (Stopp×3), bodengleiche-dusche-altbau, treppenlift-mieten-oder-kaufen (Stopp×2), treppenlift-zuschuss, wanne-zur-dusche, wohnumfeldverbesserung-beantragen. Alle „wieder möglich"-/Stopp-Sätze ersetzen durch die aktuellen 2027-Konditionen mit neuem Ledger; ggf. „bis zu 4.000 €/WE"-Werte nur aus der Live-Seite. + Gist `e74e6705` (`operations/kfw455-gist-141226.md`).
@@ -61,4 +63,5 @@ KfW-Programmseite live (UTF-8; **erst `html.unescape`, dann U+00AD-Strip** — `
 ## 7. Status
 
 - 23.12: Plan gebaut, Readback #5 abgeschlossen, Flip-Karte verifiziert (1 sobald-Klausel gesamt, Bestandsschutz korrekt in 3/3, 18 Dateien im 455-B-Sweep, 6 Dateien im §61-Klassen-Check, 1 Datei MV-RL).
+- 25.12: Readback #6 — Verkündung **weiter aus (Fall B)**; KfW-Signal: **Fall a** („Antragstellung ist auch in 2027 wieder möglich", verbatim), konkrete Konditionen/Beträge noch nicht live → beim Sweep nur belegte Aussagen, keine Mengen ohne Live-Beleg.
 - Offen vor Ausführung: nichts — Einheit ist startklar für das 01.01.-Fenster (oder erster Lauf danach).
