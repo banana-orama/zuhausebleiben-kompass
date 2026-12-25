@@ -2190,3 +2190,58 @@ Keine Zeile für /treppenlift-kosten.html (**8. Null-Fenster**), /hausnotruf-kue
 (Pull-Rohdaten: research/evidence/gsc-241226/ — 5 JSON-Dateien (q/p/qp/dates + 60d-qp, dimensionFilter ignoriert → lokal gefiltert), direkte cURL-Pulls; uncommitted wie gehabt, nicht Teil dieses Commits.)
 
 - Hinweis an Miner-Läufe (Widget-Report-Schema): summary `kind: brief` verlangt zwingend `tldr` (≤ 160 Zeichen); `kind: standup` verlangt `people` statt `points` (points: false — invalides Shape crasht den Validator intern mit TypeError); `points[].emphasis` muss exakter Präfix von `text` sein (inkl. führendem „); Delta braucht `good` zwingend, `period` ≤ 40 Zeichen. Schemas lokal: plugins/hermes-app-widgets/spec/schemas/input/.
+
+## 2026-12-25 — Fenster 2026-12-15 bis 2026-12-23
+
+Pull: 25.12.2026 12:00 CET, direkte cURL-Pulls (ADC-Token, Quota-Projekt gen-lang-client-0840820042, HTTP 200; CLOUDSDK_PYTHON-Fix aktiv; Token im 1. Versuch). **6 Query-Zeilen** (rowLimit 25 NICHT erreicht), 3 Seiten-Zeilen. **6 Imp (Query-Summe) / 8 Imp (Seiten-Summe) / 0 Clicks — 25. Null-Click-Fenster in Folge.** Query/Page-Differenz 2 Imp: anonyme Zeilen unterhalb Top-25. Weihnachtstief: Query-Imp 10 → 6.
+
+### Top-Queries (Impressionen, Position, Clicks)
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| barrierefreies bad umbau | 1 | 13.0 | 0 |
+| malteser hausnotruf kosten | 1 | 80.0 | 0 |
+| kosten malteser hausnotruf | 1 | 85.0 | 0 |
+| asb hausnotruf kosten | 1 | 83.0 | 0 |
+| hausnotrufdienst kosten | 1 | 90.0 | 0 |
+| treppenlift wartung kosten | 1 | 97.0 | 0 |
+
+### Top-Seiten
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| /hausnotruf-kosten-anbieter-vergleich.html | 6 | 71.17 | 0 |
+| /bad-umbau-barrierefrei.html | 1 | 13.0 | 0 |
+| /treppenlift-kosten.html | 1 | 97.0 | 0 |
+
+### NEUE Queries
+
+**1 neue Query (skriptverifiziert gegen 47 historische Queries, Ganzdatei-Abgleich): „treppenlift wartung kosten“ (1/97.0)** — in der 60d-Sicht (23.10.–22.12., Vortags-Pull) bereits bei 64–66 gemessen, neu nur relativ zum 9-Tage-Fensterbestand. Alle 5 übrigen Zeilen stehen in der Historie.
+
+### Page-2-Chancen (Impressionen > 5 UND Position 11-30)
+
+**Keine Zeile erfüllt den Filter** (Imp>5 ∧ Pos 11-30) — Grenzfall (Position im Zielband, Imps ≤ 5):
+- Grenzfall: **„barrierefreies bad umbau“** — 1 Imp, Pos 13.0 (4. konsekutive Messung im 13–15-Band nach 14.5/14.5/14.5; gebuchter Content-Slot, siehe Empf. 1)
+
+### Bewegung im Verlauf (Fenster übergreifend)
+
+- **„barrierefreies bad umbau“ 1/13.0 — 4. konsekutive Band-Messung (13–15).** Der gebuchte Content-Slot (H2-/Anchor-Check gegen das ADAC-/Förder-Muster) bleibt der nächste Eingriff — NICHT in diesem Job; 2796d83-Vorsicht gilt weiter.
+- **/treppenlift-kosten.html kehrt zurück: Null-Fenster-Serie endet nach 8** — aber auf der neuen WARTUNG-Query (1/97), nicht auf dem Kosten-Kern. „treppenlift kostenrechner“ weiter ohne eigenen Imp-Nachweis (20. Fenster seit 30.11.).
+- Malteser-Paar leicht aufgehellt: „malteser hausnotruf kosten“ 98/94.5 → **80**, „kosten malteser hausnotruf“ 94 → **85**; ASB gegenläufig 69 → **83**. Alles 1-Imp-Zeilen → 1-Imp-Regel: Bänder führen, kein Edit.
+- Seiten: /hausnotruf-vergleich 9/65.00 → 6/71.17 (Ø weiter im unteren Band); /bad-umbau 3/31.00 → 1/13.0. „hausnotruf paket“ (Page-1-Reihe am 23.12 abgerissen) 2. Fenster abwesend; „badumbau barrierefrei“ weiterhin ohne ≤20-Fortsetzung.
+- Kündigung: /hausnotruf-kuendigen.html **0 Zeilen (query+page) — 8. voll lesbare negative Messung**; Homepage 12. Fenster ohne /-Zeile.
+
+### SERP-Checks (2026-12-25, web_search-Kompositions-Proxys — KEIN Google-Rangbild)
+
+- „barrierefreies bad umbau“: Ads-Schicht vorne (pflegehilfe24, pflegehilfe.org, seniocon, aroundhome, burg-sanitaer, kaldewei, idealo), ADAC organisch auf 8 — Bild konsistent mit Vortag (Lead-Gen + Handwerk + ADAC). Funnel-Muster (Antrag vor Auftragsvergabe, § 40 Abs. 4 4.180 €, KfW 159) der /bad-umbau-Seite bleibt SERP-kompatibel.
+- „treppenlift wartung kosten“: Top-Organik = dedizierte Wartungsseiten (regional-treppenlift, pflege-panorama, treppenliftvergleichsportal, pflege.net, pflegeanteil, heimsicher) mit durchgehend demselben Quadrupel: **Kosten 100–400 €/Jahr bzw. 150–300 €/Termin + Intervall 1×/Jahr + Pflicht (privat nein, aber Garantiebedingung) + Akku-/Steuerabzug-Layer.** Bestätigt die vorbereitete 18.12-Wartungs-FAQ-Struktur. site:-Check: keine Wartungs-URL der Domain indexiert (nur /).
+- „malteser hausnotruf kosten“: Proxy unbrauchbar (Instagram/LinkedIn/YouTube-Müll, Backend-Fallback firecrawl) — keine SERP-Basis für einen Eingriff im Malteser-Cluster.
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-25)
+
+1. **„barrierefreies bad umbau“ (1/13.0, 4. Band-Messung): der gebuchte Content-Slot (H2-/Anchor-Check, kein Zahlen-Neu-Einbau — Absatz liegt als dc5d399 bereits in content-ready) bleibt der nächste Eingriff — NICHT in diesem Job.** Band weiterführen; Wirkungsurteil erst nach dem Slot-Eingriff.
+2. **„treppenlift wartung kosten“ (NEU im 9-Tage-Fenster, 1/97; 60d 64–66): die vorbereitete 18.12-Wartungs-FAQ (Kosten 150–300 €/Termin, 1×/Jahr, Garantiebedingung statt gesetzlicher Pflicht, Akku/Steuer) feuert erst mit der GSC-UI-Index-Diagnose (Vault-Login-Blocker (b)) — kein Edit.** SERP-Quadrupel oben bestätigt die Struktur; site:-Check zeigt den Content-Gap hart (keine Wartungs-URL indexiert).
+3. **Malteser-/ASB-Zeilen (4 Zeilen 80–90 auf /hausnotruf-vergleich, 6 Imp/71.17): kein Edit** — 1-Imp-Zeilen, Malteser-Aufhellung 80–85 ist als Band zu führen, ASB-Rutsch 69→83 beobachten; SERP-Proxy für „malteser hausnotruf kosten“ heute unbrauchbar, keine Aktionsbasis.
+4. **Datenbild: 25. Null-Click-Fenster, Query-Imp 10 → 6 (Weihnachtstief hält an, kein Positions-Crash).** Kein Edit möglich oder nötig; Gate-1-Fail-Kurs (15.01) unverändert; Erfolgsmessung der Deploys c4581aa/8aa045f weiter auf Imp-Tag-Rückkehr verschoben.
+
+(Pull-Rohdaten: research/evidence/gsc-251226/ — 2 JSON-Dateien (q/p), direkte cURL-Pulls; uncommitted wie gehabt, nicht Teil dieses Commits.)
