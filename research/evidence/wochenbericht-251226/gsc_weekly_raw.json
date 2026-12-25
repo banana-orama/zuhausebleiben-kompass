@@ -1,0 +1,386 @@
+{
+ "woche_1412_2012": {
+  "total": {
+   "rows": [
+    {
+     "clicks": 0,
+     "impressions": 11,
+     "ctr": 0,
+     "position": 54.54545454545455
+    }
+   ],
+   "responseAggregationType": "byProperty"
+  },
+  "queries": {
+   "rows": [
+    {
+     "keys": [
+      "badumbau"
+     ],
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 64
+    },
+    {
+     "keys": [
+      "barrierefreies bad umbau"
+     ],
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 14.5
+    },
+    {
+     "keys": [
+      "hausnotrufdienst kosten"
+     ],
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 90
+    },
+    {
+     "keys": [
+      "hausnotrufknopf kosten"
+     ],
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 71.5
+    },
+    {
+     "keys": [
+      "kosten malteser hausnotruf"
+     ],
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 85
+    },
+    {
+     "keys": [
+      "patronus-uhr kosten"
+     ],
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 64
+    },
+    {
+     "keys": [
+      "vergleich hausnotruf"
+     ],
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 50
+    }
+   ],
+   "responseAggregationType": "byProperty"
+  },
+  "pages": {
+   "rows": [
+    {
+     "keys": [
+      "https://zuhausebleiben-kompass.de/bad-umbau-barrierefrei.html"
+     ],
+     "clicks": 0,
+     "impressions": 3,
+     "ctr": 0,
+     "position": 31
+    },
+    {
+     "keys": [
+      "https://zuhausebleiben-kompass.de/hausnotruf-kosten-anbieter-vergleich.html"
+     ],
+     "clicks": 0,
+     "impressions": 8,
+     "ctr": 0,
+     "position": 63.375
+    }
+   ],
+   "responseAggregationType": "byPage"
+  }
+ },
+ "vorwoche_0712_1312": {
+  "total": {
+   "rows": [
+    {
+     "clicks": 0,
+     "impressions": 31,
+     "ctr": 0,
+     "position": 58.67741935483871
+    }
+   ],
+   "responseAggregationType": "byProperty"
+  },
+  "queries": {
+   "rows": [
+    {
+     "keys": [
+      "badumbau"
+     ],
+     "clicks": 0,
+     "impressions": 5,
+     "ctr": 0,
+     "position": 50.8
+    },
+    {
+     "keys": [
+      "badumbau barrierefrei"
+     ],
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 21
+    },
+    {
+     "keys": [
+      "badumbau behindertengerecht"
+     ],
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 70.5
+    },
+    {
+     "keys": [
+      "barrierefrei umbauen"
+     ],
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 41
+    },
+    {
+     "keys": [
+      "barrierefreier badumbau"
+     ],
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 72
+    },
+    {
+     "keys": [
+      "barrierefreies bad umbau"
+     ],
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 77
+    },
+    {
+     "keys": [
+      "caritas hausnotruf kosten"
+     ],
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 62
+    },
+    {
+     "keys": [
+      "hausnotruf ab pflegegrad 1"
+     ],
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 74
+    },
+    {
+     "keys": [
+      "hausnotruf anbieter"
+     ],
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 71
+    },
+    {
+     "keys": [
+      "hausnotruf caritas kosten"
+     ],
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 66
+    }
+   ],
+   "responseAggregationType": "byProperty"
+  },
+  "pages": {
+   "rows": [
+    {
+     "keys": [
+      "https://zuhausebleiben-kompass.de/bad-umbau-barrierefrei.html"
+     ],
+     "clicks": 0,
+     "impressions": 14,
+     "ctr": 0,
+     "position": 52.857142857142854
+    },
+    {
+     "keys": [
+      "https://zuhausebleiben-kompass.de/hausnotruf-kosten-anbieter-vergleich.html"
+     ],
+     "clicks": 0,
+     "impressions": 17,
+     "ctr": 0,
+     "position": 63.470588235294116
+    }
+   ],
+   "responseAggregationType": "byPage"
+  }
+ },
+ "30t_1911_1812": {
+  "total": {
+   "rows": [
+    {
+     "clicks": 0,
+     "impressions": 136,
+     "ctr": 0,
+     "position": 59.69117647058823
+    }
+   ],
+   "responseAggregationType": "byProperty"
+  },
+  "queries": {
+   "rows": [
+    {
+     "keys": [
+      "altersgerechter badumbau"
+     ],
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 89.5
+    },
+    {
+     "keys": [
+      "asb hausnotruf kosten"
+     ],
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 69
+    },
+    {
+     "keys": [
+      "bad barrierefrei umbauen kosten"
+     ],
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 61
+    },
+    {
+     "keys": [
+      "badezimmer altersgerecht umbauen"
+     ],
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 67.5
+    },
+    {
+     "keys": [
+      "badezimmer barrierefrei umbauen"
+     ],
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 69.5
+    },
+    {
+     "keys": [
+      "badumbau"
+     ],
+     "clicks": 0,
+     "impressions": 8,
+     "ctr": 0,
+     "position": 54
+    },
+    {
+     "keys": [
+      "badumbau barrierefrei"
+     ],
+     "clicks": 0,
+     "impressions": 4,
+     "ctr": 0,
+     "position": 38.25
+    },
+    {
+     "keys": [
+      "badumbau behindertengerecht"
+     ],
+     "clicks": 0,
+     "impressions": 4,
+     "ctr": 0,
+     "position": 74.25
+    },
+    {
+     "keys": [
+      "barrierefrei umbauen"
+     ],
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 41
+    },
+    {
+     "keys": [
+      "barrierefreier badumbau"
+     ],
+     "clicks": 0,
+     "impressions": 4,
+     "ctr": 0,
+     "position": 69.75
+    }
+   ],
+   "responseAggregationType": "byProperty"
+  },
+  "pages": {
+   "rows": [
+    {
+     "keys": [
+      "https://zuhausebleiben-kompass.de/"
+     ],
+     "clicks": 0,
+     "impressions": 1,
+     "ctr": 0,
+     "position": 7
+    },
+    {
+     "keys": [
+      "https://zuhausebleiben-kompass.de/bad-umbau-barrierefrei.html"
+     ],
+     "clicks": 0,
+     "impressions": 57,
+     "ctr": 0,
+     "position": 58.19298245614035
+    },
+    {
+     "keys": [
+      "https://zuhausebleiben-kompass.de/hausnotruf-kosten-anbieter-vergleich.html"
+     ],
+     "clicks": 0,
+     "impressions": 76,
+     "ctr": 0,
+     "position": 61.89473684210526
+    },
+    {
+     "keys": [
+      "https://zuhausebleiben-kompass.de/treppenlift-kosten.html"
+     ],
+     "clicks": 0,
+     "impressions": 2,
+     "ctr": 0,
+     "position": 45
+    }
+   ],
+   "responseAggregationType": "byPage"
+  }
+ }
+}
