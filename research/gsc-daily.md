@@ -2245,3 +2245,70 @@ Pull: 25.12.2026 12:00 CET, direkte cURL-Pulls (ADC-Token, Quota-Projekt gen-lan
 4. **Datenbild: 25. Null-Click-Fenster, Query-Imp 10 → 6 (Weihnachtstief hält an, kein Positions-Crash).** Kein Edit möglich oder nötig; Gate-1-Fail-Kurs (15.01) unverändert; Erfolgsmessung der Deploys c4581aa/8aa045f weiter auf Imp-Tag-Rückkehr verschoben.
 
 (Pull-Rohdaten: research/evidence/gsc-251226/ — 2 JSON-Dateien (q/p), direkte cURL-Pulls; uncommitted wie gehabt, nicht Teil dieses Commits.)
+
+---
+
+## 2026-12-26 — Fenster 2026-12-16 bis 2026-12-24
+
+Pull: 26.12.2026 12:00 CET, direkte cURL-Pulls (ADC-Token, Quota-Projekt gen-lang-client-0840820042, HTTP 200 ×4 im 1. Versuch; CLOUDSDK_PYTHON-Fix aktiv; Token im 1. Versuch). **7 Query-Zeilen** (rowLimit 25 NICHT erreicht), 3 Seiten-Zeilen. **7 Imp (Query-Summe) / 9 Imp (Seiten-Summe) / 0 Clicks — 26. Null-Click-Fenster in Folge.** Query/Page-Differenz 2 Imp: anonyme Zeilen unterhalb Top-25. Imp leicht erholt 6 → 7.
+
+### Top-Queries (Impressionen, Position, Clicks)
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| asb hausnotruf kosten | 1 | 83.0 | 0 |
+| barrierefreies bad umbau | 1 | 13.0 | 0 |
+| malteser hausnotruf kosten | 1 | 80.0 | 0 |
+| malteser notruf kosten | 1 | 87.0 | 0 |
+| treppenlift wartung kosten | 1 | 97.0 | 0 |
+| treppenlift-wartung kosten | 1 | 98.0 | 0 |
+| wartungskosten treppenlift | 1 | 91.0 | 0 |
+
+### Top-Seiten
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| /hausnotruf-kosten-anbieter-vergleich.html | 5 | 67.80 | 0 |
+| /treppenlift-kosten.html | 3 | 95.33 | 0 |
+| /bad-umbau-barrierefrei.html | 1 | 13.0 | 0 |
+
+Keine Zeile für /hausnotruf-kuendigen.html und / (Details unter Bewegung).
+
+### NEUE Queries
+
+**1 neue Query (skriptverifiziert gegen 52 Query-Zeilen aus Top-Query-Tabellen + Ganzdatei-Abgleich, normalisiert lowercase+NFKD): „wartungskosten treppenlift“ (1/91)** — 3. Wartungs-Wordform im Bestand. Alle 6 übrigen Zeilen stehen in der Historie. Zeilenrechnung vs. 25.12-Fenster: 6 − 2 + 3 = 7 ✓. Rausgefallen (2): „kosten malteser hausnotruf“ (1/85), „hausnotrufdienst kosten“ (1/90). Neu im Fenster ohne Neue-Query-Status: „malteser notruf kosten“ (1/87; 60d 2/88.5), „treppenlift-wartung kosten“ (1/98; 60d 2/64.5).
+
+### Date-Dimension (Fenster 16.12–24.12)
+
+16.12: 2 Imp, 17.–20.12: je 0, 21.12: 1, 22.12: 0 (0-Imp-Zeile bleibt im Datenbild), **23.12: 3, 24.12: 3**. Sliding-Fenster 6 → 7 (15.12 raus, 24.12 rein mit 3 Imp). 23./24.12 = erste zwei konsekutiven Tage mit je 3 Imp seit 16.12 — erster Mini-Rebound nach dem 17.–20.12-Null-Streifen; 5 der 9 Tage weiterhin mit 0 Imp.
+
+### Page-2-Chancen (Impressionen > 5 UND Position 11-30)
+
+**Keine Zeile erfüllt den Filter** (Imp>5 ∧ Pos 11-30) — Grenzfall (Position im Zielband, Imps ≤ 5):
+- Grenzfall: **„barrierefreies bad umbau“** — 1 Imp, Pos 13.0 (5. konsekutive Band-Messung im 13–15-Band: 14.5/14.5/14.5/13.0/13.0; gebuchter Content-Slot, siehe Empf. 1)
+
+### Bewegung im Verlauf (Fenster übergreifend)
+
+- **„barrierefreies bad umbau“ 1/13.0 — 5. konsekutive Band-Messung (13–15).** Der gebuchte Content-Slot (H2-/Anchor-Check gegen das ADAC-/Förder-Muster) bleibt der nächste Eingriff — NICHT in diesem Job; 2796d83-Vorsicht gilt weiter.
+- **Wartungs-Cluster jetzt dominant auf /treppenlift-kosten.html: 3 Zeilen/3 Imp (97/98/91)** — alle drei Wartungs-Wordformen, im 9-Tage-Fenster alle >90, in der 60d-Sicht (25.10.–24.12.) 64–76. Kosten-Kern „treppenlift kostenrechner“ weiter ohne eigenen Imp-Nachweis im 9-Tage-Fenster (**21. Fenster seit 30.11.**); 60d unverändert 1/18.
+- Malteser-Familie 2 Zeilen („malteser hausnotruf kosten“ 1/80 stabil, „malteser notruf kosten“ 1/87); ASB 1/83 stabil. Alles 1-Imp-Zeilen → 1-Imp-Regel: Bänder führen, kein Edit.
+- Seiten: /hausnotruf-vergleich 6/71.17 → 5/**67.80** (Ø im unteren Band); /treppenlift-kosten 1/97 → 3/95.33 (nur Wartungs-Queries); /bad-umbau 1/13.0. qp-Zuordnung: 3 Treppenlift-Zeilen = 3 qp-Imp exakt; 4 Hausnotruf-Zeilen 4 qp-Imp bei 5 Seiten-Imp (1 anonym).
+- **Kündigung: /hausnotruf-kuendigen.html 0 Zeilen (query+page) im Fenster UND 0 Zeilen auf der Seite in der 60d-Sicht — 9. voll lesbare negative Messung.** Kündigungs-Queries ranken ausschließlich auf der Vergleichsseite („hausnotruf kündigen“ 2/81.5, „kündigung malteser hausnotruf“ 2/68.5, qp60d). **Homepage: 13. Fenster ohne /-Zeile; auch 60d ohne /-Zeile.**
+- 60d-Randnotizen (25.10.–24.12.): „hausnotruf preis“ 1/18 und „kostenübernahme hausnotruf“ 3/27 bleiben die besten Nicht-Fenster-Zeilen (Page-2-nah); „hausnotruf paket“ unverändert 1/7 in der 60d-Sicht.
+
+### SERP-Checks (2026-12-26, web_search-Kompositions-Proxys — KEIN Google-Rangbild)
+
+- „wartungskosten treppenlift“: löst wie „treppenlift wartung kosten“ in **dedizierte Wartungsseiten** auf — Verbraucherzentrale 200–300 €/Jahr, pflege-panorama 150–300 €/Jahr (2× in Top 7), Treppenlift-FAQ 150–300 €/Jahr, Paketmodelle 30–130 €/Monat, Einmal-Termin 100–300 €. Dasselbe Quadrupel (Kosten/Intervall 1×/Jahr/Garantiebedingung statt Pflicht/**Kasse zahlt nur Erstinstallation, nicht Wartung**) bestätigt die vorbereitete 18.12-Wartung-FAQ erneut; feuert erst mit (b) GSC-UI-Index-Diagnose.
+- „asb hausnotruf kosten“: SERP **ausschließlich ASB-Landesverbände mit regional auseinanderfallenden Preisen**: BASIS 25,50 € (a-s-b.eu) bis 32 € (asb-kh inkl. GSM-Zuschlag), einmalig 29,90–49 € bzw. bei Pflegegrad kostenfrei, Komfortstufen 42,50–52 €. Bestätigt die Kern-Aussage der Vergleichsseite (keine bundesweiten ASB-Preise); ehrlicher Layer wäre eine **Spanne je Verband (Basis 25,50–32 €)** statt Einzelpreis.
+- „malteser hausnotruf kosten“: heute brauchbarer Proxy (Vortag unbrauchbar): malteser.de auf 1 mit **„ab 25,50 €“**, Pflegeweide mit exakten Paketpreisen **27,00/60,40/64,90 €** (Stand Okt/Nov 2026), hausnotruf-kosten.de nennt 0 € einmalige Servicegebühr. Spannung „ab 25,50 €“ vs. Grundsicherheit 27 € → Preis-Check-Empf. 3.
+- „barrierefreies bad umbau“: ADAC organisch auf 1 (Vortag 8 im Ads-lastigen Bild), dahinter BAUHAUS 3, badumbau-ratgeber 4, barrierefreie-immobilie 5–6, nullbarriere 7 — Lead-Gen-Schicht weiter raus. **mobil-bleiben.de (Pos-2-Snippet) zeigt noch die alten §-40-Werte (4.000/16.000 €) statt 4.180/16.720 (seit 30.07.26)** — stärkt das Differenzierungs-Framing der /bad-umbau-Seite.
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-26)
+
+1. **„barrierefreies bad umbau“ (1/13.0, 5. Band-Messung 13–15): der gebuchte Content-Slot (H2-/Anchor-Check, kein Zahlen-Neu-Einbau — Absatz liegt als dc5d399 in content-ready) bleibt der nächste Eingriff — NICHT in diesem Job.** SERP-Bild stabilisiert das gebuchte Muster (ADAC organisch 1, Handwerk/Norm dahinter, Lead-Gen raus; Wettbewerber-Snippet mit veralteten §-40-Werten). Wirkungsurteil erst nach Slot-Eingriff.
+2. **Wartungs-Cluster (3 Wordformen 91–98, NEU: „wartungskosten treppenlift“): die vorbereitete 18.12-Wartung-FAQ (Kosten 150–300 €/Termin bzw. Jahr, 1×/Jahr, Garantiebedingung statt Pflicht, keine Kassen-Übernahme) feuert erst mit der GSC-UI-Index-Diagnose (Vault-Login-Blocker (b)) — kein Edit.** Die 3. Wordform bestätigt: eine FAQ, die die Wartungsfamilie deckt, greift alle drei Varianten; SERP löst weiter in dedizierte Wartungsseiten auf (Content-Gap hart, site:-Check vom 25.12: keine Wartungs-URL indexiert).
+3. **Malteser-Preiszeile der Vergleichstabelle bei der nächsten Aktualisierungs-Runde gegenprüben (KEIN sofortiger Edit): malteser.de kommuniziert „ab 25,50 €“ (Proxy Pos 1), unser Bestand listet Grundsicherheit 27 €; Pflegeweide nennt 27,00/60,40/64,90 € (Stand Okt/Nov).** Klären, ob 25,50 Aktions-/Einstiegspreis oder neuer Basispreis ist (Partner-Kontext: Malteser-Infomaterial post-promo, CPL 0,25 €); Abrufdatum je Tabellenzeile. ASB-Zeile (1/83) gleichzeitig mit der ehrlichen Spanne 25,50–32 € je Landesverband bewerten.
+4. **Datenbild: 26. Null-Click-Fenster, aber Imp 6 → 7 und 23./24.12 je 3 Imp — erster zweitägiger Mini-Rebound.** Kein Edit; Gate-1-Fail-Kurs (15.01) unverändert; Erfolgsmessung der Deploys c4581aa (Gerätekosten-Spalte)/8aa045f weiter auf Imp-Tag-Rückkehr — 23./24.12 könnten die ersten messbaren Tage sein; das Messband bleibt weiter führen.
+5. **Kündigung (9. negative Messung, jetzt auch 60d leer) + Homepage (13. Fenster, 60d leer): die GSC-UI-Index-Diagnose (Vault-Login) bleibt der einzige offene Blocker — beide Seiten + Treppenlift in der nächsten UI-Sitzung gemeinsam prüfen.** Ohne Diagnose keine On-Page-Aktion (14.12-Regel).
+
+(Pull-Rohdaten: research/evidence/gsc-261226/ — 4 JSON-Dateien (q/p/dates/qp60d) + analyze.py, direkte cURL-Pulls; uncommitted wie gehabt, nicht Teil dieses Commits.)
