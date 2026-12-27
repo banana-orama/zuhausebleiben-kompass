@@ -275,6 +275,10 @@
     {
       "question": "Ist ein Hausnotruf bei Demenz sinnvoll?",
       "answer": "Die Verbraucherzentrale weist darauf hin, dass das System für Menschen mit Demenz weniger geeignet sein kann, weil der Knopf häufig nicht gezielt gedrückt wird.[1] Ob andere Lösungen passen, sollte eine individuelle fachliche Beratung klären; dieser Artikel ersetzt sie nicht."
+    },
+    {
+      "question": "Gibt es beim Hausnotruf zusätzlich zum Pflegekassen-Zuschuss eine einmalige Anschlusspauschale?",
+      "answer": "Der Zuschuss ist pflegegrad-unabhängig: Ab Pflegegrad 1 übernimmt die Pflegekasse bis zu 27 Euro monatlich netto, ein höherer Pflegegrad – etwa Pflegegrad 2 – erhöht den Betrag nicht.[1] Dazu kommt nach Angaben der R+V-Pflegeberater-Seite einmalig eine Einrichtungspauschale von 10,49 Euro für den Anschluss vor Ort; als Grundlage nennt die Seite die Vergütungsvereinbarung der Pflegekassen für Hausnotruf, gültig ab 1. April 2026.[15] Ob Ihr konkreter Anbieter und Ihre Pflegekasse die Pauschale in dieser Höhe ansetzen, klären Sie schriftlich, bevor der Vertrag startet."
     }
   ],
   "sources": [
@@ -347,6 +351,11 @@
       "title": "ASB Landesverband Saarland: ASB-Hausnotruf Testsieger bei Stiftung Warentest (ASB-Darstellung, 14.11.2018)",
       "url": "https://www.asb-saarland.de/news/archiv/testsieger-hausnotruf",
       "checked_at": "2026-12-03"
+    },
+    {
+      "title": "R+V Versicherung: Hausnotruf für Senioren – Kostenübernahme und Zuschüsse (Einrichtungspauschale 10,49 €, Pflegekassenzuschuss 27,00 € netto/Monat; Grundlage: Vergütungsvereinbarung der Pflegekassen für Hausnotruf, Produktgruppe 52, gültig ab 01.04.2026)",
+      "url": "https://www.ruv.de/vorsorge/pflegeberater/finanzierung-pflege/hausnotruf-kosten",
+      "checked_at": "2026-12-27"
     }
   ],
   "image": {
