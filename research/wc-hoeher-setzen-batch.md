@@ -33,6 +33,9 @@ Intro mit Zahlen-Direktantwort, 9 Sektionen (Kurz-beantwortet-Attributionstabell
 ## Grenzen
 Alle Kostenangaben sind Portal-/Anbieterangaben mit Abrufdatum, keine Marktmittelwerte; Höhen/Flächen sind Portal-Darstellungen der DIN 18040-2, keine Norm-Wiedergabe (Normtext kostenpflichtig); keine Rechts-/Steuer-/Medizin-Beratung; Zuschuss = Ermessen, keine Bewilligungszusage; Verzeichnis-Listing nicht am REHADAT-Original belegt (503 ×3); §61-Beträge gelten Stand 28.12.2026, Änderung ab 01.01.2027 im Ready-to-Fire-Flip.
 
+## Nachtrag 28.12 (Adoption des Parallel-Commits)
+Der parallele 455-B-Lauf (12:51:54) hat den frisch gestagtenen WC-Stand komplett in **seinen** Commit `7bcf2ff` geschluckt — alle 14 WC-Dateien sind dort byte-identisch zum finalen Stand (`git diff --quiet` gegen Arbeitstand: leer), die Commit-Message erwähnt sie nicht. Behandlung nach Stranded-Commit-Protokoll: fremde Message nicht blind vertraut, stattdessen **eigene Acceptance auf HEAD** — build:launch + test_articles (50) + test_cross_links + test_titles_meta + test_llms_full (210 PASS, 912.794 chars) + test_site (78 Seiten, 72 locs, LAUNCH) + quotes 38/38 + Content-Gate ALL PASS. Kein erneuter Content-Commit nötig; dieser Nachtrag dokumentiert nur die Übernahme. GSC-/Ops-Sessions im geteilten Workdir bitte `git add`-Staging respektieren oder vor eigenem `git commit` per Pfad-Spec committen (`git commit -- <paths>`), damit fremdes Staging nicht mitgeschluckt wird.
+
 ## Offene Folge-Einheiten
 1. Nach Push: CI-Wait + Live-Readback (Artikel 200, robots, Needles, Front-Slot auf bad-umbau, Sitemap 72) + IndexNow ×2 (Artikel + Homepage).
 2. 01.01.2027: §61-Flip für wc-hoeher-setzen über die Ready-to-Fire-§61-Klasse (BGBl 228/VO-Readback, dann 7,50/15).
