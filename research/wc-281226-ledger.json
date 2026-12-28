@@ -1,0 +1,128 @@
+{
+  "slug": "wc-hoeher-setzen",
+  "created": "2026-12-28",
+  "checked_at": "2026-12-28",
+  "method": "Live-Abruf aller 9 Quellen am 28.12.2026 (curl, Bereinigung: Entities unescape, Tags strip, U+00AD strip, Whitespace collapse); verbatim-Zitate gegen die bereinigten Texte geprueft (verify_wc_quotes_281226.py). Evidenz-HTML: research/evidence/wc-281226/. Alle Kostenangaben sind Portal-/Anbieterangaben ohne offengelegte Methodik, keine Marktmittelwerte. REHADAT-GKV (Verzeichnis-Beleg) lief am 28.12. zweimal 503 (evidenz: rehadat-suche.html) — das Verzeichnis-Listing ist deshalb doppelt Portal-attribuiert (pflegeheimat24 + konstruktionsfuhrer), nicht am Verzeichnis selbst belegt. recht.bund.de/bgbl/1/2026/228 (VO) liefert curl 403 (Bot-Wall, 548-Byte-Antwort) — die 01.01.2027-Zuzahlungs-Aenderung steht bewusst NICHT im Artikel; die Datei ist in operations/ready-to-fire-010127.md Abschnitt 3 (61-Zuzahlungs-Klasse) nachgetragen und wird dort mit BGBl-Readback geflippt.",
+  "evidence_dir": "research/evidence/wc-281226/",
+  "sources": [
+    {
+      "n": 1,
+      "title": "§ 40 SGB XI — Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen (gesetze-im-internet, Stand der Gesamtausgabe)",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
+      "checked_at": "2026-12-28",
+      "evidence": "gii_s40.html",
+      "quotes": [
+        "Die Pflegekassen können subsidiär finanzielle Zuschüsse für Maßnahmen zur Verbesserung des individuellen Wohnumfeldes des Pflegebedürftigen gewähren, beispielsweise für technische Hilfen im Haushalt, wenn dadurch im Einzelfall die häusliche Pflege ermöglicht oder erheblich erleichtert oder eine möglichst selbständige Lebensführung des Pflegebedürftigen wiederhergestellt wird.",
+        "Die Zuschüsse dürfen einen Betrag in Höhe von 4 180 Euro je Maßnahme nicht übersteigen.",
+        "Leben mehrere Pflegebedürftige in einer gemeinsamen Wohnung, dürfen die Zuschüsse für Maßnahmen zur Verbesserung des gemeinsamen Wohnumfeldes einen Betrag in Höhe von 4 180 Euro je Pflegebedürftigem nicht übersteigen. Der Gesamtbetrag je Maßnahme nach Satz 3 ist auf 16 720 Euro begrenzt",
+        "Die Pflegekasse hat über einen Antrag auf Pflegehilfsmittel oder Zuschüsse zu wohnumfeldverbessernden Maßnahmen zügig, spätestens bis zum Ablauf von drei Wochen nach Antragseingang oder in Fällen, in denen eine Pflegefachperson oder der Medizinische Dienst nach Absatz 1 Satz 2 beteiligt wird, innerhalb von fünf Wochen nach Antragseingang zu entscheiden.",
+        "Erfolgt keine Mitteilung eines hinreichenden Grundes, gilt die Leistung nach Ablauf der Frist als genehmigt."
+      ]
+    },
+    {
+      "n": 2,
+      "title": "§ 33 SGB V — Hilfsmittel (gesetze-im-internet, Stand der Gesamtausgabe)",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__33.html",
+      "checked_at": "2026-12-28",
+      "evidence": "gii_s33_sgbv.html",
+      "quotes": [
+        "Versicherte haben Anspruch auf Versorgung mit Hörhilfen, Körperersatzstücken, orthopädischen und anderen Hilfsmitteln, die im Einzelfall erforderlich sind, um den Erfolg der Krankenbehandlung zu sichern, einer drohenden Behinderung vorzubeugen oder eine Behinderung auszugleichen, soweit die Hilfsmittel nicht als allgemeine Gebrauchsgegenstände des täglichen Lebens anzusehen oder nach § 34 Abs. 4 ausgeschlossen sind.",
+        "Die Hilfsmittel müssen mindestens die im Hilfsmittelverzeichnis nach § 139 Absatz 2 festgelegten Anforderungen an die Qualität der Versorgung und der Produkte erfüllen, soweit sie im Hilfsmittelverzeichnis nach § 139 Absatz 1 gelistet",
+        "Versicherte, die das 18. Lebensjahr vollendet haben, leisten zu jedem zu Lasten der gesetzlichen Krankenversicherung abgegebenen Hilfsmittel als Zuzahlung den sich nach § 61 Satz 1 ergebenden Betrag zu dem von der Krankenkasse zu übernehmenden Betrag an die abgebende Stelle."
+      ]
+    },
+    {
+      "n": 3,
+      "title": "§ 61 SGB V — Zuzahlungen (gesetze-im-internet, Stand der Gesamtausgabe)",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__61.html",
+      "checked_at": "2026-12-28",
+      "evidence": "gii_s61_sgbv.html",
+      "quotes": [
+        "Zuzahlungen, die Versicherte zu leisten haben, betragen 10 vom Hundert des Abgabepreises, mindestens jedoch 5 Euro und höchstens 10 Euro; allerdings jeweils nicht mehr als die Kosten des Mittels"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Pflegeheimat24: Barrierefreies WC — Maße, Höhe, Umbau & Zuschuss (Ratgeber, 29.09.2026 datiert)",
+      "url": "https://pflegeheimat24.de/ratgeber/barrierefreies-wohnen/barrierefreies-wc-toilette/",
+      "checked_at": "2026-12-28",
+      "evidence": "pflegeheimat24.html",
+      "quotes": [
+        "Sitzhöhe: 46 bis 48 cm einschließlich Sitz, gemessen ab Fertigfußboden. Übliche Standard-WCs liegen meist rund 40 bis 42 cm hoch.",
+        "Bewegungsfläche vor dem WC: 120 × 120 cm (barrierefrei), 150 × 150 cm (rollstuhlgerecht).",
+        "Toilettensitzerhöhungen, Toilettenstühle und Toilettenstützgestelle stehen im Hilfsmittelverzeichnis der gesetzlichen Krankenversicherung, Produktgruppe 33 „Toilettenhilfen“",
+        "Die Krankenkasse übernimmt die Kosten nach § 33 SGB V",
+        "Die Zuzahlung beträgt 10 %, mindestens 5 €, höchstens 10 €.",
+        "Die Pflegekasse zahlt ab Pflegegrad 1 bis zu 4.180 € je Maßnahme (§ 40 Abs. 4 SGB XI), bei mehreren Pflegebedürftigen im Haushalt bis zu 16.720 €.",
+        "Toilettensitzerhöhung aufsetzen, ohne Werkzeug oder mit Klemmen 20–150 €, auf Rezept möglich",
+        "Stand-WC in Komforthöhe Austausch des Beckens, Anschlüsse bleiben meist 250–600 € Material zzgl. Montage",
+        "Wand-WC in höherer Montage Vorwandelement, Fliesenarbeiten ab ca. 1.500 € inklusive Montage",
+        "Höhenverstellbares WC spezielles Vorwandelement mit Motor, Stromanschluss häufig 2.500–6.000 €",
+        "Beim Wand-WC entscheidet die Montagehöhe des Vorwandelements über die spätere Sitzhöhe."
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Mobil bleiben (BAG): Barrierefreies WC — DIN-Maße, Nachrüstung, Kosten, Zuschuss",
+      "url": "https://www.mobil-bleiben.de/mobil-zu-hause/barrierefreies-wohnen/bad-barrierefrei/barrierefreies-wc/",
+      "checked_at": "2026-12-28",
+      "evidence": "mobil-bleiben.html",
+      "quotes": [
+        "In der DIN 18040-2 wird unterschieden zwischen „barrierefreien“ und „rollstuhlgerechten“ WCs",
+        "Ein WC, das gemäß Norm „rollstuhlgerecht“ ist, ist immer auch barrierefrei – umgekehrt hingegen nicht",
+        "Sitzhöhe 46 bis 48 cm, Rückenstütze und beidseitige Stützklappgriffe verlangt die Norm nur für rollstuhlgerechte WCs.",
+        "Händlerbeispiele sind eine Sitzerhöhung für 39,90 Euro und ein Stützklappgriff ab 459 Euro je Griff ohne Montage.",
+        "Ab Pflegegrad 1 kann die Pflegekasse bis zu 4.180 Euro je Maßnahme zuschießen, unter Voraussetzungen auch für ein Dusch-WC; der KfW-Zuschuss 455-B ist derzeit gestoppt."
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Konstruktionsführer: Toilettensitzerhöhung — Kosten, Modelle & Kostenübernahme (Ratgeber, 25.07.2026 datiert)",
+      "url": "https://konstruktionsfuhrer.de/haushaltsplane/toilettensitzerhoehung/",
+      "checked_at": "2026-12-28",
+      "evidence": "konstruktionsfuhrer.html",
+      "quotes": [
+        "Die Toilettensitzerhöhung zählt nicht zu den Pflegehilfsmitteln nach § 40 SGB XI, sondern zu den medizinischen Hilfsmitteln nach § 33 SGB V.",
+        "Zuständig ist deshalb die Krankenkasse – und zwar auch dann, wenn bereits ein Pflegegrad vorliegt.",
+        "Wenn ein Arzt die Toilettensitzerhöhung verordnet, übernimmt die Krankenkasse die Kosten – Sie zahlen dann nur die gesetzliche Zuzahlung von 5 bis 10 Euro.",
+        "Armlehnen gibt es ab rund 20 Euro, Modelle mit klappbaren Armlehnen kosten 40 bis 155 Euro."
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Pflegeanteil: Toilette erhöhen für Senioren — Kosten und Zuschuss (Du-Form im Original, nur wörtliche Zitate übernommen)",
+      "url": "https://pflegeanteil.de/badumbau/toilette/",
+      "checked_at": "2026-12-28",
+      "evidence": "pflegeanteil-toilette.html",
+      "quotes": [
+        "Eine Sitzhöhe von 46 bis 48 Zentimetern macht Setzen und Aufstehen deutlich leichter.",
+        "Feste Umbauten am WC, also höheres WC, Griffe, Dusch-WC oder das Versetzen der Toilette, zahlt die Pflegekasse als Umbau des Wohnumfelds, ab Pflegegrad 1 mit bis zu 4.180 €.",
+        "Zahlt die Krankenkasse eine Toilettensitzerhöhung? Ja, mit ärztlichem Rezept als Hilfsmittel. Du zahlst 5 bis 10 € zu, einen Pflegegrad brauchst du nicht."
+      ]
+    },
+    {
+      "n": 8,
+      "title": "toom Baumarkt: Barrierefreies WC — Maße, Kosten & Tipps zum Nachrüsten (Du-Form im Original, nur wörtliche Zitate übernommen)",
+      "url": "https://toom.de/selbermachen/bauen-renovieren/barrierefreies-wohnen/barrierefreies-wc/",
+      "checked_at": "2026-12-28",
+      "evidence": "toom-wc.html",
+      "quotes": [
+        "Eine einfache WC-Sitzerhöhung ist deutlich günstiger als ein neues Wand-WC, ein höhenverstellbares WC oder ein Dusch-WC mit Strom- und Wasseranschluss.",
+        "hängendes Wand-WC ca. 100–250 €",
+        "höhenverstellbares WC ca. 800–1.300 €",
+        "kompletter WC-Umbau ca. 750–3.000 € plus Montage",
+        "Wichtig: Die genannten Preise sind grobe Orientierungswerte."
+      ]
+    },
+    {
+      "n": 9,
+      "title": "BARMER: Toilettenhilfen für mehr Selbstständigkeit (Kassen-Leistungsseite)",
+      "url": "https://www.barmer.de/unsere-leistungen/leistungen-a-z/hilfsmittel/hilfsmittel-a-z/toilettenhilfen-1056010",
+      "checked_at": "2026-12-28",
+      "evidence": "barmer-toilettenhilfen.html",
+      "quotes": [
+        "Ihre Zuzahlung beträgt 10 Prozent der Kosten – mindestens 5 Euro und maximal 10 Euro je Hilfsmittel, sofern Sie über 18 Jahre alt und nicht von der Zuzahlung befreit sind."
+      ]
+    }
+  ]
+}

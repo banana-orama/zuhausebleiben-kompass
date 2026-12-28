@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="980" height="640" role="img" aria-labelledby="gtitle gdesc">
+  <title id="gtitle">WC-Höhen im Vergleich: Standard-WC und höheres WC mit Zielhöhe, Bewegungsfläche und Stützklappgriff</title>
+  <desc id="gdesc">Schematischer Seitenvergleich zweier WCs auf dem Boden. Marker 1: Standard-WC mit ueblicher Sitzhoehe 40 bis 42 Zentimeter. Marker 2: Zielhoehe 46 bis 48 Zentimeter einschliesslich Sitz, gemessen ab Fertigfussboden, laut Portal-Darstellungen der DIN 18040-2. Marker 3: Bewegungsflaeche vor dem WC 120 auf 120 Zentimeter barrierefrei beziehungsweise 150 auf 150 Zentimeter rollstuhlgerecht. Marker 4: Stuetzklappgriff als Nachruestung, Haendlerbeispiel 459 Euro je Griff ohne Montage. Fussnote: Portal-Darstellungen der DIN 18040-2, Abruf 28.12.2026, keine Norm-Wiedergabe und kein Angebot.</desc>
+  <style>
+    .t{font-family:-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#243b35}
+    .h{font-size:26px;font-weight:700;fill:#194533}
+    .sub{font-size:14px;fill:#53655e}
+    .lab{font-size:14.5px;fill:#243b35;font-weight:600}
+    .num{font-size:15px;font-weight:700;fill:#ffffff}
+    .item{font-size:14px;fill:#243b35}
+    .fine{font-size:12.5px;fill:#53655e}
+    .dim{font-size:13px;fill:#194533;font-weight:700}
+  </style>
+  <rect x="0" y="0" width="980" height="640" fill="#f4f1ea"/>
+  <text class="t h" x="40" y="46">WC höher setzen: die Höhen im Vergleich</text>
+  <text class="t sub" x="40" y="74">Seitenansicht — Maßangaben sind Portal-Darstellungen der DIN 18040-2</text>
+
+  <!-- floor -->
+  <rect x="60" y="520" width="620" height="6" fill="#c9c2b2"/>
+
+  <!-- Standard-WC (left) -->
+  <g>
+    <rect x="120" y="306" width="150" height="16" rx="8" fill="#a8b5a5"/>
+    <path d="M132 322 q-8 44 14 78 q16 26 52 26 q40 0 56 -30 q16 -34 6 -74 z" fill="#d7d2c2" stroke="#8f9a8c" stroke-width="2"/>
+    <rect x="196" y="250" width="96" height="44" rx="6" fill="#e3ded0" stroke="#8f9a8c" stroke-width="2"/>
+    <circle cx="136" cy="286" r="13" fill="#194533"/>
+    <text class="t num" x="131" y="291">1</text>
+    <line x1="112" y1="514" x2="112" y2="306" stroke="#194533" stroke-width="2"/>
+    <line x1="106" y1="514" x2="118" y2="514" stroke="#194533" stroke-width="2"/>
+    <line x1="106" y1="306" x2="118" y2="306" stroke="#194533" stroke-width="2"/>
+    <text class="t dim" x="58" y="416">40–42 cm</text>
+  </g>
+
+  <!-- Higher WC (right) -->
+  <g>
+    <rect x="430" y="278" width="150" height="16" rx="8" fill="#194533"/>
+    <path d="M442 294 q-8 46 14 80 q16 26 52 26 q40 0 56 -30 q16 -34 6 -76 z" fill="#d7d2c2" stroke="#8f9a8c" stroke-width="2"/>
+    <rect x="506" y="222" width="96" height="44" rx="6" fill="#e3ded0" stroke="#8f9a8c" stroke-width="2"/>
+    <circle cx="446" cy="258" r="13" fill="#194533"/>
+    <text class="t num" x="441" y="263">2</text>
+    <line x1="620" y1="514" x2="620" y2="278" stroke="#194533" stroke-width="2"/>
+    <line x1="614" y1="514" x2="626" y2="514" stroke="#194533" stroke-width="2"/>
+    <line x1="614" y1="278" x2="626" y2="278" stroke="#194533" stroke-width="2"/>
+    <text class="t dim" x="636" y="404">46–48 cm</text>
+    <!-- Stützklappgriff -->
+    <line x1="596" y1="336" x2="596" y2="404" stroke="#53655e" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="596" cy="370" r="13" fill="#53655e"/>
+    <text class="t num" x="591" y="375">4</text>
+  </g>
+
+  <!-- Legend -->
+  <g>
+    <text class="t lab" x="740" y="120">Legende</text>
+    <circle cx="748" cy="150" r="11" fill="#194533"/>
+    <text class="t num" x="743" y="155">1</text>
+    <text class="t item" x="768" y="146">Standard-WC:</text>
+    <text class="t item" x="768" y="164">40–42 cm Sitzhöhe (üblich)</text>
+    <circle cx="748" cy="196" r="11" fill="#194533"/>
+    <text class="t num" x="743" y="201">2</text>
+    <text class="t item" x="768" y="192">Zielhöhe 46–48 cm</text>
+    <text class="t item" x="768" y="210">inkl. Sitz, ab Fertigfußboden</text>
+    <circle cx="748" cy="242" r="11" fill="#194533"/>
+    <text class="t num" x="743" y="247">3</text>
+    <text class="t item" x="768" y="238">Bewegungsfläche vor dem WC:</text>
+    <text class="t item" x="768" y="256">120 × 120 cm (barrierefrei),</text>
+    <text class="t item" x="768" y="274">150 × 150 cm (rollstuhlgerecht)</text>
+    <circle cx="748" cy="306" r="11" fill="#53655e"/>
+    <text class="t num" x="743" y="311">4</text>
+    <text class="t item" x="768" y="302">Stützklappgriff: Nachrüstung</text>
+    <text class="t item" x="768" y="320">möglich (Händlerbeispiel 459 €</text>
+    <text class="t item" x="768" y="338">je Griff, ohne Montage)</text>
+    <!-- Bewegungsfläche (Plan-Ansicht, schematisch) -->
+    <rect x="744" y="368" width="96" height="96" rx="4" fill="none" stroke="#8f9a8c" stroke-width="2" stroke-dasharray="6 4"/>
+    <circle cx="792" cy="416" r="13" fill="#194533"/>
+    <text class="t num" x="787" y="421">3</text>
+  </g>
+
+  <text class="t fine" x="40" y="620">Portal-Darstellungen der DIN 18040-2 (pflegeheimat24, 29.09.2026; mobil-bleiben, Abruf 28.12.2026) — keine Norm-Wiedergabe, keine Marktmittelwerte, kein Angebot.</text>
+</svg>

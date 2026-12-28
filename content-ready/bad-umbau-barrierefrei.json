@@ -100,7 +100,7 @@
           ],
           [
             "KfW 455-B (Investitionszuschuss)",
-            "Antragstellung ausgesetzt — Fördermittel ausgeschöpft; geprüft am 2. Dezember 2026.[2]"
+            "Antragstellung ausgesetzt; Wiederöffnung 2027 von der KfW bestätigt, Förderstart aber erst im Verlauf des Jahres 2027; geprüft am 28. Dezember 2026.[2]"
           ],
           [
             "KfW 159 (Kredit)",
@@ -236,7 +236,7 @@
     {
       "heading": "KfW: Zuschussstatus und Kredit auseinanderhalten",
       "paragraphs": [
-        "Was 455-B und 159 unterscheiden, zeigt der geprüfte Stand vom 2. Dezember 2026: Zum Investitionszuschuss 455-B meldet die direkt abgerufene KfW-Produktseite, dass neue Anträge wegen ausgeschöpfter Fördermittel nicht mehr möglich sind. Bereits gestellte Anträge werden weiter bearbeitet; erteilte Zusagen bleiben reserviert.[2] Ein möglicher Neustart 2027 steht unter der Voraussetzung neuer Bundesmittel und ist nicht zugesagt.[2] Prüfen Sie den Status vor Ihrer Entscheidung erneut.",
+        "Was 455-B und 159 unterscheiden, zeigt der geprüfte Stand vom 28. Dezember 2026: Zum Investitionszuschuss 455-B meldet die direkt abgerufene KfW-Produktseite: „Diesen Zuschuss können Sie nicht mehr beantragen“ — neue Anträge sind derzeit nicht möglich.[2] Die Wiederöffnung für 2027 ist bestätigt; der Förderstart erfolgt laut KfW aber erst im Verlauf des Jahres 2027, und die Förderbestimmungen werden derzeit angepasst.[2] Mit erteilter Förderzusage bleiben die Mittel reserviert und werden nach Nachweis ausgezahlt.[2] Prüfen Sie den Status vor Ihrer Entscheidung erneut.",
         "KfW 159 ist dagegen ein rückzahlbarer Kredit von bis zu 50.000 Euro je Wohneinheit. Den Antrag stellen Sie über einen Finanzierungspartner, nicht direkt bei der KfW; die Förderung steht unter Haushaltsmittelvorbehalt.[3] Für den regulären Ablauf sollen Sie vor Abschluss von Lieferungs- oder Leistungsverträgen mit dem Finanzierungspartner sprechen und erst nach Zusage Verträge schließen und starten.[3]",
         "KfW 159 schließt Maßnahmen aus, die über die soziale Pflegeversicherung oder private Pflege-Pflichtversicherung gefördert werden. Die KfW nennt als Ausnahme verschiedene Maßnahmen, etwa Badumbau über die Pflegeversicherung und Treppenlift über den Kredit.[3] Das ist keine Erlaubnis, dieselbe Badrechnung doppelt fördern zu lassen. Lassen Sie die Zuordnung vorab schriftlich prüfen."
       ]
@@ -279,7 +279,7 @@
     },
     {
       "question": "Ist der KfW-Zuschuss 455-B derzeit offen?",
-      "answer": "Beim direkten Abruf am 2. Dezember 2026 waren neue Anträge laut KfW wegen ausgeschöpfter Mittel nicht möglich. Bereits gestellte Anträge und Zusagen werden gesondert behandelt. Ein Neustart hängt von neuen Bundesmitteln ab.[2]"
+      "answer": "Beim direkten Abruf am 28. Dezember 2026 war die Antragstellung gestoppt: „Diesen Zuschuss können Sie nicht mehr beantragen“. Die Wiederöffnung für 2027 ist bestätigt, der Förderstart erfolgt laut KfW aber erst im Verlauf des Jahres 2027. Mit erteilter Förderzusage bleiben die Mittel reserviert und werden nach Nachweis ausgezahlt.[2]"
     },
     {
       "question": "Kann ich Badumbau und Treppenlift gemeinsam finanzieren lassen?",
@@ -294,22 +294,22 @@
     {
       "title": "[1] § 40 SGB XI – insbesondere Absatz 4",
       "url": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
-      "checked_at": "2026-12-21"
+      "checked_at": "2026-12-28"
     },
     {
       "title": "[2] KfW 455-B – aktueller Antragstatus (Barrierereduzierung)",
       "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/Förderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/",
-      "checked_at": "2026-12-21"
+      "checked_at": "2026-12-28"
     },
     {
       "title": "[3] KfW 159 – Altersgerecht Umbauen, Kredit",
       "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Förderprodukte/Altersgerecht-Umbauen-(159)/",
-      "checked_at": "2026-12-21"
+      "checked_at": "2026-12-28"
     },
     {
       "title": "[4] BMG – Zuschüsse zur Wohnungsanpassung",
       "url": "https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung",
-      "checked_at": "2026-12-21"
+      "checked_at": "2026-12-28"
     },
     {
       "title": "[5] § 554 BGB – bauliche Veränderungen in der Mietwohnung",

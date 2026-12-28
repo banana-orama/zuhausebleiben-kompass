@@ -78,6 +78,7 @@ SUMMARIES = {
     "wohnberatung-anlaufstellen": "Wer bei Wohnraumanpassung kostenlos und unabhängig berät: Beratungsanspruch nach §§ 7a-7c SGB XI, Pflegestützpunkte, kommunale Stellen, Wohlfahrtsverbände und Online-Wohnberatung, mit Ablauf, Fundstellen-Tabelle und Vorbereitungs-Checkliste.",
     "rollator-versicherung-haftpflicht": "Rollator versichern? Für gewöhnliche Rollatoren ohne Motor gibt es keine Versicherungspflicht (6-km/h-Grenze des Pflichtversicherungsgesetzes). Was die private Haftpflicht bei Schäden an Dritte leistet, wie die Tariffrage bei geliehenen Kassen-Geräten aussieht, wann Hausrat mit Außenversicherung bei Diebstahl greift und warum motorisierte Modelle über 6 km/h eine Kfz-Haftpflicht mit Versicherungskennzeichen brauchen.",
     "treppenlift-mieten-oder-kaufen": "Treppenlift mieten oder kaufen: die widersprüchlichen Faustregeln der Anbieter datiert und mit Interessenlage, eigene Modellrechnung mit Break-even bei 23,6 Monaten, die gegenteiligen Portal-Antworten zur Zuschuss-Anrechnung bei Miete, KfW-Stand (159 vor Vertrag, 455-B gestoppt) und der Prüfpfad in vier Schritten.",
+    "wc-hoeher-setzen": "WC höher setzen: Sitzerhöhung als Hilfsmittel der Krankenkasse (Verzeichnis PG 33, Zuzahlung 10 Prozent, 5 bis 10 Euro) gegen bauliche Routen (Stand-WC 250 bis 600 Euro Material, Wand-WC ab 1.500 Euro inklusive Montage, höhenverstellbar 800 bis 1.300 bzw. 2.500 bis 6.000 Euro), Pflegekassen-Zuschuss bis 4.180 Euro je Maßnahme ab Pflegegrad 1 mit Antrag vor dem Umbau, Höhen-Zahlen aus Portal-Darstellungen der DIN 18040-2 mit dokumentierten Widersprüchen und Checkliste vor dem Auftrag.",
 }
 
 # NOTE (2026-11-03, audit #9): the legacy entry page pflegegrad-beantragen was folded
@@ -89,7 +90,7 @@ SECTION_MAP = [
                      "treppenlift-mieten", "treppenlift-mieten-oder-kaufen", "treppenlift-mietwohnung", "treppenlift-zuschuss", "treppenlift-steuerlich-absetzen",
                      "treppenlift-schmale-treppe", "treppenlift-kurvige-treppe", "treppenlift-maximalgewicht", "treppenlift-aussentreppen-aussenlift", "treppenlift-plattformlift-rollstuhllift", "treppenlift-sitzlift-oder-stehlift", "treppenlift-finanzierung", "treppenlift-unserioese-anbieter", "treppenlift-foerderung-ohne-pflegegrad", "treppenlift-aufmass-termin", "treppenlift-eigentumswohnung-weg", "treppenlift-wartung-kosten"]),
     ("Bad barrierefrei umbauen", ["bad-umbau-barrierefrei", "badumbau-kosten", "badumbau-angebote-vergleichen",
-                                  "badumbau-mietwohnung", "bodengleiche-dusche-altbau", "wanne-zur-dusche"]),
+                                  "badumbau-mietwohnung", "bodengleiche-dusche-altbau", "wanne-zur-dusche", "wc-hoeher-setzen"]),
     # pflegegrad-beantragen is NOT listed: the thin legacy stub was folded into the
     # Antrag guide on 2026-11-03 (audit #9) — it is a noindex redirect page now.
     ("Pflegegrad, Hilfsmittel und Sicherheit", ["pflegegrad-antrag-ablauf-fristen",

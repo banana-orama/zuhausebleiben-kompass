@@ -35,6 +35,7 @@ Erstellt 2026-12-23 (Cron 14:23). Ausführung: 01.01.2027-Fenster oder nächster
 gii-Neufassung checken, dann Zeitform je Satz prüfen („Ab dem 1. Januar 2027: …"-Formen bleiben wahr; nur ausschreiben, wo ein Present-Claim falsch klingt; Zahlen 7,50/15 unverändert):
 
 - `hilfsmittel-dusch-wc-uebernahme.json` (3 Prosa-/FAQ-Sätze + Tabellenzelle „(ab 2027: 7,50 €/15 €)")
+- `wc-hoeher-setzen.json` (NEU 28.12: Zuzahlungs-Sätze in Intro, Sektion 4, Tabelle Sektion 6 und FAQ 4 tragen die § 61-Satz-1-Beträge 10 %/min. 5 €/max. 10 € — beim Flip auf die BGBl-Neufassung 7,50/15 umstellen, dann gii `__61.html`-Readback; Ledger `research/wc-281226-ledger.json`)
 - `rollator-versicherung-haftpflicht.json` („Dann betragen Zuzahlungen…treten am 1. Januar 2027 in Kraft")
 - `rollator-auswahl-passform-kosten.json`, `hilfsmittel-pflegekasse-uebernahme.json`, `hausnotruf-schluesselhinterlegung.json`, `treppenlift-foerderung-ohne-pflegegrad.json` (je §61-Zuzahlungs-Zeilen)
 - Quelle neu verifizieren: `recht.bund.de/bgbl/1/2026/228` (Art. 1 Nr. 23, Art. 8 Abs. 2) + gii `__61.html`.

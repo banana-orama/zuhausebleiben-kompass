@@ -115,6 +115,7 @@
       "pflegegrad-antrag-ablauf-fristen"
     ],
     "bad-umbau-barrierefrei": [
+      "wc-hoeher-setzen",
       "hilfsmittel-dusch-wc-uebernahme",
       "badumbau-mietwohnung"
     ],
@@ -147,6 +148,7 @@
     "hausnotruf-alarm-ablauf": "FIX 11.12.2026 (cap-3-Invariante): a04fb63 machte angehoerige-einrichten 4 Ziele tief — der lokale Gate (test_cross_links: genau 3 + alle Ziele) war bei HEAD strukturell rot, CI führt den Gate nicht. mobil-gps (dort geschnitten) haette nur 1 Inbound behalten -> zweiter Front-Slot hier (2 Eintraege, cap-3-safe, care-intern). kuendigen-Anchor bleibt Front auf beiden Hosts (GSC-Trigger d8d9519 unveraendert).",
     "treppenlift-kurvige-treppe": "NEU 09.12.2026: Kurvenlift-Briefing. Inbound auf 3 natürlichen Hosts: treppenlift-kosten (GSC-gelistete Treppenlift-Seite, Front-Position), treppenlift-gebraucht-oder-neu und treppenlift-mieten (beide diskutieren kurvige Fahrbahn-Grenzen — Leser landen im Entscheidungs-Ratgeber).",
     "treppenlift-wartung-kosten": "NEU 25.12.2026: Wartungs-Briefing (GSC-Trigger 'treppenlift wartung kosten', 60d 64-66 Imp, keine dedizierte URL; SERP-Quadrupel 25.12 verifiziert). Inbound: treppenlift-kosten (Front-Position, Kostenmodell-Konsistenz), specialMap Early-CTA auf firmen-vergleich; Prosa-Inline-Links aus steuerlich-absetzen-nahen Sektionen des Artikels selbst.",
+    "wc-hoeher-setzen": "NEU 28.12.2026: WC-Erhöhung-Briefing (SERP-geführte Bad-Cluster-Erweiterung; Intent 'WC höher setzen/barrierefreies WC' frisch gepflegt bei 6 SERP-Quellen, Stand Sep-Nov 2026). Inbound: bad-umbau-barrierefrei (Front-Position, stärkste Imp-Seite des Clusters), specialMap Early-CTA auf badumbau-angebote-vergleichen; Prosa-Links zu hilfsmittel-dusch-wc (Wascheinrichtung-Grenze) und badumbau-mietwohnung (Zustimmung). Zuzahlungs-Quelle § 61 SGB V: Datei in der Ready-to-Fire-§61-Klasse (01.01.2027-Flip).",
     "pflegegrad-antrag-ablauf-fristen": "Entlastungs-Pfad nach Bescheid (verhinderungspflege-ueberblick) + Wohnraumanpassung nach Pflegegrad (tuerbreiten): natürliche Anschlussfragen",
     "badumbau-mietwohnung": "NEU 11.12.2026: Mietwohnungs-Badumbau-Briefing (SERP-geführte Cluster-Erweiterung; Badumbau-Head-Term mit erstem Imp-Plus 2->4 im 11.12-Fenster). Alle 6 Quellen verbatim gegen Gesetzestexte geprüft (gii §§ 554/555c/555d/555f, SGB XI §40, KfW 159) — Echo-Korrektur: keine Zustimmungsfiktion im BGB, KfW 159 fördert Mieter ausdrücklich. Cross-Slots: wanne-zur-dusche und bad-umbau-barrierefrei (Front-Position, cap-3-safe, je 2 Front-Einträge), Artikel interner Pfad: angebote-vergleichen + wanne-zur-dusche; Early-CTA über specialMap auf wohnumfeldverbesserung-beantragen (Pflegekasse-Route, Cluster-Regel: bad→zuschuss erlaubt wohnumfeld als bewussten Care-Cross über specialMap-Vorbild bodengleiche→treppenlift-mietwohnung).",
     "treppenlift-mietwohnung": "Zustimmungs- plus Mess-Thema, § 554 BGB Kontext; Cross-Cluster care↔lift bewusst whitelistet",

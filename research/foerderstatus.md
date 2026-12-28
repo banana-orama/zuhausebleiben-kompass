@@ -2,7 +2,40 @@
 
 # Prüflauf-Einträge: neuester oben, Marker "AKTUELL" wandert mit.
 
-## Prüflauf 21.12.2026, 12:30–13:55 CET (cron, autonomous) — AKTUELL
+## Prüflauf 28.12.2026, 12:30–13:20 CET (cron, autonomous) — AKTUELL
+
+**Ergebnis in einem Satz:** 51 der 53 Quell-Assertionen PASS; die 2 FAILs sind **real** — die KfW-Produktseite 455-B wurde zwischen 21.12. und 25.12. umgeschrieben und trägt den bisherigen Content-Begründungen nicht mehr: „ausgeschöpft" (Begründung) und „Laufende Anträge nicht betroffen" sind vom Quelltext verschwunden, die 2027-Formulierung ist von rein konditional zu **bestätigt** gewechselt („Antragstellung ist auch in 2027 wieder möglich"). Daraus heute **15 belegte Prosa-Korrekturen in 6 Ratgebern** + 52 checked_at-Bumps (26 Dateien) + 8 sichtbare Datumswerte. § 40 SGB XI, KfW 159, BMG, NRW.BANK, StMB, § 35a EStG, DRV: unverändert (alle Assertionen PASS).
+
+**455-B-Quelltext-Historie (Evidence-Diff, nicht Notizen):** 21.12-Evidenz enthält „ausgeschöpft" 1×, „Laufende Anträge nicht betroffen" 1×, „Sollten im Jahr 2027"-Konditional, 0× „Verlauf des Jahres 2027". Die 25.12-Kopie (`pnog-bgbl-readback-251226/kfw_455_251226.html`) und der 28.12-Abruf sind **byte-identisch** (19.271 Zeichen nach Cleaning): seit dem Umbruch steht dort — „Antragstellung ist auch in 2027 wieder möglich … Im Rahmen der Aufstellung des Bundeshaushalts 2027 wurden wieder Bundesmittel für das Programm bereitgestellt. Es wird derzeit geprüft, inwiefern die Förderbestimmungen für einen Förderstart im Jahr 2027 angepasst werden. **Die Förderung startet daher erst im Verlauf des Jahres 2027.**" Weiterhin belegt: Stopp-Verbatim „Diesen Zuschuss können Sie nicht mehr beantragen", „noch nicht mit Ihrem Vorhaben begonnen", reserviert-Context („Die dafür erforderlichen Bundesmittel wurden bereits mit Förderzusage für Sie reserviert" — im Auszahlungs-Ablauf für erteilte Zusagen). **Kein Betrag/Konditionstext auf der Seite** („4.000"/„4 000"/„Bundeshaushalt 2027"-Needle-Counts: 0/0/0 im bereinigten Text; der Bundeshaushalt-Satz existiert, aber nur als oben zitiertes Verbatim — Konditionen-Wache bleibt).
+
+**Wichtig für die 01.01.-Einheit (Handover, weil ready-to-fire-010127.md gerade WIP einer Parallel-Session ist):**
+1. Der Ratgeber-Teil des §5-Fall-a-Sweeps ist **heute erledigt** (dieser Commit) — verbleibend für den Sweep: **10 Region-Dateien** (data/region-*.json: Konditional-Sätze „Sollten im Jahr 2027 erneut Bundesmittel …" + „ausgeschöpft ist"-Intro-Formulierungen + Bayern/NRW-Sonderzeilen) und `data/content.json` (bewusst Convention-konform nicht angefasst) + Gist `e74e6705`.
+2. Jeder Ersatz-Text muss die Nuance **„Förderstart erst im Verlauf des Jahres 2027"** tragen — NICHT „ab 01.01.2027 wieder möglich" (die 25.12-Notiz hatte diesen Satz im Verbatim ausgespart; er steht seit dem Umbruch auf der Seite).
+3. Konditionen/Beträge beim Sweep erst live prüfen; ohne Beleg Mengen offen lassen (Präzedenz wie gehabt).
+
+**Belegte Korrektur je Datei (Quelle: fix_kfw455_falla_281226.py, 15 Replacements):**
+- `treppenlift-zuschuss.json` ×7 (Ampel-Tabelle 455-B-Zeile, Planungstabelle ×2, Hauptstatus-Block §4, reserviert-Absatz, 2027-Absatz „bestätigt, aber erst im Verlauf 2027", FAQ)
+- `bad-umbau-barrierefrei.json` ×3 (Tabelle, Vergleichsabschnitt, FAQ — vorher „Stand vom 2. Dezember 2026"-Snapshots)
+- `bodengleiche-dusche-altbau.json` ×2, `wanne-zur-dusche.json` ×1, `wohnumfeldverbesserung-beantragen.json` ×1, `badumbau-kosten.json` ×1 (Konditional-Satz ersetzt)
+- `treppenlift-mieten-oder-kaufen.json`: **kein Prosa-Eingriff** — nur Stopp-Verbatim-Daten-Bumps (Verbatim weiterhin live belegt)
+- Entfernte Claim-Klassen: „ausgeschöpft(e)"-Begründung als aktueller Stand (6×), „Laufende Anträge werden (weiter) bearbeitet" (4×), konditionale/bestreitende 2027-Sätze („nicht zugesagt", „keine bestätigte Wiederöffnung", „falls 2027 erneut …", „hängt von neuen Bundesmitteln ab") (5×). Ersetzt durch: Stopp-Verbatim + bestätigte Wiederöffnung 2027 + Verlauf-2027-Timing + reserviert-für-erteilte-Zusagen. Keine Beträge erfunden (keine live).
+
+**Verifiziert am 28.12.2026 (52 curl-Assertionen, Belege `research/evidence/foerder-281226-*.html`):**
+- **§ 40 SGB XI**: 15/15 PASS — alle §40-Needles unverändert inkl. „4 180 Euro je Maßnahme"/„16 720 Euro"/Fußnote 1.1.2025; „2027"-Treffer: 0 → PNOG berührt § 40 weiterhin nicht.
+- **KfW 455-B**: 5/7 PASS, 2 FAIL = die o. g. verschwundenen Altwortlaute (Beweis des Umbruchs, kein Verifikationsfehler).
+- **KfW 159**: 11/11 PASS — unverändert inkl. Mieter-Elegibilität + Kombinations-FAQ; statischer Abruf weiter Platzhalter „ab -,-- %" (Zins-Readback im Browser diesmal nicht gefahren — nur curl-Lauf; Zins-Serie 09.11 3,19 → 16.11–14.12 3,00 → 21.12 2,92 bleibt, nächster Browser-Readback beim 01.01-Lauf).
+- **BMG Zuschüsse Wohnungsanpassung**: 4/4 + 2.090 € ✓ + Zinspassage „ab 2,19 Prozent (Stand: 10. Juli 2025)" unverändert ✓ → Artikel-Zitat `hilfsmittel-dusch-wc` bleibt korrekt.
+- **NRW.BANK** 220.000 €/„insgünstige Darlehen" ✓, **StMB** 10.000/leistungsfrei/Baudarlehen ✓, **§ 35a EStG** 5/5 ✓, **DRV www** 4/4 ✓.
+
+**Link-Status:** 315/327 distinct URLs HTTP 200 (`research/check_foerder_links_281226.py`, Scope jetzt inkl. verwaltung.bund.de-URLs). 12 Fails, je 1 Retry: pflege.net ×4 + bundesgerichtshof.de ×3 + recht.bund.de ×2 (403 ganze Domain = Bot-Wall, bekannt), rehadat-gkv.de ×2 (503, bekannt), **fliesenwerker.de ×1 (403, NEU)** — Homepage + FAQ + Sibling alle 403 = ganze-Domain-Bot-Wall, kein Link-Rot; Link bleibt mit altem checked_at, Residential-Re-Check beim nächsten Lauf. **verwaltung.bund.de heute 200** (21.12-503-Re-Check-Pflicht geschlossen). VZ-PDF-Fix vom 21.12 hält (200).
+
+**Geänderte Dateien:** 26 × `content-ready/*.json` (52 checked_at → 2026-12-28; sichtbare Bumps: badumbau-kosten FAQ ×1, mieten-oder-kaufen ×2, zuschuss „Status am 28.12.2026" + 4 Prosa-Zeilen; die Prosa-455-B-Korrekturen oben) + `research/` (Skripte/Logs/Evidenz 281226). **Bewusst nicht angefasst:** data/content.json (Altentwürfe, Convention), 10 Region-Dateien (01.01.-Sweep, Handover oben), Gesamt-„Quellenstand: 30. November 2026."-Zeilen (zitieren §554 BGB, heute nicht neu geprüft), §554/§20 WEG/DIN-Portale/GKV-PDFs/pflege.net/BGH/recht.bund/rehadat/fliesenwerker (heute nur Link-Klassifikation).
+
+**Build/Test:** `npm test` EXIT 0 (build + build:launch + test_site + test_articles + cross_links + titles_meta + llms + measurement + Consent-Playwright 22 + Partner A–F ALL PASS). Diff-Sanity: nur Claim-/Datumszeilen geändert.
+
+**Kein Push:** `git push` durch `approvals.cron_mode` blockiert (Remote-Write-Guard) — Commit `4a510e9` liegt lokal auf `main` und wartet auf den Betreiber-Push; erst danach CI + Live-Readback. Live-Stand heute gecheckt: zuschuss/wanne/bad-umbau alle HTTP 200, `index,follow`, weiterhin 21.12-Daten (erwartet — 28.12-Korrektur noch nicht deployed).
+
+## Prüflauf 21.12.2026, 12:30–13:55 CET (cron, autonomous)
 
 **Ergebnis in einem Satz:** Alle förderrelevanten Zahlen und Rechtsaussagen des Live-Contents stimmen zum Quellenstand vom 21.12.2026 — **null sachliche Abweichungen** (52 curl-Volltext-Assertionen PASS, Browser-Check 455-B 6/6 sichtbar + 159 5/5, Link-Check 296/309 — 13 Fails, davon 12 bekannte/serverseitige Klassifikationen + **1 echter Link-Rot → VZ-PDF-Quellen-Fix als einziger Content-Fix**). Zusätzlich **3 KfW-Zitier-URL-Fixes** (1 real defekt abgeschnitten, 2 kosmetisch). Geändert wurden: 49 × `checked_at` → 2026-12-21 (25 Dateien), 15 sichtbare Prüfdatumsangaben „14.12 → 21.12.2026", 4 URL-/Quellen-Fixes. **Kein Push: cron_mode blockiert Remote-Write — Commit wartet lokal auf Betreiber-Push** (zusammen mit stranded `dd5b29d`).
 
