@@ -2436,3 +2436,8 @@ Fenster-Summen: 7 Query-Zeilen (12 Imp), 3 Seiten (13 Imp, diff 1 = query-anonym
 5. **Homepage 1/1.0 (2. Messung nach 13-Fenster-Serie ohne Zeile) und Malteser-/ASB-Familie (5 Wordformen à 1 Imp): Bänder führen, kein Edit (1-Imp-Regel).** Page-2-Chancen: 0 (Fenster wie 60d) — die 11–30-Regel liefert aktuell keinen Kandidaten; „kostenübernahme hausnotruf" 60d 3/27.0 ist die naheliegende Rückfall-Beobachtung (Imp-Basis zu dünn für die Regel).
 
 (Pull-Rohdaten: research/evidence/gsc-281226/ — 3 JSON-Dateien (q/p/qp60d), direkte cURL-Pulls via research/gsc_daily_281226.py; uncommitted wie gehabt, nicht Teil dieses Commits.)
+
+## 28.12 Nachtrag (milo): Slot-Bewertung gegen die 1-Imp-Regel
+- **ASB-Preisblock (Empf. 1): zurückgestellt** — „asb-hausnotruf preisliste" ist 1-Imp/76 (eigene 1-Imp-Regel: kein Edit). Wenn die 2. Messung kommt, SERP-Struktur (8 ASB-Regionalpreislisten, Basis 27 € in 6/8) als Vorlage nutzen. Kein Content-Job bei 1-Imp.
+- **PG2-Konsens-Zahlen (Empf. 4): 2/3 bereits live** — 10,49-€-FAQ (R+V [15]) + PG2=PG1 seit 18a79f6 (27.12). Verbleibend: 25,50→27,00 zum 01.04.2026 — bleibt abgelehnt für diesen Artikel (nicht in der Quellenkette belegbar; nur Schwesterartikel hausnotruf-uebernahme [3]). Klärungsweg: nächster Malteser-Kontakt (geparkt).
+- Wartungs-FAQ (Empf. 2): feuert mit (b) GSC-UI-Diagnose; Band-Differenz 150–300 vs. 100–300 €/Termin dann gegen Belege prüfen.
