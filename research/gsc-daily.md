@@ -2383,3 +2383,56 @@ Keine Zeile für /bad-umbau-barrierefrei.html — der 1-Imp (16.12) ist mit dem 
 5. **Reihen-Ende „barrierefreies bad umbau" nach 5 Messungen (letzter Imp 16.12) + Kündigung 10. negative Messung: kein Edit (1-Imp-Regel), Bänder führen; der gebuchte H2-/Anchor-Check bleibt Eingriff Nr. 1, idealerweise kombiniert mit Empf.-2-Maß-Kompression in einem Slot-Eingriff.** Homepage-Rückkehr (1/1.0, query-anonym) positiv, aber 1-Imp-Basis — Band führen. Gate-1-Fail-Kurs (15.01) unverändert; Erfolgsmessung der Deploys c4581aa/8aa045f weiter auf Imp-Tag-Rückkehr verschoben.
 
 (Pull-Rohdaten: research/evidence/gsc-271226/ — 5 JSON-Dateien (q/p/dates/qp60d/qd60d), direkte cURL-Pulls; uncommitted wie gehabt, nicht Teil dieses Commits.)
+
+## 2026-12-28 — Fenster 2026-12-18 bis 2026-12-26
+
+### Top-Queries (Impressionen, Position, Clicks)
+
+| Query | Impressionen | Position | Clicks |
+| treppenlift wartung kosten | 3 | 99.0 | 0 |
+| wartungskosten treppenlift | 3 | 93.3 | 0 |
+| asb hausnotruf kosten | 1 | 83.0 | 0 |
+| asb-hausnotruf preisliste | 1 | 76.0 | 0 |
+| malteser hausnotruf kosten | 1 | 80.0 | 0 |
+| malteser notruf kosten | 1 | 87.0 | 0 |
+| treppenlift-wartung kosten | 1 | 98.0 | 0 |
+
+### Top-Seiten (Impressionen, Position, Clicks)
+
+| Seite | Impressionen | Position | Clicks |
+| /treppenlift-kosten.html | 7 | 96.4 | 0 |
+| /hausnotruf-kosten-anbieter-vergleich.html | 5 | 80.8 | 0 |
+| / | 1 | 1.0 | 0 |
+
+Fenster-Summen: 7 Query-Zeilen (12 Imp), 3 Seiten (13 Imp, diff 1 = query-anonyme /-Imp). Clicks 0 — und alle 564 Tabellenzeilen der Datei-Historie stehen ebenfalls bei 0 Clicks (kein einziges Klick-Ereignis seit Messbeginn).
+
+### Neue Queries (noch nie Tabellenzeile in dieser Datei)
+
+- **„asb-hausnotruf preisliste" — 1/76.0** auf /hausnotruf-kosten-anbieter-vergleich.html (60d-Bestand: 1/76.0). Erste „Preisliste"-Wordform; ASB-Familie im Fenster damit 5 Wordformen (vorher 4).
+
+### Page-2-Chancen (Imp>5, Position 11–30)
+
+- **Keine** — weder im Fenster noch im 60d-Bestand (27.10.–26.12., 61 qp-Zeilen geprüft). Die nächstgelegene Kandidatin „hausnotruf kosten pflegegrad 2" liegt mit 60d 11/40.3 klar außerhalb des 11–30-Bands. Ehrliche Messung: aktuell existiert kein echter Page-2-Kandidat.
+
+### Bewegung im Verlauf (Fenster übergreifend)
+
+- **Wartungs-Cluster wächst drittens: 5 → 7 Imp** (3/99 + 3/93.3 + 1/98) — Cluster-Historie 3 → 5 → 7; /treppenlift-kosten.html 3/95.33 → 5/95.80 → **7/96.4**. qp=Seiten-Imp exakt (7=7). „treppenlift kostenrechner": 23. Fenster ohne eigenen Imp-Nachweis.
+- **Hausnotruf-Vergleich 4/82.00 → 5/80.8** (Malteser-/ASB-Familie auf 1-Imp-Basis, Bänder führen); Homepage **1/1.0 zweite Messung** nach der Rückkehr vom 27.12 (branded-Verdacht „zuhausebleiben kompass", query-anonym — unverifizierbar).
+- **„barrierefreies bad umbau": 2. Fenster ohne Zeile** seit Reihen-Ende (letzter Imp 16.12); qp60d 24/63.7 unverändert. „wie plane ich ein barrierefreies badezimmer?" 60d 3/5.3 ohne Fenster-Zeile — Band führen. „hausnotruf anbieter" (60d 18/59.7) ebenfalls 0 Fenster-Zeilen.
+- qp60d-Top unverändert: bad-umbau-Cluster ~72 Imp auf /bad-umbau (24/63.7 + 9/64.3 + 8/54.0 + 7/72.0 + 6/45.5 + …), „hausnotruf anbieter" 18/59.7, „hausnotruf kosten pflegegrad 2" 11/40.3.
+
+### SERP-Checks (2026-12-28, web_search-Kompositions-Proxys — KEIN Google-Rangbild)
+
+- **„asb-hausnotruf preisliste" (NEU)**: SERP = **ASB-Regionalverbände mit eigenen Preislisten** (heilbronn-PDF, hamburg, niedersachsen-west, berlin, koeln, lv-bbg, allgaeu, braunschweig). Konsens: **Basis-Tarif 27,00 €/Monat für Selbstzahler in 6/8 SERP-Quellen** (hamburg 27 €, nds-west 27 €, koeln 27 €, lv-bbg 27 €, allgaeu 27 €, braunschweig 27 €) — identisch zur Kassen-Vergütung; **heilbronn (Basis 52,50 €, Kombi 89,50 €) und berlin (32,00 €) weichen ab**; **Komfort 42–75 € und Einrichtungsgebühr 0–80 € differieren regional stark** (berlin Komfort 58/70 €, hamburg Komfort 46,50 €, koeln Anschluss 49,90 €, heilbronn Installation 80 €, berlin Beratung/Installation kostenfrei). Intent = konkrete ASB-Zahlen-Tabelle.
+- **„barrierefreies bad umbau" (stärkste 60d-Zeile, 24/63.7)**: SERP = **fast reine Ads** (pflegehilfe24, aroundhome, seniocon, MyHammer, burg-sanitär, OBI Badplaner) + **ADAC-Ratgeber als einziger sichtbarer organischer Ratgeber**. Head-Term = harte Lead-Portal-/Ads-Konkurrenz; Aufstieg von 63.7 unrealistisch ohne Domain-Authority — Hebel bleibt die rang-nahe Frage-Query (5.3), nicht der generische Term.
+- **„wartungskosten treppenlift" (3/93.3)**: SERP = regional-treppenlift (150–300 €/Termin), **treppenliftvergleichsportal (100–300 €/Termin, Artikel-Update 19.12.2026 = Freshness-Signal)**, pflege.net (100–300 €). Bestätigt das 25./26.12-Quadrupel; **2 von 3 SERPs nennen das breitere 100–300-€-Band** (unser Bestand: 150–300 €/Termin bzw. 200–300 €/Jahr).
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-28)
+
+1. **NEU-Query „asb-hausnotruf preisliste" (1/76): auf der Vergleichsseite einen ASB-Preisblock ergänzen — „Basis 27,00 €/Monat bundesweit einheitlich (Selbstzahler, ohne Pflegekassen-Zuschuss), Komfort 42–75 € und Einrichtung 0–80 € regional unterschiedlich"** — die 27-€-Konstanz (6/8 Quellen) + Regionalbandbreite ist das SERP-Muster. Deckt zugleich die bestehende „asb hausnotruf kosten"-Band-Query (60d 2/76). Content-Job, NICHT in diesem.
+2. **Wartungs-Cluster 7 Imp (3→5→7): FAQ-Slot (18.12 vorbereitet) feuern, sobald (b) abgearbeitet ist — und beim Eingriff das Kostenband auf den SERP-Konsens „ca. 100–300 €/Termin" prüfen** (treppenliftvergleichsportal hat 19.12. aktualisiert und hält mit 100–300 ein breiteres Band als unser 150–300-Bestand; regional-treppenlift/pflege.net teils deckungsgleich). Kein Edit in diesem Job; „treppenlift kostenrechner" 23. Fenster ohne Imp — Rechner-Block weiter ohne Wirkungsnachweis.
+3. **„barrierefreies bad umbau" (24/63.7): KEIN dedizierter Eingriff für den Head-Term** — SERP = Ads-Wand + ADAC als einziger organischer Ratgeber, Aufstieg unrealistisch. Der gebuchte Slot-Eingriff (Frage-exaktes H2 „Wie plane ich ein barrierefreies badezimmer?" + DIN-Maß-Box 120×120/150×150, Tür 80/90) bleibt fokussiert auf die Pos-5.3-Query — 8/8 Top-SERPs tragen den Maß-Block (Check vom 27.12). 2. Fenster ohne Reihen-Zeile: 1-Imp-Regel, kein Edit.
+4. **„hausnotruf kosten pflegegrad 2" (60d 11/40.3, stärkste ungehobene Vergleichs-Zeile): Fortführung vom 27.12 — die drei SERP-Konsens-Zahlen (10,49 € Anschlusspauschale; 25,50 → 27,00 € zum 01.04.2026; explizit „Pflegegrad 2 = Pflegegrad 1") in den Content-Job**, sobald (b) abgearbeitet ist. 0 Fenster-Zeilen — Band führen.
+5. **Homepage 1/1.0 (2. Messung nach 13-Fenster-Serie ohne Zeile) und Malteser-/ASB-Familie (5 Wordformen à 1 Imp): Bänder führen, kein Edit (1-Imp-Regel).** Page-2-Chancen: 0 (Fenster wie 60d) — die 11–30-Regel liefert aktuell keinen Kandidaten; „kostenübernahme hausnotruf" 60d 3/27.0 ist die naheliegende Rückfall-Beobachtung (Imp-Basis zu dünn für die Regel).
+
+(Pull-Rohdaten: research/evidence/gsc-281226/ — 3 JSON-Dateien (q/p/qp60d), direkte cURL-Pulls via research/gsc_daily_281226.py; uncommitted wie gehabt, nicht Teil dieses Commits.)
