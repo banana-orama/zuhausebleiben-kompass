@@ -2499,3 +2499,7 @@ Pull: 29.12.2026 12:01 CET, direkte cURL-Pulls via research/gsc_daily_291226.py 
 5. **Page-2-Chancen: 0 (Fenster wie 60d) — die 11–30-Regel liefert weiterhin keinen Kandidaten.** Trendsignal (18 Seiten-Imp, Ø-Pos der beiden Messseiten −11/−12.8) rein diagnostisch: auf 1–4-Imp-Basen kein Handlungsanlass.
 
 (Rohdaten: research/evidence/gsc-291226/ — 3 JSON-Dateien (q/p/qp60d), direkte cURL-Pulls via research/gsc_daily_291226.py; uncommitted wie gehabt, nicht Teil dieses Commits.)
+
+## 29.12 Nachtrag (milo): Empf. 1 ist bereits live — Stale-Premise abgefangen
+- Der gebuchte „Slot-Eingriff /bad-umbau" (Frage-H2 + DIN-Maß-Box) ist **seit 27.12 live** (18a79f6, Direktantwort-Box, live verifiziert) — der Imp-Tag 1/3.0 fällt auf denselben Tag, der Deploy war mittags live. Der 29.12-Run kannte das noch nicht. Kein neuer Content-Job; Wirkungsmessung der DIN-Box läuft ab 27.12 (auf Pos 3.0 zufällig am Deploy-Tag gesichtet).
+- ASB-Präzisierung übernommen: Freigabekriterium = qp60d 1→2 Imp (Overlap-Artefakt-Korrektur).
