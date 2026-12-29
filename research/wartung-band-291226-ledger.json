@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-29",
+  "purpose": "Band-/SERP-Recheck Wartungs-Cluster (gsc-daily 29.12 Rec 3): Jahresrichtwert 150-300/Terminband 100-300 im Prosa-Verband verankert, ProLift-Servicepakete 30-130/Monat neu. pflege.net NICHT zitiert (403 Bot-Wall in 2 UA-Varianten; Browser-Route im Cron geblockt) — Terminband 100-300 trägt TVP allein.",
+  "sources": [
+    {
+      "n": 1,
+      "url": "https://www.regional-treppenlift.de/treppenlift-wartung/",
+      "evidence": "regional.html",
+      "quotes": ["Ein Termin kostet als Richtwert 150 bis 300 €"]
+    },
+    {
+      "n": 2,
+      "url": "https://treppenliftvergleichsportal.de/ratgeber/treppenlift-wartung",
+      "evidence": "tvp.html",
+      "quotes": ["Eine Treppenlift-Wartung kostet einzeln etwa 100 bis 300 € und ist einmal im Jahr sinnvoll.", "Aktualisiert am 19. Dezember 2026"]
+    },
+    {
+      "n": 3,
+      "url": "https://www.prolift-treppenlifte.de/treppenlift-wartung",
+      "evidence": "prolift.html",
+      "quotes": ["Die Wartung eines Treppenlifts kostet je nach Paket zwischen 30 und 130 Euro monatlich"]
+    }
+  ]
+}

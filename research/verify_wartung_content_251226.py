@@ -77,13 +77,13 @@ check('TOC cols Struktur (zwei Hälften, start=%d)' % (half + 1),
       'article-toc-cols' in PAGE and f'start="{half + 1}"' in PAGE)
 
 # 4 Quellen/Sups
-check('13 Quellen-Einträge', PAGE.count('class="sources"') == 1 and '2026-12-25' in PAGE)
+check('14 Quellen-Einträge', PAGE.count('class="sources"') == 1 and '2026-12-25' in PAGE)
 src_cnt = PAGE.count('geprüft 2026-12-25') + PAGE.count('2026-12-25')
-for n in range(1, 14):
+for n in range(1, 15):
     if f'id="source-{n}"' not in PAGE:
         fails.append(f'Quellen-Anker source-{n} fehlt')
 sup_nums = set(re.findall(r'<a href="#source-(\d+)"', PAGE))
-check('Sups 1-13 alle verlinkt', sup_nums == {str(i) for i in range(1, 14)}, f'got {sorted(sup_nums, key=int)}')
+check('Sups 1-14 alle verlinkt', sup_nums == {str(i) for i in range(1, 15)}, f'got {sorted(sup_nums, key=int)}')
 
 # 5 Bild
 img = re.search(r'<img[^>]*wartung-jahr\.svg[^>]*>', PAGE)
@@ -121,10 +121,10 @@ check('llms-full: 6 Dauer-Asserts', all(x in llmsfull for x in
       [x[:40] for x in ['# ' + ART['h1'], sech1, frag[:80], tfh, tnote[:60], faq1[:60]] if x not in llmsfull])
 rss = (DIST / 'rss.xml').read_text(encoding='utf-8')
 check('RSS Item', 'treppenlift-wartung-kosten' in rss)
-check('RSS 49 Items', rss.count('<item>') == 49, rss.count('<item>'))
+check('RSS 50 Items', rss.count('<item>') == 50, rss.count('<item>'))
 sm = (DIST / 'sitemap.xml').read_text(encoding='utf-8')
 check('Sitemap enthält Artikel', 'treppenlift-wartung-kosten.html' in sm)
-check('Sitemap 71 locs', sm.count('<loc>') == 71, sm.count('<loc>'))
+check('Sitemap 72 locs', sm.count('<loc>') == 72, sm.count('<loc>'))
 
 # 9 JSON-LD
 ld = re.findall(r'<script type="application/ld\+json">(.*?)</script>', PAGE, re.S)

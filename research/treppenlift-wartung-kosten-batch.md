@@ -43,3 +43,19 @@ Alle Kostenangaben sind Portal-/Händlerangaben mit Abrufdatum, keine Marktmitte
 2. Citability-Rewrite des neuen Artikels (optional, +10-Gate) — niedrige Priorität.
 3. GSC-Messband ab nächstem Fenster: qp-Zeile „treppenlift wartung kosten“ (mappt sie weiter auf treppenlift-kosten oder wandert die neue URL hoch?).
 4. GSC-UI-Index-Diagnose (Betreiber-Login) weiterhin der engste Analytik-Engpass — auch für diesen Artikel relevant (Indexierungs-Status junger Seiten).
+
+## Nachtrag: Band-/SERP-Recheck 29.12.2026 (gsc-daily Rec 3, Wartungs-Cluster 4. Steigerung 8 Imp)
+
+**Auslöser:** gsc-daily 29.12 (Fenster 19.–27.12.) Handover an den Content-Cron: Terminband auf SERP-Konsens „ca. 100–300 €" verbreitern, prominentes Jahresrichtwert 150–300 statt 200–300 framen, ProLift-Servicepakete 30–130 €/Monat als neues SERP-Element prüfen. Die Queries ranken auf /treppenlift-kosten.html (Pos 85–99), die Bänder stehen in diesem Artikel.
+
+**Edits (content-ready/treppenlift-wartung-kosten.json):**
+- Intro: Jahresrichtwerte „meist 150 bis 300 Euro" ([3][7]) + Gesamtspanne 100–400 ([5]) getrennt vom Terminband: „Je Termin nennt Regional-Treppenlift als Richtwert 150 bis 300 Euro, das Treppenliftvergleichsportal etwa 100 bis 300 Euro.[1][2]" — die alte Formulierung attributierte „je Termin meist 150 bis 300" auf [2][3][7], die eigentlich Jahresbänder tragen (Attributionsfehler korrigiert).
+- Sektion 1: Terminband-Sentence umgestellt (Regional 150–300, TVP 100–300), Jahresrichtwert-Schicht ergänzt; ProLift-Sentence „30 bis 130 Euro monatlich je Paket" [14] angehängt.
+- Tabelle: 2 Zeilen neu (Regional [1] verbatim, ProLift [14] verbatim), Note mit getrennten Abrufdaten 25.12./29.12.
+- FAQ „pro Jahr": Termin-Layer ergänzt.
+- Prüfstand/Grenzen: Recheck-Datum 29.12. ergänzt; [1] und [2] checked_at → 2026-12-29 (echter Re-Fetch + Quote-Befund), neue Quelle [14] ProLift.
+- SVG unverändert: Block 3 trägt Jahresbänder („meist 150–300 € im Jahr", „Spanne 100–400") — bleibt exakt konsistent mit der Prosa; kein Nummern-Edit nötig.
+
+**Quellenlage:** TVP Recheck 29.12 verbatim („einzeln etwa 100 bis 300 €", „Aktualisiert am 19. Dezember 2026" — gsc-Angabe bestätigt); Regional-Terminband 29.12 verbatim („Ein Termin kostet als Richtwert 150 bis 300 €" — die vom gsc dokumentierte Termin/Jahr-Inkonsistenz der Quelle bleibt in unserer Prosa sauber getrennt); ProLift 29.12 verbatim („je nach Paket zwischen 30 und 130 Euro monatlich"). **pflege.net NICHT zitiert:** 403 Bot-Wall an Datacenter-Egress in 2 UA-Varianten (Safari/Firefox), Browser-Route im Cron geblockt — Link nicht verstorben, Recheck in residential-Kontext offen.
+
+**Gates (alle lokal PASS):** neues Quote-Gate `verify_wartung_band_291226.py` 4/4 (Ledger `wartung-band-291226-ledger.json`, Evidenz `research/evidence/wartung-band-291226/`); altes Quote-Gate 37/37 (unberührte Zitate); Content-Gate ALL PASS (14 Quellen, Sups 1–14, RSS 50, Sitemap 72 — Konstanten aktualisiert); SVG+Mobile PASS; npm test EXIT 0. Stale-Needle im Live-Readback `verify_wartung_live_251226.py` korrigiert („Hinzu kommen…" war nie im Artikel — Ledger-Zitat statt Artikel-Wortlaut) + ProLift-Needle aufgenommen.

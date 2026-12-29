@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://treppenliftvergleichsportal.de/ratgeber/treppenlift-wartung",
+      "title": "Treppenliftvergleichsportal: Wartung (Update 19.12.2026)",
+      "accessed": "2026-12-29",
+      "quotes": [
+        {
+          "text": "Eine Treppenlift-Wartung kostet einzeln etwa 100 bis 300 € und ist einmal im Jahr sinnvoll.",
+          "added": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://www.regional-treppenlift.de/treppenlift-wartung",
+      "title": "Regional-Treppenlift: Wartung",
+      "accessed": "2026-12-29",
+      "quotes": [
+        {
+          "text": "Ein Termin kostet als Richtwert 150 bis 300 €",
+          "added": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://www.prolift-treppenlifte.de/treppenlift-wartung",
+      "title": "ProLift Treppenlifte: Wartung",
+      "accessed": "2026-12-29",
+      "quotes": [
+        {
+          "text": "Die Wartung eines Treppenlifts kostet je nach Paket zwischen 30 und 130 Euro monatlich",
+          "added": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://pflege.net/ratgeber/treppenlift-wartung-reperatur",
+      "title": "pflege.net: Wartung & Reparatur (403 Bot-Wall)",
+      "accessed": "2026-12-29",
+      "reads": [
+        {
+          "state": "unavailable",
+          "via": "",
+          "note": "",
+          "at": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}

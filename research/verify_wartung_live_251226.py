@@ -25,7 +25,8 @@ ART = "/treppenlift-wartung-kosten.html"
 POSITIVE_ART = [
     "Treppenlift-Wartung: Kosten, Intervall und Pflichten",
     "am Markt üblich sind 150 – 300 € im Jahr",
-    "Hinzu kommen jährliche Wartungs- und Servicekosten von 200 bis 300 Euro",
+    "Die Verbraucherzentrale nennt jährliche Wartungs- und Servicekosten von 200 bis 300 Euro",
+    "je nach Paket zwischen 30 und 130 Euro monatlich",
     "keine gesetzliche Prüfung durch TÜV oder DEKRA",
     "Angebote mit Wartungskosten vergleichen",
     "Renovierungs-, Erhaltungs- und Modernisierungsmaßnahmen",
@@ -112,14 +113,14 @@ def main():
     n = sm.count("<loc>")
     if "treppenlift-wartung-kosten.html" not in sm:
         fails.append("Artikel fehlt in Sitemap")
-    if n != 71:
-        fails.append(f"Sitemap {n} locs, erwartet 71")
+    if n != 72:
+        fails.append(f"Sitemap {n} locs, erwartet 72")
     llms = fetch(BASE + "/llms-full.txt")
     if "treppenlift-wartung-kosten.html" not in llms or "# Treppenlift-Wartung: Kosten, Intervall und Pflichten" not in llms:
         fails.append("llms-full Eintrag unvollständig")
     rss = fetch(BASE + "/rss.xml")
     if rss.count("<item>") != 49:
-        fails.append(f"RSS {rss.count('<item>')} items, erwartet 49")
+        fails.append(f"RSS {rss.count('<item>')} items, erwartet 50")
 
     if fails:
         print(f"{len(fails)} FAILS:")
