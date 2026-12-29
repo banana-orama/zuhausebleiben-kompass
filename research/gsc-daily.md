@@ -2441,3 +2441,61 @@ Fenster-Summen: 7 Query-Zeilen (12 Imp), 3 Seiten (13 Imp, diff 1 = query-anonym
 - **ASB-Preisblock (Empf. 1): zurückgestellt** — „asb-hausnotruf preisliste" ist 1-Imp/76 (eigene 1-Imp-Regel: kein Edit). Wenn die 2. Messung kommt, SERP-Struktur (8 ASB-Regionalpreislisten, Basis 27 € in 6/8) als Vorlage nutzen. Kein Content-Job bei 1-Imp.
 - **PG2-Konsens-Zahlen (Empf. 4): 2/3 bereits live** — 10,49-€-FAQ (R+V [15]) + PG2=PG1 seit 18a79f6 (27.12). Verbleibend: 25,50→27,00 zum 01.04.2026 — bleibt abgelehnt für diesen Artikel (nicht in der Quellenkette belegbar; nur Schwesterartikel hausnotruf-uebernahme [3]). Klärungsweg: nächster Malteser-Kontakt (geparkt).
 - Wartungs-FAQ (Empf. 2): feuert mit (b) GSC-UI-Diagnose; Band-Differenz 150–300 vs. 100–300 €/Termin dann gegen Belege prüfen.
+
+---
+
+## 2026-12-29 — Fenster 2026-12-19 bis 2026-12-27
+
+Pull: 29.12.2026 12:01 CET, direkte cURL-Pulls via research/gsc_daily_291226.py (ADC-Token im 1. Versuch, Quota-Projekt gen-lang-client-0840820042, HTTP 200 ×3 ohne Retry). **7 Query-Zeilen** (rowLimit 25 NICHT erreicht), 4 Seiten-Zeilen. **12 Imp (Query-Summe) / 18 Imp (Seiten-Summe) / 0 Clicks — 29. Null-Click-Fenster in Folge.** Query/Page-Differenz 6 Imp (query-anonym: 1 auf /treppenlift-kosten, 2 auf /hausnotruf-vergleich, 2 auf /-Homepage, 1 auf /bad-umbau). Seiten-Sicht 13 → 18 Imp (+5, trendpositiv — aber auf 1–4-Imp-Seitenbasen), Query-Sicht 12 → 12 konstant.
+
+### Top-Queries (Impressionen, Position, Clicks)
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| wartungskosten treppenlift | 4 | 92.8 | 0 |
+| treppenlift wartung kosten | 3 | 99.0 | 0 |
+| asb hausnotruf kosten | 1 | 83.0 | 0 |
+| asb-hausnotruf preisliste | 1 | 76.0 | 0 |
+| malteser hausnotruf kosten | 1 | 80.0 | 0 |
+| malteser notruf kosten | 1 | 87.0 | 0 |
+| treppenlift-wartung kosten | 1 | 98.0 | 0 |
+
+### Top-Seiten (Impressionen, Position, Clicks)
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| /treppenlift-kosten.html | 9 | 85.3 | 0 |
+| /hausnotruf-kosten-anbieter-vergleich.html | 6 | 68.0 | 0 |
+| / | 2 | 1.0 | 0 |
+| /bad-umbau-barrierefrei.html | 1 | 3.0 | 0 |
+
+### Neue Queries (noch nie Tabellenzeile in dieser Datei)
+
+**0 neue Queries (skriptverifiziert gegen 55 eindeutige historische Queries, Ganzdatei-Abgleich).** Alle 7 Fenster-Zeilen stehen in der Historie. **Methodik-Hinweis zu „asb-hausnotruf preisliste" (1/76.0, wie am 28.12): das ist KEINE 2. Messung** — der qp60d-Gesamtbestand bleibt bei genau 1 Imp (28.10.–27.12.), die beiden Fenster-Zeilen sind derselbe Imp-Tag in überlappenden Fenstern. Echtes 2-Messungen-Kriterium: qp60d-Zeile steigt von 1 auf 2 Imp.
+
+### Page-2-Chancen (Imp>5, Position 11–30)
+
+**Keine** — weder im Fenster noch im 60d-Bestand (28.10.–27.12., 61 qp-Zeilen geprüft). „kostenübernahme hausnotruf" (60d 3/27.0) bleibt die naheliegende Rückfall-Beobachtung, Imp-Basis zu dünn für die Regel.
+
+### Bewegung im Verlauf (Fenster übergreifend)
+
+- **/bad-umbau-barrierefrei.html kehrt zurück: 1/3.0 — beste jemals gemessene Eigen-Position der Domain** (bisherige Bestwerte: 5.0 am 01.12, 60d 5.3). Query query-anonym (Kandidat: „wie plane ich ein barrierefreies badezimmer?", 60d 3/5.3). **Fenster-Algebra zwingt den Imp-Tag auf 27.12** (18.–26. ohne bad-umbau-Zeile, 19.–27. mit) — frisches Signal von gestern, nicht ein Stale-Rest. 1-Imp-Basis → 1-Imp-Regel: kein Edit; im Live-Kompositions-Proxy trotzdem nicht verifizierbar (siehe SERP-Check).
+- **Wartungs-Cluster vierte Steigerung: 3 → 5 → 7 → 8 Imp** (4/92.8 + 3/99.0 + 1/98.0); /treppenlift-kosten.html 7/96.4 → **9/85.3** (+2 Imp: +1 „wartungskosten treppenlift", 1 query-anonym; Ø-Pos −11 Punkte). „treppenlift kostenrechner": **24. Fenster ohne eigenen Imp-Nachweis** (60d unverändert 1/18).
+- **/hausnotruf-vergleich 5/80.8 → 6/68.0** (+1 Imp, 2 query-anonym, Ø-Pos −12.8). Malteser-/ASB-Familie konstant: 4 × 1-Imp-Zeilen, unverändert zum Vortagsfenster (83.0/76.0/80.0/87.0). „hausnotruf anbieter" (60d 18/59.7) weiter ohne eigene Fenster-Zeile.
+- **Homepage 2/1.0 — 3. Fenster mit /-Zeile in Folge** nach der 13-Fenster-Serie ohne Zeile; 2 Imp im 19.–27.-Fenster gegenüber 1 im 18.–26.-Fenster = zusätzlicher Imp über die 25.12-Attribution des 27.12-Runs hinaus (query-anonym, branded-Verdacht „zuhausebleiben kompass", unverifizierbar).
+- qp60d-Band (28.10.–27.12., 61 Zeilen) unverändert an der Spitze: „barrierefreies bad umbau" 24/63.7, „hausnotruf anbieter" 18/59.7, „hausnotruf kosten pflegegrad 2" 11/40.3, „wie plane ich …" 3/5.3, „kostenübernahme hausnotruf" 3/27. **„barrierefreies bad umbau": 3. Fenster ohne Reihen-Zeile** (letzter Imp 16.12).
+
+### SERP-Checks (2026-12-29, web_search-Kompositions-Proxys — KEIN Google-Rangbild)
+
+- **„wie plane ich ein barrierefreies badezimmer"**: Komposition = ADAC (1), pflege.net (2), OBI (3), geberit.ch (4), duschenprofis (5, 03.11.2026), BAUHAUS (6, 01.12.2026), barrierefreie-immobilie.de (7). **zuhausebleiben-kompass.de NICHT sichtbar** → die 1/3.0-GSC-Messung ist im Kompositions-Proxy nicht verifizierbar (gleiche Volatilität wie am 01.12 bei Pos 5.0). Intent weiter Planungs-Ratgeber; 2/7 mit November-/Dezember-Freshness. DIN-18040-Maß-Block bleibt das SERP-Muster (Check vom 27.12: 8/8 Top-SERPs).
+- **„wartungskosten treppenlift"** (stärkste Fenster-Zeile, 4/92.8): Konsensband **100–300 €/Termin** (pflege.net, treppenliftvergleichsportal [Update 19.12.2026]); regional-treppenlift nennt 150–300 €/Termin (Artikel) **und 150–300 €/Jahr (FAQ)**; **prolift-treppenlifte neu im Bild mit Servicepaketen 30–130 €/Monat**. Unser Bestand (150–300 €/Termin bzw. 200–300 €/Jahr): Terminband schmaler als SERP-Konsens, Jahresband 200–300 vs. FAQ 150–300.
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-29)
+
+1. **ASB-Preisblock weiter zurückgestellt — die vermeintliche 2. Messung ist ein Fenster-Overlap-Artefakt** (qp60d-Bestand unverändert 1 Imp). Freigabekriterium präzisiert: die qp60d-Zeile muss von 1 auf 2 Imp steigen (neuer Imp-Tag). SERP-Vorlage steht bereit (28.12: 8 ASB-Regionalpreislisten, Basis 27,00 € in 6/8 → „Basis 27,00 € bundesweit einheitlich, Komfort 42–75 € und Einrichtung 0–80 € regional unterschiedlich"). Content-Job, NICHT in diesem.
+2. **Slot-Eingriff /bad-umbau bleibt Eingriff Nr. 1** (Frage-exaktes H2 „Wie plane ich ein barrierefreies badezimmer?" + DIN-Maß-Box 120×120/150×150, Tür 80/90): das Fenster liefert mit 1/3.0 (Imp-Tag 27.12) die beste Eigen-Position überhaupt — der Live-Proxy zeigt die Domain weiter nicht → die Messung stützt die Buchung, ist aber keine Wirkungsbestätigung. Kein Edit in diesem Job (1-Imp-Regel).
+3. **Wartungs-Cluster (4. Steigerung, 8 Imp): beim Feuer des 18.12-FAQ-Slots (nach (b)) das Kostenband verbreitern** — Terminband „ca. 100–300 €" statt 150–300 (pflege.net + treppenliftvergleichsportal), Jahresrichtwert „150–300 €/Jahr" statt 200–300 (regional-treppenlift-FAQ); Servicepakete 30–130 €/Monat (prolift) als zusätzliches SERP-Element prüfen. Kein Edit in diesem Job; „treppenlift kostenrechner" 24. Fenster ohne Imp — Rechner-Block weiter ohne Wirkungsnachweis.
+4. **Malteser-/ASB-Familie (4 Zeilen) + Homepage (2/1.0) + „hausnotruf anbieter" (60d 18/59.7): Bänder führen, kein Edit (1-Imp-Regel).** „barrierefreies bad umbau" 3. Fenster ohne Zeile bei unverändertem 60d-Band (24/63.7) — der generische Head-Term bleibt ohne dedizierten Eingriff (Ads-Wand, Befund 28.12).
+5. **Page-2-Chancen: 0 (Fenster wie 60d) — die 11–30-Regel liefert weiterhin keinen Kandidaten.** Trendsignal (18 Seiten-Imp, Ø-Pos der beiden Messseiten −11/−12.8) rein diagnostisch: auf 1–4-Imp-Basen kein Handlungsanlass.
+
+(Rohdaten: research/evidence/gsc-291226/ — 3 JSON-Dateien (q/p/qp60d), direkte cURL-Pulls via research/gsc_daily_291226.py; uncommitted wie gehabt, nicht Teil dieses Commits.)
