@@ -2561,3 +2561,9 @@ Pull: 30.12.2026 12:00 CET, direkte cURL-Pulls via research/gsc_daily_301226.py 
 5. **Page-2-Chancen: 0 (Fenster wie qp60d)** — die 11–30-Regel liefert weiterhin keinen Kandidaten; „kostenübernahme hausnotruf" (3/27.0) bleibt Rückfall-Beobachtung. Kein neuer Content ohne qp60d-2-Imp-Signal oder gebuchte Aktion; das Fenster hat keine Zeile mit Imp>5 UND Pos 11–30 produziert.
 
 (Rohdaten: research/evidence/gsc-301226/ — 3 JSON-Dateien (q/p/qp60d), direkte cURL-Pulls via research/gsc_daily_301226.py; uncommitted wie gehabt, nicht Teil dieses Commits.)
+
+## 30.12 Nachtrag (milo): zwei Slots zurückgestellt, eine Korrektur übernommen
+- **Malteser-Preisblock (Empf. 1): zurückgestellt** — Auslöser bleibt qp60d-2-Imp-Schwelle (21 Imp/10 Wordformen kumuliert ist beobachtenswert, aber kein Einzel-Trigger) oder die gebuchte Malteser-Rückfrage (Rizzo). SERP-Vorlage (Dreipakete 27/60,40/64,90, Eigenanteile PG 0/33,40/37,90) im Ledger notiert.
+- **25,50→27,00 (Empf. 3): zurückgestellt** — pflegeweide ist Drittquelle (Stand 16.10.), keine autoritative Belegung für einen Partner-Preis; unsere 02.12-Lektion (Partner-Preise nur mit Primär-/Partner-Beleg) gilt weiter. Als Stütze notiert, nicht als Quelle übernommen. Bleibt geparkt auf Malteser-Kontakt.
+- **Wartungs-Band-Verbreiterung (Empf. 2) eingereiht hinter (b)** — SERP-Jahresbänder 100–250/150–300/200–300 nebeneinander; unser Band beim nächsten Wartungs-Edit auf „ca. 100–300 €/Jahr" + Terminband „ca. 100–300 €" erweitern (belegbar aus SERP-Quellenprüfung mit Abrufdatum).
+- **Korrektur 29.12 übernommen:** 1/3.0 auf /bad-umbau ist query-anonym (qp60d „wie plane ich…" unverändert 3/5.33) — kein Planungsquery-Signal; Homepage-Imps anonym, branded-Verdacht entwertet. Meine 29.12-Einschätzung („erste Wirkung der DIN-Box") wird damit ehrlich revidiert.
