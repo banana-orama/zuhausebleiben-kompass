@@ -2503,3 +2503,61 @@ Pull: 29.12.2026 12:01 CET, direkte cURL-Pulls via research/gsc_daily_291226.py 
 ## 29.12 Nachtrag (milo): Empf. 1 ist bereits live — Stale-Premise abgefangen
 - Der gebuchte „Slot-Eingriff /bad-umbau" (Frage-H2 + DIN-Maß-Box) ist **seit 27.12 live** (18a79f6, Direktantwort-Box, live verifiziert) — der Imp-Tag 1/3.0 fällt auf denselben Tag, der Deploy war mittags live. Der 29.12-Run kannte das noch nicht. Kein neuer Content-Job; Wirkungsmessung der DIN-Box läuft ab 27.12 (auf Pos 3.0 zufällig am Deploy-Tag gesichtet).
 - ASB-Präzisierung übernommen: Freigabekriterium = qp60d 1→2 Imp (Overlap-Artefakt-Korrektur).
+
+---
+
+## 2026-12-30 — Fenster 2026-12-20 bis 2026-12-28
+
+Pull: 30.12.2026 12:00 CET, direkte cURL-Pulls via research/gsc_daily_301226.py (ADC-Token im 1. Versuch, Quota-Projekt gen-lang-client-0840820042, HTTP 200 ×3 ohne Retry). **8 Query-Zeilen** (rowLimit 25 nicht erreicht), 4 Seiten-Zeilen. **14 Imp (Query-Summe) / 21 Imp (Seiten-Summe) / 0 Clicks — 30. Null-Click-Fenster in Folge.** Differenz 7 Imp = query-anonyme Zeilen, exakt rechnend: /hausnotruf-vergleich 8 Seiten-Imps − 5 attribuierte = 3 anonym, /treppenlift-kosten 10 − 9 = 1, /bad-umbau 1 − 0 = 1, / 2 − 0 = 2.
+
+### Top-Queries (Impressionen, Position, Clicks)
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| wartungskosten treppenlift | 5 | 93.2 | 0 |
+| treppenlift wartung kosten | 3 | 99.0 | 0 |
+| asb hausnotruf kosten | 1 | 83.0 | 0 |
+| asb-hausnotruf preisliste | 1 | 76.0 | 0 |
+| kosten malteser hausnotruf | 1 | 59.0 | 0 |
+| malteser hausnotruf kosten | 1 | 80.0 | 0 |
+| malteser notruf kosten | 1 | 87.0 | 0 |
+| treppenlift-wartung kosten | 1 | 98.0 | 0 |
+
+### Top-Seiten (Impressionen, Position, Clicks)
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| /treppenlift-kosten.html | 10 | 86.3 | 0 |
+| /hausnotruf-kosten-anbieter-vergleich.html | 8 | 60.625 | 0 |
+| / | 2 | 1.0 | 0 |
+| /bad-umbau-barrierefrei.html | 1 | 3.0 | 0 |
+
+### Neue Queries (noch nie Tabellenzeile in dieser Datei)
+
+**0 neue Queries (skriptverifiziert, Ganzdatei-Tabellenzeilen-Abgleich; 51 eindeutige historische Queries erkannt — Zähler-Differenz zum 29.12-Run (55) liegt im Parser, für das 0-NEU-Ergebnis ohne Auswirkung: alle 8 Fenster-Zeilen wurden als bekannt klassifiziert).** „kosten malteser hausnotruf" (1/59.0) ist kein Neu-Fall: Historien-Zeilen 1/94.0 (mehrfach, Anfang Dezember). Der 59.0-Schnitt ist die **niedrigste je gemessene Position der Malteser-Familie** überhaupt.
+
+### Page-2-Chancen (Imp>5, Position 11–30)
+
+**Keine** — weder im Fenster (0 Treffer) noch im qp60d-Bestand (28.10.–28.12., 61 Zeilen, 0 Treffer). „kostenübernahme hausnotruf" (60d 3/27.0, unverändert) bleibt die naheliegende Rückfall-Beobachtung.
+
+### Bewegung im Verlauf (Fenster übergreifend) — qp60d-Zerlegung (28.10.–28.12., 61 Zeilen, 185 Imp)
+
+- **Wartungs-Cluster 5. Steigerung der Fenster-Serie: 3 → 5 → 7 → 8 → 9 Imp** — qp60d zerlegt ihn exakt: 13 Imp gesamt = 2 alte November-Imps („treppenlift wartung kosten" 2/66, „treppenlift-wartung kosten" 2/64.5; Ø-Checker: (66+66+3×99)/5=85.8 ✓, (64.5×2+98)/3=75.67 ✓) + **5 Imps ausschließlich im 20.–28.-Fenster auf „wartungskosten treppenlift" (5/93.2 = qp60d-Wert exakt)**, davon je 1 am 27. und 28.12 (Fenster-Algebra). /treppenlift-kosten.html 9/85.3 → **10/86.3** (Imp-Hoch der Seite: 9 attribuierte Cluster-Imps + 1 anonym).
+- **qp60d entlarvt die Malteser-Familie als kumuliertes Topic: 21 Imp über 10 Wordformen, alle auf /hausnotruf-vergleich** — „malteser hausnotruf kosten" 5/92, „kosten malteser hausnotruf" 3/79.3, „hausnotruf malteser kosten" 3/82.7, „malteser notruf kosten" 2/88.5, „kündigung malteser hausnotruf" 2/68.5, „malteser hausnotruf kosten pflegegrad 2" 2/91.5 + 4 Einzeiler. Die bisherigen „1-Imp-Zeilen" der Fenster waren Schnitte dieser Basen. /hausnotruf-vergleich 6/68.0 → 8/60.625 — **beste Ø-Position der Seite seit Messbeginn** (01.12: 64.8).
+- **Korrigiert: der 27.12-/bad-umbau-Imp (1/3.0) ist query-anonym** — qp60d „wie plane ich ein barrierefreies badezimmer?" unverändert 3/5.33 = exakt die drei alten Imps (5.0/5.5/5.5); ein 3.0-Imp wäre im Ø sichtbar. Die 29.12-Kandidaten-Annahme („Kandidat: wie plane ich") ist damit widerlegt; die heutige 1/3.0-Zeile ist derselbe 27.12-Imp (Overlap). „barrierefreies bad umbau" unverändert 24/63.67, 4. Fenster ohne Reihen-Zeile.
+- **Homepage 2/1.0 — 4. Fenster in Folge**; qp60d enthält keine branded-Zeile („zuhausebleiben kompass" fehlt komplett) → die /-Imps sind anonym unter Schwellen (GSC-Anonymisierung), der branded-Verdacht ist nicht haltbar. Kündigen-Cluster weiter falsch gemappt („kündigung malteser hausnotruf" 2/68.5, „malteser hausnotruf kündigen" 1/79 → beide Vergleichsseite; /hausnotruf-kuendigen.html weiter 0 qp-Imps; 11.12-Anchor-Buchung weiter offen).
+
+### SERP-Checks (2026-12-30, web_search-Kompositions-Proxys — KEIN Google-Rangbild)
+
+- **„kosten malteser hausnotruf" (bester Malteser-Schnitt 1/59)**: malteser.de-Kostenseite auf P1 mit Dreipakete-Tabelle **Grundsicherheit 27,00 € / Komplettsicherheit 60,40 € / Komplettsicherheit Plus 64,90 € monatlich, Servicegebühr 0 €, Eigenanteile mit Pflegegrad 0/33,40/37,90 €, Kündigung 1 Monat zum Monatsende**; pflegeweide (Stand 16.10.2026) als Vergleichs-Vorbild mit Zusatzgeräten (Bewegungsmelder 7,90 €, Rauchmelder 5,00 €/2 Stk., Tagestaste 3,90 €) und explizitem Kassen-Beleg „seit 01.04.2026 27 €/Monat, § 40 SGB XI, Produktart 52.40.01.1". Intent = Paket-Preis-Tabelle mit Kassen-Zuschuss.
+- **„wartungskosten treppenlift" (stärkste Zeile, 5/93.2)**: Konsens 30.12 bestätigt + verbreitert: **Terminband 100–300 €** (Aug.-2026-Quelle) und 150–300 € (Nov.-2026-Quelle); **Jahresbänder 100–250 € / 150–300 € (pflege-panorama, Okt. 2026) / 200–300 € (Verbraucherzentrale)**; Servicepakete 30–130 €/Monat. Unser Bestand (150–300 €/Termin bzw. 200–300 €/Jahr) liegt im Konsens, aber das Jahresband 200–300 ist die schmalste der drei SERP-Versionen.
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-30)
+
+1. **Malteser-Preisblock auf der Vergleichsseite — jetzt qp60d-begründet, nicht mehr 1-Imp-abgewiesen**: die Familie kumuliert 21 Imp/10 Wordformen (größtes Topic ohne Ads-Wand; der bad-umbau-Cluster ist größer, aber Ads-Wand-Befund 28.12). Briefing für den Content-Job (NICHT in diesem): Dreipakete-Tabelle 27,00/60,40/64,90 € + Eigenanteile mit PG 0/33,40/37,90 € + „Kündigung 1 Monat zum Monatsende" + Zusatzgeräte (SERP-Muster malteser.de P1; Kompositions-Vorbild pflegeweide). Umsetzungs-Auslöser bleibt die qp60d-2-Imp-Schwelle einer Einzelform (Kriterium vom 29.12) oder die gebuchte Malteser-Rückfrage — die kumulierte Basis ist jetzt belegt.
+2. **Wartungs-FAQ (18.12 vorbereitet) feuert nach (b) — Band-Update beim Eingriff**: Jahresband auf „ca. 100–300 €/Jahr (je nach Modell/Anbieter)" verbreitern (SERP hat 100–250/150–300/200–300 nebeneinander; unser 200–300 ist die schmalste Variante), Terminband „ca. 100–300 €/Termin" (29.12-Befund bestätigt). Kein Edit in diesem Job; „treppenlift kostenrechner" 25. Fenster ohne eigenen Imp-Nachweis (60d unverändert 1/18) — Rechner-Block weiter ohne Wirkungsnachweis.
+3. **PG2/27-€-Verbleibsfrage (29.12-Nachtrag) hat jetzt eine zitierbare Quellenkette**: Malteser-Kostenseite („bereits ab Pflegegrad 1 … 27,00 € übernehmen", Grundsicherheit 27,00 €) + pflegeweide („seit 01.04.2026 27 €/Monat, § 40 SGB XI, Produktart 52.40.01.1", Stand 16.10.2026). Die 25,50→27,00-Erhöhung zum 01.04.2026 ist damit fremdbelegbar — Übernahme in hausnotruf-uebernahme/-vergleich im Content-Job prüfen; Malteser-Kontakt bleibt der sauberste Weg.
+4. **Bad-umbau weiter ohne Edit (1-Imp-Regel)**: die 1/3.0-Zeile ist der (anonyme) 27.12-Imp, kein neues Signal; DIN-Box-Wirkungsmessung (ab 27.12) läuft weiter. Head-Term „barrierefreies bad umbau" (24/63.67, 4. Fenster ohne Zeile) bleibt ohne dedizierten Eingriff (Ads-Wand). Malteser-/ASB-Einzelzeilen und Homepage: Bänder führen, kein Edit.
+5. **Page-2-Chancen: 0 (Fenster wie qp60d)** — die 11–30-Regel liefert weiterhin keinen Kandidaten; „kostenübernahme hausnotruf" (3/27.0) bleibt Rückfall-Beobachtung. Kein neuer Content ohne qp60d-2-Imp-Signal oder gebuchte Aktion; das Fenster hat keine Zeile mit Imp>5 UND Pos 11–30 produziert.
+
+(Rohdaten: research/evidence/gsc-301226/ — 3 JSON-Dateien (q/p/qp60d), direkte cURL-Pulls via research/gsc_daily_301226.py; uncommitted wie gehabt, nicht Teil dieses Commits.)
