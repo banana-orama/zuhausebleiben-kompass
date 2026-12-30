@@ -1,0 +1,26 @@
+Bloecke: 22  Ø-Score: 41.5
+Noten: {'D': 17, 'F': 3, 'C': 2}
+Optimal (134-167 W): 1
+--- Blöcke (scorer-eigene BS4-Extraktion) ---
+ 40.0 D  193W | abq  4 sc 22 sr 12 sd  2 us  0 | Treppenlift-Wartung: Kosten, Intervall und Pflic | Herausgeber:Tobias Batke· Mit KI-Unterstützung e
+ 43.0 D  218W | abq 17 sc 19 sr  5 sd  2 us  0 | Kurz beantwortet: Was kostet die Wartung eines T | Die Portale und Händler liefern mit ihren Richtw
+ 37.0 D  101W | abq 13 sc 22 sr  2 sd  0 us  0 | Warum liegen die Wartungsangaben so weit auseina | Keine der zitierten Seiten offenlegt, welche Anl
+ 32.0 F   60W | abq  7 sc 17 sr  8 sd  0 us  0 | Im Kostenmodell unseres Kosten-Ratgebers         | Unser eigenerKosten-Ratgeberrechnet mit 260 bezi
+ 48.0 D  114W | abq 18 sc 22 sr  8 sd  0 us  0 | Wie oft muss ein Treppenlift gewartet werden?    | Der übliche Rhythmus ist ein Termin pro Jahr: „E
+ 45.0 D  145W | abq 15 sc 25 sr  5 sd  0 us  0 | Ist eine Treppenlift-Wartung gesetzlich vorgesch | Für den privat genutzten Lift im eigenen Haus fi
+ 60.0 C  105W | abq 30 sc 22 sr  8 sd  0 us  0 | Was gehört in einen Wartungsvertrag — und worauf | Heimsicher formuliert die Kernfrage beim Abschlu
+ 30.0 F  124W | abq  3 sc 22 sr  5 sd  0 us  0 | Akku, Strom und Reparatur: die Posten neben der  | Der Akku ist der typische Verschleißteil: „Der h
+ 52.0 C  130W | abq 16 sc 22 sr 12 sd  2 us  0 | Kann ich die Treppenlift-Wartung steuerlich abse | Die gesetzliche Grundlage ist § 35a EStG: Für Ha
+ 39.0 D  118W | abq 12 sc 22 sr  5 sd  0 us  0 | Übernimmt die Pflegekasse die Wartungskosten?    | Die zitierten Portale antworten übereinstimmend 
+ 39.0 D  116W | abq  9 sc 22 sr  8 sd  0 us  0 | Checkliste: So bereiten Sie den Wartungstermin v | Die Liste bündelt die Prüffragen der zitierten Q
+ 41.0 D   96W | abq 14 sc 19 sr  8 sd  0 us  0 | Wartung, Reparatur oder Gewährleistung: wer träg | Die Wartung ist die planmäßige Inspektion nach V
+ 40.0 D   81W | abq  7 sc 19 sr 12 sd  2 us  0 | Grenzen dieses Ratgebers                         | Alle Beträge sind Portal- und Händlerangaben mit
+ 42.0 D   45W | abq 17 sc 17 sr  8 sd  0 us  0 | Muss ein Treppenlift gewartet werden?            | Für den privat genutzten Lift im eigenen Haus ne
+ 40.0 D   57W | abq 15 sc 17 sr  8 sd  0 us  0 | Was kostet eine Treppenlift-Wartung pro Jahr?    | Die zitierten Portal- und Händlerangaben reichen
+ 39.0 D   35W | abq 17 sc 17 sr  5 sd  0 us  0 | Wie oft sollte der Treppenlift gewartet werden?  | In der Regel einmal im Jahr; Außenlifte, viel ge
+ 46.0 D   48W | abq 15 sc 17 sr 12 sd  2 us  0 | Ist die Wartung steuerlich absetzbar?            | Handwerkerleistungen für Renovierungs-, Erhaltun
+ 40.0 D   42W | abq 15 sc 17 sr  8 sd  0 us  0 | Übernimmt die Pflegekasse die Wartungskosten?    | Die zitierten Portale sagen nein.[5]Unser Quelle
+ 41.0 D   41W | abq 16 sc 17 sr  8 sd  0 us  0 | Kann auch eine fremde Firma meinen Treppenlift w | Pflegeanteil schreibt, dass freie Servicebetrieb
+ 42.0 D  174W | abq  4 sc 22 sr 12 sd  4 us  0 | Quellen und Anbieterangaben                      | Herstellerquellen beschreiben deren eigene Angeb
+ 45.0 D   25W | abq 25 sc 15 sr  5 sd  0 us  0 | Passend dazu                                     | Treppenlift-Angebote vergleichen: So erkennen Si
+ 32.0 F   41W | abq  7 sc 17 sr  8 sd  0 us  0 | Erst informieren.Dann in Ruhe entscheiden.       | ZuhauseBleiben Kompass nimmt bewusst keine Konta

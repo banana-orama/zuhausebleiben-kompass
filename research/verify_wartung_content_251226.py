@@ -113,8 +113,8 @@ check('llms.txt Eintrag', 'treppenlift-wartung-kosten' in llms)
 llmsfull = (DIST / 'llms-full.txt').read_text(encoding='utf-8')
 frag = norm_json(ART['intro'][0])[:120].replace('[^d]', '')
 sech1 = ART['sections'][0]['heading']
-tfh = ART['sections'][0]['table']['headers'][0]
-tnote = ART['sections'][0]['table']['note']
+tfh = ART['sections'][1]['table']['headers'][0]   # 30.12: Tabelle in eigene Sektion 2 gesplittet (Citability-Pass)
+tnote = ART['sections'][1]['table']['note']
 faq1 = norm_json(ART['faqs'][0]['answer'])[:100]
 check('llms-full: 6 Dauer-Asserts', all(x in llmsfull for x in
       ['# ' + ART['h1'], sech1, frag[:80], tfh, tnote[:60], faq1[:60]]),

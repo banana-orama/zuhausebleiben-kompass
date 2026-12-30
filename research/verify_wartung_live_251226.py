@@ -100,7 +100,8 @@ def main():
         host_html = fetch(BASE + "/treppenlift-kosten.html")
         rel = re.search(r'<section class="related">(.*?)</section>', host_html, re.S)
         links = re.findall(r'href="https://zuhausebleiben-kompass\.de/([a-z-]+)\.html"', rel.group(1)) if rel else []
-        if p not in links[:3]:
+        slug = p[:-5] if p.endswith(".html") else p   # Regex-Gruppe ist der Slug OHNE .html (25.12-Bug: Dateiname vs. Slug)
+        if slug not in links[:3]:
             fails.append(f"Related-Front-Slot auf treppenlift-kosten fehlt: {links}")
     for a in ABSENCE_ART:
         if a in html:
@@ -119,7 +120,7 @@ def main():
     if "treppenlift-wartung-kosten.html" not in llms or "# Treppenlift-Wartung: Kosten, Intervall und Pflichten" not in llms:
         fails.append("llms-full Eintrag unvollständig")
     rss = fetch(BASE + "/rss.xml")
-    if rss.count("<item>") != 49:
+    if rss.count("<item>") != 50:   # 28.12: wc-hoeher-setzen ist der 50. Ratgeber; Konstante nachgezogen (Nachricht sagte 50, Vergleich pruefte 49)
         fails.append(f"RSS {rss.count('<item>')} items, erwartet 50")
 
     if fails:

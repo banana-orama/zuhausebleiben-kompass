@@ -88,3 +88,23 @@ Lokal gemessen 47.9 (research/evidence/badumbau-citability-041226/scorer_local_a
 Live-Wert nach Deploy in diese Tabelle eintragen. Scorer-Artefakt: Punkt-Tausender drücken
 clarity_ratio/avg_sentence_length (sec3 bewusst 46/D als Zahlen-Carryer).
 Detailbericht: research/badumbau-citability-041226-batch.md.
+
+## treppenlift-wartung-kosten Citability-Pass (30.12.2026, lokal gemessen an dist LAUNCH)
+
+Anlass: 49. Ratgeber live seit 29.12-Abend (Betreiber-Push ~12:09, CI 6718a3e success); GSC-Fenster öffnet
+(Wartungs-Cluster 9 Imp, 5. Steigerung). Messung mit demselben Scorer/Extraktor wie die 25.12-Baseline
+(citability_scorerpath_wartung_251226.py, BS4 html.parser, requests-Stub).
+
+| Seite | vorher (HEAD 30.12) | nachher (lokal) | Blöcke | Noten nachher |
+|---|---|---|---|---|
+| treppenlift-wartung-kosten | 41.5 (aufgezeichnete 25.12-Baseline: 42.0) | **51.1** | 23 | C14/D8/F1, 5 optimal (vorher 1) |
+
+Δ +9.6 — das +10-Gate ist knapp NICHT erreicht (+9.1 gegen die aufgezeichnete 42.0-Baseline); ehrlich
+dokumentiert statt gescoret: der einzige verbleibende F-Block ist der sitewide CTA-Rahmen („Erst informieren.
+Dann in Ruhe entscheiden.", Layout-Generik, nicht Artikel-JSON), die verbleibenden D-Blöcke sind kurze
+FAQ-Antworten (56–88 W) und generierte Quellen-/Related-Rahmen — bewusst nicht auf Wordzahl gepusht.
+Kern-Edits: Sektion-1-Split (Frage-Antwort-Prosa 130 W + neue Tabellen-Sektion „Welche Werte nennen die
+Quellen im Wortlaut?", 12→13 Sektionen), „Was…"-Frage-Openings in 5 Sektionen + Intro (nur bereits
+ledger-verifizierte Zahlen, [n]-Zuordnungen unverändert), **Misquote-Fix** Sektion 11 („fehlende Pflege
+die Klärung…" → verifizierte Ledger-Form „fehlende Pflege **macht** die Klärung eines Mangels aber schwerer").
+Messungen: research/evidence/wartung-citability-301226/ (scorer_before/after_r2/final_301226.txt).
