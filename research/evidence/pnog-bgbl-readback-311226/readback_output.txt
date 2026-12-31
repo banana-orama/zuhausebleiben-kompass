@@ -1,0 +1,47 @@
+=== A. PNOG-Verkuendungs-Readback #10 (gii SGB XI, latin-1) ===
+FETCH BJNR101500994.html -> 200 1170998
+FETCH __39.html -> 200 6434
+FETCH __39b.html -> None HTTP Error 404: Not Found
+FETCH __42a.html -> 200 5638
+FETCH __45b.html -> 200 7942
+-- Gesamtausgabe: len 767329
+Header: ['Zuletzt geändert durch Art. 3 G v. 14.12.2026 I Nr. 383 Hinweis: Änderung durch Art. 8 G v. 21.12.2026 I Nr. 433 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet Änderung durch Art. 1 G v. 22.12.2026 I Nr. 438 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet Änderung durch Art. 2 G v. 22.12.2026 I Nr. 438 mWv 1.7.2027 u. 1.1.2028 noch nicht berücksichtigt Änderung durch Art. 3 G v. 22.12.2026 I Nr. 438 mWv 1.1.2029 noch nicht berücksichtigt Näheres zur Standangabe finden Sie im Menü unter Hinweise Fußnote ']
+'Neuordnung der Pflegeversicherung': 0
+'I Nr. 383': 1
+-- __39: Verhinderungspflege 1 | Ueberbrueckung 0
+-- __39b: 404 (Alt-Stand weiter; Fall-B-Signal)
+-- __42a: 200 (existiert weiter), len 2303 | 3 539: 1
+-- __45b: '131': 1 | '125': 0
+
+=== B. § 61 SGB V (gii sgb_5, latin-1) — Flip-Trigger '7,50/15' ===
+status: 200 bytes: 5152
+  'mindestens jedoch 5 Euro': 1
+  'höchstens 10 Euro': 1
+  'mindestens jedoch 7,50 Euro': 0
+  'höchstens 15 Euro': 0
+  'zehn vom Hundert': 0
+Satz: —
+
+=== C. MV-RL / LFI-MV (Produktseite + RL-PDF) — Fall-b-Vorlauf ===
+Produktseite status: 200 bytes: 24472
+enc: utf-8 len: 4066
+  '31. Dezember 2026': 0
+  'außer Kraft': 0
+  '2027': 0
+  'Richtlinie': 2
+RL-PDF status: 200 bytes: 45863
+
+=== D. KfW-455-B (UTF-8; unescape VOR U+00AD-Strip) — Betraege-Vorlauf ===
+status: 200 bytes: 118230
+  'wieder möglich': 1
+  'in 2027': 1
+  'erst im Verlauf des Jahres 2027': 1
+  '4.000': 0
+  'Wohneinheit': 0
+  'Haushaltsmittel': 0
+2027-Satz:  Antragstellung ist auch in 2027 wieder möglich In 2027 können Sie als privater Eigentümer, Mieter oder Vermieter wieder Zuschüsse für Maßnahmen zur Barrierereduzierung an Wohngebäuden bei der KfW beantragen.
+
+=== FALL-ENTSCHEID #10 ===
+Header-komplett: Zuletzt geändert durch Art. 3 G v. 14.12.2026 I Nr. 383 Hinweis: Änderung durch Art. 8 G v. 21.12.2026 I Nr. 433 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet Änderung durch Art. 1 G v. 22.12.2026 I Nr. 438 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet Änderung durch Art. 2 G v. 22.12.2026 I Nr. 438 mWv 1.7.2027 u. 1.1.2028 noch nicht berücksichtigt Änderung durch Art. 3 G v. 22.12.2026 I Nr. 438 mWv 1.1.2029 noch nicht berücksichtigt Näheres zur Standangabe finden Sie im Menü unter Hinweise Fußnote
+PNOG-Flip-Signal: NEIN — Fall B bleibt (keine Edits an PNOG-Zeitformen heute)
+§61-Flip-Signal: siehe B-Ausgabe (7,50/15 > 0x = Flip morgen faellig)

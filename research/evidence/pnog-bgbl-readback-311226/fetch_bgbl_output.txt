@@ -1,0 +1,7 @@
+=== 1. recht.bund.de BGBl I 2026 Nr. 438 ===
+FETCH VO.html: FAILED -> <urlopen error [Errno 54] Connection reset by peer>
+FETCH Regelungstext-PDF: 200, 598824 bytes, md5 98e2918ba964
+FETCH ELI: 200, 40605 bytes, md5 3f397cd4a53e
+
+=== 2. Websuche-Korroboration separat (notes.md), hier keine ====================
+done
