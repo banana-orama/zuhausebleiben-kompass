@@ -1,0 +1,23 @@
+Bloecke: 19  Ø-Score: 38.4
+Noten: {'D': 15, 'F': 4}
+Optimal (134-167 W): 3
+--- Blöcke (scorer-eigene BS4-Extraktion) ---
+ 38.0 D  215W | abq  5 sc 19 sr 12 sd  2 us  0 | WC höher setzen: Kosten, Höhe und Zuschuss       | Herausgeber:Tobias Batke· Mit KI-Unterstützung e
+ 45.0 D  112W | abq 16 sc 22 sr  5 sd  2 us  0 | Kurz beantwortet: Was kostet es, das WC höher zu | Die Quellen sortieren sich in drei Preis-Logiken
+ 42.0 D  124W | abq 15 sc 22 sr  5 sd  0 us  0 | Aufsatz oder Umbau: Welcher Weg passt zu Ihrer S | Die Sitzerhöhung ist umkehrbar: Sie wird aufgese
+ 37.0 D  140W | abq  4 sc 25 sr  8 sd  0 us  0 | Welche Sitzhöhe passt? Die Norm-Zahlen und ihre  | Die Portal-Darstellungen zur DIN 18040-2 nennen 
+ 34.0 F  160W | abq  4 sc 25 sr  5 sd  0 us  0 | Toilettensitzerhöhung: Auswahl, Rezept und Zuzah | Toilettensitzerhöhungen stehen laut Portal-Angab
+ 37.0 D  157W | abq  4 sc 25 sr  8 sd  0 us  0 | Baulich höher setzen: Stand-WC, Wand-WC und höhe | Bei dauerhaftem Bedarf entscheidet der Umfang üb
+ 38.0 D  192W | abq  6 sc 22 sr  8 sd  2 us  0 | Wer zahlt was: Pflegekasse und Krankenkasse      | Die Pflegekasse kann nach § 40 Abs. 4 SGB XI sub
+ 46.0 D   68W | abq 21 sc 17 sr  8 sd  0 us  0 | Mietwohnung: Zustimmung und die umkehrbare Alter | Ein baulich höheres WC verändert die Mietsache —
+ 33.0 F   98W | abq  9 sc 19 sr  5 sd  0 us  0 | Checkliste vor dem Auftrag                       | Ist-Höhe messen: Sitzhöhe ab Fertigfußboden; Sta
+ 35.0 D   78W | abq  4 sc 17 sr 12 sd  2 us  0 | Grenzen dieses Ratgebers                         | Alle Kostenangaben stammen von Portalen und Anbi
+ 42.0 D   61W | abq 17 sc 17 sr  8 sd  0 us  0 | Welche WC-Höhe ist die richtige?                 | Die Portal-Darstellungen zur DIN 18040-2 nennen 
+ 38.0 D   59W | abq 13 sc 17 sr  8 sd  0 us  0 | Zahlt die Krankenkasse die Toilettensitzerhöhung | Ja — die Sitzerhöhung ist ein Hilfsmittel nach §
+ 35.0 D   45W | abq 16 sc 17 sr  2 sd  0 us  0 | Was kostet ein höhenverstellbares WC?            | Die zwei Portal-Tabellen liegen weit auseinander
+ 32.0 F   49W | abq 10 sc 17 sr  5 sd  0 us  0 | Wie hoch ist die Zuzahlung für die Toilettensitz | Nach § 61 Satz 1 SGB V betragen Zuzahlungen 10 v
+ 41.0 D   41W | abq 16 sc 17 sr  8 sd  0 us  0 | Muss bei einer baulichen WC-Erhöhung die Vermiet | Bei baulichen Eingriffen wie Vorwandelement, Lei
+ 41.0 D   81W | abq 17 sc 19 sr  5 sd  0 us  0 | Zahlt die Pflegekasse das baulich höhere WC?     | Sie kann es — § 40 Abs. 4 SGB XI regelt Zuschüss
+ 35.0 D  120W | abq  3 sc 22 sr  8 sd  2 us  0 | Quellen und Anbieterangaben                      | Herstellerquellen beschreiben deren eigene Angeb
+ 48.0 D   20W | abq 25 sc 15 sr  8 sd  0 us  0 | Passend dazu                                     | Barrierefreies Bad umbauen: Was Sie vor dem Auft
+ 32.0 F   41W | abq  7 sc 17 sr  8 sd  0 us  0 | Erst informieren.Dann in Ruhe entscheiden.       | ZuhauseBleiben Kompass nimmt bewusst keine Konta

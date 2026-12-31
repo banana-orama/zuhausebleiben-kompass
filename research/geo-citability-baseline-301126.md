@@ -108,3 +108,14 @@ Quellen im Wortlaut?", 12→13 Sektionen), „Was…"-Frage-Openings in 5 Sektio
 ledger-verifizierte Zahlen, [n]-Zuordnungen unverändert), **Misquote-Fix** Sektion 11 („fehlende Pflege
 die Klärung…" → verifizierte Ledger-Form „fehlende Pflege **macht** die Klärung eines Mangels aber schwerer").
 Messungen: research/evidence/wartung-citability-301226/ (scorer_before/after_r2/final_301226.txt).
+
+## wc-hoeher-setzen Citability-Pass (31.12.2026, lokal gemessen an dist LAUNCH)
+
+Anlass: niedrigste Baseline des Korpus (38.4, aufgezeichnet 28.12); das 31.12-Fenster lieferte keine Calibration-Einheit — alle SERP-Edits an Triggern gebunden (Wartungs-Band hinter (b), Malteser/ASB unter 2-Imp-Schwelle). Gleiche Methode wie wartung-301226 (BS4-Merge, scorerpath).
+
+| Seite | vorher (HEAD 31.12) | nachher (lokal) | Blöcke | Noten nachher |
+|---|---|---|---|---|
+| wc-hoeher-setzen | 38.4 | **49.6** | 19 | C10/D8/F1, 6 optimal (vorher 3) |
+
+Δ +11.2 — das +10-Gate ist ERREICHT. Verbleibende F/D-Blöcke: sitewide CTA-Rahmen (Layout, nicht Artikel-JSON), frische Intro (bewusst out of scope), kurze FAQ-/Frame-Blöcke — kein Wordzahl-Gaming. Hebel wie 30.12: „Was…"-Frage-Openings als natürliche Satzformen, Blöcke ins 134–167-Fenster, nur Ledger-Zahlen; [n]-Zuordnungen unverändert; §61-Absenzen („7,50", „4.000 €/WE") unberührt — der 01.01-Flip bleibt planbar.
+Messungen: research/evidence/wc-citability-311226/ (scorer_before auf HEAD, scorer_after_311226).

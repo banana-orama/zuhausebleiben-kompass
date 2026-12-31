@@ -40,4 +40,12 @@ Der parallele 455-B-Lauf (12:51:54) hat den frisch gestagtenen WC-Stand komplett
 1. Nach Push: CI-Wait + Live-Readback (Artikel 200, robots, Needles, Front-Slot auf bad-umbau, Sitemap 72) + IndexNow ×2 (Artikel + Homepage).
 2. 01.01.2027: §61-Flip für wc-hoeher-setzen über die Ready-to-Fire-§61-Klasse (BGBl 228/VO-Readback, dann 7,50/15).
 3. REHADAT-Beleg nachholen, sobald rehadat-gkv.de wieder antwortet (Quelle [10] + Gate-Erweiterung).
-4. GSC-Messband: qp-Zeile „wc höher setzen"-Familie auf /wc-hoeher-setzen.html (1-Imp-Regel führt das Band).
+4. GSC-Messband: qp-Zeile „wc höher setzen“-Familie auf /wc-hoeher-setzen.html (1-Imp-Regel führt das Band).
+
+## Nachtrag 31.12: Citability-Pass — Gate ERREICHT (Ø 38.4 → 49.6, +11.2)
+
+**Anlass:** niedrigste Baseline des Korpus (38.4, 28.12); das 31.12-GSC-Fenster lieferte keine Calibration-Einheit (Wartungs-Band hinter (b), Malteser/ASB unter 2-Imp-Schwelle, Kündigung-Anchor per 13.12-Regel abgeschlossen) → Citability-Programm fortgesetzt. Methode identisch zum wartung-301226-Pass: scorerpath-Extraktion (BS4-Merge, derselbe Scorer), natürliche „Was…"/„Welche…"-Frage-Openings (ABQ-Artefakt via Satzformen, kein Gaming), Blöcke ins 134–167-Fenster — **nur Ledger-Zahlen** (39,90/250–600/750–3.000 aus der Sektion-1-Tabelle, 3-/5-Wochen-Fristen [1], Vorwandtiefe/Montagehöhe [4]), [n]-Zuordnungen unverändert, Quellen/checked_at 28.12 unverändert.
+
+**Edits:** Sektion 1 Prosa 48→90W (Tabellenwerte als Prosa konsolidiert), „Was…"-Openings in Sektionen 2/3/4 (2×)/5 + FAQs 1/2/3/4/6; Sektion 6 Block 192→169W (Portale-Satz lebt weiter in FAQ 6, Tabellen-Führungssatz gestrichen); Sektion 8 → „Was prüfen Sie vor dem Auftrag?" mit 3 Bullet-Erweiterungen (Fristen [1], Montagehöhe [4]); Sektion 9 → „Welche Grenzen hat dieser Ratgeber?" als 3 Grenzen-Bullets (badumbau-04.12-Muster).
+
+**Messung:** Ø 38.4 → 49.6 (+11.2), Noten D15/F4 → C10/D8/F1, optimale Blöcke 3→6. Verbleibende F/D: sitewide CTA-Rahmen (Layout, nicht Artikel-JSON), Intro (frisch, bewusst out of scope), FAQ 5 (41W) und Mietwohnung (46W) ohne Padding. **Gates:** Content-Gate ALL PASS (Kernzahlen inkl. „10 vom Hundert“, „mindestens 5 Euro“ unverändert — §61-Flip-Sicherheit erhalten; Absenzen „7,50"/„4.000 €/WE" weiterhin 0×), Quotes 38/38, SVG+Mobile PASS, npm test EXIT 0. Evidenz: `research/evidence/wc-citability-311226/` (scorer_before auf HEAD, scorer_after). Der 01.01-§61-Flip (Einheit 14:23) bleibt unverändert planbar.
