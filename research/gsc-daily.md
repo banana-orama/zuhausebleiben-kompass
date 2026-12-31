@@ -2567,3 +2567,70 @@ Pull: 30.12.2026 12:00 CET, direkte cURL-Pulls via research/gsc_daily_301226.py 
 - **25,50→27,00 (Empf. 3): zurückgestellt** — pflegeweide ist Drittquelle (Stand 16.10.), keine autoritative Belegung für einen Partner-Preis; unsere 02.12-Lektion (Partner-Preise nur mit Primär-/Partner-Beleg) gilt weiter. Als Stütze notiert, nicht als Quelle übernommen. Bleibt geparkt auf Malteser-Kontakt.
 - **Wartungs-Band-Verbreiterung (Empf. 2) eingereiht hinter (b)** — SERP-Jahresbänder 100–250/150–300/200–300 nebeneinander; unser Band beim nächsten Wartungs-Edit auf „ca. 100–300 €/Jahr" + Terminband „ca. 100–300 €" erweitern (belegbar aus SERP-Quellenprüfung mit Abrufdatum).
 - **Korrektur 29.12 übernommen:** 1/3.0 auf /bad-umbau ist query-anonym (qp60d „wie plane ich…" unverändert 3/5.33) — kein Planungsquery-Signal; Homepage-Imps anonym, branded-Verdacht entwertet. Meine 29.12-Einschätzung („erste Wirkung der DIN-Box") wird damit ehrlich revidiert.
+
+---
+
+## 2026-12-31 — Fenster 2026-12-21 bis 2026-12-29
+
+Pull: 31.12.2026 12:00 CET, direkte cURL-Pulls (ADC-Token im 1. Versuch, Quota-Projekt gen-lang-client-0840820042, HTTP 200 ×4 ohne Retry — q/p/dates/qp60d). **8 Query-Zeilen** (rowLimit 25 nicht erreicht), 4 Seiten-Zeilen. **15 Imp (Query-Summe) / 22 Imp (Seiten-Summe) / 0 Clicks — 31. Null-Click-Fenster in Folge.** Differenz 7 Imp = query-anonyme Zeilen, exakt rechnend: /treppenlift-kosten 11 Seiten-Imps − 10 attribuierte = 1 anonym, /hausnotruf-vergleich 8 − 5 = 3, / 2 − 0 = 2, /bad-umbau 1 − 0 = 1. Date-Dimension im Fenster: 21.12: 1, 22.12: 0, 23.–26.12: je 3, 27.12: 2, 28.12: 3, **29.12: 1** (Summe 19; Dimension-abhängige Anonymisierung gegenüber der Seiten-Sicht — als separates Bild geführt).
+
+### Top-Queries (Impressionen, Position, Clicks)
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| wartungskosten treppenlift | 6 | 93.7 | 0 |
+| treppenlift wartung kosten | 3 | 99.0 | 0 |
+| asb hausnotruf kosten | 1 | 83.0 | 0 |
+| asb-hausnotruf preisliste | 1 | 76.0 | 0 |
+| kosten malteser hausnotruf | 1 | 59.0 | 0 |
+| malteser hausnotruf kosten | 1 | 80.0 | 0 |
+| malteser notruf kosten | 1 | 87.0 | 0 |
+| treppenlift-wartung kosten | 1 | 98.0 | 0 |
+
+### Top-Seiten (Impressionen, Position, Clicks)
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| /treppenlift-kosten.html | 11 | 87.2 | 0 |
+| /hausnotruf-kosten-anbieter-vergleich.html | 8 | 60.6 | 0 |
+| / | 2 | 1.0 | 0 |
+| /bad-umbau-barrierefrei.html | 1 | 3.0 | 0 |
+
+### Neue Queries (noch nie Tabellenzeile in dieser Datei)
+
+**0 neue Queries (skriptverifiziert gegen 51 eindeutige historische Queries, Ganzdatei-Abgleich, normalisiert lowercase+NFKD).** Alle 8 Fenster-Zeilen stehen in der Historie. Zeilenrechnung vs. 30.12-Fenster: 8 − 0 + 0 = 8 ✓.
+
+### Row-Diff-Verifikation qp60d (NEU: zeilenweiser Diff gegen die gestrige Evidence-Datei)
+
+Zeilenweiser Diff von qp60d (30.10.–29.12., 61 Zeilen, 186 Imp) gegen den gestrigen Bestand (28.10.–28.12., 61 Zeilen, 185 Imp): **exakt ein Delta im gesamten 60d-Bestand — „wartungskosten treppenlift" 5/93.2 → 6/93.67 (neuer Imp-Tag 29.12, mit der Date-Dimension konsistent; abgeleitete Position des neuen Imps ≈ 96)**. Alle übrigen 60 Zeilen identisch (Imp + Ø-Pos). Damit sind die drei offenen Freigabekriterien heute sauber geprüft:
+
+- ASB-Preisblock (Kriterium 29.12: qp60d 1 → 2 Imp): **feuert nicht** — „asb-hausnotruf preisliste" unverändert 1/76 (derselbe Imp-Tag seit 28.12).
+- Malteser-Preisblock (2-Imp-Schwelle einer Einzelform): **feuert nicht** — Familie unverändert 21 Imp/10 Wordformen, alle 10 Zeilen ohne Delta.
+- Kündigung: /hausnotruf-kuendigen.html weiterhin 0 qp60d-Zeilen (Null-Serie hält; „hausnotruf kündigen" 2/81.5, „kündigung malteser hausnotruf" 2/68.5 weiter auf der Vergleichsseite).
+
+### Page-2-Chancen (Imp>5, Position 11–30)
+
+**Keine** — weder im Fenster (der einzige Imp>5-Kandidat „wartungskosten treppenlift" liegt bei Pos 93.7 weit außerhalb) noch im qp60d-Bestand (alle 8 Zeilen mit Imp>5 geprüft: 24/63.67, 18/59.67, 11/40.27, 9/64.33, 8/54.0, 7/72.0, 6/45.5, 6/93.67 — keines im 11–30-Band). „hausnotruf kosten pflegegrad 2" (60d 11/40.27) bleibt die nächste Zeile außerhalb des Bands.
+
+### Bewegung im Verlauf (Fenster übergreifend)
+
+- **Wartungs-Cluster 6. Steigerung der Fenster-Serie: 3 → 5 → 7 → 8 → 9 → 10 Imp** (6/93.7 + 3/99.0 + 1/98.0); /treppenlift-kosten.html 10/86.3 → **11/87.2** (10 attribuierte Cluster-Imps + 1 query-anonym; bestes Imp-Niveau der Seite in der Reihe). Der gesamte 60d-Footprint der Spitzen-Query liegt im laufenden Fenster (qp60d 6 = Fenster 6).
+- „treppenlift kostenrechner": **26. Fenster ohne eigenen Imp-Nachweis** (qp60d unverändert 1/18 — Rechner-Block weiter ohne Wirkungsnachweis).
+- Homepage **2/1.0 — 5. Fenster in Folge**; qp60d ohne /-Zeile → query-anonym unter Schwellen, nicht verifizierbar.
+- bad-umbau 1/3.0 unverändert derselbe anonyme 27.12-Imp (Fenster-Overlap, kein neues Signal); „barrierefreies bad umbau" qp60d 24/63.67 unverändert (5. Fenster ohne Reihen-Zeile), „wie plane ich …?" 3/5.33 unverändert.
+- Malteser-/ASB-Einzelzeilen unverändert (59.0/76.0/80.0/83.0/87.0) — 1-Imp-Regel, Bänder führen.
+
+### SERP-Checks (2026-12-31, web_search-Kompositions-Proxys — KEIN Google-Rangbild)
+
+- **„wartungskosten treppenlift"** (stärkste Zeile, 6/93.7): Jahresbänder im SERP jetzt **100–200 / 100–250 / 120–250 / 150–300 / 150–400 / 200–300 €/Jahr nebeneinander**; frischeste Quelle (≈ 4 Wochen alt, Dez. 2026): **150–400 €/Jahr**; Verbraucherzentrale (Jan. 2026) 200–300 €/Jahr; Servicepakete 30–130 €/Monat weiter im Bild. Unser Bestand (200–300 €/Jahr) bleibt die schmalste Variante.
+- **„malteser hausnotruf kosten"**: SERP bestätigt das gebuchte Dreipakete-Briefing unverändert: **Grundsicherheit 27,00 / Komplettsicherheit 60,40 / Plus 64,90 €** (pflegeanteil, pflegeweide Stand 16.10.2026, pflegekompass Stand Sept. 2026) + Kündigung „1 Monat zum Monatsende" (malteser.de organisch 1) + Kassen-Logic „mit Pflegegrad zahlt die Kasse 27 € → Grundsicherheit ohne Kosten" (pflegeanteil). Drei Bing-Ads vor den Organischen (deinePflege, pflegetipp, patronus-uhr) — Clickzone ad-belegt wie gehabt.
+
+### Handlungsempfehlungen (SERP-geprüft 2026-12-31)
+
+1. **Wartungs-Cluster (10 Imp, 6. Steigerung, einziger qp60d-Delta = verifizierter neuer Imp-Tag 29.12)**: die 18.12-Wartungs-FAQ feuert nach (b) GSC-UI-Index-Diagnose — Band-Update beim Eingriff erweitern: Jahresband **„ca. 100–400 €/Jahr"** (frische SERP-Quelle 150–400 € neben VZ 200–300; unser 200–300 ist die schmalste Variante), Terminband „ca. 100–300 €/Termin" wie eingereiht — mit Abrufdatum je Beleg. Kein Edit in diesem Job (14.12-Regel); „treppenlift kostenrechner" 26. Fenster ohne eigenen Imp-Nachweis — Rechner-Block weiter ohne Wirkungsnachweis.
+2. **ASB-Preisblock weiter zurückgestellt**: das Freigabekriterium (qp60d 1 → 2 Imp, 29.12-präzisiert) feuert nicht — der 1/76-Imp ist seit 28.12 derselbe Imp-Tag, kein neues Signal. SERP-Vorlage bleibt notiert (Basis 27,00 € bundesweit einheitlich, Komfort/Einrichtung regional unterschiedlich); nächster Prüfpunkt im 31.12-Nachfolger-Fenster.
+3. **Malteser-Preisblock weiter zurückgestellt (Kriterium feuert nicht)**: qp60d-Row-Diff zeigt 0 Delta über alle 10 Wordformen (21 Imp konstant); die 2-Imp-Schwelle einer Einzelform ist nicht erreicht. SERP-Briefing (Dreipakete 27/60,40/64,90 + Eigenanteile PG 0/33,40/37,90 + Kündigung 1 Monat) bleibt valide und notiert; Auslöser weiter qp60d-2-Imp oder die gebuchte Malteser-Rückfrage (Rizzo).
+4. **bad-umbau, Homepage, Malteser-/ASB-Einzelzeilen: Bänder führen, kein Edit (1-Imp-Regel).** Die 1/3.0-Zeile bleibt der anonyme 27.12-Imp; DIN-Box-Wirkungsmessung (ab 27.12) läuft weiter; „barrierefreies bad umbau" (24/63.67) bleibt ohne dedizierten Eingriff (Ads-Wand, 28.12-Befund). Homepage 2/1.0 (5. Fenster) — query-anonym, Band führen.
+5. **Page-2-Chancen: 0 (Fenster wie qp60d) — die 11–30-Regel liefert weiterhin keinen Kandidaten.** Der einzige Imp>5-Kandidat („wartungskosten treppenlift") wächst im Imp, liegt aber bei 93.7 — Imp-Wachstum ohne Positions-Hebel; Positionsarbeit erst nach (b) sinnvoll. Kein neuer Content ohne qp60d-2-Imp-Signal oder gebuchte Aktion.
+
+(Rohdaten: research/evidence/gsc-311226/ — 4 JSON-Dateien (q/p/dates/qp60d), direkte cURL-Pulls; uncommitted wie gehabt, nicht Teil dieses Commits.)
