@@ -4,7 +4,7 @@ Berichtswoche: Mo–So 21.12.–27.12.2026 (GSC final) · Vorwoche 14.12.–20.1
 
 ## 1. Betreiber-Akte (HEADLINE-ASK, unverändert — jetzt zeitkritischer wegen Gate 1)
 
-1. **`git push origin main`** — Stapel **3 Commits** (`6fc202b` BGBl-433-Docs · `71ba8ad` Ready-to-Fire-Ops-Flip (PNOG/§61/KfW/MV-RL) · `beb686e` Launch-State-Docs). Danach: `python3 research/verify_ready_fire_live_010127.py` (Poll 20 URLs + Flip-Needles + IndexNow ×20). Dauerhaft alternativ: `approvals.cron_mode: approve` — Push ist im Cron nachweislich durch den Guard geblockt (heute erneut verifiziert).
+1. **`git push origin main`** — Stapel **5 Commits** (`6fc202b` BGBl-433-Docs · `71ba8ad` Ready-to-Fire-Ops-Flip (PNOG/§61/KfW/MV-RL) · `beb686e` Launch-State-Docs · `e761062` Wochenbericht + GSC-Weekly-Daten · Docs-Fix). Danach: `python3 research/verify_ready_fire_live_010127.py` (Poll 20 URLs + Flip-Needles + IndexNow ×20). Dauerhaft alternativ: `approvals.cron_mode: approve` — Push ist im Cron nachweislich durch den Guard geblockt (heute erneut verifiziert).
 2. **Gist-Edits 01.01** (Betreiber-Akt, 4 Befehle fertig in launch-state 01.01): `gh gist edit e74e67051c092b71a96eff56d4385c29 operations/kfw455-gist-010127.md -f kfw455-gist.md` · `gh gist edit <ecd0e3e8-id> operations/gist-verhinderungspflege-010127.md -f <dateiname-im-gist>` · Description-PATCH e74e6705 · Raw-Readback.
 3. **END-FRAME-Bestätigung** — dringlicher als letzte Woche, s. Abschnitt 6 (Gate 1 fällt am **15.01.2027**, in 14 Tagen).
 
