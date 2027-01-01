@@ -8,6 +8,7 @@
     {
       "heading": "Wofür die monatliche Gebühr da ist – und was dazugehören sollte",
       "paragraphs": [
+        "Monatskosten auf einen Blick: Der Basistarif kostet meist 27 bis 40 Euro monatlich;[1] als Einstiegspreise nennen Malteser und Johanniter auf ihren Bundesseiten 27,00 €, das DRK „> 27 Euro monatlich“.[5][6][7] Übernimmt die Pflegekasse ab Pflegegrad 1 bis zu 27 Euro monatlich netto,[1] bleibt bei einem 27,00-€-Basispaket der Eigenanteil in der Regel 0 € – der ASB Hamburg weist für „Mit Bewilligung durch Kostenträger“ 0,00 € aus.[16]",
         "Die monatliche Gebühr zahlt vor allem die 24-Stunden-Erreichbarkeit der Notrufzentrale. Nach Darstellung der Verbraucherzentrale enthält ein Basistarif vier Bausteine: 1) die Bereitstellung des Geräts, 2) einen Funksender als Armband oder Halskette mit Notfallknopf, 3) Installation und Einweisung und 4) die besetzte Notrufzentrale.[1] Diese Bausteine sind der Maßstab, an dem Sie messen, was ein Angebot enthalten muss. Fehlt einer davon oder wird er separat berechnet, lassen Sie sich das schriftlich erklären, bevor Sie vergleichen.",
         "Technisch braucht es einen Telefon- oder IP-Anschluss und eine Steckdose für die Basisstation.[1] Prüfen Sie, was bei einem Stromausfall passiert: Ein Gerät mit SIM-Karte kann Ausfälle überbrücken, ein Akku hält laut Verbraucherzentrale etwa 10 bis 20 Stunden.[1] Fragen Sie am besten per E-Mail nach, welche Lösung Ihr Anbieter für Ihr Zuhause vorsieht, denn so liegt die Antwort dokumentiert vor und lässt sich später zuordnen."
       ]
@@ -91,7 +92,10 @@
           ]
         ],
         "note": "Alle Preise sind Hersteller- bzw. Verbandsangaben, kein Produkttest und kein Preisvergleich mit Testurteil. DRK-Regionalpreis und Diakonia-Preisliste zeigen exemplarisch, wie stark Tarife regional abweichen; die Verbraucherzentrale-Spanne wurde am 17.12.2026 auf der Quellenseite geprüft. Die Spalte „Gerätekosten/Zubehör“ trägt ausschließlich Beträge, die die verlinkten Quellen selbst separat ausweisen (Malteser[5], Diakonia-Preisliste[11], AWO Duisburg[12], Verbraucherzentrale für Zusatzleistungen[1]); alle übrigen Zellen bleiben „n. b.“ — keine Beträge aus Vergleichsportalen oder Suchergebnissen. Geräte-Einzelpreise fehlen auf den Bundeseiten von Johanniter (Preis dort laut Seitenangabe u. a. von Einsatzort, gewünschten Geräten und Pflegegrad abhängig[6]) und DRK (Zusatzgeräte: regional unterschiedlich berechnet[7])."
-      }
+      },
+      "paragraphs_after": [
+        "ASB-Preise legt der regionale Verband fest – live geprüft am 1. Januar 2027 zeigt der Querschnitt 27,00 € als häufigsten Basispreis: In Hamburg kostet das Basispaket 27,00 € („Mit Bewilligung durch Kostenträger“ 0,00 €) und das Komfortpaket 46,50 €; die Einrichtungsgebühr von 49,00 € fällt nur bei den Kombiruf-Paketen an.[16] Die Kölner Preisliste (Stand 10/2026) nennt für die Basis-Option ebenfalls 27,00 € (bei Kostenübernahme durch die Pflegekasse „Kostenlos“), dazu das Komfort-Paket mit 56,40 € und eine einmalige Anschlussgebühr von 49,90 €.[17] Abweichend davon weist die Berliner Preisliste (gültig ab 25.08.2026) für das Standard-Paket 32,00 € aus (mit Bezuschussung 5,00 €) und für das Komfort-Paket 58,00 €; Beratung und Installation sind dort kostenfrei.[18] Übertragen auf die Pflegekassen-Zeile der Tabelle (ab Pflegegrad 1 bis zu 27 Euro monatlich netto[1]) bleibt der Eigenanteil beim 27,00-€-Basispaket in der Regel 0 €; verbindlich ist das schriftliche Angebot der örtlichen ASB-Gliederung."
+      ]
     },
     {
       "heading": "Worauf sollten Sie Hausnotruf-Anbieter vor Vertragsabschluss prüfen?",
@@ -356,6 +360,21 @@
       "title": "R+V Versicherung: Hausnotruf für Senioren – Kostenübernahme und Zuschüsse (Einrichtungspauschale 10,49 €, Pflegekassenzuschuss 27,00 € netto/Monat; Grundlage: Vergütungsvereinbarung der Pflegekassen für Hausnotruf, Produktgruppe 52, gültig ab 01.04.2026)",
       "url": "https://www.ruv.de/vorsorge/pflegeberater/finanzierung-pflege/hausnotruf-kosten",
       "checked_at": "2026-12-27"
+    },
+    {
+      "title": "ASB Hamburg: Preise & Hausnotruf-Pakete – Basis 27,00 €, mit Bewilligung durch Kostenträger 0,00 €, Komfort 46,50 €, Einrichtungsgebühr 49,00 € (nur Kombiruf-Pakete)",
+      "url": "https://www.asb-hamburg.de/unsere-angebote/senioren-pflege/asb-hausnotruf/preise-hausnotruf-pakete/",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "title": "ASB Köln: Preisliste Hausnotrufsysteme (Stand 10/2026) – Basis 27,00 € (bei Kassenübernahme „Kostenlos“), Komfort 56,40 €, einmalige Anschlussgebühr 49,90 €",
+      "url": "https://www.asb-koeln.de/fileadmin/redaktion/notruf/Preisliste_HN_10-26.pdf",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "title": "ASB Berlin: Preisliste Hausnotruf (gültig ab 25.08.2026) – Standard 32,00 € (mit Bezuschussung 5,00 €), Komfort 58,00 €, Beratung und Installation kostenfrei",
+      "url": "https://www.asb-berlin.de/application/files/1117/8818/2005/ASB_Preisliste_Hausnotruf.pdf",
+      "checked_at": "2027-01-01"
     }
   ],
   "image": {
