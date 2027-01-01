@@ -2634,3 +2634,83 @@ Zeilenweiser Diff von qp60d (30.10.–29.12., 61 Zeilen, 186 Imp) gegen den gest
 5. **Page-2-Chancen: 0 (Fenster wie qp60d) — die 11–30-Regel liefert weiterhin keinen Kandidaten.** Der einzige Imp>5-Kandidat („wartungskosten treppenlift") wächst im Imp, liegt aber bei 93.7 — Imp-Wachstum ohne Positions-Hebel; Positionsarbeit erst nach (b) sinnvoll. Kein neuer Content ohne qp60d-2-Imp-Signal oder gebuchte Aktion.
 
 (Rohdaten: research/evidence/gsc-311226/ — 4 JSON-Dateien (q/p/dates/qp60d), direkte cURL-Pulls; uncommitted wie gehabt, nicht Teil dieses Commits.)
+
+---
+
+## 2027-01-01 — Fenster 2026-12-22 bis 2026-12-30
+
+Pull: 01.01.2027 12:00 CET, direkte cURL-Pulls (ADC-Token im 1. Versuch, Quota-Projekt gen-lang-client-0840820042, HTTP 200 ×4 ohne Retry — q/p/dates/qp60d). **10 Query-Zeilen** (rowLimit 25 nicht erreicht), 4 Seiten-Zeilen. **19 Imp (Query-Summe) / 27 Imp (Seiten-Summe) / 0 Clicks — 32. Null-Click-Fenster in Folge.** Differenz 8 Imp = query-anonyme Zeilen, exakt rechnend: /hausnotruf-vergleich 11 Seiten-Imps − 7 attribuierte = 4 anonym, /treppenlift-kosten 13 − 12 = 1, / 2 − 0 = 2, /bad-umbau 1 − 0 = 1. Date-Dimension im Fenster: 22.12: 0, 23.–26.12: je 3, 27.12: 2, 28.12: 3, 29.12: 1, **30.12: 6 (Tages-Hoch; Summe 24; Dimension-abhängige Anonymisierung wie gehabt)**.
+
+### Top-Queries (Impressionen, Position, Clicks)
+
+| Query | Impressionen | Position | Clicks |
+|---|---|---|---|
+| wartungskosten treppenlift | 7 | 94.0 | 0 |
+| treppenlift wartung kosten | 4 | 98.5 | 0 |
+| arbeiter samariter bund hausnotruf kosten | 1 | 79.0 | 0 |
+| asb hausnotruf kosten | 1 | 83.0 | 0 |
+| asb-hausnotruf preisliste | 1 | 76.0 | 0 |
+| kosten malteser hausnotruf | 1 | 59.0 | 0 |
+| malteser hausnotruf kosten | 1 | 80.0 | 0 |
+| malteser notruf kosten | 1 | 87.0 | 0 |
+| treppenlift-wartung kosten | 1 | 98.0 | 0 |
+| was kostet ein hausnotruf im monat | 1 | 78.0 | 0 |
+
+### Top-Seiten (Impressionen, Position, Clicks)
+
+| Seite | Impressionen | Position | Clicks |
+|---|---|---|---|
+| /treppenlift-kosten.html | 13 | 88.6 | 0 |
+| /hausnotruf-kosten-anbieter-vergleich.html | 11 | 66.6 | 0 |
+| / | 2 | 1.0 | 0 |
+| /bad-umbau-barrierefrei.html | 1 | 3.0 | 0 |
+
+### Neue Queries (noch nie Tabellenzeile in dieser Datei)
+
+**2 neue Queries (skriptverifiziert gegen 51 eindeutige historische Queries, Ganzdatei-Abgleich, normalisiert lowercase+NFKD; Historie 51 → 53).** Beide Imp-Tag 30.12 („NUR NEU" im qp60d-Row-Diff, keine gestrichene Alt-Zeile — Fenster-Shift-Artefakt ausgeschlossen):
+
+- **„arbeiter samariter bund hausnotruf kosten" (1/79, /hausnotruf-vergleich)** — ausgeschriebene ASB-Langform; SERP-Bild identisch zur Kurzform (Regional-Preisseiten, keine Ads). ASB-Familie in qp60d damit **6 Imp über 5 Wordformen**.
+- **„was kostet ein hausnotruf im monat" (1/78, /hausnotruf-vergleich)** — generische Monatskosten-Frage; SERP: Direktantwort-Muster (Basistarif 27–40 €/Monat, mit Pflegegrad 27 € netto Kassenbetrag seit 01.04.2026).
+
+### Row-Diff-Verifikation qp60d (31.10.–30.12., 63 Zeilen, 190 Imp) gegen gestern (30.10.–29.12., 61 Zeilen, 186 Imp)
+
+**Exakt 4 Deltas im gesamten 60d-Bestand:**
+
+1. „arbeiter samariter bund hausnotruf kosten" NEU 1/79 (Imp-Tag 30.12)
+2. „was kostet ein hausnotruf im monat" NEU 1/78 (Imp-Tag 30.12)
+3. „wartungskosten treppenlift" 6/93.67 → 7/94 (abgeleitete Position des neuen Imps ≈ 96)
+4. „treppenlift wartung kosten" 5/85.8 → 6/87.67 (abgeleitete Position ≈ 97)
+
+Alle übrigen 59 Zeilen identisch (Imp + Ø-Pos). Daraus die Freigabe-Prüfungen:
+
+- **ASB-Preisblock: Kriterium ERFÜLLT — und bereits seit dem 26.12-Beleg.** qp60d „asb hausnotruf kosten" steht in der gesamten vorhandenen Evidence-Kette (26.12, 27.12, 28.12, 29.12, 30.12, 31.12, heute) konstant auf **2/76**. Korrektur der eigenen Historie: der 29.12-Kriteriumssatz („muss von 1 auf 2 Imp steigen") ging von einer falschen Ausgangslage aus, und der 31.12-Run prüfte die falsche Zeile („asb-hausnotruf preisliste" 1/76 statt „asb hausnotruf kosten" 2/76 — beide haben Position 76; der 28.12-Eintrag kannte die Zeile selbst noch korrekt als „Band-Query 60d 2/76"). Die Zurückstellungen 28.12–31.12 waren eine Zeilen-Verwechslung — **der Slot feuert.**
+- Malteser-Preisblock (2-Imp-Schwelle einer Einzelform): **feuert weiter nicht** — 0 Deltas über alle 10 Wordformen (21 Imp konstant).
+- Kündigung: /hausnotruf-kuendigen.html weiterhin 0 qp60d-Zeilen (Null-Serie hält; „hausnotruf kündigen" 2/81.5, „kündigung malteser hausnotruf" 2/68.5, „malteser hausnotruf kündigen" 1/79 weiter auf der Vergleichsseite).
+
+### Page-2-Chancen (Imp>5, Position 11–30)
+
+**Keine** — weder im Fenster (der einzige Imp>5-Kandidat „wartungskosten treppenlift" liegt bei Pos 94 weit außerhalb) noch im qp60d-Bestand (alle 9 Imp>5-Zeilen geprüft: 24/63.67, 18/59.67, 11/40.27, 9/64.33, 8/54.0, 7/72.0, 7/94.0, 6/45.5, 6/87.67 — keines im 11–30-Band). „hausnotruf kosten pflegegrad 2" (60d 11/40.27) bleibt die nächste Zeile außerhalb des Bands.
+
+### Bewegung im Verlauf (Fenster übergreifend)
+
+- **Wartungs-Cluster 7. Steigerung der Fenster-Serie: 3 → 5 → 7 → 8 → 9 → 10 → 12 Imp** (7/94 + 4/98.5 + 1/98); beide qp60d-Deltas sind Cluster-Zeilen (+2 Imp-Tag 30.12 ≈ Pos 96/97). /treppenlift-kosten.html 11/87.2 → **13/88.6** (+2 = die beiden Cluster-Imps; 12 attribuiert + 1 anonym — bestes Imp-Niveau der Seite in der Reihe).
+- „treppenlift kostenrechner": **27. Fenster ohne eigenen Imp-Nachweis** (qp60d unverändert 1/18 — Rechner-Block weiter ohne Wirkungsnachweis).
+- /hausnotruf-vergleich 8/60.6 → **11/66.6** (+3 Imp: die 2 neuen Query-Zeilen des 30.12 + 1 mehr anonym (4 statt 3); Ø-Pos durch die hohen neuen Positionen 78/79 verschlechtert).
+- Homepage **2/1.0 — 6. Fenster in Folge**; qp60d ohne /-Zeile → query-anonym unter Schwellen, Band führen.
+- bad-umbau 1/3.0 unverändert derselbe anonyme 27.12-Imp (kein neues Signal); „wie plane ich …?" 3/5.33 und „barrierefreies bad umbau" 24/63.67 unverändert (6. Fenster ohne Reihen-Zeile).
+- Malteser-Einzelzeilen unverändert (59.0/80.0/87.0) — dieselben Imp-Tags (0 qp60d-Deltas), 1-Imp-Regel.
+
+### SERP-Checks (2027-01-01, web_search-Kompositions-Proxys — KEIN Google-Rangbild)
+
+- **„asb hausnotruf kosten" / „arbeiter samariter bund hausnotruf kosten"** (identisches Bild, keine Ads): **Basis 27,00 € in 6/9 Regional-Preisseiten** (asb-lu 27/0, asb-hamburg 27/0 + Komfort 46,50 + Einrichtung 49, asb-lv-bbg 27 / Komfort 51 / Premium 61 in 2 Dokumenten, asb-witten 27 bzw. kostenfrei mit PG + Anschluss 39,99, asb-bergisch-land 27/52/67, asb-nienburg 27 + Servicegebühr 45 einmalig); **Abweicher: Bundesverband a-s-b.eu noch 25,50 € (+ 29,90 € Anschluss), asb-leine-weser 25,50 €, asb-berlin 32,00 €** (mit Zuschuss 5,00). Komfort-Band 42–52 €, Einrichtung 0–49 €, mit Pflegegrad überall 0 € Basis. → Regional-Spreadweite ist das SERP-Muster; „Basis 27,00 € / mit Pflegegrad 0 €" ist die stabile Kernzeile (Konsens: pflegekompass-ASB-Ratgeber Hessen 27/0 + Berlin-Beispiel 32/5; pflegeweide „2027": Köln 27 + 49,90 Anschluss).
+- **„was kostet ein hausnotruf im monat"**: Direktantwort-Intent; Konsensband **Basis 27–40 €/Monat** (Verbraucherzentrale-Standard, Juli 2026; senionex Dez. 2026: 25–35; bild: 27–35) + **„mit Pflegegrad 27 € netto seit 01.04.2026 (vorher 25,50)"** überall konsistent (alma erklärt die Erhöhung explizit). Gewinner-Struktur: Monatskosten-Tabelle Basistarif/Komfort/Zusatzgeräte + FAQ-Block (bild P2 hat sogar „Was kostet der ASB-Hausnotruf?" als FAQ — Brücke zur ASB-Vorlage).
+
+### Handlungsempfehlungen (SERP-geprüft 2027-01-01)
+
+1. **ASB-Preisblock: FREIGEGEBEN (Kriterium seit 26.12-Beleg erfüllt, Zeilen-Verwechslung heute korrigiert, frisches 3. Wordform-Signal im Fenster).** Content-Job-Briefing (NICHT in diesem): ASB-Block auf /hausnotruf-kosten-anbieter-vergleich.html — Kern „Basis 27,00 €/Monat in den meisten Regionalverbänden, mit Pflegegrad 0 €" + Regional-Spreadweite (Basis 25,50–32,00 € je Verband, Komfort 42–52 €, Einrichtung 0–49 €) + „Preise legt der regionale Verband fest" (Quellenstand je Zeile mit Abrufdatum; Bundesverband zeigt noch 25,50 € — als Auffälligkeit benennen). Deckt „asb hausnotruf kosten" (60d 2/76), „asb-hausnotruf preisliste" (1/76), „hausnotruf asb kosten" (1/66), „kosten hausnotruf asb" (1/73) und die neue Langform (1/79) ab.
+2. **NEU-Query „was kostet ein hausnotruf im monat" (1/78): Direktantwort-Box „Monatskosten auf einen Blick" auf der Vergleichsseite bündeln** — Basis 27–40 €/Monat, Komfort ~46–65 €, Zusatzgeräte 5–15 €, „mit Pflegegrad meist 0 € (Kasse zahlt 27 € netto seit 01.04.2026)". Passt strukturell zum gebuchten Malteser-Dreipakete-Block (27,00/60,40/64,90) — im Content-Job gemeinsam umsetzen; kein Edit in diesem Job (1-Imp-Regel).
+3. **Wartungs-Cluster (12 Imp, 7. Steigerung, +2 Imp-Tag 30.12)**: die 18.12-Wartungs-FAQ feuert weiter nach (b) GSC-UI-Index-Diagnose — Band-Update beim Eingriff unverändert eingereiht (Jahresband „ca. 100–400 €/Jahr", Terminband „ca. 100–300 €/Termin", mit Abrufdatum je Beleg). Kein Edit in diesem Job (14.12-Regel); „treppenlift kostenrechner" 27. Fenster ohne eigenen Imp-Nachweis (60d unverändert 1/18) — Rechner-Block weiter ohne Wirkungsnachweis.
+4. **Malteser-Preisblock weiter zurückgestellt (0 qp60d-Deltas, 21 Imp/10 Wordformen konstant; 2-Imp-Schwelle feuert nicht)** — Auslöser weiter qp60d-2-Imp oder die gebuchte Malteser-Rückfrage (Rizzo); SERP-Briefing (Dreipakete + Eigenanteile PG 0/33,40/37,90 + Kündigung 1 Monat) bleibt notiert. Kündigung-Cluster weiter falsch gemappt: /hausnotruf-kuendigen.html weiter 0 qp-Zeilen, 11.12-Anchor-Buchung offen.
+5. **Page-2-Chancen: 0 (Fenster wie qp60d)** — die 11–30-Regel liefert weiterhin keinen Kandidaten; „hausnotruf kosten pflegegrad 2" (60d 11/40.27) bleibt nächste Zeile außerhalb. Homepage 2/1.0 (6. Fenster) und bad-umbau 1/3.0: Bänder führen, kein Edit.
+
+(Rohdaten: research/evidence/gsc-010127/ — 4 JSON-Dateien (q/p/dates/qp60d), direkte cURL-Pulls; uncommitted wie gehabt, nicht Teil dieses Commits.)
