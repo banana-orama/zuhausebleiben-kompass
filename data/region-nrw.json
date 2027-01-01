@@ -6,7 +6,7 @@
   "description": "Vier Förderwege in NRW: Landesprogramm der NRW.BANK, Pflegekasse, Eingliederungshilfe über LVR/LWL und der aktuelle KfW-Stand — geprüft am 13.11.2026.",
   "h1": "Umbau und Förderung in Nordrhein-Westfalen",
   "leads": [
-    "Wenn in Nordrhein-Westfalen ein Treppenlift, ein barrierearmes Bad oder eine Stufe im Alltag zum Problem wird, laufen mehrere Förderwege parallel: die Pflegekasse, das Landesprogramm über die NRW.BANK, die Eingliederungshilfe über die Landschaftsverbände LVR und LWL — und die KfW, deren Zuschuss für Barrierereduzierung 2026 ausgeschöpft ist. Diese Seite ordnet die vier Wege für NRW — ohne Garantien und ohne Vermittlungsinteresse.",
+    "Wenn in Nordrhein-Westfalen ein Treppenlift, ein barrierearmes Bad oder eine Stufe im Alltag zum Problem wird, laufen mehrere Förderwege parallel: die Pflegekasse, das Landesprogramm über die NRW.BANK, die Eingliederungshilfe über die Landschaftsverbände LVR und LWL — und die KfW, deren Zuschuss für Barrierereduzierung 2026 ausgeschöpft ist (Wiederöffnung 2027 bestätigt, Förderstart im Jahresverlauf). Diese Seite ordnet die vier Wege für NRW — ohne Garantien und ohne Vermittlungsinteresse.",
     "Alle Angaben wurden am 13.11.2026 aus den verlinkten offiziellen Seiten geprüft. Förderbedingungen ändern sich häufig; im Einzelfall entscheidet immer die zuständige Stelle. Diese Seite wurde mit KI-Unterstützung erstellt und redaktionell gegen die Quellen geprüft."
   ],
   "sections": [
@@ -77,7 +77,7 @@
     {
       "h2": "Weg 4: KfW — Zuschuss gestoppt, Kredit verfügbar (Stand 13.11.2026)",
       "p": [
-        "Der KfW-Zuschuss „Altersgerecht Umbauen – Barrierereduzierung“ (455-B) kann derzeit nicht beantragt werden. Die KfW schreibt auf der Produktseite: „Diesen Zuschuss können Sie nicht mehr beantragen.“ Grund ist die hohe Nachfrage — die vom Bund für 2026 bereitgestellten Mittel sind ausgeschöpft. Zur Geschichte: Die Antragstellung war am 8. April 2026 wieder aufgenommen worden; nach einer KfW-Meldung können „ab sofort“ keine Anträge mehr gestellt werden. Für 2027 bleibt es offen: Sollten erneut Bundesmittel bereitgestellt werden, „wird eine Antragstellung wieder möglich sein“.",
+        "Der KfW-Zuschuss „Altersgerecht Umbauen – Barrierereduzierung“ (455-B) kann derzeit nicht beantragt werden. Die KfW schreibt auf der Produktseite: „Diesen Zuschuss können Sie nicht mehr beantragen.“ Grund ist die hohe Nachfrage — die vom Bund für 2026 bereitgestellten Mittel sind ausgeschöpft. Zur Geschichte: Die Antragstellung war am 8. April 2026 wieder aufgenommen worden; nach einer KfW-Meldung können „ab sofort“ keine Anträge mehr gestellt werden. Die Wiederöffnung ist bestätigt: „Antragstellung ist auch in 2027 wieder möglich“, die Förderung startet aber „erst im Verlauf des Jahres 2027“; konkrete Konditionen und Beträge standen bei unserer Prüfung am 1. Januar 2027 noch nicht auf der Produktseite.",
         "Verfügbar ist nach KfW-Angabe alternativ der zinsverbilligte Kredit „Altersgerecht Umbauen“ (159) — ein Darlehen, das zurückgezahlt werden muss. Den Programmstand prüfen Sie vor jeder Planung direkt auf der KfW-Produktseite."
       ],
       "bullets": [
@@ -124,8 +124,8 @@
       "a": "Wohnumfeld-Zuschuss: direkt bei Ihrer Pflegekasse. NRW.BANK-Wohnraumförderung: bei der für Ihre Gemeinde oder Stadt zuständigen Bewilligungsbehörde. Eingliederungshilfe: beim Landschaftsverband — LVR im Rheinland, LWL in Westfalen-Lippe; nach zwei Wochen wird die Zuständigkeit geprüft und der Antrag gegebenenfalls weitergeleitet."
     },
     {
-      "q": "Ist der KfW-Zuschuss 455-B im Jahr 2026 beantragbar?",
-      "a": "Nein — Stand 13.11.2026 schreibt die KfW: „Diesen Zuschuss können Sie nicht mehr beantragen.“ Die Mittel für 2026 sind ausgeschöpft. Für 2027 ist eine Wiederaufnahme möglich, aber nicht zugesagt. Der zinsverbilligte Kredit „Altersgerecht Umbauen“ (159) ist nach KfW-Angabe verfügbar."
+      "q": "Ist der KfW-Zuschuss 455-B 2027 beantragbar?",
+      "a": "Nein — Stand 13.11.2026 schreibt die KfW: „Diesen Zuschuss können Sie nicht mehr beantragen.“ Die Mittel für 2026 sind ausgeschöpft. Die Wiederöffnung für 2027 ist bestätigt („Antragstellung ist auch in 2027 wieder möglich“), der Förderstart erfolgt aber „erst im Verlauf des Jahres 2027“; konkrete Konditionen standen bei unserer Prüfung am 1. Januar 2027 noch nicht auf der Produktseite. Der zinsverbilligte Kredit „Altersgerecht Umbauen“ (159) ist nach KfW-Angabe verfügbar."
     },
     {
       "q": "Was kostet die Wohnberatung in NRW?",
@@ -142,7 +142,7 @@
   "sources": [
     {"label": "NRW.BANK — „Barrierefrei umbauen“ (Wohnraumförderung des Landes, Eigentumsförderung – Modernisierung, § 13-WFNG-Einkommensgrenzen, anrechenfreie Beträge, Bewilligungsbehörden-Weg)", "url": "https://www.nrwbank.de/de/privatpersonen/wohneigentum-gestalten/barrierefrei-umbauen", "checked_at": "2026-11-13"},
     {"label": "NRW.BANK — Förderproduktseite „Altersgerecht Umbauen – Barrierereduzierung – Investitionszuschuss“ (spiegelt KfW-Programm, Fördergeber KfW; am 13.11.2026 ohne Stopphinweis)", "url": "https://www.nrwbank.de/de/foerderung/foerderprodukte/15730/altersgerecht-umbauen---barrierereduzierung---investitionszuschuss.html", "checked_at": "2026-11-13"},
-    {"label": "KfW — Produktseite „Barrierereduzierung – Investitionszuschuss (455-B)“ (Antragstopp, Kredit-159-Hinweis)", "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/F%C3%B6rderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/", "checked_at": "2026-11-13"},
+    {"label": "KfW — Produktseite „Barrierereduzierung – Investitionszuschuss (455-B)“ (Antragstopp, Kredit-159-Hinweis)", "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/F%C3%B6rderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/", "checked_at": "2027-01-01"},
     {"label": "KfW-Newsroom — Meldung zur Wiederaufnahme der Zuschussförderung ab 8. April 2026", "url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/News-Details_889024.html", "checked_at": "2026-11-13"},
     {"label": "KfW-Newsroom — Meldung „keine Anträge mehr“ (Mittel 2026 belegt)", "url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/News-Details_903232.html", "checked_at": "2026-11-13"},
     {"label": "LWL-Inklusionsamt Soziale Teilhabe — „Leistungen für Wohnraum“ (Definition, Beispiele inkl. Treppenlifter, § 64e-Abgrenzung, Antragstellung)", "url": "https://www.lwl-inklusionsamt-soziale-teilhabe.de/de/hilfen/leistungen-fur-wohnraum/", "checked_at": "2026-11-13"},

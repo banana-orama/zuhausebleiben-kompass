@@ -1,0 +1,33 @@
+{
+ "gii_sgb11_header": "SGB 11 - Sozialgesetzbuch (SGB) - Elftes Buch (XI) - Soziale Pflegeversicherung (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014) Sozialgesetzbuch (SGB) - Elftes Buch (XI) - Soziale Pflegever",
+ "gii_neuordnung_count": 0,
+ "gii_39b": {
+  "ueberbrueckungsbetrag": 3,
+  "verhinderungspflege": 1,
+  "x131": 0,
+  "x125": 0,
+  "len": 2671
+ },
+ "gii_39": {
+  "ueberbrueckungsbetrag": 7,
+  "verhinderungspflege": 1,
+  "x131": 0,
+  "x125": 0,
+  "len": 4242
+ },
+ "gii_45b": {
+  "ueberbrueckungsbetrag": 0,
+  "verhinderungspflege": 1,
+  "x131": 0,
+  "x125": 0,
+  "len": 3626
+ },
+ "gii_61": {
+  "x750": 1,
+  "x15Euro": 3,
+  "x5Euro": 3,
+  "x10Euro": 0
+ },
+ "lfi_2027_count": 0,
+ "mv_rl_pdf_bytes": 45863
+}

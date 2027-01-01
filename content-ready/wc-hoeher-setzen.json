@@ -5,7 +5,7 @@
   "h1": "WC höher setzen: Kosten, Höhe und Zuschuss",
   "status": "editorial-reviewed-preview",
   "intro": [
-    "Ein WC höher setzen geht auf zwei Wegen: Die aufgesetzte Toilettensitzerhöhung nennen Portal-Anbieter ab etwa 20 bis 150 Euro;[4][6] mit ärztlichem Rezept ist sie ein Hilfsmittel der Krankenkasse, Sie zahlen 10 Prozent Zuzahlung, mindestens 5 Euro, höchstens 10 Euro.[3][9] Ein baulich höheres WC kostet laut einer Portal-Tabelle rund 250 bis 600 Euro Material für ein Komfort-Stand-WC, ab rund 1.500 Euro inklusive Montage für ein Wand-WC auf Vorwandelement und laut zwei Portalen je 800 bis 1.300 Euro bzw. 2.500 bis 6.000 Euro für ein höhenverstellbares Modell.[4][8] Den baulichen Umbau kann die Pflegekasse ab Pflegegrad 1 mit bis zu 4.180 Euro je Maßnahme fördern;[1] die Toilettensitzerhöhung läuft über die Krankenkasse nach § 33 SGB V — ein Pflegegrad ist dafür nicht nötig.[2][6]",
+    "Ein WC höher setzen geht auf zwei Wegen: Die aufgesetzte Toilettensitzerhöhung nennen Portal-Anbieter ab etwa 20 bis 150 Euro;[4][6] mit ärztlichem Rezept ist sie ein Hilfsmittel der Krankenkasse, Sie zahlen 10 Prozent Zuzahlung, seit dem 1. Januar 2027 mindestens 7,50 Euro, höchstens 15 Euro (bis Ende 2026: mindestens 5, höchstens 10).[3][9] Ein baulich höheres WC kostet laut einer Portal-Tabelle rund 250 bis 600 Euro Material für ein Komfort-Stand-WC, ab rund 1.500 Euro inklusive Montage für ein Wand-WC auf Vorwandelement und laut zwei Portalen je 800 bis 1.300 Euro bzw. 2.500 bis 6.000 Euro für ein höhenverstellbares Modell.[4][8] Den baulichen Umbau kann die Pflegekasse ab Pflegegrad 1 mit bis zu 4.180 Euro je Maßnahme fördern;[1] die Toilettensitzerhöhung läuft über die Krankenkasse nach § 33 SGB V — ein Pflegegrad ist dafür nicht nötig.[2][6]",
     "Alle Kostenangaben sind Portal- und Anbieterangaben ohne offengelegte Methodik, keine Marktmittelwerte und kein Angebot — eine Quelle nennt sie selbst „grobe Orientierungswerte“.[8] Die Spannen weichen stark voneinander ab, weil Umfang und Montage unterschiedlich eingerechnet sind; den verbindlichen Wert nennt nur das Angebot des Fachbetriebs. Wir trennen die zwei Wege, zeigen die Höhen-Zahlen der Portal-Darstellungen zur DIN 18040-2 mitsamt ihren Widersprüchen und ordnen zu, welche Kasse welchen Weg trägt. Prüfstand: 28. Dezember 2026."
   ],
   "sections": [
@@ -68,7 +68,7 @@
       "heading": "Toilettensitzerhöhung: Auswahl, Rezept und Zuzahlung",
       "paragraphs": [
         "Was die Zuständigkeit klärt: Toilettensitzerhöhungen stehen laut Portal-Angabe im Hilfsmittelverzeichnis der gesetzlichen Krankenversicherung in Produktgruppe 33 „Toilettenhilfen“, und die Krankenkasse übernimmt die Kosten nach § 33 SGB V.[4] Ein Portal klärt dazu den verbreiteten Irrtum: Die Sitzerhöhung zähle nicht zu den Pflegehilfsmitteln nach § 40 SGB XI, sondern zu den medizinischen Hilfsmitteln nach § 33 SGB V — „Zuständig ist deshalb die Krankenkasse – und zwar auch dann, wenn bereits ein Pflegegrad vorliegt.“[6] Der Weg führt über Arzt und Rezept.[6][7]",
-        "Was die Zuzahlung kostet, ergibt sich aus dem Gesetz: § 33 SGB V verweist für jedes abgegebene Hilfsmittel auf den Betrag nach § 61 Satz 1,[2] und der lautet aktuell: 10 vom Hundert des Abgabepreises, mindestens 5 Euro, höchstens 10 Euro — jeweils nicht mehr als die Kosten des Mittels.[3] Die Kassenseite der BARMER bestätigt die Werte für Toilettenhilfen und nennt die Befreiungsmöglichkeit.[9] Ausstattungsdetails: Armlehnen gibt es ab rund 20 Euro, Modelle mit klappbaren Armlehnen 40 bis 155 Euro;[6] Stützklappgriffe zur Nachrüstung nennt ein Händlerbeispiel mit 459 Euro je Griff ohne Montage.[5]"
+        "Was die Zuzahlung kostet, ergibt sich aus dem Gesetz: § 33 SGB V verweist für jedes abgegebene Hilfsmittel auf den Betrag nach § 61 Satz 1,[2] und der lautet seit dem 1. Januar 2027: 10 vom Hundert des Abgabepreises, mindestens 7,50 Euro, höchstens 15 Euro — jeweils nicht mehr als die Kosten des Mittels.[3] Die Kassenseite der BARMER bestätigt die Zuzahlung und nennt die Befreiungsmöglichkeit; bis zum 31. Dezember 2026 galten 5 und 10 Euro.[9] Ausstattungsdetails: Armlehnen gibt es ab rund 20 Euro, Modelle mit klappbaren Armlehnen 40 bis 155 Euro;[6] Stützklappgriffe zur Nachrüstung nennt ein Händlerbeispiel mit 459 Euro je Griff ohne Montage.[5]"
       ]
     },
     {
@@ -97,8 +97,8 @@
             "Toilettensitzerhöhung (Aufsatz)",
             "Krankenkasse",
             "§ 33 SGB V, Verzeichnis PG 33",
-            "10 %, min. 5 €, max. 10 €",
-            "Zuzahlungsgrenze je Hilfsmittel"
+            "10 %, min. 7,50 €, max. 15 €",
+            "Zuzahlungsgrenze je Hilfsmittel (bis 2026: min. 5 €, max. 10 €)"
           ],
           [
             "Baulich höheres WC / Umbau",
@@ -146,7 +146,7 @@
     },
     {
       "question": "Zahlt die Krankenkasse die Toilettensitzerhöhung auch mit Pflegegrad?",
-      "answer": "Ja — was hier zählt, ist das Verzeichnis: Die Sitzerhöhung ist ein Hilfsmittel nach § 33 SGB V (Verzeichnis, Produktgruppe 33 „Toilettenhilfen“) und läuft über die Krankenkasse; ein Portal fasst die Lage so zusammen: „Zuständig ist deshalb die Krankenkasse – und zwar auch dann, wenn bereits ein Pflegegrad vorliegt.“[4][6] Der Weg führt über Arzt und Rezept; die Zuzahlung beträgt 10 Prozent, mindestens 5, höchstens 10 Euro.[3][7][9]"
+      "answer": "Ja — was hier zählt, ist das Verzeichnis: Die Sitzerhöhung ist ein Hilfsmittel nach § 33 SGB V (Verzeichnis, Produktgruppe 33 „Toilettenhilfen“) und läuft über die Krankenkasse; ein Portal fasst die Lage so zusammen: „Zuständig ist deshalb die Krankenkasse – und zwar auch dann, wenn bereits ein Pflegegrad vorliegt.“[4][6] Der Weg führt über Arzt und Rezept; die Zuzahlung beträgt 10 Prozent, seit dem 1. Januar 2027 mindestens 7,50, höchstens 15 Euro.[3][7][9]"
     },
     {
       "question": "Was kostet ein höhenverstellbares WC?",
@@ -154,7 +154,7 @@
     },
     {
       "question": "Wie hoch ist die Zuzahlung für die Toilettensitzerhöhung?",
-      "answer": "Was der Gesetzestext festlegt: Nach § 61 Satz 1 SGB V betragen Zuzahlungen 10 vom Hundert des Abgabepreises, mindestens 5 Euro und höchstens 10 Euro, jeweils nicht mehr als die Kosten des Mittels;[3] § 33 SGB V verweist für jedes abgegebene Hilfsmittel auf diesen Betrag,[2] die BARMER-Seite bestätigt ihn für Toilettenhilfen und nennt die Befreiungsmöglichkeit.[9]"
+      "answer": "Was der Gesetzestext festlegt: Nach § 61 Satz 1 SGB V (Neufassung seit dem 1. Januar 2027) betragen Zuzahlungen 10 vom Hundert des Abgabepreises, mindestens 7,50 Euro und höchstens 15 Euro, jeweils nicht mehr als die Kosten des Mittels;[3] § 33 SGB V verweist für jedes abgegebene Hilfsmittel auf diesen Betrag,[2] die BARMER-Seite bestätigt ihn für Toilettenhilfen und nennt die Befreiungsmöglichkeit.[9]"
     },
     {
       "question": "Muss bei einer baulichen WC-Erhöhung die Vermietung zustimmen?",
@@ -177,9 +177,9 @@
       "checked_at": "2026-12-28"
     },
     {
-      "title": "§ 61 SGB V — Zuzahlungen (gesetze-im-internet, Konsolidierter Stand)",
+      "title": "§ 61 SGB V – Zuzahlungen, Neufassung seit 1. Januar 2027: 10 Prozent, mindestens 7,50 Euro, höchstens 15 Euro (gesetze-im-internet.de)",
       "url": "https://www.gesetze-im-internet.de/sgb_5/__61.html",
-      "checked_at": "2026-12-28"
+      "checked_at": "2027-01-01"
     },
     {
       "title": "Pflegeheimat24: Barrierefreies WC — Maße, Höhe, Umbau & Zuschuss (Ratgeber, 29.09.2026 datiert)",

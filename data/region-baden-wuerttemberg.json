@@ -6,7 +6,7 @@
   "description": "Vier Förderwege in Baden-Württemberg: L-Bank-Darlehen mit Tilgungszuschuss, Eingliederungshilfe der Kreise, Pflegekasse und KfW-Stand — geprüft am 25.11.2026.",
   "h1": "Umbau und Förderung in Baden-Württemberg",
   "leads": [
-    "Wenn in Baden-Württemberg ein Treppenlift, ein barrierearmes Bad oder eine Schwelle im Alltag zum Problem wird, laufen mehrere Förderwege parallel: die Pflegekasse, das Landesprogramm „Zusatzfinanzierung Barrierefreiheit“ der L-Bank, die Eingliederungshilfe der 44 Stadt- und Landkreise — und die KfW, deren Zuschuss für Barrierereduzierung 2026 ausgeschöpft ist. Diese Seite ordnet die vier Wege für Baden-Württemberg — ohne Garantien und ohne Vermittlungsinteresse.",
+    "Wenn in Baden-Württemberg ein Treppenlift, ein barrierearmes Bad oder eine Schwelle im Alltag zum Problem wird, laufen mehrere Förderwege parallel: die Pflegekasse, das Landesprogramm „Zusatzfinanzierung Barrierefreiheit“ der L-Bank, die Eingliederungshilfe der 44 Stadt- und Landkreise — und die KfW, deren Zuschuss für Barrierereduzierung 2026 ausgeschöpft ist (Wiederöffnung 2027 bestätigt, Förderstart im Jahresverlauf). Diese Seite ordnet die vier Wege für Baden-Württemberg — ohne Garantien und ohne Vermittlungsinteresse.",
     "Alle Angaben wurden am 25.11.2026 aus den verlinkten offiziellen Seiten geprüft. Das Landesprogramm ist eine Finanzierungshilfe der L-Bank im Rahmen der Wohnungsbau- und Wohnraumförderung des Landes; Förderbedingungen ändern sich häufig, und im Einzelfall entscheidet immer die zuständige Stelle. Diese Seite wurde mit KI-Unterstützung erstellt und redaktionell gegen die Quellen geprüft."
   ],
   "sections": [
@@ -79,7 +79,7 @@
     {
       "h2": "Weg 4: KfW — Zuschuss gestoppt, Kredit verfügbar (Stand 25.11.2026)",
       "p": [
-        "Der KfW-Zuschuss „Altersgerecht Umbauen – Barrierereduzierung“ (455-B) kann derzeit nicht beantragt werden. Die KfW schreibt auf der Produktseite: „Diesen Zuschuss können Sie nicht mehr beantragen.“ Für eine Wiederaufnahme gilt die Bedingung: „Sollten im Jahr 2027 erneut Bundesmittel für barrierereduzierende Maßnahmen bereitgestellt werden, wird eine Antragstellung wieder möglich sein.“",
+        "Der KfW-Zuschuss „Altersgerecht Umbauen – Barrierereduzierung“ (455-B) kann derzeit nicht beantragt werden. Die KfW schreibt auf der Produktseite: „Diesen Zuschuss können Sie nicht mehr beantragen.“ Die Wiederöffnung ist bestätigt: „Antragstellung ist auch in 2027 wieder möglich“, die Förderung startet aber „erst im Verlauf des Jahres 2027“; konkrete Konditionen und Beträge standen bei unserer Prüfung am 1. Januar 2027 noch nicht auf der Produktseite.",
         "Verfügbar ist nach KfW-Angabe der zinsverbilligte Kredit „Altersgerecht Umbauen“ (159) — ein Darlehen bis zu 50.000 Euro je Wohneinheit, das zurückgezahlt werden muss. Der Maßnahmenkatalog nennt „Treppenlifte, Senkrecht-, Hebe- oder Plattformlifte installieren“ ausdrücklich. Zur Kombination mit der Pflegekasse hält die KfW selbst fest: „Wird eine Maßnahme (z. B. Badumbau) mit dem Zuschuss der Pflegeversicherung gefördert, können andere Maßnahmen (z. B. Treppenlift) mit dem Kredit der KfW gefördert werden.“",
         "Zinssätze listen wir bewusst nicht auf dieser Seite: Sie schwanken im Wochenrhythmus und werden bei Zusage durch die KfW festgelegt. Den aktuellen Stand lesen Sie vor jeder Planung im KfW-Konditionen-Anzeiger und auf der Produktseite."
       ]
@@ -159,7 +159,7 @@
     {"label": "Bundesgesundheitsministerium — Zuschüsse zur Wohnungsanpassung (Beispielmaßnahmen inkl. „Überwindung von Treppen und Stufen durch Rampen oder Aufzüge/Treppenlifte“)", "url": "https://www.bundesgesundheitsministerium.de/pflege-zu-hause/zuschuesse-zur-wohnungsanpassung", "checked_at": "2026-11-25"},
     {"label": "Sozialministerium Baden-Württemberg — Pflegeberatung (Pflegestützpunkte beraten unabhängig, neutral und kostenlos)", "url": "https://sozialministerium.baden-wuerttemberg.de/de/gesundheit-pflege/pflege/beratung", "checked_at": "2026-11-25"},
     {"label": "Pflegestützpunkte Baden-Württemberg — Trägerportal (Pflegestützpunkte in allen Stadt- und Landkreisen, wohnortnahe Beratung)", "url": "https://www.bw-pflegestuetzpunkt.de/", "checked_at": "2026-11-25"},
-    {"label": "KfW — Produktseite „Barrierereduzierung – Investitionszuschuss (455-B)“ (Stopp-Wortlaut, 2027-Bedingung für Wiederaufnahme)", "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/F%C3%B6rderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/", "checked_at": "2026-11-25"},
+    {"label": "KfW — Produktseite „Barrierereduzierung – Investitionszuschuss (455-B)“ (Stopp-Wortlaut, 2027-Bedingung für Wiederaufnahme)", "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/F%C3%B6rderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/", "checked_at": "2027-01-01"},
     {"label": "KfW — Produktseite „Altersgerecht Umbauen – Kredit (159)“ (bis 50.000 Euro je Wohneinheit, Treppenlifte im Maßnahmenkatalog, Kombinationsausnahme mit Pflegekassenzuschuss)", "url": "https://www.kfw.de/159", "checked_at": "2026-11-25"}
   ],
   "related": [

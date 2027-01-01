@@ -6,7 +6,7 @@
   "description": "Vier Förderwege in Niedersachsen: NBank-Zuschuss, Eingliederungshilfe der Kommunen, Pflegekasse und KfW-Stand — geprüft am 27.11.2026.",
   "h1": "Umbau und Förderung in Niedersachsen",
   "leads": [
-    "Wenn in Niedersachsen ein Treppenlift, ein barrierearmes Bad oder eine Schwelle den Alltag erschwert, laufen mehrere Förderwege parallel: die Pflegekasse, das Landesprogramm „Barrierereduzierende Modernisierung von selbstgenutztem Wohneigentum“ innerhalb der NBank-Eigentumsförderung, die Eingliederungshilfe der Kommunen — und die KfW, deren Zuschuss für Barrierereduzierung 2026 ausgeschöpft ist. Diese Seite ordnet die vier Wege für Niedersachsen — ohne Garantien und ohne Vermittlungsinteresse.",
+    "Wenn in Niedersachsen ein Treppenlift, ein barrierearmes Bad oder eine Schwelle den Alltag erschwert, laufen mehrere Förderwege parallel: die Pflegekasse, das Landesprogramm „Barrierereduzierende Modernisierung von selbstgenutztem Wohneigentum“ innerhalb der NBank-Eigentumsförderung, die Eingliederungshilfe der Kommunen — und die KfW, deren Zuschuss für Barrierereduzierung 2026 ausgeschöpft ist (Wiederöffnung 2027 bestätigt, Förderstart im Jahresverlauf). Diese Seite ordnet die vier Wege für Niedersachsen — ohne Garantien und ohne Vermittlungsinteresse.",
     "Alle Angaben wurden am 27.11.2026 aus den verlinkten offiziellen Seiten geprüft (NBank mit Produktinformation, Richtlinie und den amtlichen Veröffentlichungen im Niedersächsischen Ministerialblatt und Gesetz- und Verordnungsblatt, Ministerium für Soziales, Serviceportal Niedersachsen, KfW, Gesetze im Internet). Förderbedingungen ändern sich häufig, und im Einzelfall entscheidet die zuständige Stelle. Diese Seite wurde mit KI-Unterstützung erstellt und redaktionell gegen die Quellen geprüft."
   ],
   "sections": [
@@ -88,7 +88,7 @@
     {
       "h2": "Weg 4: KfW — Zuschuss gestoppt, Kredit verfügbar (Stand 27.11.2026)",
       "p": [
-        "Der KfW-Zuschuss „Altersgerecht Umbauen – Barrierereduzierung“ (455-B) kann derzeit nicht beantragt werden. Die KfW schreibt auf der Produktseite: „Diesen Zuschuss können Sie nicht mehr beantragen.“ Für eine Wiederaufnahme gilt die Bedingung: „Sollten im Jahr 2027 erneut Bundesmittel für barrierereduzierende Maßnahmen bereitgestellt werden, wird eine Antragstellung wieder möglich sein.“",
+        "Der KfW-Zuschuss „Altersgerecht Umbauen – Barrierereduzierung“ (455-B) kann derzeit nicht beantragt werden. Die KfW schreibt auf der Produktseite: „Diesen Zuschuss können Sie nicht mehr beantragen.“ Die Wiederöffnung ist bestätigt: „Antragstellung ist auch in 2027 wieder möglich“, die Förderung startet aber „erst im Verlauf des Jahres 2027“; konkrete Konditionen und Beträge standen bei unserer Prüfung am 1. Januar 2027 noch nicht auf der Produktseite.",
         "Verfügbar ist nach KfW-Angabe der zinsverbilligte Kredit „Altersgerecht Umbauen“ (159) — ein Darlehen „bis zu 50.000 Euro je Wohneinheit“, das zurückgezahlt werden muss. Der Maßnahmenkatalog nennt „Treppenlifte, Senkrecht-, Hebe- oder Plattformlifte installieren“ ausdrücklich. Zur Kombination mit der Pflegekasse hält die KfW selbst fest: „Ausnahme: Wird eine Maßnahme (z. B. Badumbau) mit dem Zuschuss der Pflegeversicherung gefördert, können andere Maßnahmen (z. B. Treppenlift) mit dem Kredit der KfW gefördert werden.“",
         "Zinssätze listen wir bewusst nicht auf dieser Seite: Sie schwanken im Wochenrhythmus und werden bei Zusage durch die KfW festgelegt. Den aktuellen Stand lesen Sie vor jeder Planung im KfW-Konditionen-Anzeiger und auf der Produktseite."
       ]
@@ -172,7 +172,7 @@
     {"label": "Gesetze im Internet — § 77 SGB IX (Leistungen für Wohnraum: Beschaffung, Umbau, Ausstattung, Erhaltung)", "url": "https://www.gesetze-im-internet.de/sgb_9_2018/__77.html", "checked_at": "2026-11-27"},
     {"label": "Gesetze im Internet — § 40 SGB XI (Wohnumfeld-Zuschuss der Pflegekasse, bundesweite Grundlage; Details in unseren Ratgebern)", "url": "https://www.gesetze-im-internet.de/sgb_11/__40.html", "checked_at": "2026-11-27"},
     {"label": "Gesetze im Internet — § 554 BGB „Barrierereduzierung, E-Mobilität, Einbruchsschutz und Steckersolargeräte“ (Mieter-Verlangensroute, Zumutbarkeitsgrenze „nicht zugemutet werden kann“, Abweichungen unwirksam)", "url": "https://www.gesetze-im-internet.de/bgb/__554.html", "checked_at": "2026-11-27"},
-    {"label": "KfW — Produktseite „Barrierereduzierung – Investitionszuschuss (455-B)“ (Stopp-Wortlaut, 2027-Bedingung für Wiederaufnahme)", "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/F%C3%B6rderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/", "checked_at": "2026-11-27"},
+    {"label": "KfW — Produktseite „Barrierereduzierung – Investitionszuschuss (455-B)“ (Stopp-Wortlaut, 2027-Bedingung für Wiederaufnahme)", "url": "https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestandsimmobilie/F%C3%B6rderprodukte/Altersgerecht-Umbauen-Investitionszuschuss-(455)/", "checked_at": "2027-01-01"},
     {"label": "KfW — Produktseite „Altersgerecht Umbauen – Kredit (159)“ (bis 50.000 Euro je Wohneinheit, Treppenlifte im Maßnahmenkatalog, Kombinationsausnahme mit Pflegekassenzuschuss)", "url": "https://www.kfw.de/159", "checked_at": "2026-11-27"}
   ],
   "related": [
